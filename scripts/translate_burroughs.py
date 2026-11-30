@@ -776,6 +776,9 @@ def main():
     tf.SYSTEM = SYSTEM
     import claude_usage
     claude_usage.STRICT_STOP = True   # 中途异常停止的输出直接重采样（见 claude_usage.call_cli）
+    # 输出上限：2-7#22 一次失控吐了 39,894 token（CLI 还接着续了一轮，单段花 $1.1；同期 1,742 次正常调用最长 4,077）。
+    # 设上限后失控输出到 12,000 即停，stop_reason=max_tokens 由 STRICT_STOP 当失败重采样
+    os.environ.setdefault('CLAUDE_CODE_MAX_OUTPUT_TOKENS', '12000')
     slugs = all_slugs() if a.all else a.section + [x for c in a.chapter for x in chapter_slugs(c)]
     if not slugs:
         ap.error('--section / --chapter 或 --all')
