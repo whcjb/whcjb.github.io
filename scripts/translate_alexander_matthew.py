@@ -479,6 +479,9 @@ def leak_diff(text: str, out: str) -> str:
     return '上下文泄漏' if re.search(r'【前】|【后】|【上下文】|【要翻译|</?上下文>', out) else ''
 
 
+STRUCT_RETRIES = 2   # 结构不合格后重译次数；借用本引擎的脚本可调
+
+
 def CALL_TIMEOUT(text: str) -> int:
     """单次调用超时（秒）。借用本引擎的脚本可按段长改写，掐掉失控的长输出。"""
     return 900
@@ -509,7 +512,7 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
                " ⟦N⟧ 占位符（个数与先后都要对上）；希腊文逐字照抄；"
                "**不得把任何英文词原样留在中文句子里**。把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
         # 重试两次，取第一个合格的；都不合格就取「只剩斜体问题」的那一版
-        for n in (1, 2):
+        for n in range(1, STRUCT_RETRIES + 1):
             out2 = fix_italics(restore_greek(tidy(take_tagged(tf.call_claude(fix + ctx_block(ctx) + text, timeout=CALL_TIMEOUT(text), label=f'{label}·retry{n}'))), text),
                                text, f'{label}·retry{n}')
             if not structural_diff(text, out2) and not leak_diff(text, out2):
