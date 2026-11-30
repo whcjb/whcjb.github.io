@@ -180,10 +180,13 @@ def stray_english(zh: str, en: str):
             near = re.findall(r'[A-Za-z]{3,}', zh[max(0, s - 24):s] + ' ' + zh[e:e + 24])
             if any(w.lower() in en_words and len(w) >= 4 for w in near):
                 continue
-        # 印本把一个词排断（ipsâ vit â），模型接回成 vitâ：去掉原文空格后能找到即是照抄
+        # 印本把一个词排断（ipsâ vit â），模型接回成 vitâ：去掉原文空格后能找到即是照抄。
+        # 不带重音的也一样（巴罗夫 2-3#128 旁注 `pudef aciens` → pudefaciens，三次都被当漏译拦下，2026-11-30）：
+        # 接回的词须 ≥7 字母、且不是常见英语词，免得把 with+out 这类漏译放过
         toks = re.findall(r'[A-Za-zÀ-ɏ]+', en.lower())
-        if len(m.group(0)) >= 4 and re.search(r'[À-ɏ]', m.group(0)) \
-                and m.group(0).lower() in {x + y for x, y in zip(toks, toks[1:])}:
+        wl0 = m.group(0).lower()
+        if len(wl0) >= 4 and wl0 in {x + y for x, y in zip(toks, toks[1:])} \
+                and (re.search(r'[À-ɏ]', wl0) or (len(wl0) >= 7 and wl0 not in EN_COMMON)):
             continue
         # 拉丁缩写被模型展开（probationē → probationem）：原文有 ≥6 字母的同词干、只是词尾多一两个字母
         wl = m.group(0).lower()
