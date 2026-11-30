@@ -200,23 +200,31 @@ ROMAN = {1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII'}
 
 
 def title_page(v):
-    """书名页：上半各卷相同，下半据 frontmatter/titles.tsv。整页一块（td-fm），中文侧剔除。"""
+    """书名页：照原书版式逐行排（字号、分行据第 6 卷书名页影像，各卷相同）；下半各卷不同处据 frontmatter/titles.tsv。
+    整页一块（td-fm），中文侧剔除。"""
     row = next(r for r in (l.split('\t') for l in (FM / 'titles.tsv').read_text(encoding='utf-8').splitlines()
                            if l and not l.startswith('#')) if r[0] == str(v))
     _, vol, rng, thousand, pub, year, rights = row
-    ln = ['<p class="td-tp-big">The Treasury of David:</p>',
-          '<p>containing<br>an original exposition of the Book of Psalms;<br>a collection of illustrative extracts '
-          'from the whole range of literature;<br>a series of homiletical hints upon almost every verse;<br>'
-          'and lists of writers upon each Psalm.</p>',
-          '<p class="td-tp-by">by</p>', '<p class="td-tp-big">C. H. Spurgeon.</p>',
-          f'<p class="td-tp-vol">{vol}</p>', f'<p>{rng}</p>']
+    ln = ['<p class="tp-the">THE</p>', '<p class="tp-title">TREASURY OF DAVID:</p>',
+          '<p class="tp-tiny">CONTAINING</p>',
+          '<p class="tp-sub">AN ORIGINAL EXPOSITION OF THE BOOK OF PSALMS;<br>'
+          'A COLLECTION OF ILLUSTRATIVE EXTRACTS FROM THE WHOLE<br>RANGE OF LITERATURE;<br>'
+          'A SERIES OF HOMILETICAL HINTS UPON ALMOST EVERY<br>VERSE;<br>'
+          'AND LISTS OF WRITERS UPON EACH PSALM.</p>',
+          '<p class="tp-tiny tp-by">BY</p>', '<p class="tp-author">C. H. SPURGEON.</p>',
+          f'<p class="tp-vol">{vol}</p>', f'<p class="tp-range">{rng}</p>']
     if thousand:
-        ln.append(f'<p><em>{thousand}</em></p>')
-    ln.append('<p>' + '<br>'.join(pub.split('|')) + '</p>')
-    if year:
-        ln.append(f'<p>{year}</p>')
+        ln.append(f'<p class="tp-ital">{thousand}</p>')
+    pub = pub.split('|')
+    if pub[0] == 'London:':                     # Passmore & Alabaster：黑体字 London: + 小型大写社名 + 短线 + 年份
+        ln += ['<p class="tp-black">London:</p>', f'<p class="tp-pub">{pub[1]}</p>', '<p class="tp-rule"></p>',
+               f'<p class="tp-year">{year}</p>']
+    else:                                       # Marshall Bros：社名疏排 + PUBLISHERS + 城市 + 短线
+        ln += [f'<p class="tp-house">{pub[0].upper().replace("LIMITED", "<span>Limited</span>")}</p>',
+               f'<p class="tp-tiny">{pub[1].upper()}</p>', f'<p class="tp-city">{pub[2].upper()}</p>',
+               '<p class="tp-rule"></p>']
     if rights:
-        ln.append(f'<p><em>{rights}</em></p>')
+        ln.append(f'<p class="tp-ital">{rights}</p>')
     return ''.join(ln)
 
 

@@ -52,6 +52,7 @@ layout: default
 {% include scripture-popup.html container_selector=".td-content" accent="#4a3b22" vnum="#3a3018" slide="down" %}
 {% endif %}
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&family=UnifrakturMaguntia&display=swap">
 <style>
 .spurgeonps-wrap {
   --td-ink: #4a3b22;
@@ -96,13 +97,32 @@ layout: default
 .spurgeonps-wrap .td-center { text-align: center !important; }
 .spurgeonps-wrap .td-right { text-align: right !important; }
 .spurgeonps-wrap .td-sc { font-variant: small-caps; }
-.spurgeonps-wrap .td-tp { text-align: center; margin: 8px 0 34px; padding: 26px 16px; border: 1px solid var(--td-rule);
-  font-family: Georgia, "Times New Roman", serif; font-variant: small-caps; letter-spacing: .03em; }
-.spurgeonps-wrap .td-tp p { text-align: center; margin: 0 0 14px; }
-.spurgeonps-wrap .td-tp em { font-variant: normal; letter-spacing: 0; }
-.spurgeonps-wrap .td-tp .td-tp-big { font-size: 1.5em; color: var(--td-ink-dark); margin-bottom: 10px; }
-.spurgeonps-wrap .td-tp .td-tp-by { font-size: .8em; margin: 22px 0 4px; }
-.spurgeonps-wrap .td-tp .td-tp-vol { font-size: 1.2em; margin-top: 22px; margin-bottom: 4px; }
+.spurgeonps-wrap .td-tp { margin: 8px auto 38px; padding: clamp(28px, 6vw, 56px) 12px clamp(26px, 5vw, 46px); max-width: 640px;
+  background: #f8f4ea; color: #222; box-shadow: 0 1px 4px rgba(0,0,0,.12); font-family: "Old Standard TT", Georgia, serif;
+  text-align: center; line-height: 1.25; }
+.spurgeonps-wrap .td-tp p { text-align: center; margin: 0; }
+.spurgeonps-wrap .td-tp .tp-the { font-size: clamp(11px, 2.4vw, 16px); letter-spacing: .08em; }
+.spurgeonps-wrap .td-tp .tp-title { font-size: clamp(22px, 6.2vw, 44px); letter-spacing: .06em; line-height: 1;
+  transform: scaleY(1.55); margin: .55em 0 .6em; font-weight: 400; }
+.spurgeonps-wrap .td-tp .tp-tiny { font-size: clamp(7px, 1.5vw, 10px); letter-spacing: .1em; margin: 1.4em 0; }
+.spurgeonps-wrap .td-tp .tp-sub { font-size: clamp(8px, 2.05vw, 13.5px); letter-spacing: .05em; line-height: 2.05; }
+.spurgeonps-wrap .td-tp .tp-by { margin: 3em 0 .7em; }
+.spurgeonps-wrap .td-tp .tp-author { font-size: clamp(15px, 4vw, 27px); letter-spacing: .12em; }
+.spurgeonps-wrap .td-tp .tp-vol { font-size: clamp(12px, 3vw, 20px); font-variant: small-caps; letter-spacing: .08em; margin-top: 3em; }
+.spurgeonps-wrap .td-tp .tp-range { font-size: clamp(11px, 2.5vw, 16px); font-variant: small-caps; letter-spacing: .12em; margin-top: .35em; }
+.spurgeonps-wrap .td-tp .tp-ital { font-style: italic; font-size: clamp(10px, 2.1vw, 14px); margin-top: 2em; }
+.spurgeonps-wrap .td-tp .tp-black { font-family: "UnifrakturMaguntia", "Old English Text MT", serif; font-size: clamp(14px, 3.2vw, 21px);
+  margin-top: 2.6em; }
+.spurgeonps-wrap .td-tp .tp-pub { font-size: clamp(9px, 2.05vw, 13.5px); font-variant: small-caps;
+  letter-spacing: .05em; }
+.spurgeonps-wrap .td-tp .tp-house { font-size: clamp(11px, 2.8vw, 18px); letter-spacing: .2em; margin-top: 3em; }
+.spurgeonps-wrap .td-tp .tp-house span { font-variant: small-caps; letter-spacing: .05em; }
+.spurgeonps-wrap .td-tp .tp-house + .tp-tiny { margin: .4em 0 .3em; }
+.spurgeonps-wrap .td-tp .tp-city { font-size: clamp(9px, 2.1vw, 14px); letter-spacing: .06em; }
+.spurgeonps-wrap .td-tp .tp-rule { width: 26px; border-top: 1.5px solid #333; margin: .7em auto .5em; }
+.spurgeonps-wrap .td-tp .tp-year { font-size: clamp(10px, 2.2vw, 14px); font-variant-numeric: oldstyle-nums; }
+.spurgeonps-wrap .td-tp .tp-rule + .tp-ital { margin-top: .4em; }
+.spurgeonps-wrap .td-tp .tp-year + .tp-ital { margin-top: .5em; }
 .spurgeonps-wrap .td-content p.td-poem { margin-left: 15%; text-align: left; }
 .spurgeonps-wrap .td-content p.td-close { margin-left: 35%; text-align: left; }
 .spurgeonps-wrap .td-sig { font-family: "Brush Script MT", "Snell Roundhand", cursive; font-size: 1.5em; }
