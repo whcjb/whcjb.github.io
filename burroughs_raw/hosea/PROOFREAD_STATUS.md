@@ -16,6 +16,7 @@
 | 9 | 2026-11-27 | 第 3 卷 9:10（及 9:11 首） | pp. 211–220 | 10 | 6（词 1、标点 1、缺字 3、旁注正斜 1）＋两类整类 | ≈ 0.6 |
 | 10 | 2026-11-27 | 第 4 卷 12:5（及 12:6 首） | pp. 270–274、285–289（原书页码跳 275–284） | 10 | 2（词 2）＋上标一类 | ≈ 0.2 |
 | 11 | 2026-11-27 | 第 4 卷 12:8 | pp. 324–334（p.329 印作 229） | 11 | 16（词 12、旁注 2、小标题 2）＋三类整类 | ≈ 1.5 |
+| 12 | 2026-11-30 | 第 3 卷 9:8（及 9:9 首） | pp. 191–202 | 12 | 8（正斜 5、漏词 1、标点 1、连字符 1）＋正斜一类（全书 113 段） | ≈ 0.7 |
 
 ## 第 1 轮（10:12）
 
@@ -190,3 +191,29 @@ p.330 段尾「In all my labors.」前文以逗号收尾、原书单独一行斜
 3. **拉丁旁注虚词表**（`LATIN_MARK`）：补 ac/mihi/tibi/sibi/ipse/simul 等，p.328「Populus me sibilat, at mihi plaudo…」原书斜体被漏；全书 4 条翻正，均成句拉丁。
 
 查过不改：Prophte（原书误植）、Sentences(… them.) 原书括号不配；页码 329 原书印作 229。
+
+## 第 12 轮（9:8）
+
+12 页各整页读一次（账本里都没看过）。
+
+逐条（tcp_fixes）：p.200「those who, otherwise were」→ 去逗号；p.201「in this Prophesie by being thus plain」→「Prophesie but by being」（录入本漏 but）；
+p.202（9:9 首）「deeply-*rooted*」→「deeply *rooted*」。
+
+整类：**正斜整段标反／漏标**（`burroughs_common.italic_segs` + `italic_segs.tsv`）。本段 5 处都是这一类：
+Obs. 论点整句原书斜体、录入本一个 `<hi>` 都没标（p.193 No cause so ill…、p.194 They would not wholly depart…、p.195 And hatred in the house of God.、p.197 What is the side…）；
+p.193「It must needs be…as much as any.」原书斜体、其后正体，录入本恰好反标。第 5–7 轮的 RE_ORDINAL 只认「一两个词的引语, 论点」这一种句型，这几处都不在其内。
+同页 p.199「Those who have interest in God…」带 Obser. 旁注、原书却是正体——不能按「有 Obs. 就斜体」一刀切，只能看图。
+做法：逐页把录入本整页词序与证人 ABBYY 词序单调对齐（difflib；斜体 OCR 多乱码，等长替换块按一对一认），每一截（行内按 `*` 切分）取段首 10 词、长截再取段尾 8 词，
+量证人词框笔画倾斜（正体 ≈0、斜体 ≈0.2，本段 30 截全部分得开）；再逐词量，找出同一截里「正体引语＋斜体论点」的分界（Another Observation is this, *That…*）。
+守卫（抽验时看图发现的三种误判，各加一道）：
+- 一截对上的证人词在页上不连续的不用；段尾探针必须紧接段首探针之后——斜体论点 OCR 乱码，对齐会挂到下一句的正体复述上（p.124「Fourth Meditation… That there is more evil…」、p.456「Those things that carnal hearts rest upon…」两处看图证实）；
+- 站上斜体、量成正体的截，同一行没有「站上正体、量成斜体」佐证的不采信（上一条的误判都是这个方向）；
+- 出处（Jer. 22. 18.）数字直立，整截量出来偏正体，单独翻的不采信。
+判定：一行里量到的截全与站上相反（ALL）→ 整行正斜互换（没量到的短截随之翻）；反向截 ≥4 且是相合截 3 倍以上 → 除相合截外整行翻；其余只翻量到且反的截。
+抽验：p.336（5:8 Another Observation is this, 引语正体论点斜体）、p.318（And again thirdly, 正体、问句斜体）、p.134（First, *How shall I give thee up*）、p.364（Secondly, They are but as *small dust*）看图与判定一致。
+全书第 2–4 卷落 113 段（第 2 卷 11、第 3 卷 82、第 4 卷 20；整行 86、多数 4、局部 23，其中截内分界 18）；判不定（同截首尾相反）19 段未动。第 3 卷远多于他卷，与第 4 轮旁注斜体底子同出一卷，录入者标法不一。
+
+**未做：第 1 卷**。证人是 1643 初版（他版），量出 120 余段与 1652 录入本正斜相反，多是经文小标题整句（For the whole land hath gone a whoring from the Lord.）和「*Further.* 经文」——
+可能是录入反标，也可能两版排法不同，1652 版无影像可核。照缺字「初版旁证须用户同意」的规矩，未落，待定。
+
+查过不改：the the（p.191）、have have（p.198）原书重印；Fower、Aud 原书误植（Aud 录入本已正）；p.196「2 King 9. 11.」影像 King 后似有句点，看不清，未改。

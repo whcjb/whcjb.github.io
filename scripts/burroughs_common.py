@@ -170,7 +170,11 @@ def load(slug):
         md = '\n'.join(invert_italic(ln) if any(k in ln for k in keys) else ln for ln in md.split('\n'))
     md = RE_ORDINAL.sub(lambda m: f'{m.group(1)}{m.group(2)},{m.group(3)} *{m.group(4).rstrip()}*{m.group(5)}{m.group(6)}', md)
     md = re.sub(r'⁽([^⁽⁾]*)⁾', r'<sup>\1</sup>', md)
-    return dropcaps(md)
+    md = dropcaps(md)
+    segs = italic_segs()
+    if segs:
+        md = '\n'.join(next((flip_segs(ln, ix) for k, ix in segs if k in ln), ln) for ln in md.split('\n'))
+    return md
 
 
 # 段首「First, 〔旁注〕 论点」原书引语（序数词、Further、Again、That…）正体、论点斜体，录入本有几十处反标成引语斜体、论点正体
@@ -200,6 +204,66 @@ def invert_italic(line):
             out.append(x)
     t = ''.join(out)
     return re.sub('\x01(\\d+)\x01', lambda m: held[int(m.group(1))], t)
+
+
+# 录入本正斜标反的段（2026-11-30 第 12 轮抽 9:8：论点整段漏标斜体、「引语, 论点」整段反标）：
+# 逐段按证人影像量笔画倾斜（正体 ≈0、斜体 ≈0.2，scratch 脚本 slant/sweep2），量出与站上相反的截落 italic_segs.tsv：
+# 键（行内全书唯一的字串）\t 要翻的截号（行内按 * 切分，页边旁注与标签整体占位、不计）\t 备注。在 load 最后一步做，截号即站上成品的切分。
+def italic_segs():
+    f = RAW / 'italic_segs.tsv'
+    out = []
+    if f.exists():
+        for ln in f.read_text(encoding='utf-8').splitlines():
+            if ln and not ln.startswith('#'):
+                k, ix = ln.split('\t')[:2]
+                out.append((k, ix.split(',')))
+    return out
+
+
+def _split_at(x, k):
+    """x 的第 k 个词（有字母数字的词，占位符不算）起点位置。"""
+    n = 0
+    for m in re.finditer(r'[^\s\x01]+|\x01\d+\x01', x):
+        if m.group(0).startswith('\x01') or not re.search(r'[A-Za-z0-9ſ]', m.group(0)):
+            continue
+        if n == k:
+            return m.start()
+        n += 1
+    return len(x)
+
+
+def flip_segs(line, spec):
+    """spec：['3', '5@4+', '7@2-']——第 3 截整截翻；第 5 截从第 4 词起翻；第 7 截前 2 词翻。"""
+    held = []
+    t = re.sub(r'<span class="jb-margin"[^>]*>.*?</span>|<[^>]+>', lambda m: held.append(m.group(0)) or f'\x01{len(held) - 1}\x01', line)
+    sp = {}
+    for x in spec:
+        m = re.fullmatch(r'(\d+)(?:@(\d+)([+-]))?', str(x))
+        sp[int(m.group(1))] = (int(m.group(2)), m.group(3)) if m.group(2) else None
+    pieces = []
+    for i, x in enumerate(t.split('*')):
+        it = i % 2 == 1
+        if i not in sp:
+            pieces.append([x, it])
+        elif sp[i] is None:
+            pieces.append([x, not it])
+        else:
+            k, d = sp[i]; c = _split_at(x, k)
+            pieces += [[x[:c], it if d == '+' else not it], [x[c:], not it if d == '+' else it]]
+    runs = []
+    for x, it in pieces:
+        if runs and runs[-1][1] == it:
+            runs[-1][0] += x
+        else:
+            runs.append([x, it])
+    out = []
+    for x, it in runs:
+        if it and re.sub(r'\x01\d+\x01', '', x).strip():
+            lead, core, tail = re.match(r'^((?:\s|\x01\d+\x01)*)(.*?)((?:\s|\x01\d+\x01)*)$', x, re.S).groups()
+            out.append(f'{lead}*{core}*{tail}')
+        else:
+            out.append(x)
+    return re.sub('\x01(\\d+)\x01', lambda m: held[int(m.group(1))], ''.join(out))
 
 
 RE_DROP = re.compile(r'^ ?((?:<span class="jb-pb"[^>]*></span>|<span class="jb-margin"[^>]*>[^<]*(?:<span[^>]*>[^<]*</span>[^<]*)*</span> ?)*)(VV(?=[A-Zſa-z])|[A-Z](?=[A-Z][a-zſ]|[A-Z]+ [a-zſ]|[A-Z]+ [A-Z][a-zſ]))', re.M)   # WEe / THe；首词全大写（IN these、THE word、GOD hath、WHAT King——原书首字放大、余字小型大写；JESUS CHRIST 这类连串全大写不认）；
