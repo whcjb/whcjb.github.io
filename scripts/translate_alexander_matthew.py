@@ -307,6 +307,16 @@ def scripture_repeat(dup, en: str) -> bool:
     return True
 
 
+def _words(s: str) -> str:
+    return ' ' + ' '.join(re.findall(r"[a-z0-9']+", s.lower())) + ' '
+
+
+def en_has_words(en: str, run: str) -> bool:
+    """括注的英文书名等照录原文时，模型常顺手改标点、并掉斜体分隔（司布真 18#217「XVIII*., and *Isaiah」、
+    25#164 去掉「(in」的括号），逐字比对就误判成自语。只比词序列：run 的词在原文里按序连续出现即算原文本有。"""
+    return run.strip(' .,;:') in en or _words(run) in _words(en)
+
+
 def structural_diff(en: str, zh: str) -> str:
     problems = []
     # 原文里本来就混写的（1-17 `hypostaticῶs`：印本用 ῶ 表 ō）照抄是对的，不算
@@ -325,7 +335,7 @@ def structural_diff(en: str, zh: str) -> str:
     # 「连续多个英文词＝保留的拉丁引文」那条放行会放过它；拉丁引文里几乎不出现英语虚词，按虚词个数认
     for run in RE_EN_RUN.findall(zh):
         ws = re.findall(r"[a-z']+", run.lower())
-        if len(ws) >= 4 and sum(w in EN_FUNC for w in ws) >= 2 and run.strip(' .,;:') not in en:
+        if len(ws) >= 4 and sum(w in EN_FUNC for w in ws) >= 2 and not en_has_words(en, run):
             problems.append('模型自语 ' + run.strip()[:60])
             break
     typo = [w for w in KNOWN_TYPOS if w in zh]
