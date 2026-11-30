@@ -65,3 +65,7 @@
 [52#55] 占位符不符 ['1', '2'] → []
   EN: '⟦1⟧CHANDLER\'S *"Life of David, "*contains an Exposition of this Psalm. Vol. 1., pp. 140-143.⟦2⟧'
   ZH: '德勒 Samuel Chandler.'
+[53#33·first] 漏译的英文词 ny'
+  RAW: "<译文>⟦1⟧⟦2⟧第1节。⟦3⟧ *没有神。* ny'本是名词，意思是“无有”或“不存在”：“全无神”，或“并无神这回事”。不可把它解作一种愿望，即“没有神！”*意即*“但愿没有神！”因为ny'在用法上总是含有实义动词“是／有”在内，否定它所冠的人或物的存在，至少是否定其临在。这一点从末句同用此字也看得明白，那里的意思毫不含糊。*亚历山大（J. A. Alexander）论诗篇第十四篇。*⟦4⟧</译文>"
+[53#61·first] 占位符不符 ['1', '2', '3', '4'] → []；起稿残留（→）
+  RAW: '的标记 likely sketch outline. 1Sa 1:12-13 → 撒上1:12-13 (Hannah praying, speaking in her heart).'
