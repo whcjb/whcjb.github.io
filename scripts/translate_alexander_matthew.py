@@ -176,6 +176,12 @@ def stray_english(zh: str, en: str):
         if len(wl0) >= 4 and wl0 in {x + y for x, y in zip(toks, toks[1:])} \
                 and (re.search(r'[À-ɏ]', wl0) or (len(wl0) >= 7 and wl0 not in EN_COMMON)):
             continue
+        # 原文里逐字原样的特殊写法照录（司布真 32#66 奥古斯丁 `PEC-CA-VI` 按音节拆写的 peccavi）：限带连字符或全大写、
+        # 原文区分大小写逐字出现、又不是常见英语词，免得把 which/however 这类真漏译放过
+        w0 = m.group(0)
+        if ('-' in w0 or (w0.isupper() and len(w0) >= 3)) and re.search(r'(?<![A-Za-z])' + re.escape(w0) + r'(?![A-Za-z])', en) \
+                and not any(x.lower() in EN_COMMON for x in re.findall(r'[A-Za-z]+', w0)):
+            continue
         # 拉丁缩写被模型展开（probationē → probationem）：原文有 ≥6 字母的同词干、只是词尾多一两个字母
         wl = m.group(0).lower()
         if any(len(x) >= 6 and wl.startswith(x) and len(wl) - len(x) <= 2 for x in en_words):
