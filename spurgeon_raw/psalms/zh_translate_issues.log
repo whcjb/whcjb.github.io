@@ -32,3 +32,5 @@
   RAW: '俄 B.M. Cat. = British Museum Catalogue, 大英博物馆藏书目录. "An. M.D.J.A." keep as is.\n\nTranslation: ⟦1⟧（未注年份，但大英博物馆藏书目录标为1509年。另有一部八卷本，扉页上印有 An. M.D.J.A.）⟦2⟧'
 [33#27·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Format、Translate；起稿残留（→）
   RAW: '约（Samuel Horsley）——塞缪尔·霍斯利。Name italic: keep asterisks around Chinese name with English. Format: *塞缪尔·霍斯利（Samuel Horsley）*. Whole Psalm → 全篇.\n\n图片中霍斯利，主教。\n\nTranslate: 末后世代得胜的教会因敌基督及其军队覆灭、自己终得拯救而献上的感恩之歌。'
+[36#81·first] 占位符不符 ['1', '2'] → []
+  RAW: '如此：'
