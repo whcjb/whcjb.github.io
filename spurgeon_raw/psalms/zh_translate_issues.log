@@ -34,3 +34,7 @@
   RAW: '约（Samuel Horsley）——塞缪尔·霍斯利。Name italic: keep asterisks around Chinese name with English. Format: *塞缪尔·霍斯利（Samuel Horsley）*. Whole Psalm → 全篇.\n\n图片中霍斯利，主教。\n\nTranslate: 末后世代得胜的教会因敌基督及其军队覆灭、自己终得拯救而献上的感恩之歌。'
 [36#81·first] 占位符不符 ['1', '2'] → []
   RAW: '如此：'
+[37#254·first] 模型自语 Not italic here. Output；异常字符 �(U+FFFD)；漏译的英文词 Format、Output、auto、mode、thinking；残留标签 <thinking_mode>；起稿残留（→）；模型自语「<t
+  RAW: '��<thinking_mode>auto</thinking_mode>\n\nWilliam Jay → 威廉·杰伊（William Jay）. Format: "—William Jay." Not italic here. Output: ⟦1⟧——威廉·杰伊（William Jay）。⟦2⟧'
+[37#257·first] 模型自语 The wicked borroweth, and payeth not again；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Psalm、Translate
+  RAW: '批：Psalm 37:21 "The wicked borroweth, and payeth not again" — sermon hint. "Monetary transactions tests of character." Translate: 金钱往来是品格的试金石。'
