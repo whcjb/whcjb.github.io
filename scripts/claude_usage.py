@@ -158,4 +158,7 @@ def call_cli(extra_flags, prompt: str, timeout: int = 300, label: str = '',
             fh.write(json.dumps({'ts': time.strftime('%F %T'), 'label': label, 'resp': d}, ensure_ascii=False) + '\n')
         if STRICT_STOP:
             raise RuntimeError(f'异常停止 stop_reason={d.get("stop_reason")!r} result={str(d.get("result"))[:120]!r}')
+    if not (d.get('result') or '').strip():          # 正常收尾却空结果（司布真诗篇约 5–10%）：完整 JSON 落盘查因
+        with Path('/tmp/cli_empty.jsonl').open('a', encoding='utf-8') as fh:
+            fh.write(json.dumps({'ts': time.strftime('%F %T'), 'label': label, 'resp': d}, ensure_ascii=False) + '\n')
     return (d.get('result') or '').strip()

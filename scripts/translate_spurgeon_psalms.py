@@ -39,6 +39,9 @@ A.ITALIC_LOG = RAW / 'zh_italic_notes.log'
 A.META = RAW / 'zh_meta.json'
 A.ACCEPTED = RAW / 'zh_accepted.txt'
 A.KEY_NS = 'SPURGEON_PSALMS::'
+# 偶发「正常收尾却空结果」的失控调用：输出一两万 token、跑 6–9 分钟（16#39、19#56、10#1），正文被 CLI 吞掉。
+# 按段长给超时（正常输出约 50 tok/s、每英文字符约 0.3 tok，留 3 倍余量），失控的到点掐掉重试；9#64 那种 12 万字符的长段仍有 50 分钟。
+A.CALL_TIMEOUT = lambda text: int(150 + len(text) * 0.025)
 A.PROMPT_HEAD = "把下面这段司布真《大卫的宝库》的十九世纪英文译成简体中文。"   # 原借用亚历山大马太福音的书名，模型因此自语、回吐提示（2#59、10#83）
 A.ANNOTATE = {}
 

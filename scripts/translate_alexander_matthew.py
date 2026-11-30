@@ -447,6 +447,11 @@ def leak_diff(text: str, out: str) -> str:
     return '上下文泄漏' if re.search(r'【前】|【后】|【上下文】|【要翻译|</?上下文>', out) else ''
 
 
+def CALL_TIMEOUT(text: str) -> int:
+    """单次调用超时（秒）。借用本引擎的脚本可按段长改写，掐掉失控的长输出。"""
+    return 900
+
+
 PROMPT_HEAD = "把下面这段亚历山大《马太福音释义》的十九世纪英文译成简体中文。"   # 借用本引擎的脚本须改成自己的书名
 
 
@@ -461,7 +466,7 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
 
     base = (PROMPT_HEAD +
             "整段通读后再译，保证上下文连贯；逐一保留 `*` 斜体标记与 ⟦N⟧ 占位符；把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
-    raw = tf.call_claude(base + ctx_block(ctx) + text, timeout=900, label=label)
+    raw = tf.call_claude(base + ctx_block(ctx) + text, timeout=CALL_TIMEOUT(text), label=label)
     out = fix_italics(restore_greek(tidy(take_tagged(raw)), text), text, label)
     diff = '；'.join(x for x in (structural_diff(text, out), leak_diff(text, out)) if x)
     if diff:
@@ -473,7 +478,7 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
                "**不得把任何英文词原样留在中文句子里**。把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
         # 重试两次，取第一个合格的；都不合格就取「只剩斜体问题」的那一版
         for n in (1, 2):
-            out2 = fix_italics(restore_greek(tidy(take_tagged(tf.call_claude(fix + ctx_block(ctx) + text, timeout=900, label=f'{label}·retry{n}'))), text),
+            out2 = fix_italics(restore_greek(tidy(take_tagged(tf.call_claude(fix + ctx_block(ctx) + text, timeout=CALL_TIMEOUT(text), label=f'{label}·retry{n}'))), text),
                                text, f'{label}·retry{n}')
             if not structural_diff(text, out2) and not leak_diff(text, out2):
                 out = out2
