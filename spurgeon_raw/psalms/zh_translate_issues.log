@@ -24,3 +24,9 @@
   RAW: '示 Psalm 28:4 likely. David Dickson, Scottish 17th-century. Author name with English.'
 [31#146·first] 占位符不符 ['1', '2', '3', '4'] → []；起稿残留（→）
   RAW: '之。This is a "Hints to the village preacher" item likely. "The good man evil spoken of." → 好人遭人毁谤。'
+[32#2·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 369 字符，译文汉字 2）
+  RAW: '覆盖。'
+[32#66·first] 漏译的英文词 PEC-CA-VI
+  RAW: '<译文>\n⟦1⟧⟦2⟧第5节。⟦3⟧*我说：我要向耶和华承认我的过犯……你就赦免我的罪恶。*这乃是确凿不移的真理：认罪之后，必有赦罪随之。圣奥古斯丁说：*Tantum valent tres syllabae* PEC-CA-VI，意思是这三个音节力量何其大！拉丁文是三个音节，英文是三个词，只要出于痛悔的心说出来，就是这一句：*“我犯了罪。”拿但业·哈代（Nathanael Hardy）*⟦4⟧\n</译文>'
+[32#137·first] 漏译的英文词 Translation
+  RAW: '俄 B.M. Cat. = British Museum Catalogue, 大英博物馆藏书目录. "An. M.D.J.A." keep as is.\n\nTranslation: ⟦1⟧（未注年份，但大英博物馆藏书目录标为1509年。另有一部八卷本，扉页上印有 An. M.D.J.A.）⟦2⟧'
