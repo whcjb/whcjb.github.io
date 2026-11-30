@@ -13,6 +13,10 @@ Phil Johnson 建，现由 Midwestern Baptist Theological Seminary 维护）的�
 QUAINT SAYINGS → HINTS TO THE VILLAGE PREACHER → WORKS UPON THE … PSALM，各块一个 <h2 class="td-sec">。
 已知缺陷：原书希伯来文在录入本里是按字体编码的拉丁字母（如 `(hwq)` = קוה），照录未改。
 manual_fixes.tsv：Spurgeon Archive 页面编码丢字（U+FFFD）的补字表，逐条注明依据；原样须在该页恰好出现一次。
+各卷书名页与序（/preface/ = 第 1 卷，/vol2/…/vol7/，各排在该卷首篇之前）：src/frontmatter/。第 1 卷序言仍取 Archive；
+第 2–7 卷序言 = archive.org 扫描件（scans.txt，伦敦 Passmore & Alabaster 版，第 1–2 卷只有 Marshall Bros 版）的 tesseract
+底稿 ocr/base_vN.txt + 逐页读图核过的改正表 fixes.tsv（读图账 ledger.tsv）；书名页下半见 titles.tsv。原书七卷均无献词。
+书名页连同「Preface」小标题包成一块 <div class="td-fm">，中文翻译 / 发布脚本按此剔除（英文独有）。
 """
 import html
 import re
@@ -189,9 +193,78 @@ def blb_page(slug):
     return title, '\n\n'.join(out)
 
 
+FM = ROOT / 'spurgeon_raw' / 'psalms' / 'src' / 'frontmatter'
+VOLS = {1: 1, 2: 27, 3: 53, 4: 79, 5: 104, 6: 119, 7: 125}       # 卷 → 首篇
+VOL_SLUG = {v: 'preface' if v == 1 else f'vol{v}' for v in VOLS}
+ROMAN = {1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII'}
+
+
+def title_page(v):
+    """书名页：上半各卷相同，下半据 frontmatter/titles.tsv。整页一块（td-fm），中文侧剔除。"""
+    row = next(r for r in (l.split('\t') for l in (FM / 'titles.tsv').read_text(encoding='utf-8').splitlines()
+                           if l and not l.startswith('#')) if r[0] == str(v))
+    _, vol, rng, thousand, pub, year, rights = row
+    ln = ['<p class="td-tp-big">The Treasury of David:</p>',
+          '<p>containing<br>an original exposition of the Book of Psalms;<br>a collection of illustrative extracts '
+          'from the whole range of literature;<br>a series of homiletical hints upon almost every verse;<br>'
+          'and lists of writers upon each Psalm.</p>',
+          '<p class="td-tp-by">by</p>', '<p class="td-tp-big">C. H. Spurgeon.</p>',
+          f'<p class="td-tp-vol">{vol}</p>', f'<p>{rng}</p>']
+    if thousand:
+        ln.append(f'<p><em>{thousand}</em></p>')
+    ln.append('<p>' + '<br>'.join(pub.split('|')) + '</p>')
+    if year:
+        ln.append(f'<p>{year}</p>')
+    if rights:
+        ln.append(f'<p><em>{rights}</em></p>')
+    return ''.join(ln)
+
+
+def fm_preface(v):
+    """第 2–7 卷序言：OCR 底稿 ocr/base_vN.txt + 改正表 fixes.tsv（逐页读图核过，见 ledger.tsv）→ HTML 段落。"""
+    t = (FM / 'ocr' / f'base_v{v}.txt').read_text(encoding='utf-8')
+    for r in (l.split('\t') for l in (FM / 'fixes.tsv').read_text(encoding='utf-8').splitlines()
+              if l and not l.startswith('#')):
+        if r[0] != str(v):
+            continue
+        a, b = r[1].replace('\\n', '\n'), r[2].replace('\\n', '\n')
+        if t.count(a) != 1:
+            raise SystemExit(f'序言改正表：第 {v} 卷「{r[1][:40]}」命中 {t.count(a)} 次')
+        t = t.replace(a, b)
+    t = re.sub(r'\n*@@ v\d leaf \d+ ¶\n+', '\n\n', t)        # 页界另起新段
+    t = re.sub(r'\n*@@ v\d leaf \d+\n+', '\n', t)            # 页界接段
+    out = []
+    for p in re.split(r'\n\s*\n', t.strip()):
+        if p.startswith('<verse>') or p.startswith('<close>'):
+            cls = 'td-poem' if p.startswith('<verse>') else 'td-close'
+            x = '<br>'.join(s.strip() for s in p[7:].split('\n'))
+        else:
+            x = re.sub(r'(\w)-\n(\w)', r'\1\2', p).replace('\n', ' ')
+            cls = None
+        x = x.replace("'", '’').replace('“ ', '“').replace(' ”', '”')
+        x = re.sub(r' +([;:?!])', r'\1', x)
+        x = re.sub(r'<sc>(.*?)</sc>', r'<span class="td-sc">\1</span>', x)
+        x = re.sub(r' {2,}', ' ', x).strip()
+        if x == '<sig>':
+            out.append('<p class="td-right td-sig">C. H. Spurgeon</p>')
+        else:
+            out.append(f'<p class="{cls}">{x}</p>' if cls else f'<p>{x}</p>')
+    return '\n\n'.join(out)
+
+
+def vol_page(v, pref_html=None):
+    head = (f'<div class="td-fm"><h2 class="td-sec" id="title">Title Page</h2><div class="td-tp">{title_page(v)}</div>'
+            f'<h2 class="td-sec" id="pref">Preface</h2></div>')
+    return dict(slug=VOL_SLUG[v], title=f'Preface to Volume {ROMAN[v]}',
+                html=head + '\n\n' + (pref_html if pref_html is not None else fm_preface(v)))
+
+
 def main():
     order = ['preface']
     for n in range(1, 151):
+        v = next((v for v, s in VOLS.items() if s == n), None)
+        if v and v != 1:
+            order.append(VOL_SLUG[v])
         if n == 119:
             order += [s for s in PS119 if (BLB / ('ps119_00.html' if s == '119' else
                       'ps119_{:03d}-{:03d}.html'.format(*map(int, s[4:].split('-'))))).exists()]
@@ -205,10 +278,13 @@ def main():
             title, body = blb_page(slug)
             pages.append(dict(slug=slug, title=title, html=body))
             continue
+        if slug.startswith('vol'):
+            pages.append(vol_page(int(slug[3:])))
+            continue
         f = SRC / ('pref.html' if slug == 'preface' else f'ps{int(slug):03d}.html')
         title, blocks = page_body(f.read_text(encoding='utf-8', errors='replace'))
-        pages.append(dict(slug=slug, title=title, html=render(blocks)))
-    fixes = [l.split('\t') for l in (ROOT / 'spurgeon_raw' / 'psalms' / 'manual_fixes.tsv').read_text(encoding='utf-8').splitlines()
+        pages.append(vol_page(1, render(blocks)) if slug == 'preface' else dict(slug=slug, title=title, html=render(blocks)))
+    fixes =[l.split('\t') for l in (ROOT / 'spurgeon_raw' / 'psalms' / 'manual_fixes.tsv').read_text(encoding='utf-8').splitlines()
              if l and not l.startswith('#')]
     for r in fixes:
         pg = next(p for p in pages if p['slug'] == r[0])
@@ -232,6 +308,9 @@ def main():
     c119 = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{p["slug"]}/">{p["slug"][4:] or "Whole Psalm"}</a></li>\n'
                    for p in pages if p['slug'].startswith('119'))
     have = {p['slug'] for p in pages}
+    ends = {v: (VOLS[v + 1] - 1 if v < 7 else 150) for v in VOLS}
+    vols = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{VOL_SLUG[v]}/">Vol. {ROMAN[v]} · Ps {VOLS[v]}–{ends[v]}</a></li>\n'
+                   for v in VOLS)
     missing = [n for n in range(1, 151) if str(n) not in have]
     (OUT / 'index.html').write_text(f'''---
 layout: spurgeon-psalms-book
@@ -242,9 +321,9 @@ edition: "Seven volumes, London, 1869–1885"
 title: "Spurgeon, {BOOK}"
 ---
 
+<h2 class="td-group">Title Pages and Prefaces <small>(seven volumes, 1869–1885)</small></h2>
 <ul class="td-toc td-wide">
-  <li><a href="{{{{ site.baseurl }}}}{BASE}/preface/">Preface</a></li>
-</ul>
+{vols}</ul>
 <h2 class="td-group">Psalms</h2>
 <ul class="td-toc td-nums">
 {cells}</ul>

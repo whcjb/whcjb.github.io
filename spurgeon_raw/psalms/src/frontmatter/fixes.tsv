@@ -1,0 +1,83 @@
+# 序言 OCR 底稿（ocr/base_vN.txt，tesseract --psm 4）的改正表：卷	原串（清理前文字，\n 表换行）	改作	依据
+# 每条原串须在该卷底稿中恰好出现一次。<sc>…</sc> = 原书小型大写，<em>…</em> = 斜体，<sig> = 签名摹本。
+2	mR BOA Bi\n\n		装饰标题 PREFACE. 的乱码，标题由版式给
+2	GREATLY encouraged	<sc>Greatly</sc> encouraged	图 leaf 9：首词小型大写
+2	child’s mouth,\n	child’s mouth.\n	图 leaf 9
+2	law of uniformity, bu:	law of uniformity, but	图 leaf 9
+2	this TREASURY OF DAVID;	this <sc>Treasury of David</sc>;	图 leaf 10
+2	crave the\n\npatience	crave the\npatience	图 leaf 10：OCR 断段
+2	Clapham, November, 1870.	<sig>\n\n<em>Clapham, November,</em> 1870.	图 leaf 10：签名摹本；地名月份斜体
+3	THIS volume completes	<sc>This</sc> volume completes	图 leaf 9：首词小型大写
+3	the word FINIS at	the word <sc>Finis</sc> at	图 leaf 9
+3	untouched. ‘This has	untouched. This has	图 leaf 9：OCR 多出引号
+3	much more tothe Latin authors, and in them toa vein	much more to the Latin authors, and in them to a vein	图 leaf 9
+3	Palanterius\nTheodoret, and others, as they were judged worthy of insertion,\n	Palanterius,\nTheodoret, and others, as they were judged worthy of insertion.\n	图 leaf 9：行末标点落在扫描切边外，按句意补
+3	from a difficulty, ot\n	from a difficulty, or\n	图 leaf 9
+3	that it wili\n	that it will\n	图 leaf 10
+3	kindly appreciate\n\n("Tare\n\nClapham, March, 1872,	kindly appreciate\nthem.\n\n<sig>\n\n<em>Clapham, March,</em> 1872.	图 leaf 10：them. 与签名摹本被 OCR 识成乱码
+4	een, Fe,\n\n		装饰标题乱码
+4	THE labour of compiling	<sc>The</sc> labour of compiling	图 leaf 9：首词小型大写
+4	This most generous-\nhearted brother	This most generous-hearted\nbrother	图 leaf 9：行末连字符是复合词本身的，防接行时吃掉
+4	These and-some of	These and some of	图 leaf 9：纸面污点
+4	called /ay-\npreachers, and	called <em>lay-preachers</em>, and	图 leaf 10：斜体复合词
+4	despise\npeat in more obscure spheres, for it is the last thing in my\n\neart.	despise\nbrethren in more obscure spheres, for it is the last thing in my\nheart.	图 leaf 10
+4	according to the\nsp will,	according to the\nLord’s will,	图 leaf 10
+4	Clapham, December, 1874.	<sig>\n\n<em>Clapham, December,</em> 1874.	图 leaf 10
+5	Ir is now three	<sc>It</sc> is now three	图 leaf 9：首词小型大写
+5	the fourth\n_ portion	the fourth\nportion	图 leaf 9
+5	appear. Our\n\n‘pu i hers have given hopeful replies to the outside public, but .\n: own patience	appear. Our\npublishers have given hopeful replies to the outside public, but\ntheir own patience	图 leaf 9（页左缘有污损，F&W 1886 版同文作证）
+5	as they have\netc our slow	as they have\nwatched our slow	图 leaf 9
+5	notes and expositions: Where there\n\niP\n7\n\nwas much	notes and expositions. Where there\nwas much	图 leaf 9
+5	makes the compilers labour	makes the compiler’s labour	图 leaf 9
+5	sage ina former	sage in a former	图 leaf 9
+5	sacred volume, —\npassing	sacred volume,\npassing	图 leaf 10
+5	as if all E\nScripture	as if all\nScripture	图 leaf 10
+5	so much be ;\nwritten	so much be\nwritten	图 leaf 10
+5	upon CXVIII? Upon :\n	upon CXVIII? Upon\n	图 leaf 10
+5	Of many a |\ntext	Of many a\ntext	图 leaf 10
+5	Weare —__\nwriting of the Psalmis,	We are\nwriting of the Psalms,	图 leaf 10
+5	PREFACE. vii\n\n		页眉
+5	The grand Cosmos of	The grand <em>Cosmos</em> of	图 leaf 11
+5	so “ The Treasury” will	so “<em>The Treasury</em>” will	图 leaf 11
+5	and when\n\n_he was obliged	and when\nhe was obliged	图 leaf 11
+5	compared with the - bottomless	compared with the bottomless	图 leaf 12
+5	or. a anise: are ae Those words which ‘ihe:\noly Ghost teacheth are, however, by no means to be regarded\nmere words	the number of a noun, that we believe in the inspiration of the\nwords themselves; certainly the words are the things <em>written</em>,\nand the only things that can be written—for the refined spirit\nof a passage is not the creature of pen and ink. Our Lord’s\nfavourite sentence, “It is written,” must of necessity apply to\nwords, for only words are written. Those <em>words</em> which the\nHoly Ghost teacheth are, however, by no means to be regarded\nas mere words	图 leaf 13：页首六行两份 OCR 皆乱，据页图，F&W 1886 版同文作证
+5	the inner\nani ing, as the shell preserves ‘the mystic germ within the egg,\nare themselves	the inner\nmeaning, as the shell preserves the mystic germ within the egg,\nthey are themselves	图 leaf 13
+5	we gather\n[ ning, and they breathe fire into our souls. ;\n“a _ May the	we gather\nquickening, and they breathe fire into our souls.\n\nMay the	图 leaf 13
+5	the\n_ Psalms, and grant	the\nPsalms, and grant	图 leaf 13
+5	hidden\n_meaning of	hidden\nmeaning of	图 leaf 13
+5	enabled to\n_ do. We	enabled to\ndo. We	图 leaf 13
+5	for Christ’s\nsake,\n\nYours very heartily,\n\n_ (oom\n\nCLAPHAM,\nAugust, 1878.	for Christ’s\nsake.\n\n<close>Yours very heartily,\n\n<sig>\n\n<sc>Clapham</sc>,\n<em>August,</em> 1878.	图 leaf 13
+6	Reke RyArG Et\n\n		装饰标题乱码
+6	AT length I am	<sc>At</sc> length I am	图 leaf 9：首词小型大写
+6	of that; for the most	of <em>that</em>; for the most	图 leaf 9
+6	human life :\n\n‘“‘ The spider's most attenuated thread\nIs cord, is cable, to the tender film\nWhich holds our soul in life.”	human life:\n\n<verse>“The spider’s most attenuated thread\nIs cord, is cable, to the tender film\nWhich holds our soul in life.”	图 leaf 9：引诗三行
+6	remarkable state~\nment	remarkable state-\nment	图 leaf 10
+6	authorship andresearch.	authorship and research.	图 leaf 10
+6	measure of such helps,\n	measure of such helps.\n	图 leaf 10
+6	Mr, Keys has rendered me great assistance, and I am alsoa\n	Mr. Keys has rendered me great assistance, and I am also a\n	图 leaf 10
+6	PREFACE, vii\n\n		页眉
+6	for my-\nselt what	for my-\nself what	图 leaf 11
+6	found no utterance, Does	found no utterance. Does	图 leaf 11
+6	Oh, to beshut up	Oh, to be shut up	图 leaf 11
+6	in such\n\nfelicity.	in such\nfelicity.	图 leaf 11
+6	but to ¢#zs memory	but to <em>this</em> memory	图 leaf 12
+6	PREFACE. ix\n\n		页眉
+6	the remembrance\n\nof them is sweet.”	the remembrance\nof them is sweet.”	图 leaf 13
+6	Reader,\nleans\nThine to serve,\n\nFor Christ’s sake,\n\nGET)\n\nWESTWOOD,\nSeptember, 1882.	<close>Reader,\nI am,\nThine to serve,\nFor Christ’s sake,\n\n<sig>\n\n<sc>Westwood</sc>,\n<em>September,</em> 1882.	图 leaf 13：落款逐行；签名摹本
+7	AT the end of all	<sc>At</sc> the end of all	图 leaf 9：首词小型大写
+7	by this\nwork, Among	by this\nwork. Among	图 leaf 9
+7	- 4%\n\nvi PREFACE.\n\n		页眉
+7	exception of\nThe Songs of Degrees, and	exception of\n<em>The Songs of Degrees</em>, and	图 leaf 10
+7	W. DURBAN, B.A.	W. <sc>Durban</sc>, B.A.	图 leaf 10
+7	Mr. J. L. Krys,	Mr. J. L. <sc>Keys</sc>,	图 leaf 10
+7	Mr. HENSON,	Mr. <sc>Henson</sc>,	图 leaf 10
+7	In’ the homiletical	In the homiletical	图 leaf 10
+7	Rev.\nGEORGE ROGERS leads	Rev.\n<sc>George Rogers</sc> leads	图 leaf 10
+7	@@ v7 leaf 11\nAnd now the colossal work is Agnet To God be all glory.\n» ee. than twenty years have glided away while this pleasant ;\nlabour has been in the doing ; but the wealth of mercy which 3\n_has been	@@ v7 leaf 11\nhailing from the Pastors’ College, follow with almost equal steps.\nThanks are hereby tendered to them all, and to the multitude\nof authors from whom I have gathered flowers and fruits, fragrant\nand nourishing.\n\nAnd now the colossal work is done! To God be all glory.\nMore than twenty years have glided away while this pleasant\nlabour has been in the doing ; but the wealth of mercy which\nhas been	图 leaf 11：页首四行 tesseract 漏，据页图（archive.org OCR 同）；done! / More 两处乱码
+7	In these busy days, it would be greatly to the ei profit\n\n_ of Christian men if they were more familiar with the Book of\n\nPsalms, in which they would find a complete armoury for life’s\n\nbattles, and a perfect supply for life’s needs. Here we have\n\nboth delight and usefulness, consolation and instruction. For\nevery condition there is a psalm, suitable and elevating. The\n\nBook supplies the babe in grace with penitent cries, and the\n\nperfected saint with triumphant songs. Its breadth of experience\n\nstretches from the jaws of hell to the gate of heaven. He who\n\nis acquainted with the marches of the Psalm-country knows\n\nthat the land floweth with milk and honey, and he delights to\n\ntravel therein. To such I have aspired to be a helpful com-\n\npanion.	In these busy days, it would be greatly to the spiritual profit\nof Christian men if they were more familiar with the Book of\nPsalms, in which they would find a complete armoury for life’s\nbattles, and a perfect supply for life’s needs. Here we have\nboth delight and usefulness, consolation and instruction. For\nevery condition there is a psalm, suitable and elevating. The\nBook supplies the babe in grace with penitent cries, and the\nperfected saint with triumphant songs. Its breadth of experience\nstretches from the jaws of hell to the gate of heaven. He who\nis acquainted with the marches of the Psalm-country knows\nthat the land floweth with milk and honey, and he delights to\ntravel therein. To such I have aspired to be a helpful com-\npanion.	图 leaf 11：tesseract 行间误插空行（机械删）；ei→spiritual
+7	prayer for\n\nThine heartily,\n\noy ae\n\nWESTWOOD,\nUPPER NORWOOD,\nOctober, 1885.	prayer for\n\n<close>Thine heartily,\n\n<sig>\n\n<sc>Westwood</sc>,\n<sc>Upper Norwood</sc>,\n<em>October,</em> 1885.	图 leaf 11
+2	@@ v2 leaf 10\n	@@ v2 leaf 10 ¶\n	图：页界另起新段
+4	@@ v4 leaf 10\n	@@ v4 leaf 10 ¶\n	图：页界另起新段
+6	@@ v6 leaf 12\n	@@ v6 leaf 12 ¶\n	图：页界另起新段
+6	They were the love-\nsongs of	They were the love-songs\nof	图 leaf 12：行末连字符是复合词本身的

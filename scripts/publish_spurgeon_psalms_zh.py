@@ -36,7 +36,7 @@ def fix_stray(slug: str, body: str) -> str:
     """模型偶尔把斜体星号对错，em() 之后剩单个 `*` 露在页面上。逐段对英文：英文那段本来没有字面星号的，
     才删中文里落单的星号（英文页全书有 26 处字面星号，如注号，不能一律删）。"""
     en = (EN / f'{slug}.md').read_text(encoding='utf-8').split('\n---\n', 1)[1]
-    en_blocks = [b.strip() for b in en.split('\n\n') if b.strip()]
+    en_blocks = [b.strip() for b in en.split('\n\n') if b.strip() and not b.strip().startswith('<div class="td-fm">')]
     zh_blocks = body.split('\n\n')
     if len(en_blocks) != len(zh_blocks):
         print(f'  ⚠ {slug}: 中英块数不等（{len(en_blocks)}/{len(zh_blocks)}），不修星号', file=sys.stderr)
@@ -86,12 +86,17 @@ def toc_zh(have: set) -> str:
     def link(m):
         slug, text = m.group(1).strip('/'), m.group(2)
         text = {'Preface': '序', 'Whole Psalm': '全篇'}.get(text, text)
+        m = re.fullmatch(r'Vol\. ([IV]+) · Ps (\d+)–(\d+)', text)
+        if m:
+            text = f'第{"一二三四五六七"[["I", "II", "III", "IV", "V", "VI", "VII"].index(m.group(1))]}卷 · 诗 {m.group(2)}–{m.group(3)} 篇'
         if slug in have:
             return f'<a href="{{{{ site.baseurl }}}}/spurgeon/psalms/zh/{slug}/">{text}</a>'
         return (f'<a class="td-en-only" href="{{{{ site.baseurl }}}}/spurgeon/psalms/{slug}/" '
                 f'title="暂只有英文">{text}</a>')
     t = re.sub(r'<a href="\{\{ site\.baseurl \}\}/spurgeon/psalms/([^"]*)">([^<]*)</a>', link, t)
     t = t.replace('<h2 class="td-group">Psalms</h2>', '<h2 class="td-group">诗篇</h2>')
+    t = re.sub(r'<h2 class="td-group">Title Pages and Prefaces <small>[^<]*</small></h2>',
+               '<h2 class="td-group">各卷书名页与序 <small>（七卷，1869–1885）</small></h2>', t)
     t = re.sub(r'<h2 class="td-group">Psalm 119 <small>[^<]*</small></h2>',
                '<h2 class="td-group">诗篇 119 篇 <small>（每八节一段）</small></h2>', t)
     return t
