@@ -52,3 +52,5 @@
   RAW: '<译文>⟦1⟧⟦2⟧第4节。⟦3⟧ *我就走到神的祭坛。*我们当记得：在圣所里亲近神，是借着祭坛；从那里，那独一、完全、全然的燔祭的馨香与宝贵，永远上升；在那里，神的圣洁永永远远安息，以其纯净的火享用这祭，有无限的满足、说不尽的喜悦。啊，这*神的祭坛*是何等圣洁、何等属神、何等奇妙的所在！如今这祭坛所指的，就是基督为我们向神献上那独一之祭的全部价值与永远功效；我们正是凭着这祭全备的能力与福分，才得以亲近神。神的光和真实，必吸引神的儿女来到此处，来到这说不尽蒙福的地位。神恩宠与恩典之光、神真理与圣洁之光，从亡古以来，一切光线都汇聚于这祭坛；又从这里照射出去，照到那贫穷、远离、痛悔之人的心灵上，吸引他来到这祭坛前，在那里与他的神相会。所以，我们当来到神的祭坛；当进入那充满至高者帐幕的圣香之云；当体会神对基督所成就的是何等全然满足：基督顺服以至于死，以满足神的公义向罪人所提的要求，并完全献上自己'
 [46#78·first] 模型自语 behold the works of the Lord；占位符不符 ['1', '2'] → []；漏译的英文词 Come、etc；残留标签 <br>；起稿残留（→）
   RAW: '末 etc. → ……<br>Likely context: "behold the works of the Lord" (Ps 46:8? "Come, behold the works of the LORD"). Keep italic on 观看.'
+[51#119·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2'] → []；漏译的英文词 effort、ignore、reasoning、transcript；残留标签 <transcript_ignore>；译文无汉字
+  RAW: '��<transcript_ignore>\n</transcript_ignore>\n\n<reasoning_effort>4</reasoning_effort>'
