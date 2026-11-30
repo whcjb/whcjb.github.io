@@ -54,3 +54,14 @@
   RAW: '末 etc. → ……<br>Likely context: "behold the works of the Lord" (Ps 46:8? "Come, behold the works of the LORD"). Keep italic on 观看.'
 [51#119·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2'] → []；漏译的英文词 effort、ignore、reasoning、transcript；残留标签 <transcript_ignore>；译文无汉字
   RAW: '��<transcript_ignore>\n</transcript_ignore>\n\n<reasoning_effort>4</reasoning_effort>'
+[52#2·first] 占位符不符 ['1', '2', '3', '4'] → []
+  RAW: '定'
+[52#22·first] 漏译的英文词 hrh、kth
+  RAW: '. Transliterated Hebrew words like ksty, stn — these are Latin-letter transliterations (garbled). Keep as is. Psalm 52:5 和合本: "神也要毁灭你，直到永远；他要把你拿去，从你的帐棚中拔出，从活人之地将你铲除。（细拉）"\n\nJud 6:30 8:9 → 士6:30；8:9. "Samuel Chandler" → 塞缪尔·钱德勒（Samuel Chandler）.\n\n"ksty from stn" — keep. "kth from the root hrh". Translate the explanation. lhm khm means not "sweep thee away from thy tent" but "sweep thee away, that th'
+[52#31·first] 占位符不符 ['1', '2', '3', '4'] → []
+  RAW: '嗯'
+[52#55·first] 占位符不符 ['1', '2'] → []
+  RAW: '德勒 Samuel Chandler — 钱德勒（Samuel Chandler），《大卫生平》The Life of David.'
+[52#55] 占位符不符 ['1', '2'] → []
+  EN: '⟦1⟧CHANDLER\'S *"Life of David, "*contains an Exposition of this Psalm. Vol. 1., pp. 140-143.⟦2⟧'
+  ZH: '德勒 Samuel Chandler.'
