@@ -181,7 +181,9 @@ def unmask(text: str, tags):
 
 def is_keep_block(b: str) -> bool:
     """整块只有标签 / 标题外壳、没有要译的文字 → 原样保留，不进模型。"""
-    return not re.search(r'[A-Za-zΑ-ωἀ-ῼ]', RE_TAG.sub('', b))
+    # 录入本的缺文记号 〈MISSING:2〉 单独成段时也没有要译的字（5-12 两处、7-15 一处，送模型只会原样返回、被判「译文无汉字」，
+    # 2026-12-01）。只在判断时去掉，不改遮盖——句中那几处模型照抄即可，改遮盖会让已有缓存的键变掉
+    return not re.search(r'[A-Za-zΑ-ωἀ-ῼ]', re.sub(r'〈MISSING:\d+〉', '', RE_TAG.sub('', b)))
 
 
 CHATTY_RE = re.compile(
