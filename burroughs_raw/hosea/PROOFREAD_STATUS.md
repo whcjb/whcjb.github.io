@@ -19,6 +19,7 @@
 | 12 | 2026-11-30 | 第 3 卷 9:8（及 9:9 首） | pp. 191–202 | 12 | 8（正斜 5、漏词 1、标点 1、连字符 1）＋正斜一类（全书 113 段）＋词句三类（全书漏词 4、连字符 3、逗号 12，缺字 3 组） | ≈ 0.7 |
 | 13 | 2026-11-30 | 第 2 卷 5:9 | pp. 449–456 | 8 | 1（标点 1）＋漏标点一类（全书 45 处） | ≈ 0.13 |
 | 14 | 2026-11-30 | 第 4 卷 12:7 | pp. 310–323（312、313 原书印作 309、299） | 14 | 6（小标题并段 1、错字 2、逗号 1、旁注 2）＋第 12 轮误翻 1＋四类整类 | ≈ 0.5 |
+| 15 | 2026-11-30 | 第 3 卷 9:17 | pp. 291–298 | 8 | 5（实词误录 1、拼错 1、书卷缩写 1、出处漏句点 1、问号作句点 1）＋三类整类 | ≈ 0.6 |
 
 ## 第 1 轮（10:12）
 
@@ -274,6 +275,32 @@ p.315 页底「burdon」原书切边、o/e 看不清，未改；p.317「ten Cubi
    meroy/meroie/meroiful→mercy/mercie/merciful、decision→derision、Flighth→Eighth、Prophat→Prophet、sone→sons、horer→honor、ane→and 等。不改：Idolators、fild、dally、poluted、shaming、hardoned、wouid、provokt、Betbel、hegan、wheretis（原书如此）。
 4. **多逗号补扫**（tcp_fixes 4 条）：第 12 轮的多逗号扫描对上块放宽到 3 词（同第 13 轮），多出 25 条看图，确认 could not, but／for *Jacob,* that／they, were／If thou, hast 四处。本段 p.315 那处证人 OCR 不干净，仍抓不到。
 所看整页与裁行都记进 read_pages.tsv。
+
+## 第 15 轮（9:17）
+
+8 页各整页读一次（账本里都没整页读过；裁行读过的叶照账本口径不算）。
+
+逐条（tcp_fixes）：p.291「there he described」→ describes；p.292「particular interst」→ interest；p.295「1 King, 3. 9.」→ 1 Kings（原书本行作 Kings）、
+「Jer. 13. 15 Give ear」→ 15.；p.298「how are they wanderers among the Nations.」→ ?。
+查过不改：Ordinrnces、theee、littls、searth、drnger、My God well cast（原书误植）；p.294 旁注「by Ps. 40. 6」与 p.297 旁注「Bible marg」后的缺字记号，原书同处无字或在切口，照第 9 轮前例不补。
+
+整类（只做第 2–4 卷，同版影像可分录入错与原书误植；第 1 卷无同版影像，这一轮不碰）：
+1. **拼错（不成词）**。第 14 轮的证人对齐法抓不到 interst——证人 OCR 在这类词上多半读烂。改用不靠证人的字典法：全书只出现 1 次、与一个出现 ≥20 次的词编辑距离 1、
+   滤掉本期拼法异体（e/i/y 互换、末尾加减 e、双写、u/v、i/j、ck/c）和 web2 词典里有的词（含词形还原），再去掉已判过的，剩 235 条，裁行 222 条（13 条定位不到）。
+   **绝大多数是原书误植、录入员照录**（seveval、somewat、beause、onother、pleople、Migistrates、trerchery、arument、hurrible、covince、Clalf、strrnge、canuot〔旁注〕、Levil〔旁注〕……），不改。
+   录入错 22 处：wherea→whereas、thruths→truths、linners→sinners（长 s）、pulicie→policie、libety→liberty、olone→alone、Jeroboan→Jeroboam、grewn→grown、rottetnness→rottenness、
+   Merey→Mercy、Aposile→Apostle（长 s＋t）、iniqnity→iniquity、comsorts→comforts、Idelatrous→Idolatrous、preterment→preferment、slout→stout、dishoner→dishonor、righteons→righteous、
+   Liyon→Lyon、imitten→smitten、agreat→a great、beforeh and→beforehand。
+2. **实词误录（成词，多为词尾 s/d）**。对齐后 1:1 替换、两词都常用、只差词尾（d/s、ed/es、有无 s、th/s）的 134 条，绝大多数是证人 OCR 把逗号、长 s 读成 s 或「?」；
+   取录入本词不带标点、证人词干净的 18 条裁行，录入错 11 处：no body take→takes、God strike→strikes、which open→opens、God call→calls、the instruments of→instrument、
+   of the Tribe→Tribes、he thinks→think（原书如此）、those motive→motives、former time→times、your books:→book:、the Judge→Judges；另裁问句时见 his rebuke.→rebukes.。
+   p.291 described 这一处证人 OCR 把整词读烂（hedcfcribes），对齐法看不到；这一类只抓得到证人读得干净的。
+3. **出处末漏句点**。录入本「书卷名 章. 节 大写词」节号后无句点的全书 3 处，裁行：p.364「Isa. 37. 20」、p.377「Hab. 3. 16」原书有句点，改（连同本段共 3 处）。
+   证人对齐法出的 18 条都是页边序号（Obs. 2.、2.），不属此类。
+4. **King/Kings、问号**：「1 King,」带逗号的全书另 2 处（5-1、8-11），一处原书作 King,，一处裁不到，不改；
+   疑问词起头、以句点收尾的分句 9 处裁行，原书都是句点，不改。
+
+所看整页与裁行（281 条）都记进 read_pages.tsv。
 
 ## 第 1 卷初版旁证（2026-11-30，用户定折中做法）
 
