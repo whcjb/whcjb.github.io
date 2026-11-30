@@ -186,8 +186,9 @@ def stray_english(zh: str, en: str):
         # 字体编码的希伯来文（司布真底本 `kth from the root hrh`、`hwq`）：小写无元音辅音串、原文里作独立词原样出现即照录。
         # 两个短编码词相邻时上面「近旁有 ≥4 字母原文词」那条放不过（52#22 被逼删掉），无元音的英语词另列排除
         w0 = m.group(0)
-        if w0.islower() and not re.search(r'[aeiou]', w0) and w0 not in NO_VOWEL_EN \
-                and re.search(r'(?<![A-Za-z])' + re.escape(w0) + r'(?![A-Za-z])', en):
+        core = w0.strip("'’")      # 编码的 aleph 是撇号，原文常与下一词粘连（53#33 `ny'is`）
+        if core and core.islower() and not re.search(r'[aeiou]', core) and core not in NO_VOWEL_EN \
+                and re.search(r'(?<![A-Za-z])' + re.escape(core) + r"(?=['’]|[^A-Za-z]|$)", en):
             continue
         # 原文里逐字原样的特殊写法照录（司布真 32#66 奥古斯丁 `PEC-CA-VI` 按音节拆写的 peccavi）：限带连字符或全大写、
         # 原文区分大小写逐字出现、又不是常见英语词，免得把 which/however 这类真漏译放过
