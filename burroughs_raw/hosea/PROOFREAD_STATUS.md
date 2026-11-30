@@ -17,6 +17,7 @@
 | 10 | 2026-11-27 | 第 4 卷 12:5（及 12:6 首） | pp. 270–274、285–289（原书页码跳 275–284） | 10 | 2（词 2）＋上标一类 | ≈ 0.2 |
 | 11 | 2026-11-27 | 第 4 卷 12:8 | pp. 324–334（p.329 印作 229） | 11 | 16（词 12、旁注 2、小标题 2）＋三类整类 | ≈ 1.5 |
 | 12 | 2026-11-30 | 第 3 卷 9:8（及 9:9 首） | pp. 191–202 | 12 | 8（正斜 5、漏词 1、标点 1、连字符 1）＋正斜一类（全书 113 段）＋词句三类（全书漏词 4、连字符 3、逗号 12，缺字 3 组） | ≈ 0.7 |
+| 13 | 2026-11-30 | 第 2 卷 5:9 | pp. 449–456 | 8 | 1（标点 1）＋漏标点一类（全书 45 处） | ≈ 0.13 |
 
 ## 第 1 轮（10:12）
 
@@ -231,3 +232,23 @@ p.193「It must needs be…as much as any.」原书斜体、其后正体，录�
 第 1 卷证人是 1643 初版，词句差异不能直接当录入错，未扫，同正斜一样待定。
 
 查过不改：the the（p.191）、have have（p.198）原书重印；Fower、Aud 原书误植（Aud 录入本已正）；p.196「2 King 9. 11.」影像 King 后似有句点，看不清，未改。
+
+## 第 13 轮（5:9）
+
+8 页各整页读一次（账本里都没看过）。这一段录入质量很好。
+
+逐条（tcp_fixes）：p.452「shall fail and cursed」→「fail; and cursed」（录入本漏分号）。
+
+整类：**录入本漏标点**（tcp_fixes 45 条）。与第 12 轮「多逗号」反向：沿用整页单调对齐（第 2–4 卷），在两边都对上的词里找证人该词带标点、录入本没有、且不在行末的
+（对上的块放宽到 3 词——p.452 本例证人把 of it shall 粘成一词，块只剩 2 词，仍漏抓）。
+- 逗号／分号／冒号／问号：候选 113 条，裁行看图 110 条，确认 24 处——with us, no hurt、cruelty here, there、hot Iron; which、hate them, and、Oaths, new、lyes, for、
+  Priest, their、concubines, a、gone? thou、worship; they、adulterers, for、Tavern, in、defilement, they、That is, when *He* suffereth（录入本还把 He 录作 is）、
+  hearts, that、saith he, you、spirit; God、Church, therefore、sweet, and、go, and、promises, and、man of, than、upon, they、Devil, and。
+  其余是证人污点或 OCR 把逗号挂错词。
+- 句点：候选 66 条几乎都是污点，看图 61 条，只挑出一个子类——**书卷缩写后漏点**（Chap 4.、Psal 77.、1 Sam 16.、2 King 9.（第 12 轮 p.196 看不清的那处）、1 King 11.）。
+  这一子类改在文本里全扫：第 2–4 卷正文书卷缩写后直接跟数字的（Acts、Amos、Joel、Mark 这类全名除外）52 处逐条裁图，原书带点的 21 处改正
+  （另含旁注 Psal 103. 2. Urged. 一处）；原书本就不带点的（Exod 33.7、2 Chron 26、Heb 10.3、Hos 14.4、Psal 27.12、2 King 15、vers 9 等）照原书；
+  看不清或裁图没裁到的 5 处（Isa 29.16、Isa 42.4、Ezek 16、Ezek 17.10、Gen 28.10、2 King 1, 9）未改。带点的写法全书约 1900 处，不带点的有的是原书排字如此，不能一律补。
+局限：对齐法只抓得到证人 OCR 在该处读得干净的；旁注里的书卷缩写只顺带改了一处，没有单独扫；第 1 卷（他版证人）未扫。
+所看整页与裁行都记进 read_pages.tsv。
+
