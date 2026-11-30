@@ -148,7 +148,30 @@ faith love grace sin sinners sinner god lord christ spirit holy church world lif
 
 
 NO_VOWEL_EN = set('by my why thy sky fly dry shy try cry spy ply pry sly wry fry sty gym hymn hymns lynx myth myths '
-                  'rhythm nymph crypt tryst dryly slyly shyly psst tsk hmm shh brr nth pfft'.split())
+                  'rhythm nymph crypt tryst dryly slyly shyly psst tsk hmm shh brr nth pfft '
+                  # 词典不收的英文缩写，须照常当英语词拦（46#78 `etc` 应译省略号）
+                  'etc viz ibid cf vs esp pp vol vols ch chap ver ed eds trans'.split())
+
+
+_DICT = None
+
+
+def is_english(w: str) -> bool:
+    """英语词（含屈折、古体 -eth/-th 形式）。词典 /usr/share/dict/words 不在时一律当英语词，即不放行。"""
+    global _DICT
+    if _DICT is None:
+        try:
+            _DICT = {x.strip().lower() for x in open('/usr/share/dict/words', encoding='utf-8')}
+        except OSError:
+            _DICT = set()
+    if not _DICT or w in EN_COMMON or w in NO_VOWEL_EN or w in _DICT:
+        return True
+    for suf, rep in (('ies', 'y'), ('ied', 'y'), ('eth', ''), ('est', ''), ('ings', ''), ('ing', ''), ('ing', 'e'),
+                     ('ers', ''), ('er', ''), ('ed', ''), ('ed', 'e'), ('d', ''), ('es', ''), ('s', ''), ('ly', ''),
+                     ('th', ''), ('st', ''), ('n', ''), ('en', '')):
+        if w.endswith(suf) and len(w) - len(suf) >= 2 and (w[:len(w) - len(suf)] + rep) in _DICT:
+            return True
+    return False
 
 
 def stray_english(zh: str, en: str):
@@ -187,7 +210,8 @@ def stray_english(zh: str, en: str):
         # 两个短编码词相邻时上面「近旁有 ≥4 字母原文词」那条放不过（52#22 被逼删掉），无元音的英语词另列排除
         w0 = m.group(0)
         core = w0.strip("'’")      # 编码的 aleph 是撇号，原文常与下一词粘连（53#33 `ny'is`）
-        if core and core.islower() and not re.search(r'[aeiou]', core) and core not in NO_VOWEL_EN \
+        # 编码字母里也有 a/e/o/u（54#34 `tmu`、`hajx`、`ywob`），不能按元音分；按「不是英语词」分（词典 + 去词尾）
+        if core and core.islower() and len(core) <= 8 and not is_english(core) \
                 and re.search(r'(?<![A-Za-z])' + re.escape(core) + r"(?=['’]|[^A-Za-z]|$)", en):
             continue
         # 原文里逐字原样的特殊写法照录（司布真 32#66 奥古斯丁 `PEC-CA-VI` 按音节拆写的 peccavi）：限带连字符或全大写、
