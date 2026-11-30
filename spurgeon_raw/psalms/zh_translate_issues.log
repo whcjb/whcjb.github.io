@@ -44,3 +44,7 @@
   RAW: '明 Psalm 41:3 "thou wilt make all his bed in his sickness." Thomas Watson → 托马斯·华森（Thomas Watson）.'
 [41#56·first] 占位符不符 ['1', '2'] → []
   RAW: '⟦1⟧<译文>3. （此解我最取）他在我身上处处察看，又尽力从我口中套话，把这一切都积存在心里，作为他对我妄加猜疑、论断的根据。*亚瑟·杰克逊（Arthur Jackson）*</译文>⟦2⟧'
+[42#141·first] 模型自语 Here a sermon outline. Translate；占位符不符 ['1', '2'] → []；漏译的英文词 Translate、effort、reasoning；残留标签 </reasoning_effort>
+  RAW: ', likely Psalm 107 or similar "one evil to another"... Actually Jeremiah 9:3 "they proceed from evil to evil". Here a sermon outline. Translate: 患难的*多样*——一患接一患。\n\n</reasoning_effort>'
+[42#173·first] 模型自语 This is a bibliography entry；占位符不符 ['1', '2'] → []；漏译的英文词 Book、Format、Translate、Wait、ignore
+  RAW: '为您找到了更多信息。 Wait, ignore. Translate.\n\nThis is a bibliography entry (Psalm 42/43 list of works). Sibbes: 理查德·西布斯 (Richard Sibbes). Book: 《灵魂与自身的争战》(The Soul\'s Conflict with Itself). Nichol\'s Puritan Series: 尼科尔清教徒丛书。\n\nFormat: "《灵魂与自身的争战》（The Soul\'s Conflict with Itself），理查德·西布斯（Richard Sibbes）著。（旧版甚多。）收入《西布斯著作集》，尼科尔清教徒丛书，第一卷。"'
