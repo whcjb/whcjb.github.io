@@ -215,8 +215,7 @@ p.193「It must needs be…as much as any.」原书斜体、其后正体，录�
 抽验：p.336（5:8 Another Observation is this, 引语正体论点斜体）、p.318（And again thirdly, 正体、问句斜体）、p.134（First, *How shall I give thee up*）、p.364（Secondly, They are but as *small dust*）看图与判定一致。
 全书第 2–4 卷落 113 段（第 2 卷 11、第 3 卷 82、第 4 卷 20；整行 86、多数 4、局部 23，其中截内分界 18）；判不定（同截首尾相反）19 段未动。第 3 卷远多于他卷，与第 4 轮旁注斜体底子同出一卷，录入者标法不一。
 
-**未做：第 1 卷**。证人是 1643 初版（他版），量出 120 余段与 1652 录入本正斜相反，多是经文小标题整句（For the whole land hath gone a whoring from the Lord.）和「*Further.* 经文」——
-可能是录入反标，也可能两版排法不同，1652 版无影像可核。照缺字「初版旁证须用户同意」的规矩，未落，待定。
+**第 1 卷**（当时未做，2026-11-30 用户定折中做法后补做，见文末「第 1 卷初版旁证」）。证人是 1643 初版（他版），量出 120 余段与 1652 录入本正斜相反，多是经文小标题整句（For the whole land hath gone a whoring from the Lord.）和「*Further.* 经文」。
 
 整类（补做）：**漏词／多词、多连字符、多逗号**（tcp_fixes 19 条＋gap_review 3 组）。本段三处词句错当初只改了本页，补做全书。
 做法：沿用上面的整页单调对齐（第 2–4 卷，同版证人），在两侧各 ≥3 词完全对上的地方取差异——
@@ -230,7 +229,7 @@ p.193「It must needs be…as much as any.」原书斜体、其后正体，录�
 - 多逗号：候选 43 条，剔除后看图 27 条，原书无逗号 12 处（第 2 卷 this, Citie／high, places／They, would／with, all；第 3 卷 beest, high／things, of；
   第 4 卷 you, because／fulfilled, concerning／thee, now, it／Word, that／thought, of／desire, a gift）；p.156「And that, man」影像似有逗号、看不清，不改。
 所看裁行都记进 read_pages.tsv（crop）。局限：只抓得到证人 OCR 在该处读得干净的；斜体段 OCR 多乱码，那里的漏词、逗号这一法看不到。
-第 1 卷证人是 1643 初版，词句差异不能直接当录入错，未扫，同正斜一样待定。
+第 1 卷证人是 1643 初版，词句差异不能直接当录入错；后按折中做法只改明显录入错，见文末「第 1 卷初版旁证」。
 
 查过不改：the the（p.191）、have have（p.198）原书重印；Fower、Aud 原书误植（Aud 录入本已正）；p.196「2 King 9. 11.」影像 King 后似有句点，看不清，未改。
 
@@ -276,3 +275,30 @@ p.315 页底「burdon」原书切边、o/e 看不清，未改；p.317「ten Cubi
 4. **多逗号补扫**（tcp_fixes 4 条）：第 12 轮的多逗号扫描对上块放宽到 3 词（同第 13 轮），多出 25 条看图，确认 could not, but／for *Jacob,* that／they, were／If thou, hast 四处。本段 p.315 那处证人 OCR 不干净，仍抓不到。
 所看整页与裁行都记进 read_pages.tsv。
 
+## 第 1 卷初版旁证（2026-11-30，用户定折中做法）
+
+第 1 卷 1652 再版无影像，证人只有 1643 初版（他版）。用户定：先看规律，规律成立的整类改；词句只改明显录入错，版本异文一律不动。
+
+**一、经文小标题正斜（italic_segs 133 条：第 1 卷 85、第 2–4 卷 48）**
+- 规律先在同版卷上看：第 2–4 卷「VER. N」下的经文小标题，同版影像整行斜体（人名也在斜体里，不另排正体），录入本有一批整行没标。
+  全书 ≤30 词、整行无标或整行斜体的短行逐行量笔画倾斜（第 12 轮按截量的扫描漏了这一批），与站上相反的 62 行逐行裁图：
+  51 行确认（p.40 By swearing… 起；p.202「…daies of GIBEAH」末词原书正体，只翻前 10 词），其中 3 行取不到唯一键未落（见下），落 48 条（第 2 卷 25、第 3 卷 13、第 4 卷 10），
+  11 行定位挂到正文行内的同句引文（p.382、p.512、p.115、p.129、p.156、p.242、p.42、p.57、p.133、p.410、p.499），不判。
+- 第 1 卷：初版同一规律（经文小标题整行斜体）；录入本又有「*Verse* 6. 经文」「*Further.* 经文」这种标签斜体、经文正体的，
+  与这套书「讲解正体、经文斜体」的排法整行相反，是录入员给整行斜体里的反差字（标签、人名）标了 `<hi>`，与第 4 轮旁注、第 12 轮第 3 卷同一类。
+  - 短行 63 行裁图（初版）：53 处是独立成行的经文小标题、初版整行斜体，落 54 条（p.463 那行键取旁注文字；每条所点的行都对得上裁图相合的句子）；10 行定位挂到正文行内引句或列表项（p.5、p.14、p.103、p.120、p.198、p.350、p.417、p.449、p.501、p.506），不判。
+  - 第 12 轮量出的整行反标长行 43 行：扉页、Obs. 论点、拉丁译文、普通讲解段共 9 行不动；其余 34 行（经文小标题带标签、讲解引经文整句）裁图 29 行（5 行裁不到），
+    26 行相合；裁片不在该处的 3 行（1-10 Further. In the place…、2-5 Then shew them the forme…、2-9 Againe, I will take away…）保守撤掉，落 31 行。
+  - 同句在别行里整句出现、取不到唯一键的 3 行（第 2–4 卷）未落：4-5 p.84 Therefore shalt thou fall…（4-3 章首经文列表里有同句）、7-2 p.539 They make the King glad…、10-11 p.393 But I passed over upon her fair neck:。
+- 未动：jb-quote（站上按小标题排的粗体经文行，第 12 轮起就不在正斜校对范围）；第 1 卷 PART 类（一行里局部相反）41 行——局部差异分不清录入还是版本，不改。
+
+**二、词句（tcp_fixes 92 条，全在第 1 卷）**
+- 字母误录 90 条：沿用第 14 轮的筛法（整页对齐后 1:1 对上、录入本词全书 ≤2 次、初版词 ≥10 次、编辑距离 ≤2）得 155 条，只取不成词或明显误键的：
+  pophesied、thereforre、betweeen、caunot、Ged、Lood、siug、uuto、thsoe、berroth、sext→Text、falth→saith、lews→Iews、bedevoured→be devoured、hath pared→spared、gan→can 等。
+  不改：拼法异体（vvritten、knovv、dovvn、VVherefore、beleive、trueth、woolves、maryed、chalenge、struke）、词汇异文（scared/feared、enjoyest/enjoyed、priced/prized、wisdomes、belongest）、
+  两可（stould 是 should 还是 would、milks、dais、sonns）、带 • 或 ⟦⟧ 的（归缺字流程；⟦sent aay⟧ 是初版影像原样）。
+  这一类在 1652 版本身也可能是误植，无影像可核；按「明显录入错」处理，改正后与初版一致。
+- 漏冠词 2 条：漏词候选只看初版多出 a/an/the 的 8 条，补 p.225「Christ is *a* great scandall」、p.502「it is *a* tender, a precious thing」；
+  其余（at evening、a sore and grievous、hath been plotting 等）两版都通，属异文，不动。
+
+所看裁行（第 2–4 卷同版 62、第 1 卷初版 100）都记进 read_pages.tsv（crop，「第1卷初版旁证轮」）。
