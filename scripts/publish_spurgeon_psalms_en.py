@@ -347,7 +347,7 @@ and his Hints to the Village Preacher.{" Not yet added: Psalm " + ", ".join(map(
 Hebrew words in that transcription are encoded in a Latin-letter font (e.g. “hwq” for קוה) and are reproduced as found.</p>
 <p class="td-note-zh"><b>文本说明。</b>正文据 Spurgeon Archive（司布真文献库，现由中西部浸信会神学院维护）的人工录入本。
 每篇含司布真本人的讲解、他汇集的历代注释与古人语录、给乡村传道人的讲章提示。{"尚未收入：第 " + "、".join(map(str, missing)) + " 篇。" if missing else ""}
-录入本里的希伯来文是按字体编码的拉丁字母（如 “hwq” 即 קוה），暂照录未改。中文版《大卫宝库》另有麦种传道会正式译本，本站不做中译。</p>
+录入本里的希伯来文是按字体编码的拉丁字母（如 “hwq” 即 קוה），暂照录未改。</p>
 </div>
 ''', encoding='utf-8')
     print(len(pages), 'pages; missing', missing)

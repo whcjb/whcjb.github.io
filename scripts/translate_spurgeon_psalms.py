@@ -115,11 +115,35 @@ A.units_of = units_of
 A.all_slugs = all_slugs
 
 
-def _no_autopublish(slug):
-    print(f'    [publish] {slug}：中文发布脚本未接，暂不发布', flush=True)
+def autopublish(slug):
+    """译完一篇立刻发布 + commit + push。只 add / commit 司布真这几条路径，不碰工作区别的改动；失败只告警，不中断翻译。"""
+    import subprocess
+    try:
+        r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'publish_spurgeon_psalms_zh.py')], cwd=ROOT,
+                           capture_output=True, text=True, timeout=600)
+        if r.returncode != 0:
+            print(f'    [autopublish] 发布失败 {r.stderr[-300:]}', flush=True)
+            return
+        paths = ['spurgeon/psalms', 'spurgeon_raw/psalms/zh_chapters', 'spurgeon_raw/psalms/zh_cache',
+                 'spurgeon_raw/psalms/zh_meta.json', 'spurgeon_raw/psalms/zh_translate_issues.log',
+                 'spurgeon_raw/psalms/zh_italic_notes.log']
+        paths = [p for p in paths if (ROOT / p).exists()]
+        subprocess.run(['git', 'add', *paths], cwd=ROOT, check=False, timeout=120)
+        c = subprocess.run(['git', 'commit', '-q', '-m',
+                            f'feat(spurgeon/psalms): 大卫的宝库中译 · {slug}（自动发布）\n\n'
+                            'Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>',
+                            '--', *paths],              # 只提交自己这几条路径
+                           cwd=ROOT, capture_output=True, text=True, timeout=120)
+        if c.returncode == 0:
+            ps = subprocess.run(['git', 'push', '-q', 'origin', 'master'], cwd=ROOT,
+                                capture_output=True, text=True, timeout=300)
+            print('    [autopublish] 已提交' + ('并推送' if ps.returncode == 0
+                  else f'，推送失败 {ps.stderr[:160]}'), flush=True)
+    except Exception as e:                                   # noqa: BLE001
+        print(f'    [autopublish] 异常，已跳过：{e}', flush=True)
 
 
-A.autopublish = _no_autopublish
+A.autopublish = autopublish
 
 if __name__ == '__main__':
     A.main()
