@@ -79,3 +79,5 @@
   RAW: ', likely a sermon outline item. "God will hear him as he does not the wicked." → 神必垂听他，不像不垂听恶人那样... Better: 神必垂听他，而不垂听恶人。'
 [55#180·first] 占位符不符 ['1', '2'] → []
   RAW: '未知；上下文：大概是恶人的结局列表。'
+[56#78·first] 模型自语 Rule says names transliterate with English. Initials only; k；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 initials、keep
+  RAW: '明 G. R. is George Rogers, a contributor to hints. Name format: *中文名（English Name）*. G. R. — initials; render as *G. R.*? Rule says names transliterate with English. Initials only; keep *G. R.*.'
