@@ -18,6 +18,7 @@
 | 11 | 2026-11-27 | 第 4 卷 12:8 | pp. 324–334（p.329 印作 229） | 11 | 16（词 12、旁注 2、小标题 2）＋三类整类 | ≈ 1.5 |
 | 12 | 2026-11-30 | 第 3 卷 9:8（及 9:9 首） | pp. 191–202 | 12 | 8（正斜 5、漏词 1、标点 1、连字符 1）＋正斜一类（全书 113 段）＋词句三类（全书漏词 4、连字符 3、逗号 12，缺字 3 组） | ≈ 0.7 |
 | 13 | 2026-11-30 | 第 2 卷 5:9 | pp. 449–456 | 8 | 1（标点 1）＋漏标点一类（全书 45 处） | ≈ 0.13 |
+| 14 | 2026-11-30 | 第 4 卷 12:7 | pp. 310–323（312、313 原书印作 309、299） | 14 | 6（小标题并段 1、错字 2、逗号 1、旁注 2）＋第 12 轮误翻 1＋四类整类 | ≈ 0.5 |
 
 ## 第 1 轮（10:12）
 
@@ -250,5 +251,28 @@ p.193「It must needs be…as much as any.」原书斜体、其后正体，录�
   （另含旁注 Psal 103. 2. Urged. 一处）；原书本就不带点的（Exod 33.7、2 Chron 26、Heb 10.3、Hos 14.4、Psal 27.12、2 King 15、vers 9 等）照原书；
   看不清或裁图没裁到的 6 处（Isa 29.16、Isa 42.4、Ezek 16、Ezek 17.10、Gen 28.10、2 King 1, 9）未改。带点的写法全书约 1900 处，不带点的有的是原书排字如此，不能一律补。
 局限：对齐法只抓得到证人 OCR 在该处读得干净的；旁注里的书卷缩写只顺带改了一处，没有单独扫；第 1 卷（他版证人）未扫。
+所看整页与裁行都记进 read_pages.tsv。
+
+## 第 14 轮（12:7）
+
+14 页各整页读一次（按「整段一叶没看过、6–14 页」抽，全书只剩这一段）。
+
+逐条（tcp_fixes）：p.314 necessiries→necessities；p.315「surely, God hath」去逗号；p.319 旁注「non-gaudet」→「non gaudet」、「the thud Heir」→「third」。
+p.315 页底「burdon」原书切边、o/e 看不清，未改；p.317「ten Cubics」字母看不准，未改。
+
+整类：
+1. **段尾经文小标题／论点漏拆**（`extract_burroughs.prep` 段尾 `<q>` 规则，全书再拆 39 条）。p.310「Observe that, ⟨Men by their sin may lose…⟩」原书单独一行斜体，站上并在上段正体里。查出三个漏洞：
+   前文是长 s 原文（Obſerve）没归一化；`<q>` 里夹页码／行末连字符／缺字（`pb`／`g`／`gap`／`label`）的一律跳过（p.3「When Israel was a Child.」、p.520「In their affliction…」）；
+   前文以逗号收尾的引出语（And then, ／and mark, ／It follows,）不认。三处都改。守卫：`<q rend="inline">`（第 2 卷录入本对加边引号的正体引语专门这样标，p.344「“Though they are to be reproved…」看图）不拆；
+   逗号引出的 `saying,` 之后、以及（this, ／Note／observe 之外）超过 100 字的不拆（p.95「“As their prosperous…」、p.454「“Lord there are…」看图）；p.316「“I cannot get an estate by God…」录入本没标 rend，列 `Q_RUNIN` 单条不拆。
+   新拆 39 条裁行看图 34 条（其余定位不到的都是经文小标题或 Obs. 论点），全部与原书相合。第 11 轮手工拆「In all my labors.」那条 tcp_fixes 已由规则覆盖，删去。
+2. **第 12 轮正斜翻转误翻**（`italic_segs.tsv` 删 15 条、改 3 条）。p.2 那截「And this is the scope…」被整截翻成斜体：测量时段尾经文小标题（斜体）还并在同一截里、跨了页，量到的是小标题。
+   查第 12 轮翻转里跨页的截 11 条逐条看图，误翻 3 条（11-1、4-2 局部、8-8 局部），其余 8-11、9-8、9-13、10-1、10-2、8-13 与原书相合；
+   另有 9 条因本轮抽取改动段落结构变了（段尾 <q> 拆出），原测量作废，一并撤掉（含上面 3 条中的 11-1）。
+   本段 p.321「Ezek. 33. 14, 15. And when I *say…*」是另一种误翻：一截内分界（`@`）切在出处后第 3 词，把经文开头几个词翻回正体。查全部 11 条截内分界，看图改 3 条（分界前移到出处末）、撤 2 条（12-12 Look unto the Rock、12-7 by the iniquity of thy TRAFFICK）。
+3. **字母误录**（tcp_fixes 36 条）。necessiries 一类：整页对齐后 1:1 对上的词里，录入本词全书 ≤2 次、证人词 ≥10 次、编辑距离 ≤2 的列出（90 条，撇号缩写与 OCR 噪声剔除后裁图 54 条），
+   确认 36 处：cell→tell（2）、fatten→fasten、tor→for、cables→tables、cated→cared、pump→pomp、nored→noted、hody→body、yur→your、lokng→long、tbe→the、bonus→bonds、beged→beget、
+   meroy/meroie/meroiful→mercy/mercie/merciful、decision→derision、Flighth→Eighth、Prophat→Prophet、sone→sons、horer→honor、ane→and 等。不改：Idolators、fild、dally、poluted、shaming、hardoned、wouid、provokt、Betbel、hegan、wheretis（原书如此）。
+4. **多逗号补扫**（tcp_fixes 4 条）：第 12 轮的多逗号扫描对上块放宽到 3 词（同第 13 轮），多出 25 条看图，确认 could not, but／for *Jacob,* that／they, were／If thou, hast 四处。本段 p.315 那处证人 OCR 不干净，仍抓不到。
 所看整页与裁行都记进 read_pages.tsv。
 

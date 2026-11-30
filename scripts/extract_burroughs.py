@@ -119,6 +119,8 @@ LABEL_WORDS = r'(?:Obs|Obser|Observ|Use|Uses|Expos|Exp|Quest|Answ|Reas|Object|Ap
 # 原书个别拉丁旁注排正体（排字不一），规则判不出，逐条看图列在这里：
 # p.217（第 3 卷）Perit judicium — 2026-11-27 抽 9:10 看图，同页其余拉丁旁注斜体
 LATIN_ROMAN = ('Perit judicium',)
+# 段尾 <q> 其实是原书加边引号的正体接排引语，录入本没标 rend="inline"，规则判不出（2026-11-30 看图 p.316）
+Q_RUNIN = ('I cannot get an estate by God',)
 
 
 NAME_STOP = set('Pareus Hierom Seventy Pagnin Tremel Vatab Mont Arias Calvin Septuag Buxtorf Lexic Chald Vulg Cyril '
@@ -206,21 +208,33 @@ def prep(root):
     for p in list(root.iter(TEI + 'p')):
         kids = list(p)
         if not kids or tt.tag(kids[-1]) != 'q' or (kids[-1].tail or '').strip() \
-                or any(tt.tag(x) not in ('note', 'hi') for x in kids[-1]):
+                or any(tt.tag(x) not in ('note', 'hi', 'g', 'gap', 'pb', 'label') for x in kids[-1]):   # <q> 里夹页码、行末连字符、缺字的也拆（p.3「When Israel was a Child.」）
             continue
         q = kids[-1]
+        if q.get('rend') == 'inline':                # <q rend="inline"> 是原书加边引号的正体引语（p.344「“Though they are to be reproved…」），不是小标题
+            continue
         before = (kids[-2].tail if len(kids) > 1 else p.text) or ''
         if not before.strip() and len(kids) > 1:     # 前文句末标点在 <hi> 里（*they much glory in what they have got.* ⟨q⟩，p.325）
             k = len(kids) - 2
-            while k >= 0 and tt.tag(kids[k]) == 'note' and not (kids[k].tail or '').strip():
+            while k >= 0 and tt.tag(kids[k]) in ('note', 'pb') and not (kids[k].tail or '').strip():   # 也跳过页码（It follows, ⟨pb⟩ ⟨q⟩，5:15）
                 k -= 1
             if k >= 0 and tt.tag(kids[k]) == 'hi':
                 before = ''.join(kids[k].itertext()) + (kids[k].tail or '')
+            elif k >= 0:
+                before = kids[k].tail or ''
+        before = before.replace('ſ', 's')           # 录入本是长 s（Obſerve that, ⟨论点⟩，p.310 看图），不归一化就匹配不上
         qtext = ''.join(t for x in [q] for t in [q.text or ''] + [(y.tail or '') for y in q])
+        if qtext.replace('ſ', 's').strip().startswith(Q_RUNIN):
+            continue
         # 前文以句末标点收尾，或以引出论点的 That / this / thus 收尾（p.404「the Note is this, That ⟨论点⟩」）
         # 或以「Note (is) likewise,」「observe,」这类引语加逗号收尾（p.408「Thence this Note likewise, ⟨论点⟩」）
-        if not (re.search(r'(?:[.;:?!)]|\b(?:That|that|this|thus))\s*$', before)
-                or re.search(r'\b(?:Note|note|Notes|observe|Observe|observed)\b[^.;:]{0,25},\s*$', before)) or len(qtext) > 200:
+        # 或以逗号收尾的引出语（And then, ⟨…⟩、and mark, ⟨…⟩、Observe that, ⟨…⟩，p.310 看图）。
+        # 逗号引出的有两种不拆：saying, 之后的直接引语；以及（this, / Note / observe 之外）超过 100 字的——
+        # 都是原书加边引号的正体引语（p.454「thou temptest God, saying, “Lord there are…」、p.95「the meaning of the holy Ghost here is, “As their prosperous…」）
+        intro = re.search(r'\b(?:this|Note|note|Notes|observe|Observe|observed)\b[^.;:]{0,25},\s*$', before)
+        if not re.search(r'(?:[.;:?!),]|\b(?:That|that|this|thus))\s*$', before) or len(qtext) > 200 \
+                or re.search(r'\b(?:saying|say|said|saith)\s*,\s*$', before) \
+                or (before.rstrip().endswith(',') and len(qtext) > 100 and not intro):
             continue
         p.remove(q)
         q.tail = '\n'
