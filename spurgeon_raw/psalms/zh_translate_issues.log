@@ -38,3 +38,5 @@
   RAW: '��<thinking_mode>auto</thinking_mode>\n\nWilliam Jay → 威廉·杰伊（William Jay）. Format: "—William Jay." Not italic here. Output: ⟦1⟧——威廉·杰伊（William Jay）。⟦2⟧'
 [37#257·first] 模型自语 The wicked borroweth, and payeth not again；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Psalm、Translate
   RAW: '批：Psalm 37:21 "The wicked borroweth, and payeth not again" — sermon hint. "Monetary transactions tests of character." Translate: 金钱往来是品格的试金石。'
+[39#88·first] 模型自语 And now, Lord, what wait I for；占位符不符 ['1', '2'] → []；漏译的英文词 Output、Psalm
+  RAW: '的Psalm 39:7 "And now, Lord, what wait I for? my hope is in thee." 和合本：“主啊，如今我等什么呢？我的指望在乎你。” "Father, the hour is come" 约17:1 和合本：“父啊，时候到了”。\n\nOutput.'
