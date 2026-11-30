@@ -157,6 +157,9 @@ faith love grace sin sinners sinner god lord christ spirit holy church world lif
 
 def stray_english(zh: str, en: str):
     """光溜溜落在中文句子里的英文词。斜体内、括注里、原文里本就有的拉丁词都不算。"""
+    # 先统一成 NFC：原文的拉丁省略号常是「o + 组合长音符 U+0304」，模型输出预组合的 ō（U+014D），
+    # 按字节比就对不上（巴罗夫 5-7#60 旁注 Conexiō 照抄无误，三次被判漏译，2026-12-01）
+    zh, en = unicodedata.normalize('NFC', zh), unicodedata.normalize('NFC', en)
     en_words = {w.lower() for w in re.findall(r'[A-Za-zÀ-ɏ]{3,}', en)}
     out = []
     for m in STRAY_EN.finditer(zh):
