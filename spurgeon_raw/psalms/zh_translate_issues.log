@@ -40,3 +40,7 @@
   RAW: '批：Psalm 37:21 "The wicked borroweth, and payeth not again" — sermon hint. "Monetary transactions tests of character." Translate: 金钱往来是品格的试金石。'
 [39#88·first] 模型自语 And now, Lord, what wait I for；占位符不符 ['1', '2'] → []；漏译的英文词 Output、Psalm
   RAW: '的Psalm 39:7 "And now, Lord, what wait I for? my hope is in thee." 和合本：“主啊，如今我等什么呢？我的指望在乎你。” "Father, the hour is come" 约17:1 和合本：“父啊，时候到了”。\n\nOutput.'
+[41#41·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Psalm；起稿残留（→）
+  RAW: '明 Psalm 41:3 "thou wilt make all his bed in his sickness." Thomas Watson → 托马斯·华森（Thomas Watson）.'
+[41#56·first] 占位符不符 ['1', '2'] → []
+  RAW: '⟦1⟧<译文>3. （此解我最取）他在我身上处处察看，又尽力从我口中套话，把这一切都积存在心里，作为他对我妄加猜疑、论断的根据。*亚瑟·杰克逊（Arthur Jackson）*</译文>⟦2⟧'
