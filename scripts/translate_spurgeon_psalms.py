@@ -39,6 +39,7 @@ A.ITALIC_LOG = RAW / 'zh_italic_notes.log'
 A.META = RAW / 'zh_meta.json'
 A.ACCEPTED = RAW / 'zh_accepted.txt'
 A.KEY_NS = 'SPURGEON_PSALMS::'
+A.PROMPT_HEAD = "把下面这段司布真《大卫的宝库》的十九世纪英文译成简体中文。"   # 原借用亚历山大马太福音的书名，模型因此自语、回吐提示（2#59、10#83）
 A.ANNOTATE = {}
 
 A.SYSTEM = (

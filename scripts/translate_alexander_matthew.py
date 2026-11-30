@@ -447,6 +447,9 @@ def leak_diff(text: str, out: str) -> str:
     return '上下文泄漏' if re.search(r'【前】|【后】|【上下文】|【要翻译|</?上下文>', out) else ''
 
 
+PROMPT_HEAD = "把下面这段亚历山大《马太福音释义》的十九世纪英文译成简体中文。"   # 借用本引擎的脚本须改成自己的书名
+
+
 def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> str:
     key = tf.md5key(KEY_NS + text)
     f = CACHE / f'{key}.txt'
@@ -456,7 +459,7 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
             return cached
         print(f'    [cache-reject] {label}: {structural_diff(text, cached)[:90]}', flush=True)
 
-    base = ("把下面这段亚历山大《马太福音释义》的十九世纪英文译成简体中文。"
+    base = (PROMPT_HEAD +
             "整段通读后再译，保证上下文连贯；逐一保留 `*` 斜体标记与 ⟦N⟧ 占位符；把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
     raw = tf.call_claude(base + ctx_block(ctx) + text, timeout=900, label=label)
     out = fix_italics(restore_greek(tidy(take_tagged(raw)), text), text, label)
