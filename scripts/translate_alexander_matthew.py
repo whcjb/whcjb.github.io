@@ -515,6 +515,19 @@ def CALL_TIMEOUT(text: str) -> int:
 PROMPT_HEAD = "把下面这段亚历山大《马太福音释义》的十九世纪英文译成简体中文。"   # 借用本引擎的脚本须改成自己的书名
 
 
+_EMAIL = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+
+
+def scrub(s: str, raw: str = '') -> str:
+    """问题日志随自动发布推到公开仓库：CLI 自带的账号邮箱提醒偶被模型吐进首遍输出（司布真 64#35），写日志前抹掉。
+    判据报的「漏译的英文词 com、shoplazza、…」也会把邮箱拆成段露出来，连各段一起抹。"""
+    parts = {p for e in _EMAIL.findall(raw + ' ' + s) for p in re.split(r'[@.]', e) if len(p) >= 3}
+    s = _EMAIL.sub('[email]', s)
+    for p in sorted(parts, key=len, reverse=True):
+        s = re.sub(r'(?<![A-Za-z])' + re.escape(p) + r'(?![A-Za-z])', '[email]', s)
+    return s
+
+
 def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> str:
     key = tf.md5key(KEY_NS + text)
     f = CACHE / f'{key}.txt'
@@ -532,7 +545,7 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
     if diff:
         print(f'    [retry-struct] {label}: {diff[:90]}', flush=True)
         with BAD_LOG.open('a', encoding='utf-8') as fh:   # 第一遍原始输出备查：分清模型吐废话还是系统性问题
-            fh.write(f'[{label}·first] {diff[:120]}\n  RAW: {raw[:400]!r}\n')
+            fh.write(scrub(f'[{label}·first] {diff[:120]}\n  RAW: {raw[:400]!r}\n', raw))
         fix = (f"上一版译文有结构问题：{diff}。\n重译下面这段。**必须逐一保留**"
                " ⟦N⟧ 占位符（个数与先后都要对上）；希腊文逐字照抄；"
                "**不得把任何英文词原样留在中文句子里**。把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
@@ -547,8 +560,8 @@ def translate_one(text: str, resume: bool, label: str = '', ctx: str = '') -> st
                 out, diff = out2 or out, structural_diff(text, out2 or out)
         else:
             with BAD_LOG.open('a', encoding='utf-8') as fh:
-                fh.write(f'[{label}] {structural_diff(text, out)}\n'
-                         f'  EN: {text[:160]!r}\n  ZH: {out[:160]!r}\n')
+                fh.write(scrub(f'[{label}] {structural_diff(text, out)}\n'
+                               f'  EN: {text[:160]!r}\n  ZH: {out[:160]!r}\n', out))
             # 严重问题（自语/截断/重复起稿/希腊文走样/占位符错）不进缓存、不发布：
             # 第 1 章与第 2-5 章两次都是「记一笔日志、照样发布」，坏译文直接上了网站
             if is_severe(structural_diff(text, out)):
