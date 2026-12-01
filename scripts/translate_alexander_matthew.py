@@ -520,7 +520,7 @@ _EMAIL = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
 
 def scrub(s: str, raw: str = '') -> str:
     """问题日志随自动发布推到公开仓库：CLI 自带的账号邮箱提醒偶被模型吐进首遍输出（司布真 64#35），写日志前抹掉。
-    判据报的「漏译的英文词 com、shoplazza、…」也会把邮箱拆成段露出来，连各段一起抹。"""
+    判据报的「漏译的英文词」也会把邮箱拆成段露出来，连各段一起抹。"""
     parts = {p for e in _EMAIL.findall(raw + ' ' + s) for p in re.split(r'[@.]', e) if len(p) >= 3}
     s = _EMAIL.sub('[email]', s)
     for p in sorted(parts, key=len, reverse=True):
