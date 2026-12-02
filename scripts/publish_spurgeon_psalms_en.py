@@ -432,7 +432,7 @@ edition: "Seven volumes, London, 1869–1885"
 title: "Spurgeon, {BOOK}"
 {zh.group(0) if zh else ""}---
 
-<h2 class="td-group">Title Pages and Prefaces <small>(seven volumes, 1869–1885)</small></h2>
+<h2 class="td-group">Title Pages, Prefaces and Indexes <small>(seven volumes, 1869–1885)</small></h2>
 <ul class="td-toc td-wide">
 {vols}</ul>
 <h2 class="td-group">Psalms</h2>
@@ -451,6 +451,17 @@ Hebrew words in that transcription are encoded in a Latin-letter font (e.g. “h
 <p class="td-note-zh"><b>文本说明。</b>正文据 Spurgeon Archive（司布真文献库，现由中西部浸信会神学院维护）的人工录入本。
 每篇含司布真本人的讲解、他汇集的历代注释与古人语录、给乡村传道人的讲章提示。{"尚未收入：第 " + "、".join(map(str, missing)) + " 篇。" if missing else ""}
 录入本里的希伯来文是按字体编码的拉丁字母（如 “hwq” 即 קוה），暂照录未改。</p>
+<p><b>Supplied from the printed edition.</b> The transcription has been collated with scans of the nineteenth-century
+printed volumes and set out after their layout. Matter missing from the transcription has been supplied from the print:
+the half-title of each volume, the printer’s imprint on the back of the title page (Vols. I–II),
+the “Index of Authors Quoted or Referred To” that follows each Preface (each entry checked against the page image, the
+printed punctuation kept as it stands), and the Exposition of
+<a href="{{{{ site.baseurl }}}}/spurgeon/psalms/110/">Psalm 110, verse 1</a> (three paragraphs, Vol. V, pp. 185–186),
+which the transcription omits. None of the seven volumes has a dedication.</p>
+<p class="td-note-zh"><b>据印本补入。</b>录入本已对照十九世纪原印本扫描件校过，版式也照印本排。录入本缺漏、据印本补上的有：
+各卷半书名页；第 1–2 卷书名页背面的印刷所行；各卷序言后的「作者索引」（Index of Authors Quoted or Referred To，逐条对页图核过，
+印本标点照录）；<a href="{{{{ site.baseurl }}}}/spurgeon/psalms/110/">第 110 篇第 1 节的讲解</a>（三段，第 5 卷第 185–186 页，录入本整段漏掉）。
+原书七卷均无献词。</p>
 </div>
 ''', encoding='utf-8')
     print(len(pages), 'pages; missing', missing)
