@@ -1,0 +1,62 @@
+# 司布真《大卫的宝库》读图账：扫描件（证人 F，见 scripts/spurgeon_scan_diff.py SCANS_F）每叶只读一次。
+# 判读图 = 可疑行按 F 词框裁出、标号拼图（~/spurgeon_scans/crops/），读过的叶以后不再出图，同一叶再有问题只查本账、按两证人判。
+# 结论：改 = 已落 manual_fixes.tsv；留·现代化 = 录入本的编辑式现代化（-eth/-est 词尾、'tis、拼法、-er/-est 比较级、古词换今词），按体例不动；
+#       留·印本误 = 印本自己的错、录入本已改对；留·体例 = 经文缩写、提纲编号、书目开本等录入本统一体例；噪声 = 证人 OCR 自身问题。
+证人	叶	读图时刻	篇	发布文本	印本	结论
+v2	99	2026-12-01 18:12	32	Lord's	Lord's	噪声（证人漏撇号）
+v2	99	—	32	on the mount on the mount,	on the mount,	改（两证人一致；本叶已读过不再出图）
+v2	100	2026-12-01 18:12	32	is pardoned	his pardoned	留·印本误
+v2	100	2026-12-01 18:12	32	meaning.	meanings.	改
+v2	100	2026-12-01 18:12	32	stronger	strongest	改
+v2	101	2026-12-01 18:12	32	resembled to hoarse	resembled the hoarse	改
+v2	101	2026-12-01 18:12	32	None knows	None know	改
+v2	101	2026-12-01 18:12	32	double deserve	doubly deserve	改
+v2	102	2026-12-01 18:12	32	There was a need	There was need	改
+v2	103	2026-12-01 18:12	32	with a tight rein	with tight rein	改
+v2	104	2026-12-01 18:12	32	Title. The	Title.—The	噪声（节标题）
+v2	104	2026-12-01 18:12	32	as it is in the most ancient	as it is the most ancient	改
+v2	104	2026-12-01 18:12	32	Didactic	Didascalic	留·现代化
+v2	105	2026-12-01 18:12	32	strength thy brethren	strengthen thy brethren	改
+v2	106	2026-12-01 18:12	32	and deserve to die	and deservest to die	改（thou … deserve 不成句）
+v2	107	2026-12-01 18:12	32	transgressions	transgression	改（出 34:7 引句）
+v2	109	2026-12-01 18:12	32	if he had said	if he said	改
+v2	110	2026-12-01 18:12	32	saint's grace	saints' grace	改
+v2	110	2026-12-01 18:12	32	expresses	expresseth	留·现代化
+v2	110	2026-12-01 18:12	32	realized	realised	留·现代化
+v2	110	2026-12-01 18:12	32	sports	sporteth	留·现代化
+v2	110	2026-12-01 18:12	32	in the body were	in the body there were	改
+v2	111	2026-12-01 18:12	32	recompense	recompence	留·现代化
+v2	111	2026-12-01 18:12	32	abates	abateth	留·现代化
+v2	112	2026-12-01 18:12	32	it is	'tis	留·现代化
+v2	112	2026-12-01 18:12	32	mayest	mayst	留·现代化
+v2	113	2026-12-01 18:12	32	omniscience	omnisciency	留·现代化
+v2	113	2026-12-01 18:12	32	woefully	wofully	留·现代化
+v2	114	2026-12-01 18:12	32	most wicked	wickedest	留·现代化
+v2	115	2026-12-01 18:12	32	full force of the most	full force of some of the most	改
+v2	116	2026-12-01 18:12	32	defines	defineth	留·现代化
+v2	116	2026-12-01 18:12	32	"hiding place, "	"hiding-place,"	留·体例（引号空格小瑕疵，未动）
+v2	117	2026-12-01 18:12	32	Lawrence	Laurence	留·现代化
+v2	117	2026-12-01 18:12	32	contempt	contempts	留·现代化
+v2	117	2026-12-01 18:12	32	imports	importeth	留·现代化
+v2	117	2026-12-01 18:12	32	bent	bended	留·现代化
+v2	118	2026-12-01 18:12	32	bent	bended	留·现代化
+v2	118	2026-12-01 18:12	32	that that shall be done by me	that that shall be done shall be done by me	改
+v2	118	2026-12-01 18:12	32	mayest	mayst	留·现代化
+v2	118	2026-12-01 18:12	32	that you may walk（两处）	that thou mayst walk	留·现代化
+v2	118	2026-12-01 18:12	32	a third part, and establishment	a third part, an establishment	改
+v2	119	2026-12-01 18:12	32	from beginning of the year	from the beginning of the year	改（申 11:12）
+v2	120	2026-12-01 18:12	32	in the way in which thou shalt go	in the way which thou shalt go	改（诗 32:8 经文）
+v2	120	2026-12-01 18:12	32	lusters	lustres	留·现代化
+v2	120	2026-12-01 18:12	32	debate	debatement	留·现代化
+v2	120	2026-12-01 18:12	32	he is like the worst	he is likest the worst	改（丢了最高级，意思变了）
+v2	120	2026-12-01 18:12	32	more ignoble part of the earth	ignobler part of earth	ignobler 留·现代化；the 改
+v2	121	2026-12-01 18:12	32	keep them from biting	hinder them from biting	留·现代化
+v2	121	2026-12-01 18:12	32	Xenephon	Xenophon	改
+v2	121	2026-12-01 18:12	32	redoubles	redoubleth	留·现代化
+v2	122	2026-12-01 18:12	32	most divine	divinest	留·现代化
+v2	122	2026-12-01 18:12	32	prevalence	prevalency	留·现代化
+v2	123	2026-12-01 18:12	32	1.	I.	留·体例
+v2	123	2026-12-01 18:12	32	Terrible Conviction	Terrible Convictions	改（讲章题目）
+v2	123	2026-12-01 18:12	32	troublesome	troublous	留·现代化
+v2	124	2026-12-01 18:12	32	An 8 volume edition	An 8vo. edition	改（开本 8vo 误展开）
+v2	124	2026-12-01 18:12	32	（无）	[4to.] [12mo.]	留·体例（书目开本录入本一律删）

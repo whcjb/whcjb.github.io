@@ -292,23 +292,30 @@ def main():
         f = SRC / ('pref.html' if slug == 'preface' else f'ps{int(slug):03d}.html')
         title, blocks = page_body(f.read_text(encoding='utf-8', errors='replace'))
         pages.append(vol_page(1, render(blocks)) if slug == 'preface' else dict(slug=slug, title=title, html=render(blocks)))
-    fixes =[l.split('\t') for l in (ROOT / 'spurgeon_raw' / 'psalms' / 'manual_fixes.tsv').read_text(encoding='utf-8').splitlines()
-             if l and not l.startswith('#')]
-    for r in fixes:
-        pg = next(p for p in pages if p['slug'] == r[0])
-        if pg['html'].count(r[1]) != 1:
-            raise SystemExit(f'改正表：第 {r[0]} 篇「{r[1]}」命中 {pg["html"].count(r[1])} 次')
-        pg['html'] = pg['html'].replace(r[1], r[2])
+    for tsv in ('manual_fixes.tsv', 'scan_fixes.tsv'):     # 补字表在前；两证人比对改正表（spurgeon_scan_fix.py write）在后
+        f = ROOT / 'spurgeon_raw' / 'psalms' / tsv
+        fixes = [l.split('\t') for l in f.read_text(encoding='utf-8').splitlines()
+                 if l and not l.startswith('#')] if f.exists() else []
+        for r in fixes:
+            old, new = (x.replace('\\n', '\n') for x in r[1:3])   # 跨段的条目用字面 \n 表示换行
+            pg = next(p for p in pages if p['slug'] == r[0])
+            if pg['html'].count(old) != 1:
+                raise SystemExit(f'{tsv}：第 {r[0]} 篇「{old}」命中 {pg["html"].count(old)} 次')
+            pg['html'] = pg['html'].replace(old, new)
     for i, p in enumerate(pages):
         dst = OUT / f'{p["slug"]}.md'
         dst.parent.mkdir(parents=True, exist_ok=True)
-        m = re.search(r'^date: (.+)$', dst.read_text(encoding='utf-8'), re.M) if dst.exists() else None
+        old = dst.read_text(encoding='utf-8') if dst.exists() else ''
+        m = re.search(r'^date: (.+)$', old, re.M)
+        zh = re.search(r'^zh_url: .+$', old, re.M)      # 中文发布脚本补的，重跑英文时留着
         fm = ['---', 'layout: spurgeon-psalms-chapter', 'book_id: psalms', f'book_name: "{BOOK}"',
               f'title: "{p["title"]}"', f'date: {m.group(1) if m else stamp}']
         if i:
             fm += [f'prev_url: "{BASE}/{pages[i-1]["slug"]}/"', f'prev_label: "{pages[i-1]["title"]}"']
         if i + 1 < len(pages):
             fm += [f'next_url: "{BASE}/{pages[i+1]["slug"]}/"', f'next_label: "{pages[i+1]["title"]}"']
+        if zh:
+            fm.append(zh.group(0))
         fm.append('---')
         dst.write_text('\n'.join(fm) + '\n\n' + p['html'] + '\n', encoding='utf-8')
     cells = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{p["slug"]}/">{p["slug"]}</a></li>\n'
@@ -320,6 +327,7 @@ def main():
     vols = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{VOL_SLUG[v]}/">Vol. {ROMAN[v]} · Ps {VOLS[v]}–{ends[v]}</a></li>\n'
                    for v in VOLS)
     missing = [n for n in range(1, 151) if str(n) not in have]
+    zh = re.search(r'^zh_url: .+\n', (OUT / 'index.html').read_text(encoding='utf-8'), re.M) if (OUT / 'index.html').exists() else None
     (OUT / 'index.html').write_text(f'''---
 layout: spurgeon-psalms-book
 book_id: psalms
@@ -327,7 +335,7 @@ book_name: "{BOOK}"
 author: "Charles Haddon Spurgeon (1834–1892)"
 edition: "Seven volumes, London, 1869–1885"
 title: "Spurgeon, {BOOK}"
----
+{zh.group(0) if zh else ""}---
 
 <h2 class="td-group">Title Pages and Prefaces <small>(seven volumes, 1869–1885)</small></h2>
 <ul class="td-toc td-wide">
