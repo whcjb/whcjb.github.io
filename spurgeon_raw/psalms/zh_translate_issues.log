@@ -91,3 +91,5 @@
   RAW: '德勒（Chandler）——Samuel Chandler, Life of David.'
 [64#35·first] 占位符不符 ['1', '2'] → []；漏译的英文词 [email]、[email]、[email]
   RAW: '霈發<[email]>'
+[55#97·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 EST；疑似截断（原文 262 字符，译文汉字 0）；译文无汉字
+  RAW: ', 18:51 EST (Monday, 2026-12-02)'
