@@ -1,0 +1,679 @@
+{
+"n": "119/105-112",
+"base": "1fc821a536953a1b",
+"match": 0.9105,
+"pre": null,
+"edits": {
+"1": [
+[
+0,
+31,
+"<b class=\"td-v\">105.</b> ",
+"label"
+]
+],
+"5": [
+[
+0,
+31,
+"<b class=\"td-v\">106.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+31,
+"<b class=\"td-v\">107.</b> ",
+"label"
+]
+],
+"8": [
+[
+0,
+31,
+"<b class=\"td-v\">108.</b> ",
+"label"
+]
+],
+"10": [
+[
+0,
+31,
+"<b class=\"td-v\">109.</b> ",
+"label"
+],
+[
+831,
+842,
+"verse 107",
+"ref"
+],
+[
+858,
+869,
+"verse 108",
+"ref"
+]
+],
+"11": [
+[
+0,
+31,
+"<b class=\"td-v\">110.</b> ",
+"label"
+]
+],
+"12": [
+[
+0,
+31,
+"<b class=\"td-v\">111.</b> ",
+"label"
+]
+],
+"13": [
+[
+110,
+121,
+"103",
+"ref"
+]
+],
+"14": [
+[
+0,
+31,
+"<b class=\"td-v\">112.</b> ",
+"label"
+]
+],
+"16": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"17": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"18": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"19": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"20": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"21": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"23": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"24": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 105.</b>—",
+"label"
+]
+],
+"26": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 105, 106.</b>—",
+"label"
+]
+],
+"27": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 106.</b>—",
+"label"
+]
+],
+"28": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 106.</b>—",
+"label"
+]
+],
+"32": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 106.</b>—",
+"label"
+],
+[
+560,
+569,
+"1 Cor. xv. 58",
+"ref"
+],
+[
+1055,
+1066,
+"ver. 107",
+"ref"
+],
+[
+1161,
+1172,
+"ver. 108",
+"ref"
+]
+],
+"33": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 106.</b>—",
+"label"
+]
+],
+"36": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 106.</b>—",
+"label"
+]
+],
+"37": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+]
+],
+"41": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+]
+],
+"42": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+]
+],
+"43": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+],
+[
+457,
+466,
+"Ps. lxxx. 18",
+"ref"
+]
+],
+"44": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+],
+[
+406,
+416,
+"ver. 93",
+"ref"
+]
+],
+"46": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 107.</b>—",
+"label"
+],
+[
+845,
+854,
+"1 Cor. x. 13",
+"ref"
+],
+[
+1082,
+1091,
+"Ps. cxxv. 3",
+"ref"
+]
+],
+"47": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"49": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"52": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"53": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"56": [
+[
+248,
+257,
+"1 Chron. xxix. 14",
+"ref"
+]
+],
+"59": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"62": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 108.</b>—",
+"label"
+]
+],
+"63": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 109.</b>—",
+"label"
+]
+],
+"64": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 109.</b>—",
+"label"
+]
+],
+"65": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 109.</b>—",
+"label"
+]
+],
+"66": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 109.</b>—",
+"label"
+]
+],
+"67": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 109.</b>—",
+"label"
+]
+],
+"71": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 110.</b>—",
+"label"
+]
+],
+"72": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 110.</b>—",
+"label"
+]
+],
+"73": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 110.</b>—",
+"label"
+]
+],
+"74": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 110.</b>—",
+"label"
+]
+],
+"75": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 111.</b>—",
+"label"
+]
+],
+"76": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 111.</b>—",
+"label"
+],
+[
+828,
+830,
+"X",
+"enum"
+]
+],
+"77": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 111.</b>—",
+"label"
+]
+],
+"80": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 111.</b>—",
+"label"
+]
+],
+"81": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+],
+"82": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+],
+"83": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+],
+"84": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+],
+"88": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+],
+"89": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 112.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"1": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">105</span> Thy word <em>is</em> a lamp unto my feet, and a light unto my path.</span><span class=\"td-vv\"><span class=\"td-vn\">106</span> I have sworn, and I will perform <em>it</em>, that I will keep thy righteous judgments.</span><span class=\"td-vv\"><span class=\"td-vn\">107</span> I am afflicted very much: quicken me, O <span class=\"td-sc\">Lord</span>, according unto thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">108</span> Accept, I beseech thee, the freewill offerings of my mouth, O <span class=\"td-sc\">Lord</span>, and teach me thy judgments.</span><span class=\"td-vv\"><span class=\"td-vn\">109</span> My soul <em>is</em> continually in my hand: yet do I not forget thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">110</span> The wicked have laid a snare for me: yet I erred not from thy precepts.</span><span class=\"td-vv\"><span class=\"td-vn\">111</span> Thy testimonies have I taken as an heritage for ever: for they <em>are</em> the rejoicing of my heart.</span><span class=\"td-vv\"><span class=\"td-vn\">112</span> I have inclined mine heart to perform thy statutes alway, <em>even unto</em> the end.</span></p>"
+]
+]
+},
+"merge": [
+1,
+38,
+49,
+50,
+84,
+85,
+86
+],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[105, 106, 107, 108, 109, 110, 111, 112]",
+"1.0"
+],
+[
+"出处",
+"Psa 119:107",
+"verse 107",
+"(verse 107)"
+],
+[
+"出处",
+"Psa 119:108",
+"verse 108",
+"(verse 108).  I n"
+],
+[
+"出处",
+"Psa 119:103",
+"103",
+"(103) :"
+],
+[
+"出处",
+"1Co 15:58",
+"1 Cor. xv. 58",
+"L o r d \" : 1 Cor. xv. 58."
+],
+[
+"出处",
+"Psa 119:107",
+"ver. 107",
+", ver. 107,"
+],
+[
+"出处",
+"Psa 119:108",
+"ver. 108",
+"m o u t h , \" ver. 108,"
+],
+[
+"出处未还原",
+"Isa 57:15",
+"(Isai.  l v i i .  1 5 ) ."
+],
+[
+"出处",
+"Psa 80:18",
+"Ps. lxxx. 18",
+"\" (Ps. lxxx. 18)."
+],
+[
+"出处",
+"Psa 119:93",
+"ver. 93",
+"h i m : ver. 93."
+],
+[
+"出处未还原",
+"Eze 36:26",
+"\" (Ezek.  x x x v i . 26),"
+],
+[
+"出处未还原",
+"Isa 27:9",
+"s i n (Isai.  x x v i i . 9) ;"
+],
+[
+"出处未还原",
+"Heb 4:10",
+"i t (Heb.  i i . 10),"
+],
+[
+"出处未还原",
+"Isa 27:8",
+"(Isai.  x x v i i . 8) ;"
+],
+[
+"出处",
+"1Co 10:13",
+"1 Cor. x. 13",
+"(1 Cor. x. 13)."
+],
+[
+"出处",
+"Psa 125:3",
+"Ps. cxxv. 3",
+"(Ps. cxxv. 3) ;"
+],
+[
+"出处未还原",
+"Heb 13:5",
+"(Heb.  x i i i . 5)."
+],
+[
+"出处未还原",
+"2Ch 31:14",
+"; 2 Chron.  x x x i . 14 ; Amos  i v ."
+],
+[
+"出处未还原",
+"Rev 1:6",
+"(Rev.  i . 6).  A l l"
+],
+[
+"出处",
+"1Ch 29:14",
+"1 Chron. xxix. 14",
+"\" (1 Chron. xxix. 14)."
+],
+[
+"出处未还原",
+"Heb 13:15",
+"l i p s \" (Heb.  x i i i . 15) ;"
+],
+[
+"出处未还原",
+"1Pe 4:19",
+"(1 Pet.  i v . 19) :  \" L e t"
+],
+[
+"出处未还原",
+"Job 18:10",
+"(Job  x v i i i . 10),  i n"
+],
+[
+"出处未还原",
+"Job 18:9",
+"(Job  x v i i i . 9).—"
+],
+[
+"出处未还原",
+"Psa 119:36",
+".  I n the  86th verse"
+],
+[
+"序号",
+"s Rom 10. ",
+"x",
+"X"
+]
+]
+}

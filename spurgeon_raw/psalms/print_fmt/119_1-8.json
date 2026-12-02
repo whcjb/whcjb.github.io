@@ -1,0 +1,1149 @@
+{
+"n": "119/1-8",
+"base": "fdf0998b26edc27d",
+"match": 0.9091,
+"pre": null,
+"edits": {
+"5": [
+[
+0,
+29,
+"<b class=\"td-v\">1.</b> ",
+"label"
+]
+],
+"19": [
+[
+0,
+29,
+"<b class=\"td-v\">2.</b> ",
+"label"
+]
+],
+"27": [
+[
+0,
+29,
+"<b class=\"td-v\">3.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close"
+]
+],
+"28": [
+[
+4,
+4,
+"\"",
+"q-open-lemma"
+],
+[
+26,
+26,
+"\"",
+"q-close-lemma"
+]
+],
+"29": [
+[
+0,
+29,
+"<b class=\"td-v\">4.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+88,
+88,
+"\"",
+"q-close"
+]
+],
+"33": [
+[
+0,
+29,
+"<b class=\"td-v\">5.</b> ",
+"label"
+],
+[
+90,
+91,
+"",
+"q-move"
+],
+[
+84,
+84,
+"\"",
+"q-move"
+]
+],
+"38": [
+[
+0,
+29,
+"<b class=\"td-v\">6.</b> ",
+"label"
+]
+],
+"43": [
+[
+0,
+29,
+"<b class=\"td-v\">7.</b> ",
+"label"
+]
+],
+"46": [
+[
+0,
+29,
+"<b class=\"td-v\">8.</b> ",
+"label"
+]
+],
+"50": [
+[
+329,
+338,
+"verse 5",
+"ref"
+]
+],
+"55": [
+[
+0,
+1,
+"3",
+"enum"
+]
+],
+"63": [
+[
+718,
+718,
+"\u0002—",
+"dash"
+]
+],
+"64": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"65": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"66": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"67": [
+[
+955,
+955,
+"\u0002—",
+"dash"
+],
+[
+955,
+956,
+"",
+"dash-space"
+]
+],
+"68": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"69": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"70": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"71": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"72": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"73": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"74": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"75": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"76": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+63,
+63,
+"\"",
+"q-open"
+],
+[
+85,
+85,
+"\"",
+"q-close-pair"
+]
+],
+"77": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+116,
+116,
+"\"",
+"q-close-pair"
+]
+],
+"78": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+54,
+54,
+"\"",
+"q-close"
+]
+],
+"79": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+45,
+45,
+"\"",
+"q-close"
+]
+],
+"80": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+45,
+45,
+"\"",
+"q-close"
+]
+],
+"81": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+]
+],
+"82": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+49,
+49,
+"\"",
+"q-close-pair"
+]
+],
+"83": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+]
+],
+"84": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close-pair"
+]
+],
+"86": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close"
+]
+],
+"87": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+58,
+58,
+"\"",
+"q-close-lemma"
+]
+],
+"88": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+53,
+53,
+"\"",
+"q-close-pair"
+]
+],
+"91": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+]
+],
+"92": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+55,
+55,
+"\"",
+"q-close-pair"
+]
+],
+"93": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+148,
+148,
+"\u0002—",
+"dash"
+],
+[
+148,
+149,
+"",
+"dash-space"
+],
+[
+55,
+55,
+"\"",
+"q-close-pair"
+]
+],
+"94": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+50,
+50,
+"\"",
+"q-close-pair"
+]
+],
+"95": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"96": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+61,
+61,
+"\"",
+"q-close"
+]
+],
+"97": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"101": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"102": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"103": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 4, 5.</b>—",
+"label"
+],
+[
+32,
+41,
+"verse 4",
+"ref"
+],
+[
+129,
+138,
+"verse 5",
+"ref"
+],
+[
+73,
+73,
+"\"",
+"q-open-lemma"
+],
+[
+123,
+123,
+"\"",
+"q-close-lemma"
+]
+],
+"104": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 4, 5.</b>—",
+"label"
+],
+[
+422,
+432,
+"ver. 94",
+"ref"
+],
+[
+204,
+204,
+"\"",
+"q-open"
+],
+[
+263,
+263,
+"\"",
+"q-close-pair"
+]
+],
+"105": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"106": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"107": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"114": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"115": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"116": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"117": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"118": [
+[
+0,
+24,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"119": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+117,
+117,
+"\"",
+"q-open"
+],
+[
+163,
+163,
+"\"",
+"q-close"
+]
+],
+"120": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"121": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"124": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"125": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"126": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"127": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"128": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+300,
+300,
+"\"",
+"q-open"
+],
+[
+374,
+374,
+"\"",
+"q-close"
+]
+],
+"129": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+573,
+573,
+"\"",
+"q-open"
+],
+[
+653,
+653,
+"\"",
+"q-close"
+]
+],
+"130": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"131": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"132": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"133": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"134": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"135": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+]
+],
+"136": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"137": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"138": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"144": [
+[
+0,
+28,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"145": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"146": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"147": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"148": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"1": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv td-vv1\"><span class=\"td-drop\">B</span><span class=\"td-first\">lessed</span> <em>are</em> the undefiled in the way, who walk in the law of the <span class=\"td-sc\">Lord</span>.</span><span class=\"td-vv\"><span class=\"td-vn\">2</span> Blessed <em>are</em> they that keep his testimonies, <em>and that</em> seek him with the whole heart.</span><span class=\"td-vv\"><span class=\"td-vn\">3</span> They also do no iniquity: they walk in his ways.</span><span class=\"td-vv\"><span class=\"td-vn\">4</span> Thou hast commanded <em>us</em> to keep thy precepts diligently.</span><span class=\"td-vv\"><span class=\"td-vn\">5</span> O that my ways were directed to keep thy statutes!</span><span class=\"td-vv\"><span class=\"td-vn\">6</span> Then shall I not be ashamed, when I have respect unto all thy commandments.</span><span class=\"td-vv\"><span class=\"td-vn\">7</span> I will praise thee with uprightness of heart, when I shall have learned thy righteous judgments.</span><span class=\"td-vv\"><span class=\"td-vn\">8</span> I will keep thy statutes: O forsake me not utterly.</span></p>"
+]
+]
+},
+"merge": [
+38,
+46,
+97,
+98,
+107,
+108,
+110,
+111,
+112,
+136,
+137,
+138,
+139,
+140,
+141,
+142
+],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[1, 2, 3, 4, 5, 6, 7, 8]",
+"0.99"
+],
+[
+"经文块对不上",
+"[9]",
+"0.29",
+"\" B L E S S E D  A R B  T H E Y WHO WALK  I N  T H E LAW  O "
+],
+[
+"经文块对不上",
+"[9, 10]",
+"0.27",
+"1 1 To those who fall, how kind thou art!  How good to those"
+],
+[
+"经文块对不上",
+"[9]",
+"0.24",
+"Euro indeed, for they pant to be kept from all sin, and to b"
+],
+[
+"经文块对不上",
+"[9]",
+"0.13",
+"Srayer from the depths of a heart conscious of its undesert,"
+],
+[
+"出处未还原",
+"Psa 119:168",
+"i n  verse 108"
+],
+[
+"出处未还原",
+"Psa 119:54-56",
+"i n  verses 54 to 56"
+],
+[
+"出处",
+"Psa 119:5",
+"verse 5",
+"verse 5"
+],
+[
+"出处未还原",
+"1Co 14:20",
+"; 1 Cor.  x i v . 20 ; James  i ."
+],
+[
+"出处未还原",
+"Jas 1:4",
+"; James  i . 4 ;"
+],
+[
+"出处未还原",
+"Heb 6:1",
+"; Heb.  v i . 1.—"
+],
+[
+"出处未还原",
+"Isa 8:20",
+"\" (Isai.  v i i i . 20) ;"
+],
+[
+"出处未还原",
+"1Jo 3:9",
+"n o t \" (1 John  i i i . 9).—"
+],
+[
+"出处未还原",
+"1Ki 14:8",
+"\" (1 Kings  x i v . 8)."
+],
+[
+"出处未还原",
+"2Sa 12:13",
+"s i n \" (2 Sam.  x i i . 13)."
+],
+[
+"出处未还原",
+"Tit 3:3",
+"(Titus  i i i . 3).  B u t"
+],
+[
+"出处未还原",
+"Psa 39:1",
+"\" (Ps.  x x x i x . 1),"
+],
+[
+"出处未还原",
+"John 5:39",
+":\"  i n John v., \""
+],
+[
+"出处",
+"Psa 119:4",
+"verse 4",
+".—\"Thou hast commanded us to k"
+],
+[
+"出处",
+"Psa 119:5",
+"verse 5",
+"!\" verse 5 ;"
+],
+[
+"出处",
+"Psa 119:94",
+"ver. 94",
+"i n this same psalm, ver. 94, "
+],
+[
+"出处未还原",
+"Jer 31:18",
+"G o d \" (Jer.  x x x i . 18)."
+],
+[
+"出处未还原",
+"Ezr 9:6",
+":  Ezra  i x . 0 ;"
+],
+[
+"出处未还原",
+"Jer 3:25",
+":  Ezra  i x . 0 ; Jer.  i i i . 25 ;"
+],
+[
+"出处未还原",
+"Psa 19:7",
+":\" Ps.  x i x . '7.  I t"
+],
+[
+"出处未还原",
+"Jas 2:11",
+"(James  i i . 11);"
+],
+[
+"出处未还原",
+"1Jo 3:20-21",
+". 1 John  i i i . 20, 21,  1 4"
+],
+[
+"出处未还原",
+"John 6:45",
+"\" (John  v i . 45).  I t"
+],
+[
+"出处未还原",
+"1Sa 12:22",
+"\" (1 Sam.  x i i . 22),"
+],
+[
+"出处未还原",
+"Heb 13:5",
+"\" (Heb.  x i i i . 5)."
+],
+[
+"出处未还原",
+"Psa 80:4",
+", (Ps.  l x x x . 4),"
+],
+[
+"序号",
+"3. ",
+"8",
+"3"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+]
+]
+}

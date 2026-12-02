@@ -1,0 +1,1683 @@
+{
+"n": "129",
+"base": "40cba60faa3b0d6a",
+"match": 0.9629,
+"pre": null,
+"edits": {
+"0": [
+[
+0,
+14,
+"<span class=\"td-lbl\">Title.</span>—",
+"head-label"
+],
+[
+14,
+18,
+"</em>",
+"head-flip"
+],
+[
+35,
+40,
+"<em>",
+"head-flip"
+],
+[
+14,
+14,
+"\u0003<em>",
+"head-it"
+],
+[
+828,
+828,
+"</em>\u0004",
+"head-it"
+]
+],
+"1": [
+[
+0,
+20,
+"<span class=\"td-lbl\">Author, Etc.</span>—",
+"head-label"
+],
+[
+20,
+20,
+"\u0003<em>",
+"head-it"
+],
+[
+668,
+668,
+"</em>\u0004",
+"head-it"
+],
+[
+460,
+470,
+"verses 1—3",
+"ref"
+],
+[
+503,
+511,
+"verse 4",
+"ref"
+],
+[
+559,
+569,
+"verses 5—8",
+"ref"
+]
+],
+"3": [
+[
+0,
+29,
+"<b class=\"td-v\">1.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+102,
+102,
+"\"",
+"q-close"
+]
+],
+"4": [
+[
+0,
+29,
+"<b class=\"td-v\">2.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+83,
+83,
+"\"",
+"q-close-lemma"
+]
+],
+"5": [
+[
+0,
+29,
+"<b class=\"td-v\">3.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+29,
+"<b class=\"td-v\">4.</b> ",
+"label"
+],
+[
+635,
+643,
+"Psalm cxxiv. 7",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+55,
+55,
+"\"",
+"q-close"
+],
+[
+424,
+424,
+"\"",
+"q-open"
+],
+[
+468,
+468,
+"\"",
+"q-close"
+]
+],
+"7": [
+[
+0,
+29,
+"<b class=\"td-v\">5.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+91,
+91,
+"\"",
+"q-close"
+]
+],
+"10": [
+[
+0,
+29,
+"<b class=\"td-v\">6.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+114,
+114,
+"\"",
+"q-close"
+]
+],
+"11": [
+[
+0,
+29,
+"<b class=\"td-v\">7.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+113,
+113,
+"\"",
+"q-close"
+]
+],
+"12": [
+[
+0,
+29,
+"<b class=\"td-v\">8.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+141,
+141,
+"\"",
+"q-close"
+]
+],
+"14": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+]
+],
+"15": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+]
+],
+"16": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+338,
+339,
+"3",
+"enum"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+82,
+82,
+"\"",
+"q-close"
+]
+],
+"17": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+]
+],
+"18": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+191,
+200,
+"Jeremiah xvii. 13",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+38,
+38,
+"\"",
+"q-close"
+]
+],
+"19": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+38,
+38,
+"\"",
+"q-close"
+]
+],
+"20": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+51,
+51,
+"\"",
+"q-close"
+]
+],
+"23": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+47,
+47,
+"\"",
+"q-close-lemma"
+]
+],
+"24": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 1, 2.</b>",
+"label"
+]
+],
+"25": [
+[
+168,
+168,
+"\"",
+"q-open-lemma"
+],
+[
+217,
+217,
+"\"",
+"q-close-lemma"
+]
+],
+"27": [
+[
+0,
+1,
+"3",
+"enum"
+]
+],
+"29": [
+[
+142,
+142,
+"\"",
+"q-open"
+],
+[
+170,
+170,
+"\"",
+"q-close-pair"
+]
+],
+"30": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 1, 2.</b>—",
+"label"
+]
+],
+"31": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+50,
+50,
+"\"",
+"q-close-lemma"
+]
+],
+"32": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+107,
+115,
+"Gen. xxxii. 28",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+72,
+72,
+"\"",
+"q-close"
+]
+],
+"33": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+72,
+72,
+"\"",
+"q-close"
+]
+],
+"34": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+57,
+57,
+"\"",
+"q-close-lemma"
+]
+],
+"35": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+57,
+57,
+"\"",
+"q-close-lemma"
+]
+],
+"36": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+]
+],
+"37": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+95,
+95,
+"\"",
+"q-close-lemma"
+]
+],
+"38": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+62,
+62,
+"\"",
+"q-close-lemma"
+]
+],
+"39": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+100,
+100,
+"\"",
+"q-close-lemma"
+]
+],
+"40": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+77,
+77,
+"\"",
+"q-close-lemma"
+]
+],
+"41": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+77,
+77,
+"\"",
+"q-close-lemma"
+]
+],
+"42": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+79,
+79,
+"\"",
+"q-open"
+],
+[
+122,
+122,
+"\"",
+"q-close"
+]
+],
+"43": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+60,
+60,
+"\"",
+"q-close-lemma"
+]
+],
+"44": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+236,
+245,
+"Isaiah xxxvii. 29",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+49,
+49,
+"\"",
+"q-close"
+]
+],
+"45": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+57,
+57,
+"\"",
+"q-close"
+]
+],
+"46": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+77,
+77,
+"\"",
+"q-close-lemma"
+]
+],
+"47": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+63,
+63,
+"\"",
+"q-close"
+]
+],
+"49": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close-pair"
+]
+],
+"50": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+64,
+64,
+"\"",
+"q-close"
+]
+],
+"51": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+67,
+67,
+"\"",
+"q-close"
+]
+],
+"53": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"54": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"55": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"57": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 1 and 2.</b>",
+"label"
+]
+],
+"58": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"59": [
+[
+45,
+50,
+" ",
+"br-join"
+],
+[
+87,
+92,
+" ",
+"br-join"
+]
+],
+"60": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"61": [
+[
+26,
+31,
+" ",
+"br-join"
+],
+[
+64,
+69,
+" ",
+"br-join"
+],
+[
+101,
+106,
+" ",
+"br-join"
+]
+],
+"62": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 1—4.</b>—",
+"label"
+]
+],
+"63": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"64": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"66": [
+[
+0,
+1,
+"IV",
+"enum"
+]
+],
+"67": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 1—4.</b>—",
+"label"
+]
+],
+"68": [
+[
+0,
+1,
+"I",
+"enum"
+],
+[
+107,
+108,
+"III",
+"enum"
+],
+[
+160,
+161,
+"IV",
+"enum"
+],
+[
+45,
+50,
+" ",
+"br-join"
+],
+[
+102,
+107,
+" ",
+"br-join"
+],
+[
+155,
+160,
+" ",
+"br-join"
+],
+[
+215,
+220,
+"",
+"br-join"
+]
+],
+"69": [
+[
+0,
+28,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>",
+"label"
+]
+],
+"70": [
+[
+50,
+56,
+"; xx. 19",
+"ref"
+],
+[
+56,
+65,
+"; Mark xv. 15",
+"ref"
+],
+[
+65,
+74,
+"; Luke xviii. 33",
+"ref"
+],
+[
+74,
+83,
+"; John xix. 1",
+"ref"
+],
+[
+110,
+118,
+"Matt. x. 17",
+"ref"
+],
+[
+118,
+127,
+"; Acts xvi. 23",
+"ref"
+],
+[
+127,
+135,
+"; 2 Cor. vi. 5",
+"ref"
+],
+[
+135,
+148,
+"; xi. 23, 24",
+"ref"
+],
+[
+23,
+28,
+" ",
+"br-join"
+],
+[
+84,
+89,
+" ",
+"br-join"
+]
+],
+"71": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"72": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"73": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"74": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"76": [
+[
+0,
+28,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>",
+"label"
+]
+],
+"77": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"78": [
+[
+28,
+33,
+" ",
+"br-join"
+],
+[
+58,
+63,
+" ",
+"br-join"
+],
+[
+87,
+92,
+" ",
+"br-join"
+]
+],
+"79": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"80": [
+[
+29,
+34,
+" ",
+"br-join"
+],
+[
+66,
+71,
+" ",
+"br-join"
+],
+[
+119,
+124,
+" ",
+"br-join"
+]
+],
+"81": [
+[
+0,
+1,
+"III",
+"enum"
+]
+],
+"82": [
+[
+19,
+24,
+" ",
+"br-join"
+],
+[
+39,
+44,
+" ",
+"br-join"
+]
+],
+"83": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 5—8.</b>",
+"label"
+]
+],
+"84": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"85": [
+[
+96,
+101,
+" ",
+"br-join"
+]
+],
+"86": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"87": [
+[
+0,
+1,
+"III",
+"enum"
+]
+],
+"88": [
+[
+35,
+40,
+" ",
+"br-join"
+],
+[
+63,
+68,
+" ",
+"br-join"
+],
+[
+109,
+114,
+" ",
+"br-join"
+]
+],
+"89": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 6—9.</b>—",
+"label"
+]
+],
+"90": [
+[
+0,
+1,
+"I",
+"enum"
+],
+[
+28,
+29,
+"II",
+"enum"
+],
+[
+57,
+58,
+"III",
+"enum"
+],
+[
+88,
+89,
+"IV",
+"enum"
+],
+[
+117,
+118,
+"V",
+"enum"
+],
+[
+23,
+28,
+" ",
+"br-join"
+],
+[
+52,
+57,
+" ",
+"br-join"
+],
+[
+83,
+88,
+" ",
+"br-join"
+],
+[
+112,
+117,
+" ",
+"br-join"
+]
+]
+},
+"cuts": {
+"3": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv td-vv1\"><span class=\"td-drop\">M</span><span class=\"td-first\">any</span> a time have they afflicted me from my youth, may Israel now say:</span><span class=\"td-vv\"><span class=\"td-vn\">2</span> Many a time have they afflicted me from my youth: yet they have not prevailed against me.</span><span class=\"td-vv\"><span class=\"td-vn\">3</span> The plowers plowed upon my back: they made long their furrows.</span><span class=\"td-vv\"><span class=\"td-vn\">4</span> The <span class=\"td-sc\">Lord</span> <em>is</em> righteous: he hath cut asunder the cords of the wicked.</span><span class=\"td-vv\"><span class=\"td-vn\">5</span> Let them all be confounded and turned back that hate Zion.</span><span class=\"td-vv\"><span class=\"td-vn\">6</span> Let them be as the grass <em>upon</em> the housetops, which withereth afore it groweth up:</span><span class=\"td-vv\"><span class=\"td-vn\">7</span> Wherewith the mower filleth not his hand; nor he that bindeth sheaves his bosom.</span><span class=\"td-vv\"><span class=\"td-vn\">8</span> Neither do they which go by say, The blessing of the <span class=\"td-sc\">Lord</span> <em>be</em> upon you: we bless you in the name of the <span class=\"td-sc\">Lord</span>.</span></p>"
+]
+],
+"12": [
+[
+970,
+""
+]
+],
+"20": [
+[
+662,
+""
+],
+[
+852,
+""
+]
+],
+"21": [
+[
+494,
+""
+]
+],
+"22": [
+[
+501,
+""
+]
+],
+"37": [
+[
+1291,
+""
+]
+]
+},
+"merge": [
+24,
+25,
+26,
+27,
+53,
+54,
+55,
+57,
+59,
+62,
+63,
+64,
+65,
+72,
+73,
+76,
+78,
+83,
+84,
+85,
+86
+],
+"attrs": {
+"8": " class=\"td-poem\""
+},
+"order": {},
+"notes": [
+[
+"经文块",
+"[1, 2, 3, 4, 5, 6, 7, 8]",
+"1.0"
+],
+[
+"经文块对不上",
+"[]",
+"0.0",
+"glad of it,\" said the radical preacher ; 441 am glad of it.\""
+],
+[
+"出处",
+"Ps 129:1-3",
+"verses 1—3",
+", verses 1  —3 ;"
+],
+[
+"出处",
+"Ps 129:4",
+"verse 4",
+", verse 4;"
+],
+[
+"出处",
+"Ps 129:5-8",
+"verses 5—8",
+"IsraeFsfoes,  verses 5—8. Bis"
+],
+[
+"出处",
+"Ps 124:7",
+"Psalm cxxiv. 7",
+"Psalm cxxiv. 7"
+],
+[
+"出处未还原",
+"Lu 16:1-31",
+": Luke xvi. \""
+],
+[
+"出处",
+"Jer 17:13",
+"Jeremiah xvii. 13",
+"\" : Jeremiah xvii. 13.—"
+],
+[
+"出处未还原",
+"2Ch 33:12-13",
+"\" : 2 Chronicles xxxiiL 12, 13."
+],
+[
+"出处",
+"Ge 32:28",
+"Gen. xxxii. 28",
+"Gen. xxxii. 28."
+],
+[
+"出处未还原",
+"Mic 7:8",
+"; Micah vii. 3. 41"
+],
+[
+"出处",
+"Isa 37:29",
+"Isaiah xxxvii. 29",
+": Isaiah xxxvii. 29.—"
+],
+[
+"出处未还原",
+"Mt 27:26",
+". Matt, xxvii. 26 ; xx."
+],
+[
+"出处",
+"20:19",
+"; xx. 19",
+"; xx. 19 ; Mark  xv."
+],
+[
+"出处",
+"Mr 15:15",
+"; Mark xv. 15",
+"; Mark  xv. 15 ; Luke xviii."
+],
+[
+"出处",
+"Lu 18:33",
+"; Luke xviii. 33",
+"; Luke xviii. 33 ; John xix."
+],
+[
+"出处",
+"Joh 19:1",
+"; John xix. 1",
+"; John xix. 1. 2."
+],
+[
+"出处",
+"Mt 10:17",
+"Matt. x. 17",
+". Matt. x. 17 ; Acts  xvi."
+],
+[
+"出处",
+"Ac 16:23",
+"; Acts xvi. 23",
+"; Acts  xvi. 23 ; 2 Cor. vi."
+],
+[
+"出处",
+"2Co 6:5",
+"; 2 Cor. vi. 5",
+"; 2 Cor. vi. 5 ; xi."
+],
+[
+"出处",
+"2Co 11:23-24",
+"; xi. 23, 24",
+"; xi. 23, 24 ;"
+],
+[
+"出处未还原",
+"Heb 11:36",
+"; Heb. xL 36."
+],
+[
+"序号",
+"ime.\" 3. ",
+"8",
+"3"
+],
+[
+"序号",
+"3. ",
+"8",
+"3"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"II",
+"II"
+],
+[
+"序号",
+"4. ",
+"IV",
+"IV"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"th.\"  3. ",
+"III",
+"III"
+],
+[
+"序号",
+"ed.\"  4. ",
+"IV",
+"IV"
+],
+[
+"序号",
+"2. ",
+"II",
+"II"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"II",
+"II"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+],
+[
+"序号",
+"3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"II",
+"II"
+],
+[
+"序号",
+"3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"ion.  2. ",
+"H",
+"II"
+],
+[
+"序号",
+"ity.  3. ",
+"III",
+"III"
+],
+[
+"序号",
+"ion.  4. ",
+"IV",
+"IV"
+],
+[
+"序号",
+"ity.  5. ",
+"V",
+"V"
+]
+]
+}

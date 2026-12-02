@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from translate_spurgeon_psalms import all_slugs   # noqa: E402
+import spurgeon_print_format as PF                 # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / 'spurgeon_raw' / 'psalms'
@@ -35,7 +36,8 @@ def em(t: str) -> str:
 def fix_stray(slug: str, body: str) -> str:
     """模型偶尔把斜体星号对错，em() 之后剩单个 `*` 露在页面上。逐段对英文：英文那段本来没有字面星号的，
     才删中文里落单的星号（英文页全书有 26 处字面星号，如注号，不能一律删）。"""
-    en = (EN / f'{slug}.md').read_text(encoding='utf-8').split('\n---\n', 1)[1]
+    en = PF.base_body(slug) if slug != 'preface' and not slug.startswith('vol') else \
+        (EN / f'{slug}.md').read_text(encoding='utf-8').split('\n---\n', 1)[1]     # 英文底本（未套印本版式，与中文逐块对应）
     en_blocks = [b.strip() for b in en.split('\n\n') if b.strip() and not b.strip().startswith('<div class="td-fm">')]
     zh_blocks = body.split('\n\n')
     if len(en_blocks) != len(zh_blocks):
@@ -108,11 +110,15 @@ def main():
     have = [s for s in order if (SRC / f'{s}.md').exists()]
     for s in have:
         body = fix_stray(s, em((SRC / f'{s}.md').read_text(encoding='utf-8')).strip())
+        if s.isdigit():
+            body = PF.apply_zh(s, body)                # 照英文印本版式（经文块、分段、诗行、标签）
         i = order.index(s)
         prev = next((x for x in reversed(order[:i]) if x in have), None)
         nxt = next((x for x in order[i + 1:] if x in have), None)
         fm = ['---', 'layout: spurgeon-psalms-chapter', 'book_id: psalms', 'book_name: "大卫的宝库"',
               f'title: "{label(s)}"', f'date: {meta[s]}', 'zh: true', f'en_url: "/spurgeon/psalms/{s}/"']
+        if s.isdigit():
+            fm.append('print: true')
         if prev:
             fm += [f'prev_url: "/spurgeon/psalms/zh/{prev}/"', f'prev_label: "{label(prev)}"']
         if nxt:

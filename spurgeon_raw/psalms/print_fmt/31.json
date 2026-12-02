@@ -1,0 +1,4822 @@
+{
+"n": "31",
+"base": "f4a29af3d9f6d900",
+"match": 0.9735,
+"pre": null,
+"edits": {
+"0": [
+[
+0,
+14,
+"<span class=\"td-lbl\">Title.</span>—",
+"head-label"
+],
+[
+972,
+976,
+"</em>",
+"head-flip"
+],
+[
+995,
+1000,
+"<em>",
+"head-flip"
+],
+[
+14,
+14,
+"\u0003<em>",
+"head-it"
+],
+[
+1000,
+1000,
+"</em>\u0004",
+"head-it"
+]
+],
+"1": [
+[
+0,
+16,
+"<span class=\"td-lbl\">Subject.</span>—",
+"head-label"
+],
+[
+16,
+16,
+"\u0003<em>",
+"head-it"
+],
+[
+871,
+871,
+"</em>\u0004",
+"head-it"
+]
+],
+"2": [
+[
+0,
+17,
+"<span class=\"td-lbl\">Division.</span>—",
+"head-label"
+],
+[
+17,
+17,
+"\u0003<em>",
+"head-it"
+],
+[
+557,
+557,
+"</em>\u0004",
+"head-it"
+],
+[
+364,
+374,
+"9—13",
+"ref"
+],
+[
+411,
+422,
+"14—18",
+"ref"
+]
+],
+"4": [
+[
+0,
+29,
+"<b class=\"td-v\">1.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+718,
+718,
+"\"",
+"q-open"
+],
+[
+742,
+742,
+"\"",
+"q-close"
+],
+[
+1081,
+1081,
+"\"",
+"q-open-lemma"
+],
+[
+1113,
+1113,
+"\"",
+"q-close-lemma"
+]
+],
+"5": [
+[
+0,
+29,
+"<b class=\"td-v\">2.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close"
+],
+[
+807,
+807,
+"\"",
+"q-open"
+],
+[
+842,
+842,
+"\"",
+"q-close"
+],
+[
+324,
+324,
+"\"",
+"q-open-lemma"
+],
+[
+344,
+344,
+"\"",
+"q-close-lemma"
+],
+[
+693,
+693,
+"\"",
+"q-open-lemma"
+],
+[
+716,
+716,
+"\"",
+"q-close-lemma"
+]
+],
+"6": [
+[
+0,
+29,
+"<b class=\"td-v\">3.</b> ",
+"label"
+],
+[
+1083,
+1090,
+"verse 2",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+70,
+70,
+"\"",
+"q-close"
+],
+[
+1237,
+1237,
+"\"",
+"q-open-lemma"
+],
+[
+1289,
+1289,
+"\"",
+"q-close-lemma"
+]
+],
+"7": [
+[
+0,
+29,
+"<b class=\"td-v\">4.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+96,
+96,
+"\"",
+"q-close-pair"
+],
+[
+1267,
+1267,
+"\"",
+"q-open-lemma"
+],
+[
+1292,
+1292,
+"\"",
+"q-close-lemma"
+]
+],
+"8": [
+[
+0,
+29,
+"<b class=\"td-v\">5.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+1297,
+1297,
+"\"",
+"q-open"
+],
+[
+1340,
+1340,
+"\"",
+"q-close"
+]
+],
+"9": [
+[
+0,
+29,
+"<b class=\"td-v\">6.</b> ",
+"label"
+],
+[
+1114,
+1114,
+"\"",
+"q-open"
+],
+[
+1138,
+1138,
+"\"",
+"q-close-pair"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+78,
+78,
+"\"",
+"q-close-lemma"
+]
+],
+"10": [
+[
+0,
+29,
+"<b class=\"td-v\">7.</b> ",
+"label"
+],
+[
+661,
+661,
+"\"",
+"q-open"
+],
+[
+697,
+697,
+"\"",
+"q-close"
+],
+[
+1809,
+1810,
+"",
+"q-move"
+],
+[
+1808,
+1808,
+"\"",
+"q-move"
+],
+[
+1874,
+1875,
+"",
+"q-move"
+],
+[
+1873,
+1873,
+"\"",
+"q-move"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+73,
+73,
+"\"",
+"q-close-lemma"
+],
+[
+923,
+923,
+"\"",
+"q-open-lemma"
+],
+[
+962,
+962,
+"\"",
+"q-close-lemma"
+]
+],
+"11": [
+[
+0,
+29,
+"<b class=\"td-v\">8.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+84,
+84,
+"\"",
+"q-close"
+],
+[
+435,
+435,
+"\"",
+"q-open"
+],
+[
+473,
+473,
+"\"",
+"q-close"
+]
+],
+"12": [
+[
+0,
+29,
+"<b class=\"td-v\">9.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+81,
+81,
+"\"",
+"q-close"
+],
+[
+849,
+849,
+"\"",
+"q-open-lemma"
+],
+[
+879,
+879,
+"\"",
+"q-close-lemma"
+]
+],
+"13": [
+[
+0,
+30,
+"<b class=\"td-v\">10.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+93,
+93,
+"\"",
+"q-close"
+],
+[
+865,
+865,
+"\"",
+"q-open"
+],
+[
+910,
+910,
+"\"",
+"q-close"
+],
+[
+1445,
+1445,
+"\"",
+"q-open"
+],
+[
+1471,
+1471,
+"\"",
+"q-close"
+]
+],
+"14": [
+[
+0,
+30,
+"<b class=\"td-v\">11.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+74,
+74,
+"\"",
+"q-close"
+],
+[
+471,
+471,
+"\"",
+"q-open"
+],
+[
+506,
+506,
+"\"",
+"q-close"
+],
+[
+963,
+963,
+"\"",
+"q-open"
+],
+[
+995,
+995,
+"\"",
+"q-close"
+],
+[
+1309,
+1309,
+"\"",
+"q-open-lemma"
+],
+[
+1351,
+1351,
+"\"",
+"q-close-lemma"
+]
+],
+"15": [
+[
+0,
+30,
+"<b class=\"td-v\">12.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+75,
+75,
+"\"",
+"q-close"
+],
+[
+715,
+715,
+"\"",
+"q-open-lemma"
+],
+[
+741,
+741,
+"\"",
+"q-close-lemma"
+]
+],
+"16": [
+[
+0,
+30,
+"<b class=\"td-v\">13.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+473,
+474,
+"",
+"q-move"
+],
+[
+472,
+472,
+"\"",
+"q-move"
+],
+[
+667,
+667,
+"\"",
+"q-close"
+],
+[
+71,
+71,
+"\"",
+"q-close-pair"
+],
+[
+644,
+644,
+"\"",
+"q-open-pair"
+],
+[
+809,
+809,
+"\"",
+"q-open-lemma"
+],
+[
+888,
+888,
+"\"",
+"q-close-lemma"
+]
+],
+"17": [
+[
+0,
+34,
+"",
+"label-drop"
+]
+],
+"18": [
+[
+0,
+30,
+"<b class=\"td-v\">14.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+64,
+64,
+"\"",
+"q-close"
+],
+[
+808,
+809,
+"",
+"q-move"
+],
+[
+807,
+807,
+"\"",
+"q-move"
+],
+[
+482,
+482,
+"\"",
+"q-open-lemma"
+],
+[
+506,
+506,
+"\"",
+"q-close-lemma"
+]
+],
+"19": [
+[
+0,
+30,
+"<b class=\"td-v\">15.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+59,
+59,
+"\"",
+"q-close"
+],
+[
+356,
+356,
+"\"",
+"q-open"
+],
+[
+430,
+430,
+"\"",
+"q-close"
+]
+],
+"20": [
+[
+0,
+30,
+"<b class=\"td-v\">16.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+74,
+74,
+"\"",
+"q-close"
+],
+[
+522,
+522,
+"\"",
+"q-open"
+],
+[
+552,
+552,
+"\"",
+"q-close"
+]
+],
+"21": [
+[
+0,
+30,
+"<b class=\"td-v\">17.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+93,
+93,
+"\"",
+"q-close"
+],
+[
+202,
+202,
+"\"",
+"q-open"
+],
+[
+265,
+265,
+"\"",
+"q-close"
+]
+],
+"22": [
+[
+0,
+30,
+"<b class=\"td-v\">18.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+71,
+71,
+"\"",
+"q-close"
+],
+[
+352,
+352,
+"\"",
+"q-open-lemma"
+],
+[
+429,
+429,
+"\"",
+"q-close-lemma"
+]
+],
+"23": [
+[
+0,
+34,
+"",
+"label-drop"
+]
+],
+"24": [
+[
+0,
+30,
+"<b class=\"td-v\">19.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+63,
+63,
+"\"",
+"q-close"
+],
+[
+678,
+678,
+"\"",
+"q-open"
+],
+[
+726,
+726,
+"\"",
+"q-close"
+],
+[
+1390,
+1390,
+"\"",
+"q-open"
+],
+[
+1465,
+1465,
+"\"",
+"q-close"
+]
+],
+"25": [
+[
+0,
+30,
+"<b class=\"td-v\">20.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+107,
+107,
+"\"",
+"q-close"
+],
+[
+778,
+778,
+"\"",
+"q-open"
+],
+[
+849,
+849,
+"\"",
+"q-close"
+],
+[
+1365,
+1366,
+"",
+"q-move"
+],
+[
+1364,
+1364,
+"\"",
+"q-move"
+]
+],
+"26": [
+[
+0,
+30,
+"<b class=\"td-v\">21.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+54,
+54,
+"\"",
+"q-close"
+],
+[
+133,
+133,
+"\"",
+"q-open"
+],
+[
+196,
+196,
+"\"",
+"q-close"
+]
+],
+"27": [
+[
+0,
+30,
+"<b class=\"td-v\">22.</b> ",
+"label"
+],
+[
+175,
+175,
+"\"",
+"q-open"
+],
+[
+198,
+198,
+"\"",
+"q-close"
+],
+[
+353,
+353,
+"\"",
+"q-open-lemma"
+],
+[
+389,
+389,
+"\"",
+"q-close-lemma"
+],
+[
+850,
+850,
+"\"",
+"q-open-lemma"
+],
+[
+930,
+930,
+"\"",
+"q-close-lemma"
+]
+],
+"28": [
+[
+0,
+30,
+"<b class=\"td-v\">23.</b> ",
+"label"
+],
+[
+723,
+723,
+"\"",
+"q-open"
+],
+[
+760,
+760,
+"\"",
+"q-close"
+],
+[
+907,
+907,
+"\"",
+"q-open"
+],
+[
+948,
+948,
+"\"",
+"q-close"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+69,
+69,
+"\"",
+"q-close-lemma"
+]
+],
+"29": [
+[
+0,
+30,
+"<b class=\"td-v\">24.</b> ",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+53,
+53,
+"\"",
+"q-close"
+],
+[
+206,
+206,
+"\"",
+"q-open"
+],
+[
+241,
+241,
+"\"",
+"q-close"
+],
+[
+474,
+474,
+"\"",
+"q-open"
+],
+[
+503,
+503,
+"\"",
+"q-close"
+]
+],
+"31": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+223,
+223,
+"\"",
+"q-open"
+],
+[
+247,
+247,
+"\"",
+"q-close"
+]
+],
+"32": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+276,
+285,
+"2 Tim. iv. 7, 8",
+"ref"
+],
+[
+415,
+423,
+"Ps. xxxv. 24",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+65,
+65,
+"\"",
+"q-close"
+],
+[
+589,
+589,
+"\u0002—",
+"dash"
+],
+[
+589,
+590,
+"",
+"dash-space"
+]
+],
+"33": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 1, 2, 3.</b>",
+"label"
+]
+],
+"35": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+52,
+52,
+"\"",
+"q-close"
+],
+[
+315,
+315,
+"\u0002—",
+"dash"
+],
+[
+315,
+316,
+"",
+"dash-space"
+]
+],
+"36": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+245,
+245,
+"\u0002—",
+"dash"
+],
+[
+245,
+246,
+"",
+"dash-space"
+],
+[
+286,
+286,
+"—",
+"dash"
+],
+[
+286,
+287,
+"",
+"dash-space"
+],
+[
+485,
+485,
+"\u0002—",
+"dash"
+],
+[
+486,
+487,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+53,
+53,
+"\"",
+"q-close-lemma"
+]
+],
+"37": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+594,
+594,
+"\u0002—",
+"dash"
+],
+[
+594,
+595,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+53,
+53,
+"\"",
+"q-close-lemma"
+]
+],
+"38": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+],
+[
+255,
+263,
+"Gen. xxiv. 27",
+"ref"
+],
+[
+263,
+274,
+"; Neh. ix. 12, 13",
+"ref"
+],
+[
+274,
+282,
+"; Ps. xxiii. 3",
+"ref"
+],
+[
+282,
+288,
+"; lxxiii. 24",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+53,
+53,
+"\"",
+"q-close"
+],
+[
+133,
+133,
+"\"",
+"q-open"
+],
+[
+141,
+141,
+"\"",
+"q-close"
+],
+[
+341,
+341,
+"\u0002—",
+"dash"
+],
+[
+341,
+342,
+"",
+"dash-space"
+]
+],
+"39": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+56,
+56,
+"\"",
+"q-close"
+],
+[
+109,
+109,
+"\u0002—",
+"dash"
+],
+[
+109,
+110,
+"",
+"dash-space"
+]
+],
+"40": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+91,
+91,
+"\"",
+"q-close"
+],
+[
+636,
+636,
+"\u0002—",
+"dash"
+],
+[
+636,
+637,
+"",
+"dash-space"
+]
+],
+"41": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+58,
+58,
+"\"",
+"q-close"
+],
+[
+243,
+243,
+"\u0002—",
+"dash"
+],
+[
+243,
+244,
+"",
+"dash-space"
+]
+],
+"42": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+217,
+218,
+"",
+"q-move"
+],
+[
+216,
+216,
+"\"",
+"q-move"
+],
+[
+453,
+453,
+"\u0002—",
+"dash"
+],
+[
+455,
+456,
+"",
+"dash-space"
+]
+],
+"43": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+854,
+854,
+"\u0002—",
+"dash"
+],
+[
+854,
+855,
+"",
+"dash-space"
+]
+],
+"44": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+],
+[
+1276,
+1277,
+"",
+"q-move"
+],
+[
+1275,
+1275,
+"\"",
+"q-move"
+]
+],
+"47": [
+[
+0,
+3,
+":— 1.",
+"enum"
+],
+[
+92,
+92,
+"\"",
+"q-open"
+],
+[
+154,
+154,
+"\"",
+"q-close"
+]
+],
+"48": [
+[
+0,
+3,
+". 2.",
+"enum"
+],
+[
+32,
+32,
+"\"",
+"q-open"
+],
+[
+88,
+88,
+"\"",
+"q-close"
+],
+[
+339,
+339,
+"\u0002—",
+"dash"
+],
+[
+339,
+340,
+"",
+"dash-space"
+]
+],
+"49": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+54,
+54,
+"—",
+"dash"
+],
+[
+54,
+55,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+49,
+49,
+"\"",
+"q-close-lemma"
+]
+],
+"50": [
+[
+740,
+740,
+"\u0002—",
+"dash"
+],
+[
+740,
+741,
+"",
+"dash-space"
+]
+],
+"51": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+1585,
+1585,
+"\u0002—",
+"dash"
+],
+[
+1585,
+1586,
+"",
+"dash-space"
+],
+[
+68,
+68,
+"\"",
+"q-close-pair"
+]
+],
+"52": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+631,
+631,
+"\u0002—",
+"dash"
+],
+[
+631,
+632,
+"",
+"dash-space"
+],
+[
+68,
+68,
+"\"",
+"q-close-pair"
+]
+],
+"53": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+275,
+275,
+"\u0002—",
+"dash"
+],
+[
+275,
+276,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+46,
+46,
+"\"",
+"q-close-lemma"
+]
+],
+"54": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+717,
+718,
+"",
+"q-move"
+],
+[
+716,
+716,
+"\"",
+"q-move"
+],
+[
+936,
+937,
+"",
+"q-move"
+],
+[
+935,
+935,
+"\"",
+"q-move"
+],
+[
+1536,
+1537,
+"",
+"q-move"
+],
+[
+1535,
+1535,
+"\"",
+"q-move"
+],
+[
+65,
+65,
+"\"",
+"q-close-pair"
+]
+],
+"55": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+],
+[
+425,
+425,
+"\u0002—",
+"dash"
+],
+[
+425,
+426,
+"",
+"dash-space"
+]
+],
+"56": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+78,
+78,
+"—",
+"dash"
+],
+[
+78,
+79,
+"",
+"dash-space"
+],
+[
+629,
+629,
+"\u0002—",
+"dash"
+],
+[
+629,
+630,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+73,
+73,
+"\"",
+"q-close-lemma"
+],
+[
+248,
+248,
+"\"",
+"q-open-lemma"
+],
+[
+288,
+288,
+"\"",
+"q-close-lemma"
+]
+],
+"57": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+65,
+65,
+"\"",
+"q-close-pair"
+]
+],
+"59": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+1113,
+1119,
+"Ps. vi. 7",
+"ref"
+],
+[
+1204,
+1212,
+"Ps. xxxix. 11",
+"ref"
+],
+[
+1271,
+1278,
+"Ps. lxix. 7",
+"ref"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+72,
+72,
+"\"",
+"q-close"
+],
+[
+941,
+941,
+"\"",
+"q-open"
+],
+[
+980,
+980,
+"\"",
+"q-close"
+],
+[
+1455,
+1455,
+"\u0002—",
+"dash"
+],
+[
+1455,
+1456,
+"",
+"dash-space"
+]
+],
+"60": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+],
+[
+436,
+436,
+"\u0002—",
+"dash"
+],
+[
+436,
+437,
+"",
+"dash-space"
+]
+],
+"61": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 9.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+65,
+65,
+"\"",
+"q-close"
+],
+[
+2143,
+2143,
+"\"",
+"q-open"
+],
+[
+2175,
+2175,
+"\"",
+"q-close-pair"
+]
+],
+"62": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 9, 10.</b>",
+"label"
+]
+],
+"65": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 10.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+86,
+87,
+"",
+"q-move"
+],
+[
+85,
+85,
+"\"",
+"q-move"
+],
+[
+246,
+246,
+"\u0002—",
+"dash"
+],
+[
+246,
+247,
+"",
+"dash-space"
+],
+[
+48,
+48,
+"\"",
+"q-close-pair"
+]
+],
+"66": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 10.</b>—",
+"label"
+],
+[
+300,
+300,
+"\u0002—",
+"dash"
+],
+[
+300,
+301,
+"",
+"dash-space"
+]
+],
+"67": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 11.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+74,
+74,
+"\"",
+"q-close"
+],
+[
+610,
+610,
+"\u0002—",
+"dash"
+],
+[
+610,
+611,
+"",
+"dash-space"
+]
+],
+"68": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 11.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+76,
+76,
+"\"",
+"q-close"
+],
+[
+710,
+710,
+"\u0002—",
+"dash"
+],
+[
+710,
+711,
+"",
+"dash-space"
+]
+],
+"69": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 12.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+75,
+75,
+"\"",
+"q-close"
+],
+[
+628,
+628,
+"\u0002—",
+"dash"
+],
+[
+628,
+629,
+"",
+"dash-space"
+]
+],
+"70": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 12.</b>—",
+"label"
+],
+[
+337,
+344,
+"Luke viii. 49",
+"ref"
+],
+[
+345,
+345,
+"\u0002—",
+"dash"
+],
+[
+345,
+346,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+49,
+49,
+"\"",
+"q-close-lemma"
+]
+],
+"71": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 12.</b>—",
+"label"
+],
+[
+375,
+375,
+"\u0002—",
+"dash"
+],
+[
+375,
+376,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+60,
+60,
+"\"",
+"q-close-lemma"
+]
+],
+"72": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 13.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+67,
+67,
+"\"",
+"q-close"
+],
+[
+1843,
+1843,
+"\u0002—",
+"dash"
+],
+[
+1843,
+1844,
+"",
+"dash-space"
+]
+],
+"73": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 13.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+42,
+42,
+"\"",
+"q-close"
+],
+[
+121,
+121,
+"\u0002—",
+"dash"
+],
+[
+121,
+122,
+"",
+"dash-space"
+]
+],
+"74": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 13.</b>—",
+"label"
+],
+[
+449,
+449,
+"\u0002—",
+"dash"
+],
+[
+449,
+450,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+77,
+77,
+"\"",
+"q-close-lemma"
+]
+],
+"75": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 14.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+64,
+64,
+"\"",
+"q-close"
+],
+[
+2564,
+2564,
+"\u0002—",
+"dash"
+],
+[
+2564,
+2565,
+"",
+"dash-space"
+]
+],
+"76": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 14.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+1004,
+1004,
+"\u0002—",
+"dash"
+],
+[
+1004,
+1005,
+"",
+"dash-space"
+],
+[
+50,
+50,
+"\"",
+"q-close-pair"
+]
+],
+"77": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 15.</b>—",
+"label"
+],
+[
+851,
+859,
+"Phil. i. 21",
+"ref"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+59,
+59,
+"\"",
+"q-close"
+]
+],
+"78": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 15.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+43,
+43,
+"\"",
+"q-close"
+],
+[
+205,
+205,
+"\u0002—",
+"dash"
+],
+[
+205,
+206,
+"",
+"dash-space"
+]
+],
+"79": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 15.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+46,
+46,
+"\"",
+"q-close"
+],
+[
+1237,
+1237,
+"\"",
+"q-open"
+],
+[
+1246,
+1246,
+"\"",
+"q-close"
+],
+[
+1247,
+1247,
+"\"",
+"q-open"
+],
+[
+1261,
+1261,
+"\"",
+"q-close"
+]
+],
+"81": [
+[
+1157,
+1157,
+"\"",
+"q-open-lemma"
+],
+[
+1186,
+1186,
+"\"",
+"q-close-lemma"
+]
+],
+"82": [
+[
+63,
+64,
+"<br> ",
+"poem-br"
+],
+[
+180,
+181,
+"<br> ",
+"poem-br"
+],
+[
+244,
+245,
+"<br> ",
+"poem-br"
+]
+],
+"83": [
+[
+268,
+268,
+"\u0002—",
+"dash"
+],
+[
+268,
+269,
+"",
+"dash-space"
+]
+],
+"84": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 15.</b>—",
+"label"
+],
+[
+338,
+338,
+"\u0002—",
+"dash"
+],
+[
+338,
+339,
+"",
+"dash-space"
+]
+],
+"85": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 16.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+74,
+74,
+"\"",
+"q-close"
+],
+[
+236,
+236,
+"\"",
+"q-open"
+],
+[
+281,
+281,
+"\"",
+"q-close"
+],
+[
+281,
+281,
+"\u0002—",
+"dash"
+],
+[
+281,
+282,
+"",
+"dash-space"
+]
+],
+"86": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 18.</b>—",
+"label"
+],
+[
+465,
+473,
+"Luke xi. 15",
+"ref"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+124,
+124,
+"\"",
+"q-close"
+],
+[
+129,
+129,
+"—",
+"dash"
+],
+[
+129,
+130,
+"",
+"dash-space"
+],
+[
+862,
+862,
+"\u0002—",
+"dash"
+],
+[
+862,
+863,
+"",
+"dash-space"
+]
+],
+"87": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 18.</b>—",
+"label"
+],
+[
+129,
+129,
+"—",
+"dash"
+],
+[
+129,
+130,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+124,
+124,
+"\"",
+"q-close-lemma"
+]
+],
+"89": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+112,
+112,
+"\"",
+"q-close"
+],
+[
+117,
+117,
+"—",
+"dash"
+],
+[
+117,
+118,
+"",
+"dash-space"
+],
+[
+549,
+549,
+"\u0002—",
+"dash"
+],
+[
+549,
+550,
+"",
+"dash-space"
+]
+],
+"90": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+112,
+112,
+"\"",
+"q-close"
+],
+[
+117,
+117,
+"—",
+"dash"
+],
+[
+117,
+118,
+"",
+"dash-space"
+],
+[
+948,
+948,
+"\u0002—",
+"dash"
+],
+[
+948,
+949,
+"",
+"dash-space"
+]
+],
+"91": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+109,
+109,
+"\"",
+"q-close"
+],
+[
+114,
+114,
+"—",
+"dash"
+],
+[
+114,
+115,
+"",
+"dash-space"
+],
+[
+927,
+927,
+"\u0002—",
+"dash"
+],
+[
+927,
+928,
+"",
+"dash-space"
+]
+],
+"92": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+707,
+715,
+"Psalm viii. 1, 9",
+"ref"
+],
+[
+770,
+779,
+"Psalm civ. 24",
+"ref"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+63,
+63,
+"\"",
+"q-close"
+],
+[
+758,
+759,
+"",
+"q-move"
+],
+[
+757,
+757,
+"\"",
+"q-move"
+],
+[
+817,
+818,
+"",
+"q-move"
+],
+[
+816,
+816,
+"\"",
+"q-move"
+]
+],
+"93": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+401,
+401,
+"\u0002—",
+"dash"
+],
+[
+401,
+402,
+"",
+"dash-space"
+],
+[
+57,
+57,
+"\"",
+"q-close-pair"
+]
+],
+"94": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+675,
+675,
+"\"",
+"q-open"
+],
+[
+753,
+753,
+"\"",
+"q-close"
+],
+[
+1275,
+1275,
+"\u0002—",
+"dash"
+],
+[
+1275,
+1276,
+"",
+"dash-space"
+]
+],
+"95": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+],
+[
+86,
+86,
+"\"",
+"q-open"
+],
+[
+239,
+239,
+"\"",
+"q-close"
+],
+[
+622,
+622,
+"\u0002—",
+"dash"
+],
+[
+622,
+623,
+"",
+"dash-space"
+]
+],
+"96": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 20.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+105,
+105,
+"\"",
+"q-close"
+],
+[
+360,
+360,
+"\u0002—",
+"dash"
+],
+[
+360,
+361,
+"",
+"dash-space"
+]
+],
+"97": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+308,
+308,
+"\u0002—",
+"dash"
+],
+[
+308,
+309,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+148,
+148,
+"\"",
+"q-close-lemma"
+]
+],
+"98": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+95,
+95,
+"—",
+"dash"
+],
+[
+95,
+96,
+"",
+"dash-space"
+],
+[
+327,
+327,
+"\"",
+"q-open"
+],
+[
+420,
+420,
+"\"",
+"q-close-pair"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+90,
+90,
+"\"",
+"q-close-lemma"
+]
+],
+"99": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+793,
+804,
+"Ezek. xxxvii. 1—11",
+"ref"
+],
+[
+2104,
+2104,
+"\u0002—",
+"dash"
+],
+[
+2104,
+2105,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+90,
+90,
+"\"",
+"q-close-lemma"
+]
+],
+"100": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+314,
+322,
+"1 Sam. xxvii. 1",
+"ref"
+],
+[
+884,
+884,
+"\u0002—",
+"dash"
+],
+[
+884,
+885,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+90,
+90,
+"\"",
+"q-close-lemma"
+]
+],
+"101": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+556,
+556,
+"\u0002—",
+"dash"
+],
+[
+556,
+557,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+53,
+53,
+"\"",
+"q-close-lemma"
+]
+],
+"102": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+114,
+114,
+"\"",
+"q-close"
+],
+[
+119,
+119,
+"—",
+"dash"
+],
+[
+119,
+120,
+"",
+"dash-space"
+],
+[
+546,
+546,
+"\u0002—",
+"dash"
+],
+[
+546,
+547,
+"",
+"dash-space"
+]
+],
+"103": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+334,
+334,
+"\"",
+"q-open"
+],
+[
+390,
+390,
+"\"",
+"q-close"
+],
+[
+946,
+946,
+"\"",
+"q-open"
+],
+[
+964,
+964,
+"\"",
+"q-close"
+],
+[
+979,
+979,
+"\"",
+"q-open"
+],
+[
+1023,
+1023,
+"\"",
+"q-close"
+],
+[
+1422,
+1422,
+"\"",
+"q-open"
+],
+[
+1451,
+1451,
+"\u0002—",
+"dash"
+],
+[
+1451,
+1452,
+"",
+"dash-space"
+],
+[
+1441,
+1441,
+"\"",
+"q-close-pair"
+],
+[
+770,
+770,
+"\"",
+"q-open-lemma"
+],
+[
+864,
+864,
+"\"",
+"q-close-lemma"
+]
+],
+"104": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+],
+[
+286,
+286,
+"\u0002—",
+"dash"
+],
+[
+286,
+287,
+"",
+"dash-space"
+]
+],
+"105": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 23.</b>—",
+"label"
+],
+[
+74,
+74,
+"—",
+"dash"
+],
+[
+74,
+75,
+"",
+"dash-space"
+],
+[
+582,
+582,
+"\u0002—",
+"dash"
+],
+[
+582,
+583,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+69,
+69,
+"\"",
+"q-close-lemma"
+]
+],
+"106": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 23.</b>—",
+"label"
+],
+[
+79,
+79,
+"\u0002—",
+"dash"
+],
+[
+79,
+80,
+"",
+"dash-space"
+],
+[
+990,
+990,
+"\u0002—",
+"dash"
+],
+[
+990,
+991,
+"",
+"dash-space"
+],
+[
+34,
+34,
+"\"",
+"q-open-lemma"
+],
+[
+69,
+69,
+"\"",
+"q-close-lemma"
+]
+],
+"107": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 23.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+75,
+75,
+"\"",
+"q-close"
+],
+[
+484,
+485,
+"",
+"q-move"
+],
+[
+483,
+483,
+"\"",
+"q-move"
+]
+],
+"108": [
+[
+116,
+123,
+"Judges i. 7",
+"ref"
+],
+[
+189,
+190,
+"",
+"q-move"
+],
+[
+188,
+188,
+"\"",
+"q-move"
+]
+],
+"109": [
+[
+1304,
+1304,
+"\u0002—",
+"dash"
+],
+[
+1304,
+1305,
+"",
+"dash-space"
+]
+],
+"110": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 24.</b>—",
+"label"
+],
+[
+566,
+575,
+"Job xxxix. 19",
+"ref"
+],
+[
+708,
+715,
+"Ezek. iii. 9",
+"ref"
+],
+[
+1508,
+1517,
+"2 Sam. xvii. 10",
+"ref"
+],
+[
+1635,
+1642,
+"Amos ii. 16",
+"ref"
+],
+[
+2942,
+2950,
+"2 Cor. v. 14",
+"ref"
+],
+[
+3111,
+3123,
+"1 Chron. xxii. 12, 13",
+"ref"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+53,
+53,
+"\"",
+"q-close"
+],
+[
+3808,
+3808,
+"\u0002—",
+"dash"
+],
+[
+3808,
+3809,
+"",
+"dash-space"
+]
+],
+"111": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 24.</b>—",
+"label"
+],
+[
+1464,
+1474,
+"Neh. iv. 17, 18",
+"ref"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+53,
+53,
+"\"",
+"q-close"
+],
+[
+58,
+58,
+"—",
+"dash"
+],
+[
+58,
+59,
+"",
+"dash-space"
+],
+[
+1827,
+1827,
+"\u0002—",
+"dash"
+],
+[
+1827,
+1828,
+"",
+"dash-space"
+]
+],
+"112": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 24.</b>—",
+"label"
+],
+[
+34,
+34,
+"\"",
+"q-open"
+],
+[
+69,
+69,
+"\"",
+"q-close"
+],
+[
+1320,
+1320,
+"\u0002—",
+"dash"
+],
+[
+1320,
+1321,
+"",
+"dash-space"
+]
+],
+"114": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+]
+],
+"115": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 1 <em>(first clause)</em>.</b>—",
+"label"
+]
+],
+"118": [
+[
+0,
+53,
+"<b class=\"td-v\"><em>Verse</em> 1 <em>(last clause)</em>.</b>—",
+"label"
+]
+],
+"119": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 2 <em>(first clause)</em>.</b>—",
+"label"
+]
+],
+"120": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 2 <em>(second clause)</em>.</b>—",
+"label"
+]
+],
+"121": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verses</em> 2, 3.</b>—",
+"label"
+],
+[
+65,
+65,
+"\u0002—",
+"dash"
+],
+[
+65,
+66,
+"",
+"dash-space"
+]
+],
+"122": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 2—3.</b>—",
+"label"
+]
+],
+"123": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
+]
+],
+"124": [
+[
+0,
+53,
+"<b class=\"td-v\"><em>Verse</em> 3 <em>(last clause)</em>.</b>—",
+"label"
+],
+[
+79,
+79,
+"\"",
+"q-open-lemma"
+],
+[
+92,
+92,
+"\"",
+"q-close-lemma"
+]
+],
+"126": [
+[
+0,
+1,
+"3",
+"enum"
+],
+[
+42,
+42,
+"\"",
+"q-open-lemma"
+],
+[
+67,
+67,
+"\"",
+"q-close-lemma"
+]
+],
+"127": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>—",
+"label"
+]
+],
+"128": [
+[
+15,
+20,
+" ",
+"br-join"
+],
+[
+45,
+50,
+" ",
+"br-join"
+],
+[
+77,
+82,
+" ",
+"br-join"
+],
+[
+108,
+113,
+" ",
+"br-join"
+]
+],
+"129": [
+[
+0,
+53,
+"<b class=\"td-v\"><em>Verse</em> 4 <em>(last clause)</em>.</b>—",
+"label"
+]
+],
+"130": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+],
+[
+29,
+30,
+"I",
+"enum"
+]
+],
+"132": [
+[
+0,
+1,
+"III",
+"enum"
+]
+],
+"133": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"134": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"135": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"136": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 6.</b>—",
+"label"
+]
+],
+"137": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+29,
+30,
+"I",
+"enum"
+]
+],
+"138": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"139": [
+[
+0,
+1,
+"III",
+"enum"
+]
+],
+"140": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+54,
+54,
+"\u0002—",
+"dash"
+],
+[
+54,
+55,
+"",
+"dash-space"
+]
+],
+"141": [
+[
+0,
+53,
+"<b class=\"td-v\"><em>Verse</em> 7 <em>(last clause)</em>.</b>—",
+"label"
+]
+],
+"142": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 8.</b>—",
+"label"
+]
+],
+"143": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 9.</b>—",
+"label"
+]
+],
+"144": [
+[
+0,
+53,
+"<b class=\"td-v\"><em>Verse</em> 9 <em>(last clause)</em>.</b>—",
+"label"
+]
+],
+"145": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Verses</em> 9—10.</b>—",
+"label"
+]
+],
+"146": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Verses</em> 9, 10.</b>—",
+"label"
+]
+],
+"147": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 10.</b>—",
+"label"
+]
+],
+"148": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 11.</b>—",
+"label"
+]
+],
+"149": [
+[
+0,
+32,
+"<b class=\"td-v\"><em>Verses</em> 12—15.</b>—",
+"label"
+]
+],
+"151": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 12.</b>—",
+"label"
+]
+],
+"152": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 14.</b>—",
+"label"
+]
+],
+"153": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 15.</b>—",
+"label"
+]
+],
+"154": [
+[
+0,
+55,
+"<b class=\"td-v\"><em>Verse</em> 15 <em>(first clause)</em>.</b>—",
+"label"
+],
+[
+55,
+56,
+"I",
+"enum"
+],
+[
+124,
+125,
+"",
+"q-move"
+],
+[
+123,
+123,
+"\"",
+"q-move"
+]
+],
+"155": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"156": [
+[
+0,
+3,
+". 1.",
+"enum"
+]
+],
+"157": [
+[
+0,
+3,
+". 2.",
+"enum"
+]
+],
+"158": [
+[
+0,
+3,
+". 3.",
+"enum"
+]
+],
+"159": [
+[
+0,
+1,
+"III",
+"enum"
+]
+],
+"160": [
+[
+0,
+3,
+". 1.",
+"enum"
+]
+],
+"161": [
+[
+0,
+3,
+". 2.",
+"enum"
+]
+],
+"162": [
+[
+0,
+3,
+". 3.",
+"enum"
+]
+],
+"163": [
+[
+0,
+1,
+"IV",
+"enum"
+]
+],
+"164": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 16.</b>—",
+"label"
+]
+],
+"165": [
+[
+41,
+42,
+"3",
+"enum"
+],
+[
+13,
+18,
+" ",
+"br-join"
+],
+[
+36,
+41,
+" ",
+"br-join"
+],
+[
+74,
+79,
+" ",
+"br-join"
+]
+],
+"167": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 16 <em>(last clause)</em>.</b>—",
+"label"
+],
+[
+142,
+142,
+"\"",
+"q-open"
+],
+[
+160,
+160,
+"\"",
+"q-close"
+],
+[
+110,
+110,
+"\"",
+"q-open-lemma"
+],
+[
+118,
+118,
+"\"",
+"q-close-lemma"
+]
+],
+"168": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 17.</b>—",
+"label"
+]
+],
+"169": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 19.</b>—",
+"label"
+]
+],
+"170": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 20.</b>—",
+"label"
+]
+],
+"171": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 21.</b>—",
+"label"
+]
+],
+"172": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 21.</b>—",
+"label"
+]
+],
+"173": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 22.</b>—",
+"label"
+]
+],
+"174": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 23.</b>—",
+"label"
+],
+[
+88,
+88,
+"\"",
+"q-open"
+],
+[
+102,
+102,
+"\"",
+"q-close-pair"
+]
+],
+"175": [
+[
+26,
+26,
+"\"",
+"q-open-lemma"
+],
+[
+44,
+44,
+"\"",
+"q-close-lemma"
+]
+],
+"176": [
+[
+0,
+1,
+"3",
+"enum"
+]
+],
+"177": [
+[
+38,
+38,
+"\"",
+"q-open"
+],
+[
+67,
+67,
+"\"",
+"q-close"
+]
+],
+"178": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 24.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"4": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv td-vv1\"><span class=\"td-drop\">I</span><span class=\"td-first\">n</span> thee, O <span class=\"td-sc\">Lord</span>, do I put my trust; let me never be ashamed: deliver me in thy righteousness.</span><span class=\"td-vv\"><span class=\"td-vn\">2</span> Bow down thine ear to me; deliver me speedily: be thou my strong rock, for an house of defence to save me.</span><span class=\"td-vv\"><span class=\"td-vn\">3</span> For thou <em>art</em> my rock and my fortress; therefore for thy name’s sake lead me, and guide me.</span><span class=\"td-vv\"><span class=\"td-vn\">4</span> Pull me out of the net that they have laid privily for me: for thou <em>art</em> my strength.</span><span class=\"td-vv\"><span class=\"td-vn\">5</span> Into thine hand I commit my spirit: thou hast redeemed me, O <span class=\"td-sc\">Lord</span> God of truth.</span><span class=\"td-vv\"><span class=\"td-vn\">6</span> I have hated them that regard lying vanities: but I trust in the <span class=\"td-sc\">Lord</span>.</span></p>"
+]
+],
+"10": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">7</span> I will be glad and rejoice in thy mercy: for thou hast considered my trouble; thou hast known my soul in adversities;</span><span class=\"td-vv\"><span class=\"td-vn\">8</span> And hast not shut me up into the hand of the enemy: thou hast set my feet in a large room.</span></p>"
+]
+],
+"12": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">9</span> Have mercy upon me, O <span class=\"td-sc\">Lord</span>, for I am in trouble: mine eye is consumed with grief, <em>yea</em>, my soul and my belly.</span><span class=\"td-vv\"><span class=\"td-vn\">10</span> For my life is spent with grief, and my years with sighing: my strength faileth because of mine iniquity, and my bones are consumed.</span><span class=\"td-vv\"><span class=\"td-vn\">11</span> I was a reproach among all mine enemies, but especially among my neighbours, and a fear to mine acquaintance: they that did see me without fled from me.</span><span class=\"td-vv\"><span class=\"td-vn\">12</span> I am forgotten as a dead man out of mind: I am like a broken vessel.</span><span class=\"td-vv\"><span class=\"td-vn\">13</span> For I have heard the slander of many: fear <em>was</em> on every side: while they took counsel together against me, they devised to take away my life.</span></p>"
+]
+],
+"17": [
+[
+28,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">14</span> But I trusted in thee, O <span class=\"td-sc\">Lord</span>: I said, Thou <em>art</em> my God.</span><span class=\"td-vv\"><span class=\"td-vn\">15</span> My times <em>are</em> in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.</span><span class=\"td-vv\"><span class=\"td-vn\">16</span> Make thy face to shine upon thy servant: save me for thy mercies’ sake.</span><span class=\"td-vv\"><span class=\"td-vn\">17</span> Let me not be ashamed, O <span class=\"td-sc\">Lord</span>; for I have called upon thee: let the wicked be ashamed, <em>and</em> let them be silent in the grave.</span><span class=\"td-vv\"><span class=\"td-vn\">18</span> Let the lying lips be put to silence; which speak grievous things proudly and contemptuously against the righteous.</span></p>"
+]
+],
+"23": [
+[
+28,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">19</span> <em>Oh</em> how great <em>is</em> thy goodness, which thou hast laid up for them that fear thee; <em>which</em> thou hast wrought for them that trust in thee before the sons of men!</span><span class=\"td-vv\"><span class=\"td-vn\">20</span> Thou shalt hide them in the secret of thy presence from the pride of man: thou shalt keep them secretly in a pavilion from the strife of tongues.</span><span class=\"td-vv\"><span class=\"td-vn\">21</span> Blessed <em>be</em> the <span class=\"td-sc\">Lord</span>: for he hath shewed me his marvellous kindness in a strong city.</span><span class=\"td-vv\"><span class=\"td-vn\">22</span> For I said in my haste, I am cut off from before thine eyes: nevertheless thou heardest the voice of my supplications when I cried unto thee.</span></p>"
+]
+],
+"28": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">23</span> O love the <span class=\"td-sc\">Lord</span>, all ye his saints: <em>for</em> the <span class=\"td-sc\">Lord</span> preserveth the faithful, and plentifully rewardeth the proud doer.</span><span class=\"td-vv\"><span class=\"td-vn\">24</span> Be of good courage, and he shall strengthen your heart, all ye that hope in the <span class=\"td-sc\">Lord</span>.</span></p>"
+]
+],
+"36": [
+[
+267,
+""
+]
+],
+"44": [
+[
+165,
+""
+]
+],
+"47": [
+[
+159,
+""
+],
+[
+336,
+""
+]
+],
+"49": [
+[
+208,
+""
+]
+],
+"54": [
+[
+1294,
+""
+]
+],
+"72": [
+[
+1272,
+""
+]
+],
+"133": [
+[
+52,
+""
+]
+],
+"168": [
+[
+78,
+""
+]
+],
+"173": [
+[
+73,
+""
+]
+]
+},
+"merge": [
+107,
+108,
+115,
+116,
+124,
+125,
+130,
+131,
+134,
+137,
+138,
+154,
+155,
+156,
+157,
+158,
+159,
+160,
+161,
+162,
+174,
+175
+],
+"attrs": {
+"34": " class=\"td-poem\"",
+"58": " class=\"td-poem\"",
+"80": " class=\"td-poem\"",
+"82": " class=\"td-poem\"",
+"88": " class=\"td-poem\"",
+"150": " class=\"td-poem\""
+},
+"order": {},
+"notes": [
+[
+"经文块",
+"[1, 2, 3, 4, 5, 6]",
+"1.0"
+],
+[
+"经文块",
+"[7, 8]",
+"1.0"
+],
+[
+"经文块",
+"[9, 10, 11, 12, 13]",
+"1.0"
+],
+[
+"经文块",
+"[14, 15, 16, 17, 18]",
+"1.0"
+],
+[
+"经文块",
+"[19, 20, 21, 22]",
+"1.0"
+],
+[
+"经文块",
+"[23, 24]",
+"1.0"
+],
+[
+"出处未还原",
+"Ps 31:1-6",
+"help9 1—6;"
+],
+[
+"出处未还原",
+"Ps 31:7-8",
+"receivedt 7, 8;"
+],
+[
+"出处",
+"Ps 31:9-13",
+"9—13",
+", 9—13 ;"
+],
+[
+"出处",
+"Ps 31:14-18",
+"14—18",
+", 14—18 ;"
+],
+[
+"出处未还原",
+"Ps 31:19-22",
+"blessingf 19—22 ;"
+],
+[
+"出处",
+"Ps 31:2",
+"verse 2",
+"(verse 2)"
+],
+[
+"出处",
+"2Ti 4:7-8",
+"2 Tim. iv. 7, 8",
+"(2 Tim. iv. 7, 8),"
+],
+[
+"出处",
+"Ps 35:24",
+"Ps. xxxv. 24",
+". Ps. xxxv. 24."
+],
+[
+"出处",
+"Ge 24:27",
+"Gen. xxiv. 27",
+"Gen.  xxiv. 27 ; Neh. ix."
+],
+[
+"出处",
+"Ne 9:12-13",
+"; Neh. ix. 12, 13",
+"; Neh. ix. 12, 13 ;"
+],
+[
+"出处",
+"Ps 23:3",
+"; Ps. xxiii. 3",
+"; Ps. xxiii. 3 ; lxxiii."
+],
+[
+"出处",
+"73:24",
+"; lxxiii. 24",
+"; lxxiii. 24."
+],
+[
+"出处未还原",
+"Mt 23:5",
+".\"*—"
+],
+[
+"出处未还原",
+"Ps 113:5-6",
+"(Ps. cxiii. 5, 6),  * Erasmus, on Matthe"
+],
+[
+"出处",
+"Ps 6:7",
+"Ps. vi. 7",
+"(Ps. vi. 7, Luth.  Ver.) ;"
+],
+[
+"出处",
+"Ps 39:11",
+"Ps. xxxix. 11",
+"(Ps. xxxix. 11) ;"
+],
+[
+"出处",
+"Ps 69:7",
+"Ps. lxix. 7",
+"(Ps. Ixix.  7),"
+],
+[
+"出处",
+"Lu 8:49",
+"Luke viii. 49",
+".\" Luke viii. 49.—"
+],
+[
+"出处",
+"Php 1:21",
+"Phil. i. 21",
+"(Phil. i.  21),"
+],
+[
+"出处未还原",
+"1Sa 24:4",
+". 1 8am. xxiv. 4."
+],
+[
+"出处",
+"Lu 11:15",
+"Luke xi. 15",
+"Luke xi. 15,"
+],
+[
+"出处未还原",
+"Joh 1:12",
+". Johni. 12, \""
+],
+[
+"出处",
+"Ps 8:1,9",
+"Psalm viii. 1, 9",
+"Psalm viii. 1, 9 ; Psalm  xxxi"
+],
+[
+"出处未还原",
+"31:19",
+"; Psalm  xxxi. 19 ; \""
+],
+[
+"出处",
+"Ps 104:24",
+"Psalm civ. 24",
+". ; Psalm civ. 24 ; \""
+],
+[
+"出处",
+"Eze 37:1-11",
+"Ezek. xxxvii. 1—11",
+". Ezek. xxxvii. 1—11."
+],
+[
+"出处",
+"1Sa 27:1",
+"1 Sam. xxvii. 1",
+"(1 Sam. xxvii. 1)."
+],
+[
+"出处",
+"Jud 1:7",
+"Judges i. 7",
+". Judges i. 7."
+],
+[
+"出处未还原",
+"Pr 30:30",
+". Prov. xxx. 80."
+],
+[
+"出处",
+"Job 39:19",
+"Job xxxix. 19",
+".  Job xxxix. 19,"
+],
+[
+"出处",
+"Eze 3:9",
+"Ezek. iii. 9",
+". Ezek. iii. 9."
+],
+[
+"出处",
+"2Sa 17:10",
+"2 Sam. xvii. 10",
+"(2 Sam. xvii. 10)"
+],
+[
+"出处",
+"Am 2:16",
+"Amos ii. 16",
+"Amos ii. 16,"
+],
+[
+"出处",
+"2Co 5:14",
+"2 Cor. v. 14",
+". 2 Cor. v. 14."
+],
+[
+"出处",
+"1Ch 22:12-13",
+"1 Chron. xxii. 12, 13",
+". 1 Chron. xxii. 12, 13. \""
+],
+[
+"出处",
+"Ne 4:17-18",
+"Neh. iv. 17, 18",
+"Neh. iv. 17, 18, \""
+],
+[
+"序号",
+"(a) ",
+"1",
+"1"
+],
+[
+"序号",
+"(b) ",
+"2",
+"2"
+],
+[
+"序号",
+"3. ",
+"8",
+"3"
+],
+[
+"序号",
+"se 5. 1. ",
+"I",
+"I"
+],
+[
+"序号",
+"3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+],
+[
+"序号",
+"se 7. 1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"H",
+"II"
+],
+[
+"序号",
+"3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"use). 1. ",
+"I",
+"I"
+],
+[
+"序号",
+"2. ",
+"II",
+"II"
+],
+[
+"序号",
+"(a) ",
+"1",
+"1"
+],
+[
+"序号",
+"(b) ",
+"2",
+"2"
+],
+[
+"序号",
+"(c) ",
+"3",
+"3"
+],
+[
+"序号",
+"3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"(a) ",
+"1",
+"1"
+],
+[
+"序号",
+"(b) ",
+"2",
+"2"
+],
+[
+"序号",
+"(c) ",
+"3",
+"3"
+],
+[
+"序号",
+"4. ",
+"IV",
+"IV"
+],
+[
+"序号",
+" it.  3. ",
+"8",
+"3"
+],
+[
+"序号",
+"3. ",
+"8",
+"3"
+],
+[
+"冲突",
+"1",
+"15",
+"dash"
+],
+[
+"冲突",
+"1",
+"15",
+"dash-space"
+],
+[
+"冲突",
+"2",
+"16",
+"dash"
+],
+[
+"冲突",
+"2",
+"16",
+"dash-space"
+]
+]
+}

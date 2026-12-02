@@ -1,0 +1,483 @@
+{
+"n": "119/153-160",
+"base": "7d2731a4564ba2fd",
+"match": 0.9125,
+"pre": null,
+"edits": {
+"2": [
+[
+0,
+31,
+"<b class=\"td-v\">153.</b> ",
+"label"
+]
+],
+"3": [
+[
+0,
+31,
+"<b class=\"td-v\">154.</b> ",
+"label"
+]
+],
+"4": [
+[
+0,
+31,
+"<b class=\"td-v\">155.</b> ",
+"label"
+]
+],
+"5": [
+[
+0,
+31,
+"<b class=\"td-v\">156.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+31,
+"<b class=\"td-v\">157.</b> ",
+"label"
+]
+],
+"7": [
+[
+0,
+31,
+"<b class=\"td-v\">158.</b> ",
+"label"
+]
+],
+"8": [
+[
+0,
+31,
+"<b class=\"td-v\">159.</b> ",
+"label"
+],
+[
+278,
+278,
+"\u0002—",
+"dash"
+],
+[
+278,
+279,
+"",
+"dash-space"
+]
+],
+"9": [
+[
+0,
+31,
+"<b class=\"td-v\">160.</b> ",
+"label"
+],
+[
+212,
+228,
+"verses 144, 152",
+"ref"
+]
+],
+"11": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 153.</b>—",
+"label"
+]
+],
+"12": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 153.</b>—",
+"label"
+]
+],
+"13": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 153.</b>—",
+"label"
+]
+],
+"15": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"20": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"21": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"24": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"25": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"26": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"27": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+],
+[
+61,
+72,
+"verse 153",
+"ref"
+]
+],
+"28": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 154.</b>—",
+"label"
+]
+],
+"29": [
+[
+0,
+42,
+"<b class=\"td-v\"><em>Verses</em> 154, 156, 159.</b>—",
+"label"
+],
+[
+164,
+173,
+"1 Cor. xv. 45",
+"ref"
+]
+],
+"30": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 155.</b>—",
+"label"
+]
+],
+"31": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 155.</b>—",
+"label"
+]
+],
+"32": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 155—156.</b>—",
+"label"
+]
+],
+"33": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 156.</b>—",
+"label"
+]
+],
+"34": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 156.</b>—",
+"label"
+]
+],
+"35": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 157.</b>—",
+"label"
+],
+[
+141,
+152,
+"verse 139",
+"ref"
+]
+],
+"36": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 158.</b>—",
+"label"
+]
+],
+"37": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 158.</b>—",
+"label"
+]
+],
+"38": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 158.</b>—",
+"label"
+]
+],
+"39": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 158.</b>—",
+"label"
+]
+],
+"40": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 158.</b>—",
+"label"
+],
+[
+123,
+134,
+"Ps. cxix. 158",
+"ref"
+]
+],
+"43": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+]
+],
+"44": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+]
+],
+"45": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+],
+[
+100,
+111,
+"verse 158",
+"ref"
+]
+],
+"46": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+]
+],
+"47": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 159.</b>—",
+"label"
+]
+],
+"49": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 160.</b>—",
+"label"
+]
+],
+"50": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 160.</b>—",
+"label"
+]
+],
+"51": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 160.</b>—",
+"label"
+],
+[
+1179,
+1190,
+"verse 152",
+"ref"
+]
+]
+},
+"cuts": {
+"1": [
+[
+2,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">153</span> Consider mine affliction, and deliver me: for I do not forget thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">154</span> Plead my cause, and deliver me: quicken me according to thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">155</span> Salvation <em>is</em> far from the wicked: for they seek not thy statutes.</span><span class=\"td-vv\"><span class=\"td-vn\">156</span> Great <em>are</em> thy tender mercies, O <span class=\"td-sc\">Lord</span>: quicken me according to thy judgments.</span><span class=\"td-vv\"><span class=\"td-vn\">157</span> Many <em>are</em> my persecutors and mine enemies; <em>yet</em> do I not decline from thy testimonies.</span><span class=\"td-vv\"><span class=\"td-vn\">158</span> I beheld the transgressors, and was grieved; because they kept not thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">159</span> Consider how I love thy precepts: quicken me, O <span class=\"td-sc\">Lord</span>, according to thy lovingkindness.</span><span class=\"td-vv\"><span class=\"td-vn\">160</span> Thy word <em>is</em> true <em>from</em> the beginning: and every one of thy righteous judgments <em>endureth</em> for ever.</span></p>"
+]
+]
+},
+"merge": [],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[153, 154, 155, 156, 157, 158, 159, 160]",
+"0.99"
+],
+[
+"经文块对不上",
+"[161]",
+"0.39",
+"fpreatly good permit his servant to die ?  W i l l not one s"
+],
+[
+"出处未还原",
+"Psa 119:154",
+"\" (v. 154),  \" q u i c k e n"
+],
+[
+"出处未还原",
+"Psa 119:156",
+"\" (v. 156).  4 4"
+],
+[
+"出处",
+"Psa 119:144, 152",
+"verses 144, 152",
+"verses 144, 152,"
+],
+[
+"出处未还原",
+"John 9:1",
+"b i r t h \"  (John  i x . 1)."
+],
+[
+"出处",
+"Psa 119:153",
+"verse 153",
+"i n verse 153,"
+],
+[
+"出处",
+"1Co 15:45",
+"1 Cor. xv. 45",
+"s p i r i t :  1 Cor. xv. 45. "
+],
+[
+"出处",
+"Psa 119:139",
+"verse 139",
+"i n verse 139,"
+],
+[
+"出处未还原",
+"2Ki 7:9",
+"?  2 Kings  v i i . 9."
+],
+[
+"出处",
+"Psa 119:158",
+"Ps. cxix. 158",
+"Ps. cxix. 158 :  \""
+],
+[
+"出处未还原",
+"John 21:17",
+"(John  x x i . 17),  \""
+],
+[
+"出处",
+"Psa 119:158",
+"verse 158",
+"i n  verse 158) \""
+],
+[
+"出处未还原",
+"31:26",
+";  x x x i . 26."
+],
+[
+"出处未还原",
+"Isa 46:4",
+"(Isai.  x l v i . 4) :  4 4"
+],
+[
+"出处",
+"Psa 119:152",
+"verse 152",
+"(verse 152), \""
+]
+]
+}

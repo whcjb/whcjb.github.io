@@ -1,0 +1,982 @@
+{
+"n": "119/49-56",
+"base": "2904dec32a6894df",
+"match": 0.9108,
+"pre": null,
+"edits": {
+"2": [
+[
+0,
+30,
+"<b class=\"td-v\">49.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+30,
+"<b class=\"td-v\">50.</b> ",
+"label"
+]
+],
+"8": [
+[
+46,
+57,
+"verse 107",
+"ref"
+]
+],
+"9": [
+[
+0,
+30,
+"<b class=\"td-v\">51.</b> ",
+"label"
+]
+],
+"11": [
+[
+5,
+15,
+"verse 61",
+"ref"
+],
+[
+129,
+140,
+"verse 157",
+"ref"
+]
+],
+"12": [
+[
+0,
+30,
+"<b class=\"td-v\">52.</b> ",
+"label"
+]
+],
+"14": [
+[
+0,
+30,
+"<b class=\"td-v\">53.</b> ",
+"label"
+]
+],
+"15": [
+[
+4,
+20,
+"verses 106 and 158",
+"ref"
+]
+],
+"16": [
+[
+0,
+30,
+"<b class=\"td-v\">54.</b> ",
+"label"
+]
+],
+"18": [
+[
+122,
+132,
+"verse 46",
+"ref"
+]
+],
+"19": [
+[
+0,
+30,
+"<b class=\"td-v\">55.</b> ",
+"label"
+]
+],
+"22": [
+[
+0,
+30,
+"<b class=\"td-v\">56.</b> ",
+"label"
+]
+],
+"25": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 49.</b>—",
+"label"
+]
+],
+"26": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 49.</b>—",
+"label"
+]
+],
+"27": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 49.</b>—",
+"label"
+]
+],
+"28": [
+[
+0,
+39,
+"<b class=\"td-v\"><em>Verses</em> 49, 52, 55.</b>—",
+"label"
+],
+[
+157,
+167,
+"verse 52",
+"ref"
+],
+[
+236,
+246,
+"verse 55",
+"ref"
+]
+],
+"29": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 49.</b>—",
+"label"
+]
+],
+"30": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 49.</b>—",
+"label"
+]
+],
+"31": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"32": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"33": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"34": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"35": [
+[
+946,
+955,
+"Ps. xciv. 19",
+"ref"
+]
+],
+"36": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"37": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"38": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 50.</b>—",
+"label"
+]
+],
+"39": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 50 <em>(second clause)</em>.</b>—",
+"label"
+]
+],
+"40": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 51.</b>—",
+"label"
+]
+],
+"41": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 51.</b>—",
+"label"
+]
+],
+"42": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 51.</b>—",
+"label"
+]
+],
+"43": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 51.</b>—",
+"label"
+]
+],
+"44": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 51.</b>—",
+"label"
+]
+],
+"45": [
+[
+0,
+34,
+"<b class=\"td-v\"><em>Verses</em> 50, 51.</b>—",
+"label"
+]
+],
+"46": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 52.</b>—",
+"label"
+]
+],
+"47": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 52.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 52.</b>—",
+"label"
+]
+],
+"49": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 52.</b>—",
+"label"
+]
+],
+"52": [
+[
+0,
+3,
+",— 1.",
+"enum"
+]
+],
+"53": [
+[
+0,
+3,
+". 2.",
+"enum"
+]
+],
+"54": [
+[
+0,
+3,
+". 3.",
+"enum"
+]
+],
+"55": [
+[
+0,
+3,
+". 4.",
+"enum"
+]
+],
+"56": [
+[
+0,
+3,
+". 5.",
+"enum"
+]
+],
+"57": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 52.</b>—",
+"label"
+],
+[
+327,
+336,
+"Ps. cv. 5",
+"ref"
+]
+],
+"58": [
+[
+0,
+35,
+"<b class=\"td-v\"><em>Verses</em> 52, 55.</b>—",
+"label"
+]
+],
+"60": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+]
+],
+"61": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+]
+],
+"63": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+]
+],
+"64": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+]
+],
+"65": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+]
+],
+"66": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 53.</b>—",
+"label"
+],
+[
+441,
+453,
+"Heb. x. 26—29",
+"ref"
+],
+[
+1126,
+1137,
+"verse 120",
+"ref"
+]
+],
+"67": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"72": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"73": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"74": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+],
+[
+193,
+203,
+"53",
+"ref"
+]
+],
+"75": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"77": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"79": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"80": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"81": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"84": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 54.</b>—",
+"label"
+]
+],
+"85": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+],
+[
+499,
+508,
+"Psalm l. 22",
+"ref"
+]
+],
+"86": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"87": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"89": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"90": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"91": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"92": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"93": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"94": [],
+"96": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"97": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"98": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 55.</b>—",
+"label"
+]
+],
+"99": [
+[
+0,
+34,
+"<b class=\"td-v\"><em>Verses</em> 55, 56.</b>—",
+"label"
+]
+],
+"100": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"101": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"102": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"104": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"105": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"106": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"107": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+],
+"108": [
+[
+0,
+30,
+"<b class=\"td-v\"><em>Verse</em> 56.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"1": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">49</span> Remember the word unto thy servant, upon which thou hast caused me to hope.</span><span class=\"td-vv\"><span class=\"td-vn\">50</span> This <em>is</em> my comfort in my affliction: for thy word hath quickened me.</span><span class=\"td-vv\"><span class=\"td-vn\">51</span> The proud have had me greatly in derision: <em>yet</em> have I not declined from thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">52</span> I remembered thy judgments of old, O <span class=\"td-sc\">Lord</span>; and have comforted myself.</span><span class=\"td-vv\"><span class=\"td-vn\">53</span> Horror hath taken hold upon me because of the wicked that forsake thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">54</span> Thy statutes have been my songs in the house of my pilgrimage.</span><span class=\"td-vv\"><span class=\"td-vn\">55</span> I have remembered thy name, O <span class=\"td-sc\">Lord</span>, in the night, and have kept thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">56</span> This I had, because I kept thy precepts.</span></p>"
+]
+],
+"80": [
+[
+98,
+""
+]
+],
+"85": [
+[
+525,
+""
+]
+]
+},
+"merge": [
+50,
+67,
+68,
+69,
+70
+],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[49, 50, 51, 52, 53, 54, 55, 56]",
+"0.98"
+],
+[
+"经文块对不上",
+"[57]",
+"0.09",
+"Eilgrim sighs, but speaks of his pilgrim songs. Even the pal"
+],
+[
+"出处",
+"Psa 119:107",
+"verse 107",
+"i n verse 107.  4 4"
+],
+[
+"出处",
+"Psa 119:61",
+"verse 61",
+"verse 61"
+],
+[
+"出处",
+"Psa 119:157",
+"verse 157",
+"verse 157,"
+],
+[
+"出处",
+"Psa 119:106, 158",
+"verses 106 and 158",
+"verses 106 and 158,"
+],
+[
+"出处",
+"Psa 119:46",
+"verse 46",
+".  I n verse 46  i t"
+],
+[
+"出处未还原",
+"Psa 119:2",
+""
+],
+[
+"出处",
+"Psa 119:52",
+"verse 52",
+",  i n verse 52,"
+],
+[
+"出处",
+"Psa 119:55",
+"verse 55",
+"i n verse 55,"
+],
+[
+"出处未还原",
+"Job 6:9",
+"i n Job  v i . 9."
+],
+[
+"出处未还原",
+"1Pe 1:8",
+", 1 Pet.  i . 8 ; Philip,  i v ."
+],
+[
+"出处未还原",
+"John 14:27",
+", John  x i v . 27 ;  a l l"
+],
+[
+"出处未还原",
+"Psa 138:5",
+";  Ps.  c x x x v i i i . 5 ;"
+],
+[
+"出处未还原",
+"Eph 6:17",
+", Eph.  v i . 17."
+],
+[
+"出处未还原",
+"2Th 2:17",
+", 2 Thess.  i i . 17,"
+],
+[
+"出处未还原",
+"Psa 16:11",
+", Ps.  x v i . 11, Cant.  i i ."
+],
+[
+"出处",
+"Psa 94:19",
+"Ps. xciv. 19",
+", Ps. xciv. 19, Hab.  i i i ."
+],
+[
+"出处未还原",
+"Heb 3:7-8",
+", Hab.  i i i . 7, 8."
+],
+[
+"出处未还原",
+"2Th 2:16",
+", 2 Thess.  i i . 16."
+],
+[
+"出处未还原",
+"Heb 4:4",
+"\" (Hab.  i i . 4),"
+],
+[
+"出处未还原",
+"1Pe 1:8",
+"\" (1 Pet.  i . 8)."
+],
+[
+"出处未还原",
+"Job 30:1",
+", Job  x x x . 1."
+],
+[
+"出处未还原",
+"Col 3:16",
+": Col.  i i i . 16."
+],
+[
+"出处未还原",
+"Jer 2:32",
+"?\" (Jer.  i i . 32)."
+],
+[
+"出处未还原",
+"Psa 94:15",
+"\" (Ps. xciv.  1 5 ) ;"
+],
+[
+"出处未还原",
+"Isa 26:9",
+"\" (Isai.  x x v i . 9) ;"
+],
+[
+"出处未还原",
+"Psa 40:15",
+"\" (Ps,  x l . 15) ;  i t"
+],
+[
+"出处未还原",
+"Psa 42:10",
+"?\" (Ps.  x l i i . 10)."
+],
+[
+"出处未还原",
+"Psa 52:6-7",
+"\" (Ps.  I i i . 6, 7) ;"
+],
+[
+"出处未还原",
+"Rev 18:20",
+"\" (Rev.  x v i i i . 20).  ' W h e n"
+],
+[
+"出处",
+"Psa 105:5",
+"Ps. cv. 5",
+"\"  (Ps. cv. 5),"
+],
+[
+"出处未还原",
+"Psa 11:6",
+"Ps.  x i . 6) ;"
+],
+[
+"出处",
+"Heb 10:26-29",
+"Heb. x. 26—29",
+"(Heb. x. 26—29) ;"
+],
+[
+"出处",
+"Psa 119:120",
+"verse 120",
+"verse 120.—"
+],
+[
+"出处",
+"Psa 119:53",
+"53",
+"53."
+],
+[
+"出处",
+"Psa 50:22",
+"Psalm l. 22",
+"(Psalm 1. 22 ;  I x x v i i i "
+],
+[
+"出处未还原",
+"78:11",
+";  I x x v i i i . 11 ;  c v i ."
+],
+[
+"出处未还原",
+"106:21",
+";  c v i . 21.)  . . . ."
+],
+[
+"出处未还原",
+"Isa 32:17",
+"(Isai.  x x x i i . 17),"
+],
+[
+"出处未还原",
+"Jer 6:16",
+"s o u l \" ?  Jer.  v i , 16. —"
+],
+[
+"出处未还原",
+"Psa 84:6",
+"\" (Ps.  l x x x i v . 6).  I n"
+],
+[
+"序号",
+"(a) ",
+"1",
+"1"
+],
+[
+"序号",
+"(b) ",
+"2",
+"2"
+],
+[
+"序号",
+"(c) ",
+"3",
+"3"
+],
+[
+"序号",
+"(d) ",
+"4",
+"4"
+],
+[
+"序号",
+"(e) ",
+"5",
+"5"
+]
+]
+}

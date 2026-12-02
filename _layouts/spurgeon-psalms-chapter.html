@@ -6,10 +6,13 @@ layout: default
   ⚠️ 不复用别家 layout（马太福音的 spurgeon-chapter 是另一套版式）；结构照 owen-psalm130-chapter，
   配色用司布真的作者色 #3a3018 / #4a3b22（与 _data/commentaries.yml 的 c0/c1 一致）。
   版式：卷首说明 TITLE / SUBJECT / DIVISION `.td-head`；各分块标题 `.td-sec`（Exposition / Explanatory Notes … /
-  Hints to the Village Preacher / Other Works）；段首节号 `.td-v`。中文版 spurgeon/psalms/zh/ 由 publish_spurgeon_psalms_zh.py 生成（page.zh），挂经文引用弹层。
+  Hints to the Village Preacher / Other Works）；段首节号 `.td-v`。
+  英文各篇（page.print_title）挂 `.td-print`：照 1880 年代印本排——Old Standard（维多利亚近代体）、段首缩进无段距、
+  诠释大字经文块 `.td-vb`（首字下沉）、注释与提纲小一号、卷首说明标签小型大写 `.td-lbl`。正文结构由
+  scripts/spurgeon_print_format.py 按扫描件校准。中文版 spurgeon/psalms/zh/ 由 publish_spurgeon_psalms_zh.py 生成（page.zh），挂经文引用弹层。
 {%- endcomment -%}
 
-<div class="container spurgeonps-wrap{% if page.zh %} td-zh{% endif %}" style="padding-top: 70px;">
+<div class="container spurgeonps-wrap{% if page.zh %} td-zh{% endif %}{% if page.print_title or page.print %} td-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -18,7 +21,7 @@ layout: default
         {% unless page.zh %}{% if page.zh_url %}<a class="td-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endunless %}
       </div>
 
-      <h1 class="td-title">{{ page.title }}{% if page.title_note %}<sup class="td-fn"><a href="#fn-{{ page.title_note }}" id="fnref-{{ page.title_note }}">{{ page.title_note }}</a></sup>{% endif %}</h1>
+      <h1 class="td-title">{% if page.print_title %}{{ page.print_title }}{% else %}{{ page.title }}{% endif %}{% if page.title_note %}<sup class="td-fn"><a href="#fn-{{ page.title_note }}" id="fnref-{{ page.title_note }}">{{ page.title_note }}</a></sup>{% endif %}</h1>
       {% if page.subtitle %}<p class="td-subtitle">{{ page.subtitle }}</p>{% endif %}
 
       <div class="td-nav">
@@ -170,4 +173,51 @@ layout: default
 .spurgeonps-wrap .td-hint-2 { margin-left: 44px; }
 .spurgeonps-wrap .td-hint-3 { margin-left: 66px; }
 .spurgeonps-wrap small { font-size: .82em; letter-spacing: .03em; }
+/* ── 英文各篇：照印本排（.td-print） ── */
+.spurgeonps-wrap.td-print .td-title { font-family: "Old Standard TT", Georgia, serif; font-size: 26px; letter-spacing: .28em;
+  color: #222; margin: 14px 0 8px; }
+.spurgeonps-wrap.td-print .td-content { font-family: "Old Standard TT", Georgia, "Times New Roman", serif; font-size: 17.5px;
+  line-height: 1.62; color: #23201c; }
+.spurgeonps-wrap.td-print .td-content p { margin: 0; text-indent: 1.4em; text-align: justify; hyphens: auto; }
+.spurgeonps-wrap.td-print .td-head { font-size: .9em; color: inherit; }
+.spurgeonps-wrap.td-print .td-head + .td-head { margin-top: .15em; }
+.spurgeonps-wrap.td-print .td-lbl { font-variant: small-caps; font-style: normal; letter-spacing: .03em; }
+.spurgeonps-wrap.td-print .td-sec { font-family: "Old Standard TT", Georgia, serif; font-size: .82em; letter-spacing: .32em;
+  color: #222; border-top: 0; margin: 1.9em 0 .9em; padding-top: 0; }
+.spurgeonps-wrap.td-print .td-sec::after { content: "."; }
+.spurgeonps-wrap.td-print .td-v { color: inherit; font-weight: normal; }
+.spurgeonps-wrap.td-print #expl ~ p, .spurgeonps-wrap.td-print #hint ~ p, .spurgeonps-wrap.td-print #othe ~ p { font-size: .88em; }
+.spurgeonps-wrap.td-print #othe ~ p { text-indent: -1.4em; padding-left: 1.4em; }
+.spurgeonps-wrap.td-print .td-content p.td-vb { font-size: 1.1em; line-height: 1.5; margin: .9em 0 .8em; text-indent: 0; text-align: justify; }
+.spurgeonps-wrap.td-print .td-vv { display: block; text-indent: 1.2em; }
+.spurgeonps-wrap.td-print .td-vv1 { text-indent: 0; }
+.spurgeonps-wrap.td-print .td-vn { font-size: .9em; }
+.spurgeonps-wrap.td-print .td-first { text-transform: uppercase; letter-spacing: .06em; font-size: .86em; }
+.spurgeonps-wrap.td-print .td-drop { float: left; font-size: 3.3em; line-height: .8; padding: .07em .06em 0 0; }
+.spurgeonps-wrap.td-print .td-sc { font-variant: small-caps; }
+.spurgeonps-wrap.td-print .td-content p.td-poem { text-indent: 0; margin: .4em 0 .4em 12%; text-align: left; }
+@media (max-width: 767px) {
+  .spurgeonps-wrap.td-print .td-content { font-size: 16.5px; }
+  .spurgeonps-wrap.td-print .td-title { font-size: 21px; letter-spacing: .18em; }
+}
+/* ── 中文各篇：版式随英文印本（.td-zh.td-print），字体按中文习惯 ── */
+.spurgeonps-wrap.td-zh.td-print .td-title { font-family: Georgia, "Songti SC", STSong, "Noto Serif SC", serif; letter-spacing: .12em; }
+.spurgeonps-wrap.td-zh.td-print .td-content { font-family: Georgia, "Songti SC", STSong, "Noto Serif SC", serif;
+  font-size: 17px; line-height: 1.9; }
+.spurgeonps-wrap.td-zh.td-print .td-content p { text-indent: 2em; }
+.spurgeonps-wrap.td-zh.td-print .td-head { font-family: "LXGW WenKai", "Kaiti SC", STKaiti, KaiTi, serif; }
+.spurgeonps-wrap.td-zh.td-print .td-head em { font-style: normal; font-family: Georgia, "Songti SC", STSong, serif; }
+.spurgeonps-wrap.td-zh.td-print .td-lbl { font-family: "Songti SC", STSong, serif; font-weight: bold; letter-spacing: .1em; font-variant: normal; }
+.spurgeonps-wrap.td-zh.td-print .td-sec { font-family: "Songti SC", STSong, serif; letter-spacing: .5em; font-size: .9em; }
+.spurgeonps-wrap.td-zh.td-print .td-sec::after { content: none; }
+.spurgeonps-wrap.td-zh.td-print .td-content p.td-vb { font-family: "LXGW WenKai", "Kaiti SC", STKaiti, KaiTi, serif;
+  font-size: 1.12em; text-indent: 0; }
+.spurgeonps-wrap.td-zh.td-print .td-vv { text-indent: 2em; }
+.spurgeonps-wrap.td-zh.td-print .td-vv1 { text-indent: 0; }
+.spurgeonps-wrap.td-zh.td-print .td-vn { font-family: Georgia, serif; margin-right: .3em; }
+.spurgeonps-wrap.td-zh.td-print .td-drop { font-size: 2.6em; line-height: 1; padding: .05em .12em 0 0; }
+.spurgeonps-wrap.td-zh.td-print .td-content p.td-poem { text-indent: 0; }
+@media (max-width: 767px) {
+  .spurgeonps-wrap.td-zh.td-print .td-content { font-size: 16px; }
+}
 </style>

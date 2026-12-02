@@ -1,0 +1,563 @@
+{
+"n": "119/161-168",
+"base": "5f72ddbfe84fa9f8",
+"match": 0.9031,
+"pre": null,
+"edits": {
+"1": [
+[
+0,
+31,
+"<b class=\"td-v\">161.</b> ",
+"label"
+]
+],
+"2": [
+[
+0,
+31,
+"<b class=\"td-v\">162.</b> ",
+"label"
+]
+],
+"3": [
+[
+0,
+31,
+"<b class=\"td-v\">163.</b> ",
+"label"
+]
+],
+"4": [
+[
+0,
+31,
+"<b class=\"td-v\">164.</b> ",
+"label"
+]
+],
+"5": [
+[
+0,
+31,
+"<b class=\"td-v\">165.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+31,
+"<b class=\"td-v\">166.</b> ",
+"label"
+]
+],
+"7": [
+[
+0,
+31,
+"<b class=\"td-v\">167.</b> ",
+"label"
+]
+],
+"8": [
+[
+0,
+31,
+"<b class=\"td-v\">167.</b> ",
+"label"
+]
+],
+"9": [
+[
+89,
+100,
+"verse 176",
+"ref"
+]
+],
+"11": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+]
+],
+"12": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+]
+],
+"13": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+]
+],
+"14": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+],
+[
+714,
+723,
+"Heb. x. 39",
+"ref"
+]
+],
+"15": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+],
+[
+813,
+822,
+"Ps. cxxxix. 2",
+"ref"
+],
+[
+997,
+1006,
+"Josh. xxiv. 19",
+"ref"
+],
+[
+35,
+35,
+"\"",
+"q-open"
+]
+],
+"16": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+]
+],
+"17": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 161.</b>—",
+"label"
+]
+],
+"18": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 162.</b>—",
+"label"
+]
+],
+"19": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 162.</b>—",
+"label"
+]
+],
+"20": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 162.</b>—",
+"label"
+]
+],
+"21": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 163.</b>—",
+"label"
+]
+],
+"22": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 163.</b>—",
+"label"
+]
+],
+"23": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 163.</b>—",
+"label"
+]
+],
+"24": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 163.</b>—",
+"label"
+]
+],
+"25": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 163.</b>—",
+"label"
+]
+],
+"26": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 164.</b>—",
+"label"
+]
+],
+"27": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 164.</b>—",
+"label"
+]
+],
+"28": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 164.</b>—",
+"label"
+]
+],
+"29": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 164.</b>—",
+"label"
+]
+],
+"30": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 164.</b>—",
+"label"
+]
+],
+"31": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"32": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"33": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+],
+[
+1422,
+1433,
+"Ps. cxix. 165",
+"ref"
+]
+],
+"34": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"35": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"36": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"37": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"38": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 165.</b>—",
+"label"
+]
+],
+"39": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 166.</b>—",
+"label"
+]
+],
+"40": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 166.</b>—",
+"label"
+]
+],
+"41": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 166.</b>—",
+"label"
+],
+[
+582,
+593,
+"verse 105",
+"ref"
+]
+],
+"42": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 166, 167, 168.</b>—",
+"label"
+]
+],
+"43": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 167.</b>—",
+"label"
+]
+],
+"44": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 167.</b>—",
+"label"
+],
+[
+195,
+204,
+"civ. 1",
+"ref"
+]
+],
+"45": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 167.</b>—",
+"label"
+]
+],
+"46": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 167, 168.</b>—",
+"label"
+]
+],
+"47": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 168.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 168.</b>—",
+"label"
+]
+],
+"49": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 168.</b>—",
+"label"
+]
+],
+"50": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 168.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"1": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">161</span> Princes have persecuted me without a cause: but my heart standeth in awe of thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">162</span> I rejoice at thy word, as one that findeth great spoil.</span><span class=\"td-vv\"><span class=\"td-vn\">163</span> I hate and abhor lying: <em>but</em> thy law do I love.</span><span class=\"td-vv\"><span class=\"td-vn\">164</span> Seven times a day do I praise thee because of thy righteous judgments.</span><span class=\"td-vv\"><span class=\"td-vn\">165</span> Great peace have they which love thy law: and nothing shall offend them.</span><span class=\"td-vv\"><span class=\"td-vn\">166</span> <span class=\"td-sc\">Lord</span>, I have hoped for thy salvation, and done thy commandments.</span><span class=\"td-vv\"><span class=\"td-vn\">167</span> My soul hath kept thy testimonies; and I love them exceedingly.</span><span class=\"td-vv\"><span class=\"td-vn\">168</span> I have kept thy precepts and thy testimonies: for all my ways <em>are</em> before thee.</span></p>"
+]
+]
+},
+"merge": [],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[161, 162, 163, 164, 165, 166, 167, 168]",
+"0.99"
+],
+[
+"经文块对不上",
+"[169]",
+"0.22",
+"{)erfect number of songs. Seven may also intend frequency. F"
+],
+[
+"出处",
+"Psa 119:176",
+"verse 176",
+"verse 176,"
+],
+[
+"出处未还原",
+"Rev 21:8",
+"(Rev.  x x i . 8),"
+],
+[
+"出处",
+"Heb 10:39",
+"Heb. x. 39",
+"(Heb. x. 39),"
+],
+[
+"出处",
+"Psa 139:2",
+"Ps. cxxxix. 2",
+"off (Ps. cxxxix. 2),"
+],
+[
+"出处",
+"Jos 24:19",
+"Josh. xxiv. 19",
+"\"  (Josh. xxiv. 19),"
+],
+[
+"出处未还原",
+"Gal 6:4, 16",
+". Gal.  v iN 4, 16."
+],
+[
+"出处未还原",
+"2Co 1:12",
+": \" 2 Cor.  i . 12.  A n d"
+],
+[
+"出处",
+"Psa 119:165",
+"Ps. cxix. 165",
+";  Ps. cxix. 165.  A n d"
+],
+[
+"出处未还原",
+"1Jo 3:2",
+"\" (1 John  i i i . 2),"
+],
+[
+"出处未还原",
+"1Jo 4:10",
+"n o stumblingblock.\" 1 John  i i . 10,  "
+],
+[
+"出处未还原",
+"Isa 8:14-15",
+"(Isai.  v i i i . 14, 15 ; Ezek.  i i i "
+],
+[
+"出处未还原",
+"Eze 3:20",
+"; Ezek.  i i i . 20 ;  v i i ."
+],
+[
+"出处未还原",
+"Eze 7:19",
+";  v i i . 19 ,  x i v ."
+],
+[
+"出处未还原",
+"Eze 14:3, 4, 7",
+",  x i v . 3, 4, 7),"
+],
+[
+"出处",
+"Psa 119:105",
+"verse 105",
+"\" (verse 105).  I t"
+],
+[
+"出处未还原",
+"Psa 103:1",
+"Ps.  c i i i . 1 and civ."
+],
+[
+"出处",
+"Psa 104:1",
+"civ. 1",
+"and civ. 1, \""
+],
+[
+"出处未还原",
+"Job 31:4",
+"?\""
+]
+]
+}

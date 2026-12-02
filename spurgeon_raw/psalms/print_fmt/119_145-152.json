@@ -1,0 +1,591 @@
+{
+"n": "119/145-152",
+"base": "36ed48cd8aeeb182",
+"match": 0.8531,
+"pre": null,
+"edits": {
+"2": [
+[
+0,
+31,
+"<b class=\"td-v\">145.</b> ",
+"label"
+]
+],
+"3": [
+[
+0,
+31,
+"<b class=\"td-v\">146.</b> ",
+"label"
+]
+],
+"4": [
+[
+0,
+31,
+"<b class=\"td-v\">147.</b> ",
+"label"
+]
+],
+"5": [
+[
+0,
+31,
+"<b class=\"td-v\">148.</b> ",
+"label"
+]
+],
+"6": [
+[
+0,
+31,
+"<b class=\"td-v\">149.</b> ",
+"label"
+]
+],
+"7": [
+[
+0,
+31,
+"<b class=\"td-v\">150.</b> ",
+"label"
+]
+],
+"8": [
+[
+0,
+31,
+"<b class=\"td-v\">151.</b> ",
+"label"
+]
+],
+"9": [
+[
+0,
+31,
+"<b class=\"td-v\">151.</b> ",
+"label"
+]
+],
+"11": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 145.</b>—",
+"label"
+]
+],
+"12": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 145.</b>—",
+"label"
+]
+],
+"13": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+]
+],
+"14": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+]
+],
+"15": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+],
+[
+580,
+587,
+"Ps. v. 2",
+"ref"
+]
+],
+"16": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+],
+[
+936,
+945,
+"Job xxxiv. 29",
+"ref"
+]
+],
+"17": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+]
+],
+"18": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+]
+],
+"19": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 146.</b>—",
+"label"
+]
+],
+"20": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"21": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"22": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"23": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+],
+[
+221,
+231,
+"verse 62",
+"ref"
+]
+],
+"24": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"25": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"26": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"27": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 147.</b>—",
+"label"
+]
+],
+"28": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 147, 148.</b>—",
+"label"
+]
+],
+"29": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 147, 148.</b>—",
+"label"
+]
+],
+"34": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 148.</b>—",
+"label"
+]
+],
+"38": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 148.</b>—",
+"label"
+],
+[
+1138,
+1139,
+"",
+"q-move"
+],
+[
+1137,
+1137,
+"\"",
+"q-move"
+]
+],
+"39": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 148.</b>—",
+"label"
+]
+],
+"40": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 148.</b>—",
+"label"
+],
+[
+1365,
+1368,
+"v. 7",
+"ref"
+],
+[
+1370,
+1379,
+"Ps. cxxvii. 1",
+"ref"
+]
+],
+"41": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 149.</b>—",
+"label"
+],
+[
+306,
+315,
+"Psalm lxxi. 20",
+"ref"
+]
+],
+"43": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 149.</b>—",
+"label"
+],
+[
+202,
+211,
+"Ps. cxliii. 2",
+"ref"
+]
+],
+"44": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 150.</b>—",
+"label"
+]
+],
+"45": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 150.</b>—",
+"label"
+]
+],
+"46": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 150, 151.</b>—",
+"label"
+]
+],
+"47": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 150, 151.</b>—",
+"label"
+]
+],
+"48": [
+[
+0,
+36,
+"<b class=\"td-v\"><em>Verses</em> 150, 151.</b>—",
+"label"
+]
+],
+"49": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 151.</b>—",
+"label"
+]
+],
+"50": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 151.</b>—",
+"label"
+]
+],
+"53": [
+[
+306,
+316,
+"Ps. cxlv. 18",
+"ref"
+],
+[
+395,
+405,
+"John xx. 17",
+"ref"
+]
+],
+"58": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 151.</b>—",
+"label"
+]
+],
+"59": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 152.</b>—",
+"label"
+]
+],
+"60": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 152.</b>—",
+"label"
+]
+],
+"64": [
+[
+0,
+31,
+"<b class=\"td-v\"><em>Verse</em> 152.</b>—",
+"label"
+]
+]
+},
+"cuts": {
+"1": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">145</span> I cried with <em>my</em> whole heart; hear me, O <span class=\"td-sc\">Lord</span>: I will keep thy statutes.</span><span class=\"td-vv\"><span class=\"td-vn\">146</span> I cried unto thee; save me, and I shall keep thy testimonies.</span><span class=\"td-vv\"><span class=\"td-vn\">147</span> I prevented the dawning of the morning, and cried: I hoped in thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">148</span> Mine eyes prevent the <em>night</em> watches, that I might meditate in thy word.</span><span class=\"td-vv\"><span class=\"td-vn\">149</span> Hear my voice according unto thy lovingkindness: O <span class=\"td-sc\">Lord</span>, quicken me according to thy judgment.</span><span class=\"td-vv\"><span class=\"td-vn\">150</span> They draw nigh that follow after mischief: they are far from thy law.</span><span class=\"td-vv\"><span class=\"td-vn\">151</span> Thou <em>art</em> near, O <span class=\"td-sc\">Lord</span>; and all thy commandments <em>are</em> truth.</span><span class=\"td-vv\"><span class=\"td-vn\">152</span> Concerning thy testimonies, I have known of old that thou hast founded them for ever.</span></p>"
+]
+]
+},
+"merge": [
+29,
+30,
+31,
+60,
+62
+],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块对不上",
+"[145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160]",
+"0.53",
+"ICRIED with my whole heart; hear me, O  L O R D : I will kee"
+],
+[
+"经文块补位",
+"[145, 146, 147, 148, 149, 150, 151, 152]"
+],
+[
+"出处未还原",
+"Psa 51:17",
+": Ps.  l i . 17 ; James  i ."
+],
+[
+"出处未还原",
+"Jas 1:8",
+"; James  i . 8."
+],
+[
+"出处未还原",
+"Psa 3:4",
+"\" : Ps.  i i i . 4.  A n d"
+],
+[
+"出处",
+"Psa 5:2",
+"Ps. v. 2",
+"\" : Ps. v. 2.  4 4"
+],
+[
+"出处未还原",
+"Psa 39:12",
+"\" : Ps.  x x x i x . 12."
+],
+[
+"出处",
+"Job 34:29",
+"Job xxxiv. 29",
+"?\" Job xxxiv. 29.—"
+],
+[
+"出处未还原",
+"Psa 88:13",
+".\" Ps.  l x x x v i i i . 13."
+],
+[
+"出处",
+"Psa 119:62",
+"verse 62",
+"\" : verse 62."
+],
+[
+"出处未还原",
+"2Co 12:8",
+"m e \" : 2 Cor.  x i i . 8."
+],
+[
+"出处未还原",
+"1Ki 17:21",
+"\" : 1 Kings  x v i i .  21."
+],
+[
+"出处未还原",
+"Job 23:12",
+": Job  x x i i i . 12."
+],
+[
+"出处",
+"5:7",
+"v. 7",
+"; v. 7 ; Ps. cxxvii."
+],
+[
+"出处",
+"Psa 127:1",
+"Ps. cxxvii. 1",
+"; Ps. cxxvii. 1,"
+],
+[
+"出处",
+"Psa 71:20",
+"Psalm lxxi. 20",
+"i n Psalm Ixxi. 20 :  4 4"
+],
+[
+"出处",
+"Psa 143:2",
+"Ps. cxliii. 2",
+"\" : Ps. cxliii. 2."
+],
+[
+"出处未还原",
+"Psa 3:6",
+"a b o u t \" : Ps.  i i i . 6."
+],
+[
+"出处未还原",
+"John 12:27",
+"t r o u b l e d \" : John  x i i . 27."
+],
+[
+"出处未还原",
+"2Co 1:20",
+". 2 Cor.  i . 20."
+],
+[
+"出处未还原",
+"John 16:20",
+"(Jod. John  x v i . 20 ; Ps. cxlv."
+],
+[
+"出处",
+"Psa 145:18",
+"Ps. cxlv. 18",
+"; Ps. cxlv. 18."
+],
+[
+"出处未还原",
+"Heb 8:10",
+". Heb.  v i i i . 10."
+],
+[
+"出处",
+"John 20:17",
+"John xx. 17",
+". John xx. 17.  \""
+],
+[
+"出处未还原",
+"Eph 2:13",
+"(Eph.  i i . 13) ;"
+],
+[
+"出处未还原",
+"2Ti 3:15",
+"(2  T i m .  i i i . 15);"
+],
+[
+"出处未还原",
+"Psa 22:4-5",
+": \" Ps.  x x i i . 4, 5.—"
+]
+]
+}

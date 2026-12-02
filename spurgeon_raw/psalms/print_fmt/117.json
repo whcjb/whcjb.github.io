@@ -1,0 +1,646 @@
+{
+"n": "117",
+"base": "f02a8fb233ddd833",
+"match": 0.8946,
+"pre": null,
+"edits": {
+"0": [
+[
+0,
+16,
+"<span class=\"td-lbl\">Subject.</span>—",
+"head-label"
+],
+[
+16,
+16,
+"\u0003<em>",
+"head-it"
+],
+[
+860,
+860,
+"</em>\u0004",
+"head-it"
+]
+],
+"2": [
+[
+0,
+29,
+"<b class=\"td-v\">1.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+67,
+67,
+"\"",
+"q-close-lemma"
+]
+],
+"3": [
+[
+0,
+29,
+"<b class=\"td-v\">2.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+78,
+78,
+"\"",
+"q-close"
+],
+[
+735,
+735,
+"\"",
+"q-open"
+],
+[
+779,
+779,
+"\"",
+"q-close"
+]
+],
+"5": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+]
+],
+"6": [
+[
+80,
+88,
+"Rom. xv. 11",
+"ref"
+]
+],
+"7": [
+[
+129,
+137,
+"John i. 17",
+"ref"
+]
+],
+"11": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+],
+[
+402,
+402,
+"\u0002—",
+"dash"
+],
+[
+402,
+403,
+"",
+"dash-space"
+]
+],
+"12": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+],
+[
+496,
+496,
+"\u0002—",
+"dash"
+],
+[
+496,
+497,
+"",
+"dash-space"
+]
+],
+"13": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+],
+[
+177,
+177,
+"\u0002—",
+"dash"
+],
+[
+177,
+178,
+"",
+"dash-space"
+]
+],
+"14": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+],
+[
+442,
+442,
+"\u0002—",
+"dash"
+],
+[
+442,
+443,
+"",
+"dash-space"
+]
+],
+"15": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+1144,
+1144,
+"\u0002—",
+"dash"
+],
+[
+1144,
+1145,
+"",
+"dash-space"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+51,
+51,
+"\"",
+"q-close-lemma"
+]
+],
+"16": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+48,
+48,
+"\"",
+"q-close"
+],
+[
+241,
+241,
+"\u0002—",
+"dash"
+],
+[
+241,
+242,
+"",
+"dash-space"
+]
+],
+"17": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 1.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+292,
+292,
+"\u0002—",
+"dash"
+],
+[
+292,
+293,
+"",
+"dash-space"
+],
+[
+44,
+44,
+"\"",
+"q-close-pair"
+]
+],
+"18": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+78,
+78,
+"\"",
+"q-close"
+],
+[
+680,
+680,
+"\u0002—",
+"dash"
+],
+[
+680,
+681,
+"",
+"dash-space"
+]
+],
+"19": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+78,
+78,
+"\"",
+"q-close"
+],
+[
+301,
+301,
+"\u0002—",
+"dash"
+],
+[
+301,
+302,
+"",
+"dash-space"
+]
+],
+"20": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+244,
+244,
+"\u0002—",
+"dash"
+],
+[
+244,
+245,
+"",
+"dash-space"
+],
+[
+68,
+68,
+"\"",
+"q-close-pair"
+]
+],
+"21": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+80,
+80,
+"\"",
+"q-close"
+],
+[
+1180,
+1180,
+"\u0002—",
+"dash"
+],
+[
+1180,
+1181,
+"",
+"dash-space"
+]
+],
+"23": [
+[
+0,
+33,
+"<b class=\"td-v\"><em>Whole Psalm</em>.</b>—",
+"label"
+]
+],
+"24": [
+[
+0,
+1,
+"I",
+"enum"
+],
+[
+21,
+22,
+"II",
+"enum"
+],
+[
+46,
+47,
+"III",
+"enum"
+],
+[
+16,
+21,
+" ",
+"br-join"
+],
+[
+41,
+46,
+" ",
+"br-join"
+]
+],
+"25": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 2.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+51,
+51,
+"\"",
+"q-close"
+]
+],
+"26": [
+[
+0,
+1,
+"I",
+"enum"
+],
+[
+49,
+50,
+"II",
+"enum"
+],
+[
+96,
+97,
+"III",
+"enum"
+],
+[
+44,
+49,
+" ",
+"br-join"
+],
+[
+91,
+96,
+" ",
+"br-join"
+]
+],
+"27": [
+[
+0,
+50,
+"<b class=\"td-v\"><em>Verse</em> 2 <em>(last clause)</em>.</b>",
+"label"
+]
+],
+"28": [
+[
+0,
+1,
+"I",
+"enum"
+],
+[
+47,
+48,
+"II",
+"enum"
+],
+[
+91,
+92,
+"III",
+"enum"
+],
+[
+42,
+47,
+" ",
+"br-join"
+],
+[
+86,
+91,
+" ",
+"br-join"
+]
+]
+},
+"cuts": {
+"2": [
+[
+0,
+"<p class=\"td-vb\"><span class=\"td-vv td-vv1\"><span class=\"td-drop\">O</span><span class=\"td-first\"></span> praise the <span class=\"td-sc\">Lord</span>, all ye nations: praise him, all ye people.</span><span class=\"td-vv\"><span class=\"td-vn\">2</span> For his merciful kindness is great toward us: and the truth of the <span class=\"td-sc\">Lord</span> <em>endureth</em> for ever. Praise ye the <span class=\"td-sc\">Lord</span>.</span></p>"
+]
+]
+},
+"merge": [],
+"attrs": {},
+"order": {},
+"notes": [
+[
+"经文块",
+"[1, 2]",
+"1.0"
+],
+[
+"出处未还原",
+"De 32:43",
+"\"  (Deut. xxxii. 48),"
+],
+[
+"出处",
+"Ro 15:11",
+"Rom. xv. 11",
+", Rom.  xv. 11;"
+],
+[
+"出处",
+"Joh 1:17",
+"John i. 17",
+", John i. 17."
+],
+[
+"出处未还原",
+"Ro 15:11",
+"Rom. xv'."
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"God.  2. ",
+"H",
+"II"
+],
+[
+"序号",
+"hip.  3. ",
+"HI",
+"III"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"ess.  2. ",
+"II",
+"II"
+],
+[
+"序号",
+"ess.  3. ",
+"IH",
+"III"
+],
+[
+"序号",
+"1. ",
+"I",
+"I"
+],
+[
+"序号",
+"ful.  2. ",
+"n",
+"II"
+],
+[
+"序号",
+"ble.  3. ",
+"IH",
+"III"
+],
+[
+"冲突",
+"0",
+"15",
+"dash"
+],
+[
+"冲突",
+"0",
+"15",
+"dash-space"
+]
+]
+}

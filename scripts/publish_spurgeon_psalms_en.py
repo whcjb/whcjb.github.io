@@ -20,11 +20,13 @@ manual_fixes.tsv：Spurgeon Archive 页面编码丢字（U+FFFD）的补字表�
 """
 import html
 import re
+import sys
 from html.parser import HTMLParser
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'scripts'))
 SRC = ROOT / 'spurgeon_raw' / 'psalms' / 'src' / 'archive'
 BLB = ROOT / 'spurgeon_raw' / 'psalms' / 'src' / 'blb'
 PS119 = ['119'] + [f'119/{a}-{a + 7}' for a in range(1, 177, 8)]
@@ -193,6 +195,60 @@ def blb_page(slug):
     return title, '\n\n'.join(out)
 
 
+def restructure_119(pages):
+    """BLB 的第 119 篇按节穿插（诠释 → 注释 → 提纲，逐节一轮），印本不是：每 8 节一组，先「EXPOSITION OF VERSES a TO b」
+    （经文块 + 8 节诠释连排，不另起逐节小标题），再「NOTES ON VERSES a TO b」（8 节注释）；提纲全篇只一处，排在第 176 节
+    注释之后，再接参考书目。照印本重排；署名段（td-auth）并回上一段段尾。套完改正表之后做（改正表按 BLB 原页定位）。"""
+    def merge_auth(lst, blk):
+        tag, attrs, inner = blk
+        if 'td-auth' in attrs and lst and lst[-1][0] == 'p':
+            t, a, i = lst[-1]
+            lst[-1] = (t, a, i.rstrip() + ' ' + inner.strip())
+        else:
+            lst.append(blk)
+
+    def html(lst):
+        return '\n\n'.join(f'<{t}{a}>{i}</{t}>' for t, a, i in lst)
+
+    hints, works = [], []
+    for pg in pages:
+        if not pg['slug'].startswith('119'):
+            continue
+        blocks = re.findall(r'<(p|h2|h3)([^>]*)>(.*?)</\1>', pg['html'], re.S)
+        if pg['slug'] == '119':
+            out = []
+            for t, a, i in blocks:
+                if t == 'h2' and i.startswith('NOTES RELATING'):
+                    out.append(('h2', ' class="td-sec" id="expl"', i))
+                else:
+                    merge_auth(out, (t, a, i))
+            pg['html'] = html(out)
+            continue
+        a0, b0 = pg['slug'][4:].split('-')
+        expo, notes, cur = [], [], None
+        for t, a, i in blocks:
+            if t in ('h2', 'h3'):
+                if i.startswith('EXPOSITION'):
+                    cur = expo
+                elif i.startswith(('EXPLANATORY NOTES', 'SPECIAL NOTES')):
+                    cur = notes
+                    if i.startswith('SPECIAL'):
+                        notes.append(('h3', ' class="td-sub"', i.replace(' to ', ' TO ')))
+                elif i.startswith('HINTS'):
+                    cur = hints
+                elif i.startswith('WORKS'):
+                    cur = works
+                else:
+                    raise SystemExit(f'第 119 篇 {pg["slug"]}：未知小标题「{i}」')
+                continue
+            merge_auth(cur, (t, a, i))
+        pg['html'] = html([('h2', ' class="td-sec" id="expo"', f'EXPOSITION OF VERSES {a0} TO {b0}')] + expo
+                          + [('h2', ' class="td-sec" id="expl"', f'NOTES ON VERSES {a0} TO {b0}')] + notes)
+    last = [pg for pg in pages if pg['slug'].startswith('119/')][-1]
+    last['html'] += '\n\n' + html([('h2', ' class="td-sec" id="hint"', 'HINTS TO THE VILLAGE PREACHER')] + hints
+                                   + [('h2', ' class="td-sec" id="othe"', 'WORKS UPON THE HUNDRED AND NINETEENTH PSALM')] + works)
+
+
 FM = ROOT / 'spurgeon_raw' / 'psalms' / 'src' / 'frontmatter'
 VOLS = {1: 1, 2: 27, 3: 53, 4: 79, 5: 104, 6: 119, 7: 125}       # 卷 → 首篇
 VOL_SLUG = {v: 'preface' if v == 1 else f'vol{v}' for v in VOLS}
@@ -267,7 +323,8 @@ def vol_page(v, pref_html=None):
                 html=head + '\n\n' + (pref_html if pref_html is not None else fm_preface(v)))
 
 
-def main():
+def build_pages():
+    """→ 各页（套完 manual_fixes / scan_fixes、未套印本版式）。spurgeon_print_format.py 以此为对齐底本。"""
     order = ['preface']
     for n in range(1, 151):
         v = next((v for v, s in VOLS.items() if s == n), None)
@@ -278,8 +335,6 @@ def main():
                       'ps119_{:03d}-{:03d}.html'.format(*map(int, s[4:].split('-'))))).exists()]
         elif (SRC / f'ps{n:03d}.html').exists():
             order.append(str(n))
-    stamp = datetime.now().strftime('%Y-%m-%d %H:%M')
-    OUT.mkdir(parents=True, exist_ok=True)
     pages = []
     for slug in order:
         if slug.startswith('119'):
@@ -302,6 +357,20 @@ def main():
             if pg['html'].count(old) != 1:
                 raise SystemExit(f'{tsv}：第 {r[0]} 篇「{old}」命中 {pg["html"].count(old)} 次')
             pg['html'] = pg['html'].replace(old, new)
+    restructure_119(pages)
+    return pages
+
+
+def main():
+    import spurgeon_print_format as PF
+    stamp = datetime.now().strftime('%Y-%m-%d %H:%M')
+    OUT.mkdir(parents=True, exist_ok=True)
+    pages = build_pages()
+    for p in pages:                                        # 印本版式（print_fmt/<篇>.json）最后套
+        p['print_title'] = None
+        if p['slug'].isdigit() or p['slug'].startswith('119'):
+            p['print_title'] = f'PSALM {PF.roman(int(p["slug"][:3] if p["slug"].startswith("119") else p["slug"]))}.'
+            p['html'] = PF.apply_saved(p['slug'], p['html'])
     for i, p in enumerate(pages):
         dst = OUT / f'{p["slug"]}.md'
         dst.parent.mkdir(parents=True, exist_ok=True)
@@ -310,6 +379,8 @@ def main():
         zh = re.search(r'^zh_url: .+$', old, re.M)      # 中文发布脚本补的，重跑英文时留着
         fm = ['---', 'layout: spurgeon-psalms-chapter', 'book_id: psalms', f'book_name: "{BOOK}"',
               f'title: "{p["title"]}"', f'date: {m.group(1) if m else stamp}']
+        if p.get('print_title'):
+            fm.append(f'print_title: "{p["print_title"]}"')
         if i:
             fm += [f'prev_url: "{BASE}/{pages[i-1]["slug"]}/"', f'prev_label: "{pages[i-1]["title"]}"']
         if i + 1 < len(pages):
