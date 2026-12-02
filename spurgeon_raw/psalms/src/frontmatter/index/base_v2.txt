@@ -1,0 +1,511 @@
+12	Abenezra, 99, 151
+12	Adkins, Richard, 111
+12	Adams. Thomas (1614), 12, 110, 128, 149, 151, 163, 164, 171, 173, 185, 212, 216, 229, 255, 371, 426, 442, 444, 445
+12	Zischylus, 317
+12	Ainsworth, Henry (—1622), 20, 163, 169, 201, 235, 269, 274, 361, 407, 409
+12	Airay, Henry (1560—1610), 112
+12	Alexander, Joseph Addison (1850), 111, 123, 127, 315, 410, 438, 440, 441, 444, 457
+12	Alexander, William Lindsay (1862), 244
+12	Alexander, Thomas (1861), 460, 464, 471, 474, 477
+12	Alford, Henry (1810—1871), 366
+12	Alleine, Richard (1611—1681), 83, 96, 144
+12	Ambrose (340—397). 172, 202, 342, 386, 459
+12	Ambrose, Isaac (1592—1674), 29, 398
+12	Anderson, James (1846), 163, 205, 474
+12	Andrewes, Lancelot (1555—1626), 400
+12	Aquinas, Thomas (1224—1274), 123, 293
+12	Aristotle, 209
+12	Arndt, John (1555—1621), 82
+12	Arnot, William (1858), 184
+12	Arvieux, Laurent d’ (1635—1702), 144
+12	Arvine, K. (1859), 26, 422
+12	Ash, Simeon (1642), 85, 86
+12	Athanasius, 310, 366, 367
+12	Augustine (353—429), 10, 16, 102, 103, 110, 123, 124, 128, 129, 149, 166, 173, 211, 307, 372, 375, 399, 425, 438, 442, 480
+12	Avrillon, Jean Baptiste Elias (1652—1729), 7, 8, 233
+12	Ayguan, Michael (1416), 181, 387
+12	Bacon, William Thompson, 125
+12	Baker, Sir Richard (1568-1645), 7, 9, 16, 17, 20, 21, 58, 59, 60, 61, 114, 123, 142, 148, 154, 227, 228, 229, 230, 233, 234, 236, 237, 459, 461, 463, 465, 466, 470, 473, 477
+12	Ball, John (1585—1640), 130, 152, 464
+12	Barclay, John (1734—1798), 39
+12	Barlow, John (1618), 258
+12	Barnes, Albert, (1798—1870), 13, 30, 42, 109, 111, 166, 232, 346, 409, 421
+12	EX
+12	) OR REFERRED Tw
+12	Barth, T. C. (1865), 213, 386
+12	Basil (826—379), 40, 44, 142
+12	Bate, Julius (1711—1771), 407
+12	Baylie, Robert (1643), 203
+12	Bayne, Paul (—1617), 448
+12	Baxter, Richard (1615—1691), 78, 423
+12	Beddome, B. (1717—1795), 50, 161 (Poetry)
+12	Bellarmine, Robert (1542—1621), 18, 406
+12	Benmohel, N. L. (1847), 271
+12	Bernard (1091—1157), 7, 59, 247, 307, 386
+12	Bible, Berleb., 207
+12	Bible, Pocket Commentary (1836), 211
+12	Biblical Treasury, The, 132
+12	Biddulph, Thomas Tregenna (1763—1838), 459, 465, 477
+12	Bingham, Charles H. (1836), 101, 114
+12	Binney, Thomas (1869), 145
+12	Binnie, William (1870), 94, 128, 141, 165 6, 298, 360, 386, 410
+12	Blackerby, Samuel (1673), 293
+12	Blunt, J. J. (18—), 236
+12	Bogan, Zachary (1625—1659), 56, 143, 306, 317
+12	Bogue, David (1750—1825), 331
+12	Bolton, Robert (1572—1631), 217
+12	Bonar, Andrew A. (1859), 151, 162, 384, 397, 410, 437
+12	Bonar, Horatius (1847), 190 (poetry), 254
+12	Boothroyd, Benjamin (—1836), 442
+12	Bouchier, Barton (1855), 200, 292, 437, 441
+12	Bowes, G. 6. (1860), 29, 60
+12	Boys, John (1560—1643), 363, 370, 378, 397 398, 399, 401, 472
+12	Bradbury, Charles (1785), 6, 80
+12	Bradford, John (1510—1555), 142
+12	Bridge, William (1600--1670), 323
+12	Bromiardus, Johannes de (1485), 293
+12	Brooks, Thomas (1608—1680), 37, 55, 58, 166, 169, 172, 184, 208-9, 258, 274, 276, 310, 319, 346, 350
+12	Browning, Robert (1849), 80
+12	Bruce, Robert (1559—1631), 269, 282
+12	Buffon, Comte de (1707—1788), 129
+12	Bunyan, John (1628—1688), 191, 202, 282 284 (poetry), 31 ¢
+13	Burder, George (1838), 126, 409
+13	Burder, Samuel (1839), 183, 253, 272, 408
+13	Burgess, Danie] (1645—1712-13), 443
+13	Burke, Edmund (1730—1797), 253
+13	Burns, James D. (1823—1864), 204-5
+13	Burton, William (1602), 294-5, 296, 297
+13	Burroughs, Jeremiah (1599—1646), 370
+13	Burroughs, Thomas (1657), 245
+13	Bush, George (1794—, 128
+13	Buxtorf, John (1564—1629), 170
+13	Byfield, Nicholas (1579—1622),. 199
+13	Bythner, Victorinus (—1670), 271, 360, 418
+13	Calamy, Edmund (1600—1666), 133
+13	Calmet, Augustine (1672—1757), 52, 359
+13	Calvin, John (1509—1564), 14, 19, 28, 40, 43, 52, 72, 78, 79, 81, 93, 129, 132, 167, 170, 205, 206, 234, 235, 255, 270, 272, 289, 293, 294, 296, 343, 400, 47 @, 471, 473
+13	Cameron, Richard (1680), 390
+13	Capel, Richard (1586—1656), 291
+13	Carbone, Ludovic de, 200
+13	Carlyle, Thomas (18—), 77
+13	Carmichael, Alexander (1677), 101
+13	Carter, Charles (1869), 111, 244
+13	Cartwright, Christopher (1602—1658), 74
+13	Caryl, Joseph (1602—1673), 38, 40, 43, 44, 130, 170, 179, 181, 211, 228, 345, 372, 389, 400, 418, 419, 420, 423, 424, 428, 441, 443, 444, 445, 483
+13	Caswall, Edward (1861), 375
+13	Cawdray, Robert (1609), 40, 77, 111
+13	Chalmers, Thomas (1780—1847), 21, 290, 457
+13	Chandler, Samuel (1693—1766), 52, 53, 57, 61, 142, 152, 458, 459, 464, 465, 467, 474, 477, 481, 482, 484
+13	Chardin, Sir John (1643—1713), 364
+13	Charnock, Stephen (1628—1680), 84, 98, 278, 441, 445
+13	Cheynell, Francis (1645), 427
+13	Christian Treasury, The (1848), 111, 146
+13	Christophers, S. W. (1866), 384
+13	Chrysostom (847—407), 77, 123, 148, 306
+13	Clarke, Adam (1760—1832), 13, 19, 52, 53, 72, 97, 107, 126, 131, 133, 134, 147, 151, 211, 272, 289, 291, 344, 385, 397, 399, 458, 459, 464, 469, 4 o 2
+13	Clarke, Samuel (1499--1682), 142, 313
+13	Clarke, Samuel (1673—1729), 38
+13	Clarkson, David (1621—1686), 19, 127, 146, ! 183, 207, 213, 277, 278, 343, 427
+13	Cobbet, Thomas (1608—1686), 15, 59, 256
+13	Cocceius, John (1603—1669), 52, 126
+13	Coetlogon, Charles de (1775), 458, 460, 477
+13	Cole, Thomas (1627—1697), 235
+13	Collinge, John (1623—1690), 312, 323, 387
+13	Colvill, William (1655), 185
+13	wx
+13	Conybeare, W. J. (1856), 105
+13	Coombs, Jessie (1867), 235
+13	Coore, Richard (—1687), 361, 369, 378, 389
+13	Cowper, William (1566—1619), 466, 468, 469, 471, 476
+13	Cox, Frances Elizabeth (1864), 204
+13	Crabbe, George (1754—1832), 291
+13	Crates, 423
+13	Craven, Isaac (1630), 102, 162
+13	Cresswell, Daniel (1776—1844), 82, 162, 170, 186, 209, 270, 272, 294, 344, 408, 442
+13	Crichett, George (1870), 76
+13	Cruso, Timothy (1657—1697), 15, 13 %, 185
+13	Culverwell, Nathanael (—1650), 306
+13	Cyprian, 216
+13	Cyclopaedia, Kitto’s Biblical, 101, 244, 359
+13	D., J. (1608), 420
+13	‘ Daily Telegraph ” (1869), 145
+13	Damiano, Peter (988—1072), 152
+13	Davenant, John (1562—1641), 399
+13	Davidson, David (1836), 211
+13	Davies, Benjamin (1870), 236
+13	Davies, Sir John (1569—1626), 145, 172, 182, 253
+13	Davey, Dr., 364
+13	Day, John (1609), 10
+13	De Burgh, William (1860), 128, 203, 341
+13	Defoe, Daniel (1663—1731), 280
+13	Delitzsch, Franz (1869), 167, 214, 236, 277 370, 410
+13	De Rossi, John Bernard (1784), 327
+13	De Wette, Wilhelm (1850), 346
+13	Dickson, David (1583—1662), 29, 72, 75, 80 83, 115, 145, 179, 181, 186, 202, 207, 277, 279, 292, 293, 343, 347, 348, 365, 370, 375
+13	Dimock, Henry (1791), 471
+13	Diodati, John (1576—1649), 41, 52, 77, 125, 200, 278, 367, 444
+13	Donne, John (1573—1631), 107, 108, 109, 110, 114, 227-8, 230
+13	Doolittle, Samuel (1693), 132
+13	Doolittle, Thomas (1630—1707), 132
+13	Duncan, Mary (1825—1865), 55, 210, 23 f
+13	Dunlop, William (1692—1720), 84, 142, 271, 329, 331, 425
+13	Duns, John (1868), 127, 214, 465
+13	Duppa, Brian (1588—1662), 311
+13	Durant, John (1620—), 323
+13	Eadie, John (1868), 101
+13	Edwards, John (1637—1716), 418
+13	Edwards, Jonathan (1703—1758), 180, 181 187, 390, 392
+13	Elwin, Fountain (1842), 106
+13	Ephraem Syrus (—379), 148
+13	Epiphanius, 296
+14	“ rasmus, Pesiderus (1467—1536), 75
+14	Erskine, Ralph (1685—1752), 20, 274, 385, 386, 392
+14	Estwick, Nicholas (1644), 254
+14	Estey, George (1603), 468, 476
+14	Eusebius, (267—338), 289, 344
+14	Euthymius Zigalenus, 216 \
+14	vans, James Harrington (1785—1849), 98
+14	Ewald, Henrich, 244, 370
+14	Farindon, Anthony (1596—1658), 206, 218
+14	Fenner, William (1600—1640), 444
+14	Ficino, Marsilio (1433—1 19), 148
+14	Firmin, Giles (1617—1697), 232
+14	Fisher, John (1459—1535), 114
+14	Flavel, John (1627—1691), 58, 82, 275, 345, 347, 367, 374
+14	Fletcher, Giles (1588—1623), 398
+14	Forbes, A. P. (1857), 228-9, 457
+14	‘ Four Friends ” (1867), 386
+14	Fowler, Christopher (1610—1678), 29, 112
+14	Frame, James (1869), 270, 271, 276, 277, 278, 279, 282
+14	Frank, Mark (1613—1664), 273, 362
+14	Francis, Philip (1765), 40
+14	French, W. & Skinner, G. (1842), 445, 469
+14	Fry, John (1842), 209, 307
+14	Fuller, Andrew (1754—1815), 185
+14	Fuller, Thomas (1608—1661), 110, 152, 292 446, 460
+14	Gadsby, John (1862), 171, 255, 270, 308
+14	Gataker, Thomas (1574—1654), 130, 148 426
+14	Geier, Martin (1614—1681), 72, 124, 151, 277, 279, 294, 397, 437, 441, 444, 482
+14	Genebrard, Gilbert (1537—1597), 151, 181
+14	Gerhard, Paul (1606—1676), 203-4
+14	Gesenius, F. H. W. (1786—1842), 370, 409
+14	Gill, John (1697—1771), 133, 141, 144, 148, 166, 168, 205, 289, 346, 386, 437, 443, 444
+14	Gilpin, Richard (1677), 56
+14	Ginsberg, Christian D. (1863), 184
+14	Gipps, George (1645), 442
+14	Glascock, John (1659), 208, 209
+14	Good, John Mason (1764—1827), 423
+14	Goodwin, John (1593—1665), 149
+14	Goodwin, Thomas (1600—1679), 15, 272, 275, 279, 292, 371, 463, 464, 475
+14	Gore, J. (1633), 214-5
+14	Gotthold (see Scriver)
+14	Gouge, Win. (1575—1653), 29, 71, 230, 375
+14	Gray, Andrew (1805—i 861), 11
+14	Gregory, 101
+14	Greenhill, William (1591—1677), 104, 182, 186, 210
+14	Grenada, Lewis de (1504—1528), 170
+14	Griffith, Matthew (1633), 212
+14	G 4 \ x
+14	Grotius, Hugo (1583—1645), 128
+14	Gurnall, William (1617—1679), 13, 45, 81, 83, 99, 100, 103, 104, 142, 171, 247, 254, 257, 312, 313, 320, 342, 391, 420, 440, 445, 470, 483
+14	Guyon, Jeanne Bouvier de la Mothe (1548—1717), 373
+14	Hall, Joseph (1574—1646), 388, 392
+14	Halyburton, Thomas (i / 74—1711), 167
+14	Hamilton, James (1814—1867), 37
+14	Hammond, Henry (1605—1660), 28, 75, 152, 272, 294, 384, 408
+14	Hapstone, Dalman (1867), 141, 184, 370
+14	Hardy, Nathanael (1618—1670), 82, 101, 103, 104, 147, 148, 200, 202, 215, 236, 249, 460
+14	Hare, Francis (1740), 183, 419
+14	Harmer, Thomas (1715—1788), ' 101, 346, 483
+14	Harpur, George (1862), 360, 361, 362, 365, 366, 369, 378
+14	Hart, Joseph (1762), 267 (Poetry)
+14	Hawker, Robert (1753—1827), 145, 361, 375
+14	Hayward, Sir John (1560—1627), 114
+14	Hengstenberg, E. W. (1845), 56, 125, 126, 145, 207, 269, 344, 348, 408
+14	Henry, Matthew (1662—1714), 80, 59, 80, 83, 147, 148, 201, 214, 259, 260, 278, 296, 361, 376, 397, 407, 447
+14	Herbert, George (15931632), 253, 310
+14	Hervey, James (1713-14—1748), 204
+14	ILeywood, Oliver (1629—1702), 170, 308
+14	Hieron, Samuel (1572—1617), 428, 462, 476
+14	Hilary, 102
+14	Hildersham, Arthur (1563—1631), 477
+14	Holdsworth, Richard (1590—1649), 131
+14	Holy David and his Old English Translators Cleared [Anon.] (1706), 361
+14	Homes, Nath. (—1678), 327, 328, 330, 332
+14	Hood, E. Paxton (1865), 79, 292, 330
+14	Hopkins, Ezekiel (1683—1690), 172, 427
+14	Horace, 40, 152
+14	Horne, George (1730—1792), 29, 39, 42, 60, 150, 207, 213, 255, 269, 289, 294, 397, 408, 482
+14	Horsley, Samuel (1733—1806), 17, 44, 110, 121, 368, 387, 444, 445
+14	Horton, Thomas (——1673), 15, 16, 307, 308, 313, 316, 319,, 321 $ 322, 322, 323, 462, 475
+14	Howe, John (1630—1705), 45, 201, 202, 318 409
+14	Howson, J. 8. (1856), 105
+14	Hughes, Joseph (1822), 257-8
+14	Hugo, Cardinal, 342
+14	Huntingdon, William (1744—1813), 316
+14	Huss, John (1376—1415), 72
+14	Hyde, Edward (1658), 362
+15	K INDE
+15	Irengous, 21 b
+15	Isidore, 200, 442
+15	Jackson, Arthur (1593—1666), 205, 211, 231, 245, 270, 293, 344, 360, 365, 373, 465, 481
+15	Jackson, William (1870), 259 475
+15	Jacobus, Cajetanus (1469—1534), 106
+15	Jamieson, John (1758—1838), 179, 180, 187
+15	Janeway, James (1636—1674), 82, 150, 209
+15	Jay, William (1769—1853), 60, 104, 131, 133, 134, 218, 219, 260, 280, 322, 392, 411
+15	Jebb, John (1846), 179, 226, 360, 480
+15	Jermin, Michael (—1659), 211
+15	Jerome (831422), 40, 44, 72, 170, 205, 250, 296, 365, 472
+15	Jewell, John (1522—1571), 80
+15	Jones, William (1726—1800), 217
+15	Justin Martyr, 123
+15	Keble, John (1792—1866), 425
+15	Ken, Thomas (1637—1710-11), 20
+15	Kennicott, Ben. (1718—1783), 327, 408, 419
+15	Kennedy, Benjamin Hall (1860), 419
+15	Kimchi, David (—1240), 166, 362, 443
+15	King, John (1559—1621), 59, 247-8
+15	Kinwellmersh, 112
+15	Kitchin, John (1660), 129, 217
+15	Kitto, John (1804—1854), 255, 344
+15	Kollock, Henry (1822), 320
+15	La Combe, Father, 373
+15	Lake, Arthur (—1626), 103, 477
+15	Lange, J. P. (1864), 74, 281, 295, 310, 315, 321, 330
+15	Lapide, Cornelius & (—1637), 399
+15	Larrabee, W. C. (1851), 391
+15	Lavington, Samuel (1726—1807), 329, 331
+15	Lawrence, Justiniani, 148
+15	Lawrence, Matthew (1657), 313, 468
+15	Laytielde, Edmund (1630), 200, 247, 248-9, 249-252, 253
+15	Lee, S. (1625—1691), 234, 271, 279, 378
+15	Lee, Samuel (1783—1852), 28
+15	Leifchild, John (1860), 26, 424
+15	Leighton, Robert (1611—1684), 95, 99, 104, 114, 244, 247, 248, 253, 256, 260
+15	Lightfoot, John (1602—1675), 54, 406
+15	Littleton, Adam (1627—1694), 460
+15	Lockyer, Nicholas (1612—1684-5), 233
+15	Lorinus, John (1569—1634), 95, 106, 311
+15	Love, Christopher (1618—1651), 102, 226, 248, 311, 314, 315
+15	Lowth, Robert (1710—1787), 226, 419
+15	Luther, Martin (1483—1546), 72, 95, 210, 217, 371, 377, 384, 387, 461, 476
+15	M., D. (1678), 18
+15	Macgregor, Duncan (1869), 374, 377
+15	Ke
+15	Mc Cheyne, Robert Murray (1813—1843), 36, 40, 41, 43, 471
+15	Malan, Caesar, 279
+15	Mant, Richard (1776—1849), 180, 444, 232 370, 466, 483
+15	Manton, Thomas (1620—1677), 96, 97, 212-18, 256, 349, 421
+15	Marbury, Edward (1649), 55, 152
+15	March, Henry (1823), 309, 310, 312, 313, 314, 315, 317, 318, 321, 322, 323, 328, 331
+15	Marshall, Nathanael (1731), 187
+15	Massillon, Jean Baptiste (1663—1742), 27, 28, 38, 39, 43
+15	Mayer, John (1653), 18, 72, 342
+15	Mede, Joseph (1586—1638), 273
+15	Melancthon, Philip (1497—1560), 72, 217
+15	Melvill, Henry (1837), 109, 113
+15	Merrick, James (1720—1769), 17, 273
+15	Mestral, Armand de, 384
+15	Metastasio, Pietro (1698—1782), 167
+15	Michaelis, John Henry (1668—1738), 419
+15	Milton, John (1608—1674) 408
+15	Moll, Carl Bernard (1869), 278
+15	Mollerus, D. H. (1639), 125, 145, 184
+15	Monastier, Antoine (1859), 80
+15	Montague, M. (1844), 95
+15	Montanus, B. Arias (1527—1598), 311, 407
+15	Montgomery, James (1771—1854), 39
+15	Morier, J. P. (1801), 364
+15	Morison, John (1829), 166, 247, 316, 329, 385, 419, 463, 466
+15	Mossom, Robert (1657), 10, 58, 201
+15	Mudge, Zachary (1744), 180
+15	Muis, Simon de (1587—1644), 17, 151, 186, 399, 437, 441
+15	Munster, Sebastian (1489—1552), 182
+15	Murcot, John (1657), 465
+15	Nalton, James (1664), 150
+15	Neale, John Mason (1860), 58, 77, 95, 106, 123, 142, 144, 147, 181, 289, 293, 306, 386, 397, 418, 443
+15	Ness, Christopher (1621—1705), 307, 464
+15	Newton, Adelaide (1824—1854), 60
+15	Nicholls, Benjamin Elliott (1858), 172
+15	Nicholson, W. (—1671), 179, 376, 407, 408
+15	Nouet, James (1847), 172
+15	Noyes, George R. (1846), 294
+15	Offor, George (1862), 427
+15	Offord, John (1868), 329
+15	Origen, 216, 254, 409
+15	Orton, Job (1717—1783), 365
+15	Owen, John (1616—1683), 276, 409, 411
+15	Page, Samuel (1646), 101, 244, 459, 460, 462, 467, 472, 473, 475, 477
+16	INI
+16	Paley, William (1743—1805), 126
+16	Parkhurst, John (1728—1797), 201, 407
+16	Parr, Elnathan (1651), 331
+16	Parre, Richard (1617—1691), 216
+16	Parsons, Benjamin (1797—1855), 292
+16	Patrick, Symon (1626—1707), 204
+16	Paxton, George (1762—1837), 44, 255, 364, 385, 389
+16	Payson, Edward (1783—1827), 364, 366, 377
+16	Pearce, Edward (1673), 362
+16	Peden, Alexander (1682), 146, 345
+16	Pennington, John (1656), 202, 206
+16	Perkins, William (1558—1602), 95, 254, 445
+16	Perowne, J. J. Stewart (1864), 72, 130, 165, 171, 182, 184, 185, 233, 274, 277, 292, 296, 305, 315, 328, 343, 348, 426, 438, 474, 482
+16	Peters, Hugh (1645), 84
+16	Phillips, George (1846), 327
+16	Philpot, J. C. (1802—1869), 231-2
+16	Pierson, Thomas (1570—1633), 12, 17, 21
+16	Pinchbeck, Edmund (1652), 186
+16	Pineda, John de (1577—1637), 125
+16	Pinke, William (1631), 129
+16	Piscator, John (1546—1626), 184, 464
+16	Pitcairn, David (1846), 368, 378
+16	Pitman, J. R. (1846), 149
+16	Pitts, Joseph (1704), 346
+16	Plain Commentary, A (1859), 408
+16	Playfere, Thomas (1604), 56, 105, 113, 144 }
+16	Pledger, Elias (1677), 57
+16	Pliny, 109, 236
+16	Plumer, William §. (1867), 7, 8, 72, 179, 187, 205, 233, 253, 293, 305, 330, 343, 370, 397, 408, 447, 457, 481
+16	Plumptre, H. H. (1870), 296
+16	Pollok, Robert (1799—1827), 176, 181
+16	Polycarp, 72
+16	Pool, Matthew (1624—1679), 13, 247, 254, 256, 296, 344, 345, 363, 397, 438, 444, 459
+16	Pope, Alexander (1688—1744), 10
+16	Porter, Ebenezer (1834), 256
+16	Porter, J. L. (1867), 407
+16	Power, Philip Bennet (1862), 26
+16	Preston, John (1587—1628), 56, 375
+16	Pridham, Arthur (1869), 270, 457
+16	Propertius, 427
+16	Psalter, An old, 147
+16	Pusey, E. B. (1853), 254, 469
+16	Quarles, F. (1592—1644), 71, 75, 76, 419
+16	Ranew, Nathanael (—1672), 81, 246
+16	Raworth, Francis (1656), 291
+16	Rees, John, 26
+16	Reeve, J. W. (1860), 100, 114
+16	Reland, Hadriau (1676—1718), 169, 408
+16	Reyner, Edward (1600—1670), 244
+16	Reynolds, Edward (1599--1676), 79, 400, 401
+16	Reynolds, William (1657), 249
+16	Richardson, John (—1654), 406
+16	Rivet, Andrew (1572—1651), 234, 367
+16	Robertson, Frederick William (1816—1853), 320, 459, 475
+16	Rogers, George (1870), 258, 259, 260, 280, 281, 350, 376, 377, 392, 401, 410-411, 428, 447, 448, 474, 476-6
+16	Rogers, Mrs. (1856), 255
+16	Rogers, Samuel (1763—1855), 290
+16	Rogers, Timothy (1660—1729), 54, 60, 82, 309
+16	Row, John (1677), 364
+16	Russell, Michael (1781—1848), 101, 370
+16	Rutherford, Samuel (1600—1661), 27, 143, 255, 362
+16	“ Sacramental Meditations on Psalm xvii. ” (1843), 6
+16	Salter, H. G. (1840), 7, 320
+16	Sanderson, Robert (1587—1662-3), 17, 18:
+16	Sandys, George (1577—1643), 77
+16	Saurin, James (1677—1730), 121, 123
+16	Scot, James (—1773), 12, 400, 438
+16	Scott, Thomas (1747—1821), 201, 209
+16	Scriver, Christian [Gotthold] (1629—75, 81, 245-6
+16	Secker, Thomas (1693—1768), 201
+16	Secker, William (1660), 8, 19, 58, 82, 145, 253, 345, 387, 398
+16	Sedgwick, Obadiah (1600—1658), 16 ”
+16	Sedgwick, William (1609—1668), 182
+16	Segerson, Jeroninus (1551), 183
+16	Seneca, 148, 206, 399
+16	Shakspeare, W. (1564—1616), 78, 215, 253
+16	Sheffield, John (1654), 9, 373
+16	Sibbes, Richard (1577—1635), 7, 8, 10, 1 », 12, 14, 16, 21, 128, 308, 318, 319, 323, 330, 331, 422
+16	Sibree, J. (1830), 439-40
+16	Simeon, C. (1759—1836), 31, 61, 173, 187
+16	Skinner, G. (see French)
+16	Skinner, Robert (—1670) 18
+16	Smiles, Samuel, 320
+16	Smith, David (1792—1867), 143
+16	Smith, Henry (1560—1591), 151, 294, 310 ¢ 313, 468
+16	Smith, James (1802—1862), 61, 218, 391
+16	Smith, J. Denham (1860), 320
+16	Smith, Samuel (1588—), 459, 476
+16	Smyth, Zephaniah (1647), 167-8
+16	Socrates, 244
+16	Sophocles, 253
+16	Spalding, John (1703), 150
+16	Spectator, The, ” 127
+16	Spencer. John (—1654), 55, 79, 133, 200
+17	Spring, Gardiner, 216-17
+17	Spurstowe, William (—1666), 112
+17	Squire, Samuel (1714—1766), 297
+17	dianley, Arthur Penrhyn (1864), 465
+17	Steele, Richard (—1692), 12, 213, 360 Stems and Twigs for Sermon Framework ” (1869), 87
+17	Stoughton, John (—1639), 9, 79
+17	Streat, William (1654), 348
+17	Strickland, John (1601—1670), 387-8
+17	Strigelius, Victorinus (1524—1569), 291, 457
+17	Struther, William (1633), 9, 57, 181, 236, 244-5, 391, 446
+17	Stuart, Moses (1780—1852), 274
+17	Stuckley, Lewis (—1687), 370
+17	Sturm, Christopher ©. (1750—1786), 125
+17	Sutton, Christopher (—1692), 245
+17	Swinnock, George (1627—1673), 149, 183, 208, 310, 409, 423, 442, 464
+17	Sylvester, Matthew (1636—1708), 321
+17	Symonds, Joseph (1639), 129, 233, 254
+17	Symson, Archibald (1638), 94, 97, 100, 107, 111, 114, 237, 458, 460, 464, 467, 476
+17	Targum, 209, 316
+17	Taylor, Jeremy (1613—1667), 9, 293
+17	Taylor, Thomas (1576—1632), 96, 100, 101, 107, 108, 114
+17	Teat, Faithful (1656), 247, 422
+17	Tertullian, 80, 200, 256
+17	Theodoret (893—457), 103, 409
+17	Thevenot, Melchizedek (1621—1692), 144
+17	Tholuck, Augustus F. (1856), 37, 145, 342, 375, 465
+17	Thomé de Jesu, Fra (—1582), 73-4, 470
+17	Thomson, Andrew (1826), 327
+17	Thomson, James (1700—1748), 34, 35 (Poetry)
+17	Thomson, W. M. (1859), 306, 316, 407, 466
+17	Trapp, John (1611—1669), 17, 18, 27, 30, 37, 38, 40, 44, 72, 105, 125, 129, 130, 148, 149, 151, 164, 167, 172, 181, 200, 202, 207, 212, 213, 217, 242, 255, 273, 301, 342, 343, 361,, 362 $ 52, 388, 391, 399, 407, 437, 438, 441, 457, 468, 481, 482 Troughton, William (1656), 367, 373, 374, 375, 378
+17	Tuckney, Anthony (1599—1670), 77
+17	Tymme, Thomas (1634), 200, 205, 421, 425
+17	Udall, Ephraim (1642), 46
+17	Underhill, E. B. (1850), 347
+17	Vatablus, Francis (1545), 171
+17	DEX
+17	Venema, Hermann (1697—1787), 146, 167 294, 437, 443, 444, 481, 482, 484
+17	Verschoyle, Hamilton (1843), 77
+17	Victorinus, Hugo, 399
+17	Vinet, Alexander Rodolph (1797—1847), 60
+17	Virgil, 389
+17	Volney, Constantine F. C., Comte de (1755—1820), 41
+17	Votier, J. (1652), 423
+17	Wagner, George (1862), 10
+17	Walford, William (1837), 169, 211, 231, 477
+17	Walton, Isaac (1593—1683), 206
+17	Waterland, Daniel (1683—1740), 149
+17	Watson, Thomas (1660), 8, 17, 27, 60, 96, 104, 113, 123, 149, 213, 229, 246, 247, 292, 347, 423, 446
+17	Watts, Isaac (16741748), 307, 308, 321, 437
+17	Webbe, George (1613), 378
+17	Weemse, John (—1636), 127
+17	Weiss, Benjamin (1856), 171, 226-7, 343
+17	Welch, John (1576—1622), 462
+17	Wells, John (—1676), 124, 399
+17	Wesley, Charles (1708—1788), 385
+17	Wesley, John (1703—1791), 8
+17	Westfield, Thomas (1644), 215
+17	Westminster Assembly’s Annotations, 370
+17	White, Henry Kirke (1785—1806), 107
+17	Whitecross, John (); 112
+17	Whitefield's, George (1714—1770), 377
+17	Whitlock, John (1658), 216
+17	Wilberforce, Samuel (1849), 218
+17	Wilcocks, Thomas (1586), 200, 210, 236, 344, 398
+17	Wilcox, Daniel (1676—1733), 13, 72-3, 87
+17	Willett, Andrew (1562—1621), 378
+17	Willison, John (1680—1750), 20
+17	Wilson, John (1847), 37, 135
+17	Wilson, W. (1860), 30, 82, 206, 209, 213, 214, 274, 291, 293, 296, 348, 421, 467, 469, 470, 473
+17	Witsius, Hermann (1636—1708), 231, 372
+17	Wood, J. G. (1869), 389
+17	Wordsworth, Christopher (1868), 40, 42, 44, 52, 74, 123, 144, 152, 182, 200, 279, 342, 344, 359, 361, 365, 398, 424, 469
+17	Wouter of Stoelwyk (1541), 209
+17	Young, Edward (1681—1765), 2
+17	Young, Richard (1655), 128, 146
+17	Zinzendorf, Count Nicholas Louis (1684 ~ 1760), 362

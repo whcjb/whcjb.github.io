@@ -95,7 +95,7 @@ def sec_zh(slug: str, title: str) -> str:
 def body_of(slug: str) -> str:
     t = (SRC / f'{slug}.md').read_text(encoding='utf-8')
     t = t.split('\n---\n', 1)[1].strip() if t.startswith('---\n') else t.strip()
-    t = re.sub(r'^<div class="td-fm">.*?\n\n', '', t)        # 卷首书名页（英文独有），不送翻译
+    t = re.sub(r'(?ms)^<div class="td-fm">.*?(?:\n\n|\Z)', '', t).strip()   # 书名页、作者索引（英文独有），不送翻译
     return re.sub(r'<em>([^<>]*)</em>', r'*\1*', t)            # 斜体转星号，模型按星号对位
 
 

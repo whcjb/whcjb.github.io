@@ -126,6 +126,21 @@ layout: default
 .spurgeonps-wrap .td-tp .tp-year { font-size: clamp(10px, 2.2vw, 14px); font-variant-numeric: oldstyle-nums; }
 .spurgeonps-wrap .td-tp .tp-rule + .tp-ital { margin-top: .4em; }
 .spurgeonps-wrap .td-tp .tp-year + .tp-ital { margin-top: .5em; }
+.spurgeonps-wrap .td-half { padding: clamp(60px, 14vw, 130px) 12px; }
+.spurgeonps-wrap .td-tp .tp-half { font-size: clamp(13px, 3vw, 20px); letter-spacing: .14em; }
+.spurgeonps-wrap .td-verso { padding: clamp(60px, 14vw, 130px) 12px clamp(18px, 4vw, 30px); }
+.spurgeonps-wrap .td-verso .tp-ital { margin-top: 0; font-size: clamp(9px, 1.9vw, 12.5px); line-height: 1.5; }
+/* 作者索引：照印本双栏、悬挂缩进、字母组间空一行 */
+.spurgeonps-wrap .td-ix { font-family: "Old Standard TT", Georgia, serif; margin: 8px 0 30px; }
+.spurgeonps-wrap .td-content .td-ix p { margin: 0; text-indent: 0; text-align: left; }
+.spurgeonps-wrap .td-content .td-ix p.ix-h { text-align: center; font-size: 1.9em; letter-spacing: .12em; line-height: 1.2; }
+.spurgeonps-wrap .td-content .td-ix p.ix-sub { text-align: center; font-size: .78em; letter-spacing: .1em; margin-top: .4em; }
+.spurgeonps-wrap .td-content .td-ix p.tp-rule { width: 70px; border-top: 1.5px solid currentColor; margin: 1.1em auto 1.4em; }
+.spurgeonps-wrap .td-ix .ix-cols { columns: 2; column-gap: 2.2em; column-rule: 1px solid rgba(128,128,128,.45);
+  font-size: .9em; line-height: 1.45; }
+.spurgeonps-wrap .td-content .td-ix .ix-cols p { padding-left: 1.4em; text-indent: -1.4em; break-inside: avoid; }
+.spurgeonps-wrap .td-content .td-ix .ix-cols p.ix-g { margin-top: 1em; }
+@media (max-width: 640px) { .spurgeonps-wrap .td-ix .ix-cols { columns: 1; } }
 .spurgeonps-wrap .td-content p.td-poem { margin-left: 15%; text-align: left; }
 .spurgeonps-wrap .td-content p.td-close { margin-left: 35%; text-align: left; }
 .spurgeonps-wrap .td-sig { font-family: "Brush Script MT", "Snell Roundhand", cursive; font-size: 1.5em; }

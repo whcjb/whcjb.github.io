@@ -16,7 +16,8 @@ manual_fixes.tsv：Spurgeon Archive 页面编码丢字（U+FFFD）的补字表�
 各卷书名页与序（/preface/ = 第 1 卷，/vol2/…/vol7/，各排在该卷首篇之前）：src/frontmatter/。第 1 卷序言仍取 Archive；
 第 2–7 卷序言 = archive.org 扫描件（scans.txt，伦敦 Passmore & Alabaster 版，第 1–2 卷只有 Marshall Bros 版）的 tesseract
 底稿 ocr/base_vN.txt + 逐页读图核过的改正表 fixes.tsv（读图账 ledger.tsv）；书名页下半见 titles.tsv。原书七卷均无献词。
-书名页连同「Preface」小标题包成一块 <div class="td-fm">，中文翻译 / 发布脚本按此剔除（英文独有）。
+半书名页、书名页（及背面）连同「Preface」小标题包成一块 <div class="td-fm">；序言后的作者索引另成一块 td-fm。
+中文翻译 / 发布脚本按此剔除（英文独有）。
 """
 import html
 import re
@@ -316,11 +317,34 @@ def fm_preface(v):
     return '\n\n'.join(out)
 
 
+# 书名页背面印刷所行：只第 1–2 卷（Marshall Brothers 印本）有；第 3 卷起所据印本书名页背面空白
+VERSO = {1: 'Alabaster, Passmore &amp; Sons,<br>Printers,<br>London and Maidstone.',
+         2: 'Alabaster, Passmore &amp; Sons,<br>Printers,<br>London and Maidstone.'}
+
+
+def author_index(v):
+    """卷首「INDEX OF AUTHORS QUOTED OR REFERRED TO.」：spurgeon_author_index.build(v)（OCR 底稿 + 逐叶读图改正表）。
+    照印本双栏、悬挂缩进，字母组之间空一行；整块一段（td-fm），中文侧剔除。"""
+    import spurgeon_author_index as AI
+    out, prev = [], None
+    for _, t in AI.build(v, check=False):
+        g = re.sub(r'^[^A-Za-zÆæ]+', '', t)[:1].upper().replace('Æ', 'A')
+        cls = ' class="ix-g"' if prev and g != prev else ''
+        prev = g
+        out.append(f'<p{cls}>{re.sub(r"&(?![a-z]+;)", "&amp;", t)}</p>')
+    return ('<div class="td-fm"><h2 class="td-sec" id="index">Index of Authors</h2><div class="td-ix">'
+            '<p class="ix-h">INDEX</p><p class="ix-sub">OF AUTHORS QUOTED OR REFERRED TO.</p><p class="tp-rule"></p>'
+            f'<div class="ix-cols">{"".join(out)}</div></div></div>')
+
+
 def vol_page(v, pref_html=None):
-    head = (f'<div class="td-fm"><h2 class="td-sec" id="title">Title Page</h2><div class="td-tp">{title_page(v)}</div>'
+    verso = f'<div class="td-tp td-verso"><p class="tp-ital">{VERSO[v]}</p></div>' if v in VERSO else ''
+    head = ('<div class="td-fm"><h2 class="td-sec" id="half">Half-title</h2>'
+            '<div class="td-tp td-half"><p class="tp-half">THE TREASURY OF DAVID.</p></div>'
+            f'<h2 class="td-sec" id="title">Title Page</h2><div class="td-tp">{title_page(v)}</div>{verso}'
             f'<h2 class="td-sec" id="pref">Preface</h2></div>')
     return dict(slug=VOL_SLUG[v], title=f'Preface to Volume {ROMAN[v]}',
-                html=head + '\n\n' + (pref_html if pref_html is not None else fm_preface(v)))
+                html=head + '\n\n' + (pref_html if pref_html is not None else fm_preface(v)) + '\n\n' + author_index(v))
 
 
 def build_pages():

@@ -36,7 +36,7 @@ def old_units(slug):
                        text=True, check=True).stdout
     keep = T.body_of
     T.body_of = lambda s: re.sub(r'<em>([^<>]*)</em>', r'*\1*', re.sub(
-        r'^<div class="td-fm">.*?\n\n', '', t.split('\n---\n', 1)[1].strip()))
+        r'(?ms)^<div class="td-fm">.*?(?:\n\n|\Z)', '', t.split('\n---\n', 1)[1].strip()).strip())
     try:
         return T.units_of(slug)
     finally:
