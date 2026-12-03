@@ -5,8 +5,8 @@ book_name: "Hutcheson on John"
 title: "Errata"
 subtitle: "George Hutcheson"
 date: 2026-10-16 13:38
-prev_url: "/hutcheson/john/21-24/"
-prev_label: "John 21:24–25"
+prev_url: "/hutcheson/john/21/"
+prev_label: "John 21"
 zh_url: "/hutcheson/john/zh/errata/"
 ---
 

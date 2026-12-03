@@ -8,7 +8,7 @@
 
 - 上下篇导航**只在已译的篇之间串**（指向未译的篇等于送读者去 404）。
 - date 取 zh_meta.json 里该篇**实际译完的时刻**；取不到才沿用已发布文件原值，再取不到才用当前时间。
-- 每章一页中文目录 zh/<章>.md（「历代解经」与对照抽屉按章号找页面），只列已译的段。
+- 正文整章一页 zh/<章>.md（2026-12-03 起与英文版同构，各段原样连排；「历代解经」与对照抽屉按章号找页面），只收已译的段。
 - 书的首页 /hutcheson/john/ 换成中文目录，英文目录在 /en/。**首页必须带上文本说明与
   「最后 29 个缺字记号逐条说明」表**——表由 publish_hutcheson_en.conj_table 从判读表生成，
   中英两个首页共用同一个函数，说法不会不一致。
@@ -88,43 +88,49 @@ def main():
                          check=True).stdout.strip()
     OUT.mkdir(parents=True, exist_ok=True)
 
-    for k, p in enumerate(names):
-        slug = p['slug']
-        path = OUT / f'{slug}.md'
-        date = meta.get(slug) or existing_date(path) or now
-        fm = ['---', 'layout: hutcheson-chapter', 'book_id: john',
-              f'book_name: "{BOOK_NAME_ZH}"', f'title: "{label(p)}"',
-              f'subtitle: "{subtitle(p)}"', f'date: {date}']
-        if 'ch' in p:
-            fm += [f'chapter: {p["ch"]}', f'verse_from: {p["v1"]}', f'verse_to: {p["v2"]}']
-        if k > 0:
-            q = names[k - 1]
-            fm += [f'prev_url: "/hutcheson/john/zh/{q["slug"]}/"', f'prev_label: "{label(q)}"']
-        if k + 1 < len(names):
-            q = names[k + 1]
-            fm += [f'next_url: "/hutcheson/john/zh/{q["slug"]}/"', f'next_label: "{label(q)}"']
-        fm += [f'en_url: "/hutcheson/john/{slug}/"', 'zh: true', '---']
-        body = clean((ZH_RAW / f'{slug}.md').read_text(encoding='utf-8'))
-        path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
-
-    # 每章中文目录页 + 章顶 verse-nav 数据
+    # 与英文版同构（2026-12-03 用户定）：卷首、书末各自成页，正文整章一页（各段原样连排）。
+    # 只收已译的段；一章一段都没译就不出该章页。
+    site = [p for p in names if 'ch' not in p and p.get('group') == 'front']
     nav = {}
     for ch in range(1, 22):
         secs = [p for p in names if p.get('ch') == ch]
         if not secs:
             continue
-        for p in secs:
-            body = (ZH_RAW / f'{p["slug"]}.md').read_text(encoding='utf-8')
+        bodies = [clean((ZH_RAW / f'{p["slug"]}.md').read_text(encoding='utf-8')) for p in secs]
+        for body in bodies:
             for v in re.findall(r'id="john-\d+-(\d+)"', body):
-                nav.setdefault(str(ch), []).append({'v': int(v), 'slug': p['slug']})
-        lst = '\n'.join(f'<li><a href="{{{{ site.baseurl }}}}/hutcheson/john/zh/{p["slug"]}/">'
-                        f'{label(p)}</a></li>' for p in secs)
-        fm = ['---', 'layout: hutcheson-chapter', 'book_id: john', f'book_name: "{BOOK_NAME_ZH}"',
-              f'title: "约翰福音第 {ch} 章"', f'subtitle: "{AUTHOR_EN}"',
-              f'date: {meta.get(secs[-1]["slug"], now)}', f'chapter: {ch}',
-              f'en_url: "/hutcheson/john/{ch}/"', 'zh: true', '---']
-        (OUT / f'{ch}.md').write_text('\n'.join(fm) + f'\n\n<ul class="hc-chtoc">\n{lst}\n</ul>\n',
-                                      encoding='utf-8')
+                nav.setdefault(str(ch), []).append({'v': int(v), 'slug': str(ch)})
+        # date：本章最后译完那一段的时刻
+        dates = [meta.get(p['slug']) for p in secs if meta.get(p['slug'])]
+        site.append(dict(slug=str(ch), ch=ch, v1=1, v2=secs[-1]['v2'], body='\n\n'.join(bodies),
+                         date=max(dates) if dates else (existing_date(OUT / f'{ch}.md') or now)))
+    site += [p for p in names if 'ch' not in p and p.get('group') == 'tail']
+
+    def zlabel(q):
+        return f'约翰福音第 {q["ch"]} 章' if 'ch' in q else label(q)
+
+    for k, p in enumerate(site):
+        slug = p['slug']
+        path = OUT / f'{slug}.md'
+        date = p.get('date') or meta.get(slug) or existing_date(path) or now
+        fm = ['---', 'layout: hutcheson-chapter', 'book_id: john',
+              f'book_name: "{BOOK_NAME_ZH}"', f'title: "{zlabel(p)}"',
+              f'subtitle: "{subtitle(p)}"', f'date: {date}']
+        if 'ch' in p:
+            fm += [f'chapter: {p["ch"]}', f'verse_from: {p["v1"]}', f'verse_to: {p["v2"]}']
+        if k > 0:
+            q = site[k - 1]
+            fm += [f'prev_url: "/hutcheson/john/zh/{q["slug"]}/"', f'prev_label: "{zlabel(q)}"']
+        if k + 1 < len(site):
+            q = site[k + 1]
+            fm += [f'next_url: "/hutcheson/john/zh/{q["slug"]}/"', f'next_label: "{zlabel(q)}"']
+        fm += [f'en_url: "/hutcheson/john/{slug}/"', 'zh: true', '---']
+        body = p['body'] if 'ch' in p else clean((ZH_RAW / f'{slug}.md').read_text(encoding='utf-8'))
+        path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
+    # 旧的按段页撤下（旧网址由 404.html 跳到整章页该节）
+    for f in OUT.glob('*-*.md'):
+        if re.fullmatch(r'\d+-\d+', f.stem):
+            f.unlink()
     (ROOT / '_data' / 'hutcheson_john_zh.json').write_text(
         json.dumps(nav, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 

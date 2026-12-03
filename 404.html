@@ -21,5 +21,10 @@ permalink: /404.html
 </header>
 
 <script>
+	// 已合并的旧网址：赫奇森约翰中英两版原按讲解段分页 /hutcheson/john/[zh/]<章>-<节>/，2026-12-03 起整章一页
+	(function () {
+		var m = location.pathname.match(/^(.*\/hutcheson\/john\/(?:zh\/)?)(\d+)-(\d+)\/?$/);
+		if (m) location.replace(m[1] + m[2] + '/#john-' + m[2] + '-' + m[3]);
+	})();
 	document.body.classList.add('page-fullscreen');
 </script>

@@ -23,10 +23,15 @@ layout: default
 {%- endcomment -%}
 
 {%- assign hc_ch = page.chapter | append: "" -%}
+{%- comment -%} 英文页照 1841 翻印本字体样式（.hc-print，见文末样式注释）；扉页（照 1657 手排）、勘误表不套。
+  中英两版都整章一页、同一套样式（2026-12-03）。 {%- endcomment -%}
+{%- assign hc_print = true -%}
+{%- if page.url contains '/title/' or page.url contains '/errata/' -%}{%- assign hc_print = false -%}{%- endif -%}
+{%- if page.chapter and page.verse_from == nil -%}{%- assign hc_print = false -%}{%- endif -%}
 {%- if page.zh -%}{%- assign hc_nav = site.data.hutcheson_john_zh[hc_ch] -%}
 {%- else -%}{%- assign hc_nav = site.data.hutcheson_john[hc_ch] -%}{%- endif -%}
 
-<div class="container hutcheson-wrap{% if page.zh %} hc-zh{% endif %}" style="padding-top: 70px;">
+<div class="container hutcheson-wrap{% if page.zh %} hc-zh{% endif %}{% if hc_print %} hc-print{% if page.verse_from %} hc-vpage{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -305,4 +310,86 @@ function closeHutchesonVerseNav() {
   .hutcheson-wrap .hc-tp .s2 { font-size: 18px; }
   .hutcheson-wrap .hc-tp .s3, .hutcheson-wrap .hc-tp .s4 { font-size: 13px; }
 }
+/* ── 英文页（.hc-print）：字体样式照 1841 年 T. Ward 翻印本（Google Books PXRjAAAAcAAJ，看图第 10、32 页）──
+   1657 原版无扫描可据；用户 2026-12-03 定「只借 1841 字体样式」：文字、分段一律照 1657 不动，不加 DOCTRINES 小标题，
+   不排双栏、书眉。md 也不动（translate_hutcheson.py 读的是英文页）。
+   量法（显示图上正文行距 24px ≈ 字号 21.5px）：段首缩进 ≈ 1em、无段距；经文段与正文同字号，首节「VER. 1.」
+   （Ver. 小型大写）首行缩进 .95em、续行 2.65em，同段后续节号「2.」起于 2.3em，上空约一行、下空半行；
+   章首：居中短线（≈4.2em）→「CHAPTER II.」大写加字距 → 论旨段首词小型大写、不缩进（1841 本没有花饰首字）。
+   印本行距近 solid，屏幕放到 1.3。字体 Old Standard TT（与福特、欧文英文页同一套）。 */
+.hutcheson-wrap.hc-print.hc-vpage .hc-title, .hutcheson-wrap.hc-print.hc-vpage .hc-subtitle { display: none; }
+.hutcheson-wrap.hc-print .hc-content {
+  font-family: "Old Standard TT", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: #1d1b18; max-width: 28.5em; margin: 0 auto;
+}
+.hutcheson-wrap.hc-print .hc-content p { margin: 0; text-indent: 1em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.hutcheson-wrap.hc-print .hc-content a { color: inherit; }
+.hutcheson-wrap.hc-print .hc-content h2 {
+  font-family: inherit; font-weight: normal; color: inherit; text-transform: uppercase;
+  font-size: 1.15em; letter-spacing: .14em; line-height: 1.3; margin: 1.2em 0 .9em;
+}
+.hutcheson-wrap.hc-print .hc-content h2::before {
+  content: ""; display: block; width: 4.2em; margin: 0 auto 1.9em; border-top: 1px solid currentColor;
+}
+.hutcheson-wrap.hc-print .hc-dropcap {
+  float: none; font: inherit; color: inherit; margin: 0; line-height: inherit;
+}
+.hutcheson-wrap.hc-print .hc-content p.hc-first { text-indent: 0; }
+.hutcheson-wrap.hc-print .hc-content .hc-sc { font-variant: small-caps; letter-spacing: .04em; }
+.hutcheson-wrap.hc-print .hc-text {
+  background: none; border: 0; color: inherit; padding: 0; margin: 1.1em 0 .55em;
+}
+.hutcheson-wrap.hc-print .hc-text p.hc-v { padding-left: 2.65em; text-indent: -.35em; text-align: justify; }
+.hutcheson-wrap.hc-print .hc-text p.hc-v:first-child { text-indent: -1.7em; }
+.hutcheson-wrap.hc-print .hc-text p + p { margin-top: 0; }
+.hutcheson-wrap.hc-print .hc-text .hc-v strong { font-weight: normal; color: inherit; margin: 0; }
+.hutcheson-wrap.hc-print .hc-text .hc-v strong::after { content: "."; }
+.hutcheson-wrap.hc-print .hc-text .hc-v:first-child strong::before { content: "Ver.\00a0"; font-variant: small-caps; letter-spacing: .04em; }
+.hutcheson-wrap.hc-print .hc-text + .commentary-anchor + p,
+.hutcheson-wrap.hc-print .hc-salute { text-indent: 1em; }
+.hutcheson-wrap.hc-print .hc-salute { font-style: italic; color: inherit; margin: 0 0 .4em !important; }
+.hutcheson-wrap.hc-print .hc-closer { color: inherit; margin-top: .6em !important; }
+/* 中文页：结构、字号、经文段悬挂缩进同英文页；经文首节不加「Ver.」，只排「1.」。
+   字体补宋体回退（经文段也用宋体，不用原来的楷体）；汉字段首缩进两字、行距放到 1.65（1em 缩进、1.3 行距排中文太挤）。 */
+.hutcheson-wrap.hc-print.hc-zh .hc-content, .hutcheson-wrap.hc-print.hc-zh .hc-text {
+  font-family: "Old Standard TT", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+}
+.hutcheson-wrap.hc-print.hc-zh .hc-content { line-height: 1.65; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content p { text-indent: 2em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content p.hc-first { text-indent: 0; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text p.hc-v { text-indent: -.35em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text p.hc-v:first-child { text-indent: -1.7em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text .hc-v:first-child strong::before { content: none; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content h2 { letter-spacing: .3em; }
+.hutcheson-wrap.hc-print .hc-stamp { max-width: 527px; margin-left: auto; margin-right: auto; }
+@media (max-width: 767px) {
+  .hutcheson-wrap.hc-print .hc-content { font-size: 16.5px; line-height: 1.35; }
+}
 </style>
+{% if hc_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+<script>
+// 1841 本：章首论旨（原花饰首字处）首词小型大写、不缩进
+(function () {
+  document.querySelectorAll('.hutcheson-wrap.hc-print .hc-dropcap').forEach(function (d) {
+    var p = d.closest('p');
+    if (!p) return;
+    p.classList.add('hc-first');
+    var nx = d.nextSibling, rest = '';
+    if (nx && nx.nodeType === 3) {
+      var m = nx.nodeValue.match(/^[A-Za-z']*/);
+      rest = m[0];
+      nx.nodeValue = nx.nodeValue.slice(rest.length);
+    } else if (nx && nx.nodeType === 1 && /^(EM|I)$/.test(nx.tagName)) {   // *OHN* 这类斜体紧跟
+      d.classList.add('hc-sc');
+      nx.classList.add('hc-sc');
+      return;
+    }
+    var w = (d.textContent + rest);
+    var sp = document.createElement('span');
+    sp.className = 'hc-sc';
+    sp.textContent = w.charAt(0) + w.slice(1).toLowerCase();
+    d.replaceWith(sp);
+  });
+})();
+</script>
+{% endif %}

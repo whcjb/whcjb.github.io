@@ -7,8 +7,8 @@ subtitle: "George Hutcheson"
 date: 2026-10-16 20:04
 prev_url: "/hutcheson/john/zh/reader/"
 prev_label: "致读者"
-next_url: "/hutcheson/john/zh/1-1/"
-next_label: "约翰福音 1:1"
+next_url: "/hutcheson/john/zh/1/"
+next_label: "约翰福音第 1 章"
 en_url: "/hutcheson/john/argument/"
 zh: true
 ---

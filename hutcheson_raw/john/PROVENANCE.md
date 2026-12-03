@@ -130,6 +130,7 @@ TCP 标出的缺口 838 处：读不出的字母 946 个（`•`）、整词 35�
 | `gap_review_ctx.tsv` | 无影像可核的按上下文 / 出处判定，证据逐条写明 |
 | `witness_locs.json` / `gap_decisions_witness.tsv` | 定位结果 / 自动读数（预填值） |
 | `witness_1841/` | 页图、OCR、判读图（不入库，`hutcheson_witness.py fetch/ocr` 重建） |
+| `en_pages/*.md` | 按讲解段切的英文页（翻译底本，translate_hutcheson.py 读它）。网站英文版 2026-12-03 起整章一页 `hutcheson/john/<章>.md`；中文版仍按段分页 |
 | `en_meta.json` | 每页发布时刻（重跑不改已有值） |
 | `pages.json` / `pages_en.json` | 印本页码表 / 发布页表 |
 

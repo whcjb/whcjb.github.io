@@ -13,8 +13,12 @@
 结构了，所以不用。
 
 页名：`<章>-<首节>`（`3-16`）；卷首 `title` / `calamy` / `dedication` / `reader`，
-正文前 `argument`，书末 `errata`。每章另出一页目录 `<章>.md`（「历代解经」与对照
-抽屉按章号找页面）。
+正文前 `argument`，书末 `errata`。
+
+**网站上每章一页**（2026-12-03 用户定：按讲解段切的页太短）：上面这些按段切的页只写进
+`hutcheson_raw/john/en_pages/`，作翻译底本（translate_hutcheson.py 读它，中文版仍按段分页）；
+`hutcheson/john/<章>.md` 是整章（各段原样连排），卷首、书末页照旧单独成页。旧段页网址
+`/hutcheson/john/<章>-<节>/` 由 404.html 跳到 `/hutcheson/john/<章>/#john-<章>-<节>`。
 
 **date 一律沿用 en_meta.json 里的原值**，新页才写当前真实时间。
 """
@@ -34,6 +38,7 @@ RAW = hc.RAW
 OUT = ROOT / 'hutcheson' / 'john'
 META = RAW / 'en_meta.json'
 PAGES = RAW / 'pages_en.json'
+EN_PAGES = RAW / 'en_pages'      # 按段切的英文页（翻译底本，不上网站）
 
 BOOK_ID = 'john'
 BOOK_NAME = 'Hutcheson on John'
@@ -195,6 +200,7 @@ def main():
 
     if a.apply:
         OUT.mkdir(parents=True, exist_ok=True)
+        EN_PAGES.mkdir(parents=True, exist_ok=True)
     for pg in pages:
         slug = pg['slug']
         meta.setdefault(slug, stamp)
@@ -209,35 +215,44 @@ def main():
         fm.append('---')
         text = '\n'.join(fm) + '\n\n' + render_body(pg['body'], pg.get('ch')) + '\n'
         if a.apply:
-            (OUT / f'{slug}.md').write_text(text, encoding='utf-8')
+            (EN_PAGES / f'{slug}.md').write_text(text, encoding='utf-8')
 
-    if a.apply:
-        # 章目录页
-        for ch in range(1, 22):
-            secs = [p for p in pages if p.get('ch') == ch]
-            slug = str(ch)
-            meta.setdefault(slug, stamp)
-            fm = ['---', 'layout: hutcheson-chapter', f'book_id: {BOOK_ID}',
-                  f'book_name: "{BOOK_NAME}"', f'title: "John {ch}"',
-                  f'subtitle: "{AUTHOR}"', f'date: {meta[slug]}', f'chapter: {ch}',
-                  'verse_from: 1', f'verse_to: {NV[ch]}']
-            if ch > 1:
-                fm += [f'prev_url: "/hutcheson/{BOOK_ID}/{ch - 1}/"', f'prev_label: "John {ch - 1}"']
-            if ch < 21:
-                fm += [f'next_url: "/hutcheson/{BOOK_ID}/{ch + 1}/"', f'next_label: "John {ch + 1}"']
-            if (OUT / 'zh' / f'{slug}.md').exists():
-                fm.append(f'zh_url: "/hutcheson/{BOOK_ID}/zh/{slug}/"')
-            fm.append('---')
-            lst = '\n'.join(f'<li><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{p["slug"]}/">{p["title"]}</a></li>'
-                            for p in secs)
-            (OUT / f'{slug}.md').write_text('\n'.join(fm) + f'\n\n<ul class="hc-chtoc">\n{lst}\n</ul>\n',
+    # 网站页：卷首 → 整章 1–21 → 书末
+    site = [p for p in pages if p['group'] == 'front']
+    site += [dict(slug=str(ch), title=f'John {ch}', subtitle=AUTHOR, ch=ch, v1=1, v2=NV[ch], group=f'ch{ch}',
+                  body='\n\n'.join(p['body'] for p in pages if p.get('ch') == ch)) for ch in range(1, 22)]
+    site += [p for p in pages if p['group'] == 'tail']
+    for i, pg in enumerate(site):
+        pg['prev'] = site[i - 1] if i else None
+        pg['next'] = site[i + 1] if i + 1 < len(site) else None
+    for pg in site:
+        slug = pg['slug']
+        meta.setdefault(slug, stamp)
+        fm = ['---', 'layout: hutcheson-chapter', f'book_id: {BOOK_ID}',
+              f'book_name: "{BOOK_NAME}"', f'title: "{pg["title"]}"',
+              f'subtitle: "{pg["subtitle"]}"', f'date: {meta[slug]}']
+        if 'ch' in pg:
+            fm += [f'chapter: {pg["ch"]}', f'verse_from: {pg["v1"]}', f'verse_to: {pg["v2"]}']
+        fm += fm_nav(pg, 'prev') + fm_nav(pg, 'next')
+        if (OUT / 'zh' / f'{slug}.md').exists():
+            fm.append(f'zh_url: "/hutcheson/{BOOK_ID}/zh/{slug}/"')
+        fm.append('---')
+        if a.apply:
+            (OUT / f'{slug}.md').write_text('\n'.join(fm) + '\n\n' + render_body(pg['body'], pg.get('ch')) + '\n',
                                             encoding='utf-8')
-        # 章顶 verse-nav 数据：每章全部节号 → 所在页（跨页导航）
+    if a.apply:
+        # 旧的按段页（现只在 en_pages/）从网站目录撤下
+        gone = [f for f in OUT.glob('*-*.md') if re.fullmatch(r'\d+-\d+', f.stem)]
+        for f in gone:
+            f.unlink()
+        if gone:
+            print(f'  撤下旧段页 {len(gone)} 个', file=sys.stderr)
+        # 章顶 verse-nav 数据：每章全部节号 → 所在页（整章一页）
         nav = {}
         for pg in pages:
             if 'ch' in pg:
                 for v in RE_VID.findall(pg['body']):
-                    nav.setdefault(str(pg['ch']), []).append({'v': int(v), 'slug': pg['slug']})
+                    nav.setdefault(str(pg['ch']), []).append({'v': int(v), 'slug': str(pg['ch'])})
         (ROOT / '_data' / 'hutcheson_john.json').write_text(
             json.dumps(nav, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         META.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -269,17 +284,18 @@ ZH_BOOK = {'calamy': '卡拉米序', 'errata': '书末勘误表', 'dedication': 
 def _locate(slug, needle_pos, pages):
     """缺字在 en_chapters/<slug>.md 里的位置 → (显示位置, 页面 slug)。"""
     if not slug.isdigit():
-        return ZH_BOOK.get(slug, slug), slug
+        return ZH_BOOK.get(slug, slug), slug + '/'
+
     raw = (hc.SRC / f'{slug}.md').read_text(encoding='utf-8')
     vs = re.findall(r'id="v(\d+)"', raw[:needle_pos])
     ch = int(slug)
     v = int(vs[-1]) if vs else None
     secs = [p for p in pages if p.get('ch') == ch]
     if v is None:
-        return f'约翰福音第 {ch} 章章首提要', secs[0]['slug']
+        return f'约翰福音第 {ch} 章章首提要', f'{ch}/'
     pg = next((p for p in secs if p['v1'] <= v <= p['v2']), secs[-1])
     rng = f"{pg['v1']}" if pg['v1'] == pg['v2'] else f"{pg['v1']}–{pg['v2']}"
-    return f'约翰福音 {ch}:{rng} 讲解', pg['slug']
+    return f'约翰福音 {ch}:{rng} 讲解', f'{ch}/#john-{ch}-{v}'      # 整章一页，跳到该节讲解开头
 
 
 def conj_table(pages):
@@ -339,7 +355,7 @@ def conj_table(pages):
     for i, (slug, o, loc, pg, tcp, now, grade, why) in enumerate(rows, 1):
         why = re.sub(r'（PA(\d+)）', r'（第 \1 页）', why)
         why = re.sub(r'PA(\d+) ', r'1841 本第 \1 页作 ', why)
-        out.append(f'<tr><td>{i}</td><td><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{pg}/">{loc}</a></td>'
+        out.append(f'<tr><td>{i}</td><td><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{pg}">{loc}</a></td>'
                    f'<td><code>{tcp}</code></td><td>{now}</td><td class="hc-grade">{grade}</td><td>{why}</td></tr>')
     out.append('</table>')
     return '\n'.join(out), len(rows)

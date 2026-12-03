@@ -8,7 +8,7 @@
 编者推补在英文页里是 <span class="hc-conj">[word]</span>：标签进占位符，方括号与里面的词
 交模型——词照译、方括号原样保留，中文页上照样标为推补。
 
-输入  hutcheson/john/<slug>.md（slug 见 hutcheson_raw/john/pages_en.json）
+输入  hutcheson_raw/john/en_pages/<slug>.md（slug 见 pages_en.json；网站英文版 2026-12-03 起整章一页，按段的底本在这里）
 缓存  hutcheson_raw/john/zh_cache/<md5>.txt   ← 必须保留，重跑成本极高
 输出  hutcheson_raw/john/zh_chapters/<slug>.md ← 翻完 chmod 444
 时刻  hutcheson_raw/john/zh_meta.json         ← 每篇真正调过模型那次的时刻
@@ -33,8 +33,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import translate_filibi as tf   # noqa: E402  复用 CLI/缓存/泄漏判据
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / 'hutcheson' / 'john'
 RAW = ROOT / 'hutcheson_raw' / 'john'
+SRC = RAW / 'en_pages'
 OUT_DIR = RAW / 'zh_chapters'
 CACHE = RAW / 'zh_cache'
 BAD_LOG = RAW / 'zh_translate_issues.log'

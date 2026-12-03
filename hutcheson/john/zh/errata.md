@@ -5,8 +5,8 @@ book_name: "赫奇森《约翰福音注释》"
 title: "勘误表"
 subtitle: "George Hutcheson"
 date: 2026-10-18 21:42
-prev_url: "/hutcheson/john/zh/21-24/"
-prev_label: "约翰福音 21:24-25"
+prev_url: "/hutcheson/john/zh/21/"
+prev_label: "约翰福音第 21 章"
 en_url: "/hutcheson/john/errata/"
 zh: true
 ---
