@@ -116,6 +116,99 @@ def merge_chapters(chs, page_title):
     return head + '\n\n'.join(out)
 
 
+# ── 照印本版式（用户 2026-12-02：「按照 pdf 把排版，包括字体，字号，缩进，标题等与 pdf 严格保持一致」）──
+# 证人：Goold 编《欧文全集》第 6 卷 1850 年 Johnstone & Hunter 印本（archive.org worksofjohnowe185006owen，
+# 第 339–343、345、348、350、361、560 叶看过图）。只作用于英文发布页，en_chapters（翻译底本）与中文版不动。
+# 印本体例：
+#   · 大段（div2）标题全大写居中带句点：VERSES FIRST AND SECOND. / TO THE READER. 等；致读者、全篇经文页标题下有短线。
+#   · 各章（div3）没有标题——CCEL 的章名是录入者拟的；印本只在章前空几行，居中小字印内容提要，章首一词小型大写。
+#   · 真标题只有 A PARAPHRASE.、GENERAL SCOPE OF THE WHOLE PSALM.（前有短线）与 RULE I. 等（小型大写居中，带提要的前有短线）；
+#     「Enforcements of the exhortation」是 CCEL 的 div4 名，印本没有，不出。
+#   · 诗篇经文：每节一段、段首缩进，VERSE 1. 小型大写，LORD 小型大写（第 1、3、5、7 节）。
+#   · 破折号前后不空格（CCEL 录作「 — 」）；编者说明末署「—Ed.」小型大写。
+PRINT_TITLE = {
+    'prefatory-note': 'PREFATORY NOTE.', 'to-the-reader': 'TO THE READER.',
+    'psalm': '<span class="op-pt-an">AN</span>EXPOSITION UPON PSALM CXXX.',
+    'v1-2': 'VERSES FIRST AND SECOND.', 'v3': 'VERSE THIRD.', 'v4-1': 'VERSE FOURTH.',
+    'v5-6': 'VERSES FIFTH AND SIXTH.', 'v7-8': 'VERSES SEVENTH AND EIGHTH.',
+}
+PRINT_RULE = {'to-the-reader', 'psalm'}                       # 标题下有短线
+PRINT_SIZE = {'prefatory-note': 'op-small2', 'to-the-reader': 'op-small1'}   # 卷首两篇印本用小号字
+PRINT_HD = {'A Paraphrase': ('A PARAPHRASE.', False),
+            'General Scope of the Whole Psalm': ('GENERAL SCOPE OF THE WHOLE PSALM.', True)}
+PSALM_LORD = {1: [1], 3: [1], 5: [1], 7: [1, 2]}              # 第几节的第几个 Lord 印作 LORD
+
+
+def lead_sc(p):
+    """段首一词小型大写（章首体例）；段首是斜体、数字、引号或已有小型大写的不动。"""
+    m = re.match(r'(<p>)([A-Z][a-z’]+)', p)
+    return p if not m else f'{m.group(1)}<span class="op-lead">{m.group(2)}</span>{p[m.end():]}'
+
+
+def psalm_block(m):
+    """全篇经文：一节一段，VERSE 1. 小型大写，LORD 小型大写。"""
+    out = []
+    for i, v in enumerate(m.group(1).split('<br>'), 1):
+        n = [0]
+
+        def lord(mm):
+            n[0] += 1
+            return '<span class="op-sc">Lord</span>' if n[0] in PSALM_LORD.get(i, []) else 'Lord'
+        v = re.sub(r'\bLord\b', lord, v)
+        if i == 1:
+            v = re.sub(r'^Verse ', '<span class="op-sc">Verse</span> ', v)
+        if i == 3 and v.endswith('stand'):
+            v += '?'                                          # CCEL 漏了问号，印本有
+        out.append(f'<p class="op-ps">{v}</p>')
+    return '\n\n'.join(out)
+
+
+def close_dashes(h):
+    """标签外的「 — 」→「—」（印本破折号不留空）。"""
+    parts = re.split(r'(<[^>]+>)', h)
+    for i in range(0, len(parts), 2):
+        parts[i] = re.sub(r'[  ]*—[  ]*', '—', parts[i])
+    return ''.join(parts)
+
+
+def print_format(slug, h):
+    """发布页正文 → 照印本版式（见上注）。"""
+    if slug == 'psalm':
+        h = re.sub(r'<p class="op-verse">(Verse 1\..*?)</p>', psalm_block, h, count=1, flags=re.S)
+
+    def sec(m):
+        sid, t = m.group(1), html.unescape(m.group(2))
+        if t in PRINT_HD:
+            cap, rule = PRINT_HD[t]
+            return f'<h2 class="op-hd{" op-hd-rule" if rule else ""}" id="{sid}">{cap}</h2>'
+        return f'<div class="op-brk" id="{sid}"></div>'
+    h = re.sub(r'<h2 class="op-sec" id="(s\d+)">(.*?)</h2>', sec, h)
+
+    def rule(m):
+        t, nxt = m.group(1), m.group(2)
+        if not t.startswith('Rule '):
+            return nxt                                        # 印本没有的 div4 名
+        cls = 'op-rule-hd op-hd-rule' if nxt.startswith('<p class="op-arg">') else 'op-rule-hd'
+        return f'<h3 class="{cls}">{t}.</h3>\n\n{nxt}'
+    h = re.sub(r'<h3 class="op-sub">(.*?)</h3>\n\n(<[^\n]*)', rule, h)
+    # 章首一词小型大写：提要、标题、章界之后的第一段；卷首两篇的首段
+    h = re.sub(r'((?:<p class="op-arg">.*?</p>|<h2 class="op-hd op-hd-rule"[^>]*>.*?</h2>|<div class="op-brk"[^>]*></div>)\n\n)(<p>[^\n]*)',
+               lambda m: m.group(1) + lead_sc(m.group(2)), h)
+    if slug == 'prefatory-note':
+        h = re.sub(r' — Ed\.</p>', '—<span class="op-sc">Ed.</span></p>', h)
+    if slug == 'to-the-reader':
+        h = h.replace('<p>Christian Reader,</p>', '<p class="op-salute"><span class="op-lead">Christian Reader,</span></p>', 1)
+        h = re.sub(r'(<p class="op-salute">.*?</p>\n\n)(<p>[^\n]*)', lambda m: m.group(1) + lead_sc(m.group(2)), h, count=1)
+    # 大段标题写进正文，放在页首小目录（网站导航，印本没有）之后，好让标题、短线、正文连排
+    if slug in PRINT_TITLE:
+        t = f'<h1 class="op-ptitle{" op-hd-under" if slug in PRINT_RULE else ""}">{PRINT_TITLE[slug]}</h1>\n\n'
+        m = re.match(r'<nav class="op-sects">.*?</nav>\n\n', h)
+        h = h[:m.end()] + t + h[m.end():] if m else t + h
+    # 大段标题下直接起正文的（第五、六节）：首段也小型大写
+    h = re.sub(r'^((?:<nav class="op-sects">.*?</nav>\n\n)?(?:<h1 class="op-ptitle[^\n]*\n\n)?)(<p>[^\n]*)', lambda m: m.group(1) + lead_sc(m.group(2)), h, count=1)
+    return close_dashes(h)
+
+
 def split_md(path):
     """md → (front matter 文本, 正文)。"""
     t = path.read_text(encoding='utf-8')
@@ -238,6 +331,11 @@ def main():
     for i, p in enumerate(out):
         fm = ['---', 'layout: owen-psalm130-chapter', 'book_id: psalm130', f'book_name: "{BOOK}"',
               f'title: "{p["title"]}"'] + ([f'subtitle: "{p["sub"]}"'] if p['sub'] else []) + [f'date: {p["date"]}']
+        fm.append('print: true')
+        if p['slug'] in PRINT_TITLE:
+            fm.append(f'print_title: \'{PRINT_TITLE[p["slug"]]}\'')
+        if p['slug'] in PRINT_SIZE:
+            fm.append(f'print_cls: {PRINT_SIZE[p["slug"]]}')
         if i:
             fm += [f'prev_url: "{BASE}/{out[i-1]["slug"]}/"', f'prev_label: "{out[i-1]["title"]}"']
         if i + 1 < len(out):
@@ -245,7 +343,7 @@ def main():
         if (OUT / 'zh' / f'{p["slug"]}.md').exists():
             fm.append(f'zh_url: "{BASE}/zh/{p["slug"]}/"')
         fm.append('---')
-        (OUT / f'{p["slug"]}.md').write_text('\n'.join(fm) + '\n\n' + p['html'] + '\n', encoding='utf-8')
+        (OUT / f'{p["slug"]}.md').write_text('\n'.join(fm) + '\n\n' + print_format(p['slug'], p['html']) + '\n', encoding='utf-8')
     for old in OUT.glob('*.md'):                     # 旧的逐章页
         if old.stem.isdigit():
             old.unlink()
