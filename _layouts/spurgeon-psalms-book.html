@@ -3,10 +3,12 @@ layout: default
 ---
 {%- comment -%}
   司布真《大卫的宝库》书卷首页。配色与章节页同源（司布真作者色 #3a3018 / #4a3b22）。
-  目录：序言一格，诗篇 150 篇按篇号排成小格。
+  目录照原书分七卷：每卷一块，卷首（书名页、序、作者索引）与本卷各篇放在一起；119 篇分段并在第六卷。
+  七卷做成标签页（用户 2026-12-03）：标签栏由页尾脚本按 .td-vol 生成，HTML 不变；没有脚本时七卷照旧全部列出。
+  篇号格子照贺智罗马书目录（hodge-book 的 .hodge-tile）：大方格、上方小字 PSALM（中英文页同，用户 2026-12-03）、悬停反色；暂只有英文的虚线。
 {%- endcomment -%}
 
-<div class="container spurgeonps-wrap spurgeonps-book" style="padding-top: 70px;">
+<div class="container spurgeonps-wrap spurgeonps-book{% if page.zh %} td-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -18,6 +20,7 @@ layout: default
         <h1>{{ page.book_name }}</h1>
         <p class="td-hero-author">{{ page.author }}</p>
         <p class="td-hero-meta">{{ page.edition }}</p>
+        {% if page.subtitle %}<p class="td-hero-sub">{{ page.subtitle }}</p>{% endif %}
       </div>
 
       {{ content }}
@@ -32,21 +35,43 @@ layout: default
   --td-ink-dark: #3a3018;
   --td-rule: #e2dac8;
   --td-paper: #fbf8f1;
+  --td-tile-rule: #ddd0b4;
+  --td-shadow: 0 1px 3px rgba(74,59,34,.12);
 }
 .spurgeonps-book .td-booklang { text-align: right; margin: 0 0 10px; font-size: 13px;
   font-family: Georgia, "Times New Roman", serif; }
-.spurgeonps-book .td-booklang a { color: var(--td-ink-dark); border: 1px solid var(--td-rule);
+.spurgeonps-book .td-booklang a { color: var(--td-ink); border: 1px solid var(--td-tile-rule); background: var(--td-paper);
   border-radius: 4px; padding: 4px 10px; text-decoration: none; }
 .spurgeonps-book .td-booklang a:hover { background: var(--td-ink); color: #fff; }
-/* 书首：不用大色块横幅（用户 2026-10-22），书名 + 作者 + 版本加细线 */
+/* 书首：不用大色块横幅（用户 2026-10-22）；照书名页居中排，上下细线 */
 .spurgeonps-book .td-hero {
-  margin: 4px 0 22px; padding: 0 0 12px; border-bottom: 2px solid var(--td-ink);
+  margin: 4px 0 6px; padding: 10px 0 9px; text-align: center;
+  border-top: 1px solid var(--td-ink); border-bottom: 1px solid var(--td-ink);
+  box-shadow: 0 -4px 0 -3px var(--td-ink), 0 4px 0 -3px var(--td-ink);
   font-family: Georgia, "Times New Roman", "Songti SC", serif;
 }
 .spurgeonps-book .td-hero h1 { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif; margin: 0 0 4px;
-  font-size: 26px; font-weight: normal; line-height: 1.3; color: var(--td-ink-dark); }
-.spurgeonps-book .td-hero-author { margin: 0; font-size: 14.5px; color: #3e3e44; }
-.spurgeonps-book .td-hero-meta { margin: 2px 0 0; font-size: 13px; color: #85858f; font-style: italic; }
+  font-size: 28px; font-weight: normal; line-height: 1.25; color: var(--td-ink-dark); letter-spacing: .04em; }
+.spurgeonps-book .td-hero-author { margin: 0; font-size: 14px; color: var(--td-ink); letter-spacing: .04em; }
+.spurgeonps-book .td-hero-meta { margin: 1px 0 0; font-size: 12.5px; color: #9a8f78; font-style: italic; }
+.spurgeonps-book .td-hero-sub { margin: 6px auto 0; max-width: 640px; font-size: 12px; line-height: 1.55;
+  color: #8a7a5a; font-variant: small-caps; letter-spacing: .02em; }
+
+/* 分卷：每卷一行，左栏卷名与卷首入口，右栏篇号（用户 2026-12-02 要紧凑） */
+.spurgeonps-book .td-vol { display: grid; grid-template-columns: 150px 1fr; column-gap: 12px;
+  padding: 6px 0; border-bottom: 1px solid var(--td-rule); }
+.spurgeonps-book .td-vol > :not(.td-vol-head) { grid-column: 2; }
+/* 119 篇分段与各卷篇号同起于右栏，左端对齐；一行八格，总宽同十三格篇号（用户 2026-12-02） */
+.spurgeonps-book .td-vol-head { grid-row: 1 / span 3; display: flex; flex-direction: column; gap: 1px;
+  font-family: Georgia, "Times New Roman", "Songti SC", serif; line-height: 1.3; }
+.spurgeonps-book .td-vol-no { margin: 0; font-size: 16px; line-height: 1.3; font-weight: normal; color: var(--td-ink-dark); letter-spacing: .03em; }
+.spurgeonps-book .td-vol-range { font-size: 12px; color: #9a8f78; white-space: nowrap; }
+.spurgeonps-book .td-vol-front { font-size: 12px; white-space: nowrap; }
+.spurgeonps-book .td-vol-front a { color: var(--td-ink); text-decoration: none; border-bottom: 1px dotted var(--td-ink); }
+.spurgeonps-book .td-vol-front a:hover { color: var(--td-ink-dark); border-bottom-style: solid; }
+.spurgeonps-book .td-vol-front a.td-en-only { color: #b3a78c; border-bottom-color: #d8ccb0; }
+.spurgeonps-book .td-sub { font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 12px; font-weight: normal;
+  color: #9a8f78; margin: 5px 0 3px; letter-spacing: .03em; }
 
 .spurgeonps-book .td-group {
   font-family: Georgia, "Times New Roman", serif; margin: 30px 0 12px;
@@ -80,12 +105,15 @@ layout: default
 .spurgeonps-book .td-toc a.td-en-only:hover { color: var(--td-ink-dark); }
 
 .spurgeonps-book .td-note {
-  font-family: Georgia, "Times New Roman", serif; font-size: 13.5px;
-  color: #6f7982; line-height: 1.8; margin: 34px 0 0;
+  font-family: Georgia, "Times New Roman", serif; font-size: 13px;
+  color: #7d7462; line-height: 1.7; margin: 18px 0 0;
   padding-top: 16px; border-top: 1px solid var(--td-rule);
 }
 .spurgeonps-book .td-toc.td-wide { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 .spurgeonps-book .td-note p { margin: 0 0 12px; }
+.spurgeonps-book .td-note b { color: var(--td-ink-dark); }
+.spurgeonps-book .td-note a { color: var(--td-ink); border-bottom: 1px dotted var(--td-ink); text-decoration: none; }
+.spurgeonps-book .td-note a:hover { color: var(--td-ink-dark); border-bottom-style: solid; }
 .spurgeonps-book .td-note ul { margin: 0 0 12px; padding-left: 20px; }
 .spurgeonps-book .td-ed { font-family: Georgia, "Times New Roman", serif; font-size: 13px; margin: 8px 0 0; color: #5d5856; }
 .spurgeonps-book .td-ed summary { cursor: pointer; color: var(--td-ink-dark); }
@@ -94,11 +122,134 @@ layout: default
 .spurgeonps-book .td-toc a.td-other { color: #a09895; }
 .spurgeonps-book .td-toc a.td-other small { display: block; font-size: 11px; color: #b9b1ae; }
 .spurgeonps-book .td-he { unicode-bidi: isolate; font-family: "SBL Hebrew", "Times New Roman", serif; }
-.spurgeonps-book .td-toc.td-nums { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
-.spurgeonps-book .td-toc.td-nums a { text-align: center; padding: 8px 4px; }
+/* 每卷篇号两行对齐，格子一律同宽同高（用户 2026-12-02） */
+.spurgeonps-book .td-toc.td-nums { grid-template-columns: repeat(var(--cols, 13), 48px); gap: 4px; }
+.spurgeonps-book .td-toc.td-nums a, .spurgeonps-book .td-toc.td-secs a { text-align: center; padding: 0; height: 26px;
+  background: var(--td-paper); border-color: var(--td-tile-rule); color: var(--td-ink); box-shadow: var(--td-shadow);
+  font-size: 13.5px; line-height: 24px; white-space: nowrap; overflow: hidden; border-radius: 5px; font-variant-numeric: oldstyle-nums;
+  transition: background .15s, color .15s, border-color .15s; }
+.spurgeonps-book .td-toc.td-nums a:hover, .spurgeonps-book .td-toc.td-secs a:hover { background: var(--td-ink); border-color: var(--td-ink); color: #fff; }
+.spurgeonps-book .td-toc.td-secs { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 4px; max-width: calc(13 * 48px + 12 * 4px); }
+.spurgeonps-book .td-toc.td-secs a { font-size: 12.5px; text-align: left; padding-left: 8px; }   /* 左对齐，上下两行字母、节号各成一列 */
+.spurgeonps-book .td-toc.td-secs .td-he { font-size: 13px; color: #a08350; margin-right: 4px; display: inline-block; width: 1em; text-align: center; }
+.spurgeonps-book .td-toc.td-secs a:hover .td-he { color: #fff; }
+.spurgeonps-book .td-toc a.td-en-only { background: transparent; border-color: #e6dcc6; color: #b3a78c; box-shadow: none; }
+.spurgeonps-book .td-toc a.td-en-only:hover { background: #fff; color: var(--td-ink-dark); border-color: var(--td-ink); }
 @media (max-width: 767px) {
-  .spurgeonps-book .td-hero h1 { font-size: 22px; }
-  .spurgeonps-book .td-toc { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
-  .spurgeonps-book .td-toc.td-wide { grid-template-columns: 1fr; }
+  .spurgeonps-book .td-hero h1 { font-size: 23px; }
+  .spurgeonps-book .td-vol { grid-template-columns: 1fr; }
+  .spurgeonps-book .td-toc.td-nums { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); }
+  .spurgeonps-book .td-toc.td-secs { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
+  .spurgeonps-book .td-vol > :not(.td-vol-head), .spurgeonps-book .td-vol > .td-sub, .spurgeonps-book .td-vol > .td-secs { grid-column: 1; }
+  .spurgeonps-book .td-vol-head { grid-row: auto; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin-bottom: 6px; }
+}
+/* ── 七卷标签页（用户 2026-12-03：每卷一个标签；格子照贺智罗马书） ── */
+.spurgeonps-book .td-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0 0; padding: 0;
+  border-bottom: 1px solid var(--td-tile-rule); font-family: Georgia, "Times New Roman", "Songti SC", serif; }
+.spurgeonps-book .td-tab { flex: 1 1 0; min-width: 84px; appearance: none; cursor: pointer; text-align: center;
+  background: transparent; border: 1px solid transparent; border-bottom: 0; border-radius: 6px 6px 0 0;
+  margin-bottom: -1px; padding: 8px 6px 7px; color: var(--td-ink); line-height: 1.25;
+  transition: background .15s, color .15s; }
+.spurgeonps-book .td-tab b { display: block; font-weight: normal; font-size: 15px; letter-spacing: .03em; }
+.spurgeonps-book .td-tab small { display: block; font-size: 11.5px; color: #9a8f78; font-variant-numeric: lining-nums; }
+.spurgeonps-book .td-tab:hover { background: #f5efe2; }
+.spurgeonps-book .td-tab[aria-selected="true"] { background: #fff; border-color: var(--td-tile-rule);
+  color: var(--td-ink-dark); box-shadow: inset 0 2px 0 var(--td-ink); }
+.spurgeonps-book .td-tab:focus-visible { outline: 2px solid var(--td-ink); outline-offset: -2px; }
+
+.spurgeonps-book .td-tabbed .td-vol { display: none; padding: 18px 0 6px; border-bottom: 0; }
+.spurgeonps-book .td-tabbed .td-vol.is-active { display: block; }
+.spurgeonps-book .td-tabbed .td-vol-head { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center;
+  gap: 8px 14px; margin: 0 0 14px; }
+.spurgeonps-book .td-tabbed .td-vol-no { display: none; }          /* 标签上已有卷名 */
+.spurgeonps-book .td-tabbed .td-vol-range { font-size: 13.5px; color: var(--td-ink); letter-spacing: .03em; }
+.spurgeonps-book .td-tabbed .td-vol-front { margin-left: auto; font-size: 13px; }
+.spurgeonps-book .td-tabbed .td-vol-front a { display: inline-block; border: 1px solid var(--td-tile-rule); border-radius: 4px;
+  padding: 5px 14px; background: #f5f2ea; color: var(--td-ink); text-decoration: none; letter-spacing: .04em;
+  transition: background .15s, color .15s, border-color .15s; }
+.spurgeonps-book .td-tabbed .td-vol-front a:hover { background: var(--td-ink); border-color: var(--td-ink); color: #fff; }
+.spurgeonps-book .td-tabbed .td-vol-front a.td-en-only { border-style: dashed; background: transparent; color: #a99d82; }
+.spurgeonps-book .td-tabbed .td-vol-front a.td-en-only:hover { background: #fff; color: var(--td-ink-dark); border-color: var(--td-ink); }
+
+.spurgeonps-book .td-tabbed .td-toc.td-nums,
+.spurgeonps-book .td-tabbed .td-toc.td-secs { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 10px;
+  max-width: none; margin: 0 0 8px; }
+.spurgeonps-book .td-tabbed .td-toc.td-nums a,
+.spurgeonps-book .td-tabbed .td-toc.td-secs a { display: flex; flex-direction: column; align-items: center; justify-content: center;
+  height: 68px; padding: 0; border: 1px solid var(--td-tile-rule); border-radius: 4px; background: #fff; box-shadow: none;
+  color: var(--td-ink-dark); font-size: 21px; line-height: 1; text-align: center; font-variant-numeric: lining-nums;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease; }
+.spurgeonps-book .td-tabbed .td-toc.td-nums a::before { content: "Psalm"; font-size: 9.5px; letter-spacing: .1em;
+  text-transform: uppercase; opacity: .6; margin-bottom: 5px; }
+.spurgeonps-book .td-tabbed .td-toc.td-secs a { font-size: 15px; }
+.spurgeonps-book .td-tabbed .td-toc.td-secs .td-he { width: auto; margin: 0 0 4px; font-size: 15px; color: #a08350; }
+.spurgeonps-book .td-tabbed .td-toc.td-nums a:hover,
+.spurgeonps-book .td-tabbed .td-toc.td-secs a:hover { background: var(--td-ink); border-color: var(--td-ink); color: #f4f1e8;
+  transform: translateY(-1px); }
+.spurgeonps-book .td-tabbed .td-toc.td-secs a:hover .td-he { color: #e8d6ad; }
+/* 暂只有英文：虚线、浅色，仍可点进英文页 */
+.spurgeonps-book .td-tabbed .td-toc a.td-en-only { border-style: dashed; background: transparent; color: #b3a78c; }
+.spurgeonps-book .td-tabbed .td-toc a.td-en-only:hover { background: #fff; color: var(--td-ink-dark); border-color: var(--td-ink);
+  border-style: solid; }
+.spurgeonps-book .td-tabbed .td-sub { margin: 18px 0 10px; font-size: 13px; color: var(--td-ink); }
+@media (max-width: 767px) {
+  .spurgeonps-book .td-tab { flex: 1 1 22%; min-width: 0; padding: 6px 2px; }
+  .spurgeonps-book .td-tab b { font-size: 13.5px; }
+  .spurgeonps-book .td-tabbed .td-toc.td-nums,
+  .spurgeonps-book .td-tabbed .td-toc.td-secs { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+  .spurgeonps-book .td-tabbed .td-toc.td-nums a,
+  .spurgeonps-book .td-tabbed .td-toc.td-secs a { height: 58px; font-size: 18px; }
+  .spurgeonps-book .td-tabbed .td-vol-front { margin-left: 0; }
 }
 </style>
+
+<script>
+/* 七卷标签：按 .td-vol 生成标签栏。选中哪卷：网址 #vol-N → 从哪篇返回（referrer 指到的那卷）→ 第一卷 */
+(function () {
+  var box = document.querySelector('.spurgeonps-book .td-vols');
+  if (!box) return;
+  var vols = Array.prototype.slice.call(box.querySelectorAll(':scope > .td-vol'));
+  if (vols.length < 2) return;
+  var bar = document.createElement('div');
+  bar.className = 'td-tabs';
+  bar.setAttribute('role', 'tablist');
+  var tabs = vols.map(function (v, i) {
+    var no = v.querySelector('.td-vol-no'), rg = v.querySelector('.td-vol-range');
+    var m = rg ? rg.textContent.match(/(\d+)\s*[–-]\s*(\d+)/) : null;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'td-tab'; b.id = 'td-tab-' + (i + 1);
+    b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'td-vol-' + (i + 1));
+    b.innerHTML = '<b></b><small></small>';
+    b.firstChild.textContent = no ? no.textContent : String(i + 1);
+    b.lastChild.textContent = m ? m[1] + '–' + m[2] : '';
+    v.id = 'td-vol-' + (i + 1); v.setAttribute('role', 'tabpanel'); v.setAttribute('aria-labelledby', b.id);
+    b.addEventListener('click', function () { show(i, true); });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); var j = (i + d + vols.length) % vols.length; show(j, true); tabs[j].focus(); }
+    });
+    bar.appendChild(b);
+    return b;
+  });
+  function show(i, push) {
+    vols.forEach(function (v, k) { v.classList.toggle('is-active', k === i); });
+    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+    if (push && history.replaceState) history.replaceState(null, '', '#vol-' + (i + 1));
+  }
+  var pick = 0, h = location.hash.match(/^#vol-(\d+)$/);
+  if (h && +h[1] >= 1 && +h[1] <= vols.length) pick = +h[1] - 1;
+  else if (document.referrer) {
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.host === location.host) vols.some(function (v, k) {
+        return Array.prototype.some.call(v.querySelectorAll('a[href]'), function (a) {
+          if (a.pathname === ref.pathname) { pick = k; return true; }
+        });
+      });
+    } catch (e) {}
+  }
+  box.parentNode.insertBefore(bar, box);
+  box.classList.add('td-tabbed');
+  show(pick, false);
+})();
+</script>

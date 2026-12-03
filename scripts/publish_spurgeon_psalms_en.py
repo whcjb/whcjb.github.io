@@ -253,6 +253,8 @@ def restructure_119(pages):
 FM = ROOT / 'spurgeon_raw' / 'psalms' / 'src' / 'frontmatter'
 VOLS = {1: 1, 2: 27, 3: 53, 4: 79, 5: 104, 6: 119, 7: 125}       # 卷 → 首篇
 VOL_SLUG = {v: 'preface' if v == 1 else f'vol{v}' for v in VOLS}
+VOL_YEAR = {1: 1869, 2: 1870, 3: 1872, 4: 1874, 5: 1878, 6: 1882, 7: 1885}   # 各卷序言落款年（书名页年份是后印本的）
+HE119 = 'אבגדהוזחטיכלמנסעפצקרשת'                                   # 119 篇二十二段的段首字母
 ROMAN = {1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII'}
 
 
@@ -413,14 +415,25 @@ def main():
             fm.append(zh.group(0))
         fm.append('---')
         dst.write_text('\n'.join(fm) + '\n\n' + p['html'] + '\n', encoding='utf-8')
-    cells = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{p["slug"]}/">{p["slug"]}</a></li>\n'
-                    for p in pages if p['slug'].isdigit())
-    c119 = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{p["slug"]}/">{p["slug"][4:] or "Whole Psalm"}</a></li>\n'
-                   for p in pages if p['slug'].startswith('119'))
     have = {p['slug'] for p in pages}
     ends = {v: (VOLS[v + 1] - 1 if v < 7 else 150) for v in VOLS}
-    vols = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{VOL_SLUG[v]}/">Vol. {ROMAN[v]} · Ps {VOLS[v]}–{ends[v]}</a></li>\n'
-                   for v in VOLS)
+    vols = ''
+    for v in VOLS:                                        # 目录照原书分卷：卷首（书名页、序、作者索引）+ 本卷各篇
+        nums = ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{n}/">{n}</a></li>\n'
+                       for n in range(VOLS[v], ends[v] + 1) if str(n) in have)
+        cnt = sum(1 for n in range(VOLS[v], ends[v] + 1) if str(n) in have)
+        cols = cnt if v == 6 else -(-cnt // 2)            # 每卷排两行、两行格数齐（第 6 卷篇少，一行）
+        vols += (f'<section class="td-vol">\n<div class="td-vol-head">\n'
+                 f'<h2 class="td-vol-no">Vol. {ROMAN[v]}</h2>\n'
+                 f'<span class="td-vol-range">Psalms {VOLS[v]}–{ends[v]} · {VOL_YEAR[v]}</span>\n'
+                 f'<span class="td-vol-front"><a href="{{{{ site.baseurl }}}}{BASE}/{VOL_SLUG[v]}/" title="Title page, Preface, Index of Authors">Front Matter</a></span>\n'
+                 f'</div>\n<ul class="td-toc td-nums" style="--cols: {cols}">\n{nums}</ul>\n')
+        if v == 6:                                        # 119 篇每八节一页，段首希伯来字母
+            secs = [p['slug'] for p in pages if p['slug'].startswith('119/')]
+            vols += ('<h3 class="td-sub">Psalm 119, by sections of eight verses</h3>\n<ul class="td-toc td-secs" style="--cols: 11">\n'
+                     + ''.join(f'  <li><a href="{{{{ site.baseurl }}}}{BASE}/{s}/"><span class="td-he">{HE119[i]}</span>{s[4:]}</a></li>\n'
+                               for i, s in enumerate(secs)) + '</ul>\n')
+        vols += '</section>\n'
     missing = [n for n in range(1, 151) if str(n) not in have]
     zh = re.search(r'^zh_url: .+\n', (OUT / 'index.html').read_text(encoding='utf-8'), re.M) if (OUT / 'index.html').exists() else None
     (OUT / 'index.html').write_text(f'''---
@@ -429,18 +442,12 @@ book_id: psalms
 book_name: "{BOOK}"
 author: "Charles Haddon Spurgeon (1834–1892)"
 edition: "Seven volumes, London, 1869–1885"
+subtitle: "An Original Exposition of the Book of Psalms; a Collection of Illustrative Extracts from the Whole Range of Literature; a Series of Homiletical Hints upon Almost Every Verse; and Lists of Writers upon Each Psalm"
 title: "Spurgeon, {BOOK}"
 {zh.group(0) if zh else ""}---
 
-<h2 class="td-group">Title Pages, Prefaces and Indexes <small>(seven volumes, 1869–1885)</small></h2>
-<ul class="td-toc td-wide">
-{vols}</ul>
-<h2 class="td-group">Psalms</h2>
-<ul class="td-toc td-nums">
-{cells}</ul>
-<h2 class="td-group">Psalm 119 <small>（by sections of eight verses）</small></h2>
-<ul class="td-toc td-wide">
-{c119}</ul>
+<div class="td-vols">
+{vols}</div>
 
 <div class="td-note">
 <p><b>About this text.</b> The text is the transcription of <i>The Treasury of David</i> made for The Spurgeon Archive

@@ -87,7 +87,7 @@ def toc_zh(have: set) -> str:
 
     def link(m):
         slug, text = m.group(1).strip('/'), m.group(2)
-        text = {'Preface': '序', 'Whole Psalm': '全篇'}.get(text, text)
+        text = {'Preface': '序', 'Whole Psalm': '全篇', 'Front Matter': '书名页 · 序 · 作者索引'}.get(text, text)
         m = re.fullmatch(r'Vol\. ([IV]+) · Ps (\d+)–(\d+)', text)
         if m:
             text = f'第{"一二三四五六七"[["I", "II", "III", "IV", "V", "VI", "VII"].index(m.group(1))]}卷 · 诗 {m.group(2)}–{m.group(3)} 篇'
@@ -95,12 +95,13 @@ def toc_zh(have: set) -> str:
             return f'<a href="{{{{ site.baseurl }}}}/spurgeon/psalms/zh/{slug}/">{text}</a>'
         return (f'<a class="td-en-only" href="{{{{ site.baseurl }}}}/spurgeon/psalms/{slug}/" '
                 f'title="暂只有英文">{text}</a>')
-    t = re.sub(r'<a href="\{\{ site\.baseurl \}\}/spurgeon/psalms/([^"]*)">([^<]*)</a>', link, t)
-    t = t.replace('<h2 class="td-group">Psalms</h2>', '<h2 class="td-group">诗篇</h2>')
-    t = re.sub(r'<h2 class="td-group">Title Pages and Prefaces <small>[^<]*</small></h2>',
-               '<h2 class="td-group">各卷书名页与序 <small>（七卷，1869–1885）</small></h2>', t)
-    t = re.sub(r'<h2 class="td-group">Psalm 119 <small>[^<]*</small></h2>',
-               '<h2 class="td-group">诗篇 119 篇 <small>（每八节一段）</small></h2>', t)
+    t = re.sub(r'<a href="\{\{ site\.baseurl \}\}/spurgeon/psalms/([^"]*)"(?: title="[^"]*")?>(.*?)</a>', link, t)
+    zhn = '一二三四五六七'
+    t = re.sub(r'<h2 class="td-vol-no">Vol\. ([IV]+)</h2>',
+               lambda m: f'<h2 class="td-vol-no">第{zhn[["I", "II", "III", "IV", "V", "VI", "VII"].index(m.group(1))]}卷</h2>', t)
+    t = re.sub(r'<span class="td-vol-range">Psalms (\d+)–(\d+) · (\d+)</span>',
+               r'<span class="td-vol-range">诗篇 \1–\2 篇 · \3 年</span>', t)
+    t = t.replace('>Psalm 119, by sections of eight verses<', '>诗篇 119 篇 · 每八节一段<')
     return t
 
 
@@ -132,6 +133,7 @@ def main():
     n_num = sum(1 for s in have if s.isdigit())
     idx = ['---', 'layout: spurgeon-psalms-book', 'book_id: psalms', 'book_name: "大卫的宝库"',
            'author: "司布真（Charles Haddon Spurgeon，1834–1892）"', 'edition: "七卷，伦敦，1869–1885"',
+           'subtitle: "诗篇原创讲解；历代文献摘录；几乎逐节的讲章提示；各篇著作书目"',
            'title: "司布真《大卫的宝库》"', 'zh: true', 'en_url: "/spurgeon/psalms/"', '---', '',
            toc_zh(hs), '',
            '<div class="td-note">',
