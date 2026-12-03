@@ -132,7 +132,6 @@ def main():
     hs = set(have)
     idx =['---', 'layout: spurgeon-psalms-book', 'book_id: psalms', 'book_name: "大卫的宝库"',
            'author: "司布真（Charles Haddon Spurgeon，1834–1892）"', 'edition: "七卷，伦敦，1869–1885"',
-           'subtitle: "诗篇原创讲解；历代文献摘录；几乎逐节的讲章提示；各篇著作书目"',
            'title: "司布真《大卫的宝库》"', 'zh: true', 'en_url: "/spurgeon/psalms/"', '---', '',
            toc_zh(hs), '']
     OUT.mkdir(parents=True, exist_ok=True)
