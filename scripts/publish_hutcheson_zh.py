@@ -9,9 +9,8 @@
 - 上下篇导航**只在已译的篇之间串**（指向未译的篇等于送读者去 404）。
 - date 取 zh_meta.json 里该篇**实际译完的时刻**；取不到才沿用已发布文件原值，再取不到才用当前时间。
 - 正文整章一页 zh/<章>.md（2026-12-03 起与英文版同构，各段原样连排；「历代解经」与对照抽屉按章号找页面），只收已译的段。
-- 书的首页 /hutcheson/john/ 换成中文目录，英文目录在 /en/。**首页必须带上文本说明与
-  「最后 29 个缺字记号逐条说明」表**——表由 publish_hutcheson_en.conj_table 从判读表生成，
-  中英两个首页共用同一个函数，说法不会不一致。
+- 书的首页 /hutcheson/john/ 换成中文目录，英文目录在 /en/。首页只出目录，不带文本说明与缺字逐条表
+  （2026-12-03 用户要求去掉；about() / conj_table() 仍留在 publish_hutcheson_en.py 里备用）。
 - 章顶 verse-nav 的中文版数据 _data/hutcheson_john_zh.json 只含已译的页。
 - 跑完回调 publish_hutcheson_en.py，让英文页补上「中文版 →」。
 """
@@ -125,8 +124,15 @@ def main():
             q = site[k + 1]
             fm += [f'next_url: "/hutcheson/john/zh/{q["slug"]}/"', f'next_label: "{zlabel(q)}"']
         fm += [f'en_url: "/hutcheson/john/{slug}/"', 'zh: true', '---']
-        body = p['body'] if 'ch' in p else clean((ZH_RAW / f'{slug}.md').read_text(encoding='utf-8'))
-        path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
+        # 书名页：照英文扉页（1657 原书版式）的分行、字号手排中文版（manual_pages/title_zh.html）
+        tp = RAW / 'manual_pages' / f'{slug}_zh.html'
+        if 'ch' in p:
+            body = p['body']
+        elif tp.exists():
+            body = tp.read_text(encoding='utf-8').strip()
+        else:
+            body = clean((ZH_RAW / f'{slug}.md').read_text(encoding='utf-8'))
+        path.write_text('\n'.join(fm) + '\n\n' + pe.margin_to_notes(body) + '\n', encoding='utf-8')
     # 旧的按段页撤下（旧网址由 404.html 跳到整章页该节）
     for f in OUT.glob('*-*.md'):
         if re.fullmatch(r'\d+-\d+', f.stem):
@@ -152,32 +158,15 @@ def build_index(names, pages):
            f'author: "{AUTHOR_ZH}（George Hutcheson，1615–1674）· 爱丁堡福音牧师"',
            'edition: "An Exposition of the Gospel of Jesus Christ according to John · 伦敦 Ralph Smith，1657"',
            f'title: "{BOOK_NAME_ZH}"', 'en_url: "/hutcheson/john/en/"', 'zh: true', '---', '']
+    url = lambda slug: f'{{{{ site.baseurl }}}}/hutcheson/john/zh/{slug}/'
     front = [p for p in names if p['slug'] in ('title', 'calamy', 'dedication', 'reader', 'argument')]
-    if front:
-        out.append('<h2 class="hc-group">卷首</h2>')
-        out.append('<ul class="hc-toc">')
-        out += [f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/john/zh/{p["slug"]}/">{label(p)}</a></li>'
-                for p in front]
-        out.append('</ul>')
-    chs = sorted({p['ch'] for p in names if 'ch' in p})
-    if chs:
-        out.append('<h2 class="hc-group">逐章释义</h2>')
-        out.append('<ul class="hc-chgrid">')
-        out += [f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/john/zh/{ch}/">第 {ch} 章</a></li>' for ch in chs]
-        out.append('</ul>')
     tail = [p for p in names if p['slug'] == 'errata']
-    if tail:
-        out.append('<h2 class="hc-group">书末</h2>')
-        out.append('<ul class="hc-toc">')
-        out += [f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/john/zh/{p["slug"]}/">{label(p)}</a></li>'
-                for p in tail]
-        out.append('</ul>')
-    out.append(f'<p class="hc-note-zh">中译已上线 {len(names)} / {len(pages)} 篇，逐篇推进；未译的篇见'
-               '<a href="{{ site.baseurl }}/hutcheson/john/en/">英文版</a>。</p>')
-    # 文本说明 + 逐条说明表：与英文首页同一来源
-    en_index = pe.build_index(pages)
-    i = en_index.index('<div class="hc-note">')
-    out.append(en_index[i:].rstrip())
+    chs = sorted({p['ch'] for p in names if 'ch' in p})
+    out += pe.index_nav([(url(p['slug']), label(p)) for p in front], [(url(ch), ch) for ch in chs],
+                        [(url(p['slug']), label(p)) for p in tail], 'zh')
+    if len(names) < len(pages):   # 全书译完就不再挂进度
+        out.append(f'<p class="hc-progress">中译已上线 {len(names)} / {len(pages)} 篇，逐篇推进；未译的篇见'
+                   '<a href="{{ site.baseurl }}/hutcheson/john/en/">英文版</a>。</p>')
     return '\n'.join(out) + '\n'
 
 

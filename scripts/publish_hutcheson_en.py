@@ -175,6 +175,38 @@ def render_body(body, ch=None):
     return body
 
 
+RE_MARGIN_OPEN = '<span class="hc-margin" markdown="1">'
+# 注号用符号不用数字：旁注多是经文出处（`1 Cor. 12.7`），数字注号会和出处混成「1 1 Cor.」
+FN_SYM = ['&#42;', '†', '‡', '§', '‖', '¶', '&#42;&#42;', '††', '‡‡', '§§']   # * 写成实体，免得 kramdown 当斜体记号
+
+
+def margin_to_notes(body):
+    """页边旁注（只在卡拉米序）→ 文中上标注号 + 页底注（2026-12-03 用户定：旁注全部改成底部注释）。
+    旁注里可能套着推补的 <span class="hc-conj">，按 span 层数找配对的收尾。只作用于网站页，翻译底本 en_pages 不动。"""
+    notes, out, i = [], [], 0
+    while True:
+        a = body.find(RE_MARGIN_OPEN, i)
+        if a < 0:
+            out.append(body[i:])
+            break
+        out.append(body[i:a].rstrip(' '))   # 注号紧贴前文，旁注两边原有的空格只留后一个
+        j, depth = a + len(RE_MARGIN_OPEN), 1
+        while depth:
+            o, c = body.find('<span', j), body.find('</span>', j)
+            if 0 <= o < c:
+                depth, j = depth + 1, o + 5
+            else:
+                depth, j = depth - 1, c + 7
+        notes.append(body[a + len(RE_MARGIN_OPEN):j - 7].strip())
+        k = len(notes)
+        out.append(f'<sup class="hc-fn"><a href="#fn-m{k}" id="fnref-m{k}">{FN_SYM[k - 1]}</a></sup>')
+        i = j
+    if not notes:
+        return body
+    nl = '\n\n'.join(f'<a class="hc-nsym" href="#fnref-m{k}" id="fn-m{k}">{FN_SYM[k - 1]}</a> {t}' for k, t in enumerate(notes, 1))
+    return ''.join(out).rstrip() + f'\n\n<div class="hc-notes" markdown="1">\n\n{nl}\n\n</div>'
+
+
 def now():
     return subprocess.run(['date', '+%Y-%m-%d %H:%M'], capture_output=True, text=True).stdout.strip()
 
@@ -238,7 +270,7 @@ def main():
             fm.append(f'zh_url: "/hutcheson/{BOOK_ID}/zh/{slug}/"')
         fm.append('---')
         if a.apply:
-            (OUT / f'{slug}.md').write_text('\n'.join(fm) + '\n\n' + render_body(pg['body'], pg.get('ch')) + '\n',
+            (OUT / f'{slug}.md').write_text('\n'.join(fm) + '\n\n' + margin_to_notes(render_body(pg['body'], pg.get('ch'))) + '\n',
                                             encoding='utf-8')
     if a.apply:
         # 旧的按段页（现只在 en_pages/）从网站目录撤下
@@ -367,44 +399,58 @@ def build_index(pages):
            f'author: "{AUTHOR} (1615–1674) · Minister of the Gospel at Edinburgh"',
            'edition: "An Exposition of the Gospel of Jesus Christ according to John · London: Ralph Smith, 1657"',
            f'zh_url: "/hutcheson/{BOOK_ID}/"', '---', '']
-    out.append('<h2 class="hc-group">Prefatory Matter</h2>')
-    out.append('<ul class="hc-toc">')
-    for p in pages:
-        if p['group'] == 'front':
-            out.append(f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{p["slug"]}/">{p["title"]}</a></li>')
-    out.append('</ul>')
-    out.append('<h2 class="hc-group">The Exposition</h2>')
-    out.append('<ul class="hc-chgrid">')
-    for ch in range(1, 22):
-        out.append(f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{ch}/">Chapter {ch}</a></li>')
-    out.append('</ul>')
-    out.append('<h2 class="hc-group">Back Matter</h2>')
-    out.append('<ul class="hc-toc">')
-    for p in pages:
-        if p['group'] == 'tail':
-            out.append(f'  <li><a href="{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{p["slug"]}/">{p["title"]}</a></li>')
-    out.append('</ul>')
-    out.append('<div class="hc-note">')
-    out.append('<p><b>About this text.</b> The text is EEBO-TCP A45241, keyed by hand from microfilm images of the '
-               '1657 London edition (Wing H3826; Cambridge University Library copy; CC0). Original spelling and italics '
-               'are retained; the long s is printed as s. Page numbers of the 1657 edition are kept as in-page anchors.</p>')
-    out.append('<p><b>Illegible places.</b> The keyers could not read 838 places on the microfilm. They have been restored '
-               'in three ways, in this order of evidence: (1) where this book\u2019s own vocabulary admits only one reading; '
-               '(2) by comparing, word by word, the page images of the 1841 London reprint (T. Ward &amp; Co., '
-               '\u201cReprinted from the Edition of 1657\u201d; Google Books, British Library copy), keeping the 1657 spelling; '
-               '(3) where neither applies, from the context or the cited source. Readings of the third kind that the '
-               'evidence does not fix are shown <span class="hc-conj">[in brackets]</span>: they are editorial conjectures, '
-               'not the words of the 1657 edition. Every one of the last 29 illegible marks is listed with its evidence in the table below. '
-               'The EarlyPrint machine-filled readings were checked and not used.</p>')
-    out.append('<p class="hc-note-zh"><b>文本说明。</b>本书据 EEBO-TCP A45241，即 1657 年伦敦初版（剑桥大学图书馆藏本缩微胶片）的人工录入本，保留原书拼写与斜体，长 ſ 作 s。'
+    url = lambda slug: f'{{{{ site.baseurl }}}}/hutcheson/{BOOK_ID}/{slug}/'
+    out += index_nav([(url(p['slug']), p['title']) for p in pages if p['group'] == 'front'],
+                     [(url(ch), ch) for ch in range(1, 22)],
+                     [(url(p['slug']), p['title']) for p in pages if p['group'] == 'tail'], 'en')
+    return '\n'.join(out) + '\n'
+
+
+# ── 书首页（中英共用；2026-12-03 用户要求美化：照欧文首页的方块目录，说明与逐条表收进折叠区）──
+def index_nav(front, chs, tail, lang):
+    """front/tail：[(url, 名)]；chs：[(url, 章号)] → 首页目录 HTML 行。"""
+    zh = lang == 'zh'
+    out = [f'<h2 class="hc-sec">{"卷首" if zh else "Prefatory Matter"}</h2>', '<div class="hc-ftiles">']
+    out += [f'  <a href="{u}">{t}</a>' for u, t in front]
+    out += ['</div>', f'<h2 class="hc-sec">{"逐章释义" if zh else "The Exposition"}</h2>', '<div class="hc-chtiles">']
+    out += [f'  <a href="{u}"><span>CHAP.</span>{n}</a>' for u, n in chs]
+    out.append('</div>')
+    if tail:
+        out += [f'<h2 class="hc-sec">{"书末" if zh else "Back Matter"}</h2>', '<div class="hc-ftiles">']
+        out += [f'  <a href="{u}">{t}</a>' for u, t in tail]
+        out.append('</div>')
+    return out
+
+
+def about(pages, lang):
+    """文本说明（只出本语种那段）+ 最后 29 个缺字记号逐条表，各收进一个折叠区。"""
+    out = ['<div class="hc-about">']
+    if lang == 'en':
+        out.append('<details><summary>About this text</summary>')
+        out.append('<p>The text is EEBO-TCP A45241, keyed by hand from microfilm images of the '
+                   '1657 London edition (Wing H3826; Cambridge University Library copy; CC0). Original spelling and italics '
+                   'are retained; the long s is printed as s. Page numbers of the 1657 edition are kept as in-page anchors.</p>')
+        out.append('<p><b>Illegible places.</b> The keyers could not read 838 places on the microfilm. They have been restored '
+                   'in three ways, in this order of evidence: (1) where this book\u2019s own vocabulary admits only one reading; '
+                   '(2) by comparing, word by word, the page images of the 1841 London reprint (T. Ward &amp; Co., '
+                   '\u201cReprinted from the Edition of 1657\u201d; Google Books, British Library copy), keeping the 1657 spelling; '
+                   '(3) where neither applies, from the context or the cited source. Readings of the third kind that the '
+                   'evidence does not fix are shown <span class="hc-conj">[in brackets]</span>: they are editorial conjectures, '
+                   'not the words of the 1657 edition. Every one of the last 29 illegible marks is listed with its evidence in the table below. '
+                   'The EarlyPrint machine-filled readings were checked and not used.</p>')
+        out.append('</details>')
+    else:
+        out.append('<details><summary>文本说明</summary>')
+        out.append('<p class="hc-note-zh">本书据 EEBO-TCP A45241，即 1657 年伦敦初版（剑桥大学图书馆藏本缩微胶片）的人工录入本，保留原书拼写与斜体，长 ſ 作 s。'
                '录入本有 838 处胶片上读不出的字，依证据强弱分三步补出：① 本书自身用词只容一种读法的；'
                '② 逐处对照 1841 年伦敦 T. Ward 重印本（扉页注明「据 1657 年版重印」，大英图书馆藏本）的页面影像判读，拼写仍按 1657 年；'
                '③ 以上都无从判定的，据上下文或所引出处推补。'
                '<b>凡用 <span class="hc-conj">[方括号]</span> 另色标出的，都是编者推补，不是 1657 年原书的文字</b>；鼠标移上去可见说明。'
                '这最后一步怎么补的，下表逐条交代。'
                'EarlyPrint 项目的机器补字经比对错误较多，未采用。逐条依据见 <code>hutcheson_raw/john/PROVENANCE.md</code>。</p>')
+        out.append('</details>')
     tab, n = conj_table(pages)
-    out.append(f'<h3 class="hc-conjhead">最后 29 个缺字记号逐条说明（共 {n} 个位置）</h3>')
+    out.append(f'<details><summary>最后 29 个缺字记号逐条说明（共 {n} 个位置）</summary>')
     out.append('<p class="hc-note-zh">前两步（本书用词、1841 年本影像）补完之后，录入本里还剩 29 个缺字记号，分布在下表 '
                f'{n} 个位置（有的位置一个词里有两个记号）。下表逐条列出：在哪里、录入本原来是什么样（<code>•</code> 是一个读不出的字母，'
                '<code>▪</code> 是一个认不清的标点，<code>〈Greek〉</code> 是一段没录的希腊文）、现在作什么、把握多大、依据是什么。'
@@ -415,8 +461,8 @@ def build_index(pages):
                '除「1841 本吻合」两条外，其余在正文里都以 <span class="hc-conj">[方括号]</span> 另色标出。'
                '点「位置」可跳到该页。</p>')
     out.append(tab)
-    out.append('</div>')
-    return '\n'.join(out) + '\n'
+    out += ['</details>', '</div>']
+    return '\n'.join(out)
 
 
 if __name__ == '__main__':

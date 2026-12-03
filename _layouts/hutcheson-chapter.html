@@ -16,7 +16,7 @@ layout: default
   - 逐节讲解。每段讲解前先排出经文（TEI <epigraph>，可连列几节）→ `.hc-text`，
     一节一行、节号加粗；其后紧跟 commentary-anchor（verse-nav 与经文索引的跳转目标）。
   - 原书把一节拆两半分讲时两半都印节号（8:6 等）→ 后一半 `.hc-v-cont`，不出锚点。
-  - 页边旁注（只在卷首 Calamy 序）→ `.hc-margin`。
+  - 页边旁注（只在卷首 Calamy 序）：底本里是 `.hc-margin`，发布时改排成文中注号 `.hc-fn` + 页底注 `.hc-notes`（2026-12-03）。
   - 1657 印本页码 → `.hc-pb` 空锚点，`#p123` 可直达。
   - TCP 判不出、语料也证不出的缺字 → `.hc-gap`，留在明面上。
   - 章顶 verse-nav（跳到某节）已按用户要求去掉（2026-10-16）；_data/hutcheson_john*.json 仍生成，脚本无导航条时自动跳过。
@@ -240,6 +240,18 @@ function closeHutchesonVerseNav() {
   }
 }
 
+/* 页底注（原书页边旁注，只在卡拉米序；publish 的 margin_to_notes 改排成文中注号 + 页底注，2026-12-03） */
+.hutcheson-wrap .hc-content sup.hc-fn { font-size: .62em; line-height: 0; margin-left: 1px; }
+.hutcheson-wrap .hc-content sup.hc-fn a, .hutcheson-wrap .hc-notes a.hc-nsym { color: inherit; text-decoration: none; }
+.hutcheson-wrap .hc-notes { margin-top: 2em; padding-top: .6em; font-size: .8em; line-height: 1.5; position: relative; }
+.hutcheson-wrap .hc-notes::before { content: ""; position: absolute; top: 0; left: 0; width: 6em; border-top: 1px solid currentColor; }
+.hutcheson-wrap .hc-content .hc-notes p,
+.hutcheson-wrap.hc-print .hc-content .hc-notes p,
+.hutcheson-wrap.hc-print.hc-zh .hc-content .hc-notes p { margin: 0 0 .3em; padding-left: 1.4em; text-indent: -1.4em; text-align: left; }
+.hutcheson-wrap .hc-notes a.hc-nsym { display: inline-block; min-width: 1.4em; text-indent: 0; }
+.hutcheson-wrap .hc-notes a.hc-nsym:target, .hutcheson-wrap sup.hc-fn a:target { background: #fff6cc; }
+.hutcheson-wrap [id^="fn-m"], .hutcheson-wrap [id^="fnref-m"] { scroll-margin-top: 80px; }
+
 /* 1657 印本页码：空锚点，页边显示小号码 */
 .hutcheson-wrap .hc-pb { scroll-margin-top: 80px; }
 .hutcheson-wrap .hc-pb::before {
@@ -302,6 +314,8 @@ function closeHutchesonVerseNav() {
 .hutcheson-wrap .hc-tp .sc { font-size: .82em; letter-spacing: .08em; }
 .hutcheson-wrap .hc-tp-rule { border: 0; border-top: 1.5px solid #22241f; margin: 10px 0; }
 .hutcheson-wrap .hc-tp-orn img { width: 44%; max-width: 210px; height: auto; display: inline-block; margin: 4px 0; }
+.hutcheson-wrap.hc-zh .hc-tp { font-family: Georgia, "Songti SC", STSong, "Noto Serif CJK SC", serif; }
+.hutcheson-wrap.hc-zh .hc-tp i { font-style: normal; }
 @media (max-width: 600px) {
   .hutcheson-wrap .hc-tp { padding: 14px 8px; }
   .hutcheson-wrap .hc-tp .sJ { font-size: 44px; }
