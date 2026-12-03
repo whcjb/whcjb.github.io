@@ -147,3 +147,15 @@
   RAW: '<译文>⟦1⟧⟦2⟧第1节。⟦3⟧ *神实在恩待*（英文作 *God is good*，即“神是善的”）。撒克逊诸族用来称呼神的名字自有一种美，除了希伯来人对神最敬畏的称呼，没有别的名字及得上。他们称他为“GOD”（神），这个字的本义就是“那至善者”（THE GOOD）。可见同一个字，既指神自己，又指他最可爱的属性。*特纳（Turner）*⟦4⟧</译文>'
 [73#179·first] 模型自语 Certain Comfortable Expositions of the Constant Martyr of Ch
   RAW: '<译文>⟦1⟧《基督忠贞殉道者、格洛斯特暨伍斯特主教约翰·胡珀（John Hooper）于患难囚禁中所著、论先知大卫诗篇第二十三、六十二、七十三及七十七篇之安慰释义》（*Certain Comfortable Expositions of the Constant Martyr of Christ John Hooper, Bishop of Gloucester and Worcester, written in the time of his Tribulation and Imprisonment, upon the Twenty-third, Sixty-second, Seventy-third, and Seventy-seventh Psalm of the prophet David*），1555年。（收入帕克协会［Parker Society］出版物，亦收入圣教书会［Re'
+[74#65·first] 漏译的英文词 Zum
+  RAW: '<译文>⟦1⟧⟦2⟧第14节。⟦3⟧ *鳄鱼*（原文作 Leviathan，即“利维坦”）这个名称不单指鳄鱼，也指鲸鱼和别的大鱼。经文里的 Zum，就是英文钦定本译作“住旷野之民”的（和合本作“旷野的禽兽”）；许多见识通达的作者认为，这是指古代著作家所说的“食鱼族”（Ichthyophagi），他们住在红海沿岸的一带地方。诗人在这里讲的是以色列人过红海的事。说来也奇，约两千年前的狄奥多罗斯（Diodorus）记载过一个正流传于这族人中间的传说：在他们久远的先祖时代，海水曾经异常地倒退，海湾的水道干了，露出青绿的海底，整片海水却向相反的方向滚滚退去。神迹终了之时，若有大鱼被抛上岸，这奇特的民族必定会拿来充饥，也派作别的用场，这一点几乎无可置疑。大多数作者把这节经文当作比喻来解，但这并不妨碍它同时也按字面来理解；因为圣经里常有这样的说法。不过，无论按哪一种理解，我们都有异教徒的见证，证明这话说'
+[74#99·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Context、Psalm；起稿残留（→）
+  RAW: '者：Psalm 74:1 "why doth thine anger smoke against the sheep of thy pasture?" 和合本：“为何向你草场的羊发怒，如烟冒出呢？” So "Sheep of thy pasture" → 你草场的羊. Context: hints for preachers, "Even while it lasts" — the anger lasts.'
+[74#104·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、reasoning；残留标签 <reasoning_effort>
+  RAW: '曲：司布真《大卫的宝库》——英译中短条目，输出仅限<译文>标签内。\n\n<reasoning_effort>10</reasoning_effort>'
+[74#109·first] 占位符不符 ['1', '2'] → []
+  RAW: '体会'
+[74#117·first] 模型自语 This is hints section；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Formatting、Psalm、Translate；起稿残留（→）
+  RAW: '曲 Psalm 74:4 "they set up their ensigns for signs" — 和合本：诗74:4 "你的敌人在你会中吼叫，他们竖了自己的旗为记号。" This is hints section. "Ensigns for signs" → *竖了自己的旗为记号*.\n\nTranslate: 撒但的诡计：以虚假的冒牌货取代真理。\n\nFormatting: Verse 4. → 第4节。'
+[74#153·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Bash、auto、invoke、mode、thinking；残留标签 </invoke>；模型自语「<thinking」；译文无汉字
+  RAW: '<invoke name="Bash">\n</invoke>\n<thinking_mode>auto</thinking_mode>'
