@@ -213,3 +213,5 @@
   RAW: '眼前只有一个作者署名。C.A. Davis — transliterate: C.A.戴维斯 (C.A. Davis). Format: *中文名（English Name）*.'
 [93#53·first] 占位符不符 ['1', '2'] → []
   RAW: '经'
+[94#67·first] 占位符不符 ['1', '2'] → []；漏译的英文词 error、parsing；残留标签 <parsing_error>；疑似截断（原文 566 字符，译文汉字 0）；译文无汉字
+  RAW: '<parsing_error>\nPlease output a response.\n</parsing_error>'
