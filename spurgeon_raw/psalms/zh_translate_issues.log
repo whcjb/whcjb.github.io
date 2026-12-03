@@ -121,3 +121,5 @@
   RAW: '解：'
 [68#365·first] 占位符不符 ['1', '2'] → []
   RAW: '迪Assistant is in a Claude Code environment.'
+[69#177·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 com
+  RAW: '言.com'
