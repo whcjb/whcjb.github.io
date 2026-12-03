@@ -93,8 +93,14 @@ def sec_zh(slug: str, title: str) -> str:
 
 
 def body_of(slug: str) -> str:
-    t = (SRC / f'{slug}.md').read_text(encoding='utf-8')
-    t = t.split('\n---\n', 1)[1].strip() if t.startswith('---\n') else t.strip()
+    # 2026-12-02 起英文页套了印本版式（拆段、加版式标记），中文发布要与「未套版式的底本」逐块对齐，
+    # 所以各篇取 PF.base_body；读已发布页会多出块（12-03 夜第 1–13 篇因此全部发布失败）。
+    if slug == 'preface' or slug.startswith('vol'):
+        t = (SRC / f'{slug}.md').read_text(encoding='utf-8')
+        t = t.split('\n---\n', 1)[1].strip() if t.startswith('---\n') else t.strip()
+    else:
+        import spurgeon_print_format as PF
+        t = PF.base_body(slug).strip()
     t = re.sub(r'(?ms)^<div class="td-fm">.*?(?:\n\n|\Z)', '', t).strip()   # 书名页、作者索引（英文独有），不送翻译
     return re.sub(r'<em>([^<>]*)</em>', r'*\1*', t)            # 斜体转星号，模型按星号对位
 
