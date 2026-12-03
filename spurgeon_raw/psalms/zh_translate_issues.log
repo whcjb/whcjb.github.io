@@ -265,3 +265,5 @@
   RAW: '被<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
 [109#78·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 auto、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」；疑似截断（原文 587 字符，译文汉字 0）；译文
   RAW: 'er<thinking_mode>auto</thinking_mode>'
+[110#142·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Hiker、etc；残留标签 <br>
+  RAW: '于 Hiker 卷：<br> etc. no.'
