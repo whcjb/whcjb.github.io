@@ -159,3 +159,5 @@
   RAW: '曲 Psalm 74:4 "they set up their ensigns for signs" — 和合本：诗74:4 "你的敌人在你会中吼叫，他们竖了自己的旗为记号。" This is hints section. "Ensigns for signs" → *竖了自己的旗为记号*.\n\nTranslate: 撒但的诡计：以虚假的冒牌货取代真理。\n\nFormatting: Verse 4. → 第4节。'
 [74#153·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Bash、auto、invoke、mode、thinking；残留标签 </invoke>；模型自语「<thinking」；译文无汉字
   RAW: '<invoke name="Bash">\n</invoke>\n<thinking_mode>auto</thinking_mode>'
+[76#71·first] 占位符不符 ['1', '2'] → []
+  RAW: '欲：'
