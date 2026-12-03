@@ -161,3 +161,9 @@
   RAW: '<invoke name="Bash">\n</invoke>\n<thinking_mode>auto</thinking_mode>'
 [76#71·first] 占位符不符 ['1', '2'] → []
   RAW: '欲：'
+[78#268·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7'] → []；漏译的英文词 Author、Format、likely、translate；起稿残留（→）
+  RAW: '物 sermon outline. Author: B. Davies, of Greenwich → 格林尼治的戴维斯（B. Davies）. Format: —格林尼治的B. 戴维斯（B. Davies）.\n\n"Their" — likely "his mercies" or similar; translate "它们的源头".'
+[78#291·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Shell、mode、system-reminder、thinking、transparency；残留标签 </thinking_mode>；模型自语「</thi
+  RAW: '明 Shell: zsh</thinking_mode>\n\n<system-reminder>Safety principles: deeper intent, transparency, and checkability apply.</system-reminder>'
+[78#307·first] 占位符不符 ['1', '2'] → []；残留标签 <br>
+  RAW: '的<br>'
