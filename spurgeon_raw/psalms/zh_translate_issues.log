@@ -255,3 +255,11 @@
   RAW: '求：'
 [105#95·first] 漏译的英文词 Kdu
   RAW: '<译文>⟦1⟧⟦2⟧第19节。⟦3⟧ *试炼。* Kdu，意即“熬炼”；参诗7:6；17:3；18:30。他经过这番熬炼出来，好像金子出了炼炉，更加纯净，更加光亮。*威廉·凯（William Kay）*⟦4⟧</译文>'
+[106#123·first] 漏译的英文词 Sir
+  RAW: '拉丁/希腊 transliterated: gwrismata (γνωρίσματα garbled), boun diacruson, moscov — these are in the source as Latin letters (garbled Greek). Keep as-is. "ba, *ab,*" and "rv, *sar,*" — garbled Hebrew; keep as-is.\n\nThis is Psalm 106:19-20 (golden calf at Horeb). Author likely Thomas Fuller (Pisgah Sight). Signature placeholder ⟦4⟧ at end presumably poem follows. Translate.\n\n"why just so many and no more'
+[106#218·first] 模型自语 Ultimately the reply is the translation inside tags；占位符不符 ['1', '2'] → []
+  RAW: '前次Ultimately the reply is the translation inside tags.'
+[106#264·first] 漏译的英文词 query、user；残留标签 <user_query>
+  RAW: '悟实验室出品\nBombay Lab\n\n<user_query>\n⟦1⟧1. The Rest promised: "The pleasant land."⟦2⟧\n</user_query>'
+[106#285·first] 占位符不符 ['1', '2'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<thinking」
+  RAW: '被<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
