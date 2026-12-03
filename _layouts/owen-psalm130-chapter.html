@@ -10,7 +10,9 @@ layout: default
   英文页（page.print）挂 `.op-print`：照 Goold 编《欧文全集》第 6 卷 1850 年印本排——Old Standard（近代罗马体）、段首缩进无段距、
   大段标题全大写居中 `.op-ptitle`（脚本写进正文、放在页首小目录之后；page.print_title 只用来关掉灰色页名）、各章无标题只空行 `.op-brk`、
   提要居中小字、章首一词小型大写 `.op-lead`、真标题 `.op-hd` / `.op-rule-hd`、卷首两篇小号字（page.print_cls）。
-  正文结构由 scripts/publish_owen_psalm130_en.py 的 print_format 按扫描件生成；中文版不挂。
+  正文结构由 scripts/publish_owen_psalm130_en.py 的 print_format 按扫描件生成。
+  中文页同样挂 `.op-print`（publish_owen_psalm130_zh.py 的 print_format 逐项对应），字号、行距、缩进、标题、斜体全用英文页的值，
+  `.op-print.op-zh` 只给汉字补宋体回退。
 {%- endcomment -%}
 
 <div class="container owenps-wrap{% if page.zh %} op-zh{% endif %}{% if page.print %} op-print{% endif %}{% if page.print_cls %} {{ page.print_cls }}{% endif %}" data-cmp-body style="padding-top: 70px;">
@@ -188,6 +190,10 @@ layout: default
 .owenps-wrap.op-print .op-notes .op-back { color: inherit; font-size: .75em; vertical-align: super; line-height: 0; margin-right: 3px; }
 .owenps-wrap.op-print .op-sects { margin-bottom: 18px; }
 .owenps-wrap.op-print .op-sects a { font-family: Georgia, "Times New Roman", serif; text-indent: 0; }
+/* 中文页：字号、行距、缩进、标题、斜体一律与英文页相同（用户 2026-12-03：「字号，字体，缩进等，都要按照英文版」）；
+   只补汉字的字体回退——Old Standard 没有汉字，不写明则各机器上汉字字体不一 */
+.owenps-wrap.op-print.op-zh .op-content,
+.owenps-wrap.op-print.op-zh .op-ptitle { font-family: "Old Standard TT", "Songti SC", STSong, "Noto Serif SC", serif; }
 @media (max-width: 767px) {
   .owenps-wrap.op-print .op-content { font-size: 16.5px; }
   .owenps-wrap.op-print.op-small1 .op-content { font-size: 14.5px; }

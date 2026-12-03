@@ -5,6 +5,7 @@
 
 与英文版共用 owen-psalm130-chapter / owen-psalm130-book 两个 layout，靠 `zh: true` 切换（中文页挂经文引用弹层，layout 里已接）。
 章名取 owen_raw/psalm130/titles_zh.tsv；上下页导航只在已出中文的页之间串；date 取 zh_meta.json 里该页各章译完时刻的最晚者。
+版式照英文页（publish_owen_psalm130_en.print_format，Goold 1850 印本体例）对应排，见下 print_format；
 跑完回调 publish_owen_psalm130_en.py（英文页挂 zh_url）与 build_commentaries_index.py（历代解经入口有中文就指中文）。
 """
 import html
@@ -43,6 +44,53 @@ def load_titles():
     return pages, groups
 
 
+# ── 照英文页的印本版式（用户 2026-12-03：「按照最新的英文版格式，严格按照英文版格式重新排版」）──
+# 结构逐项对应 E.print_format：大段标题居中写进正文、各章无标题只空行、提要居中小字、RULE 小节标题、
+# 全篇经文一节一段、卷首两篇小号字。中文无大小写之分，「全大写」「章首一词小型大写」两项不适用；
+# 中英各章段落与小节标题一一对应（逐章核过），小节标题按位置取英文的 Rule 序号，英文印本不出的 div4 名中文也不出。
+PRINT_TITLE = {'prefatory-note': '编者说明', 'to-the-reader': '致读者', 'psalm': '诗篇第一百三十篇讲解',
+               'v1-2': '第一、二节', 'v3': '第三节', 'v4-1': '第四节', 'v5-6': '第五、六节', 'v7-8': '第七、八节'}
+ROMAN = {'I': '一', 'II': '二', 'III': '三', 'IV': '四', 'V': '五', 'VI': '六', 'VII': '七', 'VIII': '八',
+         'IX': '九', 'X': '十', 'XI': '十一'}
+SUB = re.compile(r'<h3 class="op-sub">(.*?)</h3>\n\n(<[^\n]*)')
+
+
+def print_rules(zh, en):
+    """一章之内：第 k 个小节标题照英文第 k 个处理——Rule N → 「规则N」，其余不出。"""
+    en_t = [m.group(1) for m in SUB.finditer(en)]
+    assert len(en_t) == len(SUB.findall(zh)), '中英小节标题数对不上'
+    k = iter(en_t)
+
+    def rule(m):
+        t, nxt = next(k), m.group(2)
+        if not t.startswith('Rule '):
+            return nxt
+        cls = 'op-rule-hd op-hd-rule' if nxt.startswith('<p class="op-arg">') else 'op-rule-hd'
+        return f'<h3 class="{cls}">规则{ROMAN[t[5:]]}</h3>\n\n{nxt}'
+    return SUB.sub(rule, zh)
+
+
+def print_format(slug, h, en_titles):
+    """中文页正文 → 照英文页的印本版式。en_titles: {章号: 英文章名}，用来认 PRINT_HD 两个真标题。"""
+    if slug == 'psalm':
+        h = re.sub(r'<p class="op-verse">(第 1 节．.*?)</p>',
+                   lambda m: '\n\n'.join(f'<p class="op-ps">{v}</p>' for v in m.group(1).split('<br>')), h, count=1, flags=re.S)
+
+    def sec(m):
+        sid, t = m.group(1), m.group(2)
+        if en_titles[sid[1:]] in E.PRINT_HD:
+            return f'<h2 class="op-hd{" op-hd-rule" if E.PRINT_HD[en_titles[sid[1:]]][1] else ""}" id="{sid}">{t}</h2>'
+        return f'<div class="op-brk" id="{sid}"></div>'
+    h = re.sub(r'<h2 class="op-sec" id="(s\d+)">(.*?)</h2>', sec, h)
+    if slug == 'to-the-reader':
+        h = h.replace('<p>基督徒读者：</p>', '<p class="op-salute">基督徒读者：</p>', 1)
+    if slug in PRINT_TITLE:
+        t = f'<h1 class="op-ptitle{" op-hd-under" if slug in E.PRINT_RULE else ""}">{PRINT_TITLE[slug]}</h1>\n\n'
+        m = re.match(r'<nav class="op-sects">.*?</nav>\n\n', h)
+        h = h[:m.end()] + t + h[m.end():] if m else t + h
+    return h
+
+
 def fm_value(text, key):
     m = re.search(rf'^{key}: "?(.*?)"?$', text, re.M)
     return m.group(1).strip() if m else None
@@ -61,8 +109,9 @@ def main():
         en = (E.CH_DIR / f'{s}.md').read_text(encoding='utf-8')
         body = (ZH_RAW / f'{s}.md').read_text(encoding='utf-8').strip()
         body = ORIG_NAME.sub(r'<span class="op-orig">（\1）</span>', body)
-        return sect_names.annotate(body, en, 'op-orig')
+        return print_rules(sect_names.annotate(body, en, 'op-orig'), en)
 
+    en_titles = {c: fm_value((E.CH_DIR / f'{c}.md').read_text(encoding='utf-8'), 'title') for c in ORDER}
     # 页：(slug, 中文页名, 副题, 所含各章)
     pages = [(f, titles[f], '', [f]) for f in E.FRONT]
     for slug, group, _, zt, a, b in E.PAGES:
@@ -77,9 +126,15 @@ def main():
             fm += [f'prev_url: "{BASE}/zh/{done[k - 1][0]}/"', f'prev_label: "{done[k - 1][1]}"']
         if k + 1 < len(done):
             fm += [f'next_url: "{BASE}/zh/{done[k + 1][0]}/"', f'next_label: "{done[k + 1][1]}"']
-        fm += [f'en_url: "{BASE}/{slug}/"', 'zh: true', '---']
+        fm += [f'en_url: "{BASE}/{slug}/"', 'zh: true', 'print: true']
+        if slug in PRINT_TITLE:
+            fm.append(f'print_title: "{PRINT_TITLE[slug]}"')
+        if slug in E.PRINT_SIZE:
+            fm.append(f'print_cls: {E.PRINT_SIZE[slug]}')
+        fm.append('---')
         body = chapter(cs[0]) if slug in E.FRONT else E.merge_chapters(
             [(int(c), titles[c], chapter(c)) for c in cs], title)
+        body = print_format(slug, body, en_titles)
         (OUT / f'{slug}.md').write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
     for old in OUT.glob('*.md'):                     # 旧的逐章页
         if old.stem.isdigit():
