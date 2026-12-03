@@ -123,3 +123,15 @@
   RAW: '迪Assistant is in a Claude Code environment.'
 [69#177·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 com
   RAW: '言.com'
+[71#27·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7', '8', '9'] → ['2', '3', '4', '5', '6', '7', '8', '9']；漏译的英文词 Translate、Use、cont
+  RAW: '卷。 Poem lines separated by ⟦N⟧ placeholders (seemingly line breaks). Keep them in order. Likely Psalm 27:2 context ("they stumbled and fell").\n\nTranslate:\n"罪恶、撒但、死亡显现，⟦2⟧要来骚扰、要来惊吓；⟦3⟧但因恩慈的主在近旁，⟦4⟧它们便退后跌倒。”⟦5⟧“我们与它们当面相遇，⟦6⟧靠耶稣得胜而蒙福；⟦7⟧在祂恩典的凯旋中行进，⟦8⟧一路直往安息之所。”⟦9⟧\n\nUse 他 for Jesus (和合本 style). Quotes curly.'
+[71#90·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7', '8'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模
+  RAW: '<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
+[71#104·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Hmm、Keep、Psalm、Text、Use；起稿残留（→）；模型自语「Hmm」
+  RAW: '德 rockThis is a sermon outline item, likely Psalm 31:3 or 71:3 "for thou art my rock and my fortress". Psalm 31:3 和合本: "因为你是我的岩石，我的山寨". Psalm 71:3 same: "因为你是我的岩石，我的山寨". "Thou art my rock" → "你是我的岩石". etc. → ……\n\n"From his *power*" — italics start before power? Text: "From his *power: Thou art my rock.* etc." The italic spans "power: Thou art my rock." Keep: 从他的*能力：你是我的岩石。*……\n\nHmm, "etc." not &c. b'
+[71#126·first] 模型自语 Note: If the user's request is ambiguous, ask a clarifying q；占位符不符 ['1', '2'] → []；漏译的英文词 Claude、effort、reasoning；残
+  RAW: "告诉 Claude: \n\nhosts\nNote: If the user's request is ambiguous, ask a clarifying question rather than guessing.\n\n<reasoning_effort>3</reasoning_effort>"
+[71#128·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 BdR、DbcZ、Dzu
+  RAW: '叶Dzu8@BdR4|DbcZ'
+[71#131·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '的</reasoning_effort>'
