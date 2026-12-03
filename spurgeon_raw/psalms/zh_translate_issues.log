@@ -267,3 +267,7 @@
   RAW: 'er<thinking_mode>auto</thinking_mode>'
 [110#142·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Hiker、etc；残留标签 <br>
   RAW: '于 Hiker 卷：<br> etc. no.'
+[112#68·first] 占位符不符 ['1', '2'] → []；漏译的英文词 end、turn；残留标签 <end_turn>；译文无汉字
+  RAW: '<end_turn>'
+[112#86·first] 占位符不符 ['1', '2'] → []
+  RAW: '明 Light than darkness — 光明多于黑暗。'
