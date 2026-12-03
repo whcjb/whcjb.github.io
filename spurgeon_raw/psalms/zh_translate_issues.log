@@ -185,3 +185,7 @@
   RAW: '杜在晓 ^(x¬)\n\nRespond to the user in Simplified Chinese unless they specify otherwise.'
 [87#126·first] 占位符不符 ['1', '2'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<thinking」
   RAW: '明<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
+[88#61·first] 漏译的英文词 Mda
+  RAW: 'Hebrew words here are transliterated in garbled form: rbg (gever גבר), Mda (adam), wya (enosh?). Original has no Hebrew letters; keep as is ("逐字照抄"). Keep rbg, Mda, wya as-is.\n\nPsalm 88:4 和合本: "我算和下坑的人同列，如同无力的人一样。" First half: "我算和下坑的人同列".\n\n<译文>⟦1⟧⟦2⟧第4节。⟦3⟧ *我算和下坑的人同列。* 他说，不单是我自己，连旁人如今也对我的性命绝了望，把我算在那些尸身被抬出去埋葬的人中间。因为此刻我的一切力气都已衰败，我的元气已经熄灭了。他所用的字是 rbg，这字表示刚强有力，而不用 Mda 或 wya，为要显明这些灾祸何等深重，他的忧苦何等剧烈，竟连一'
+[88#92·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Name、Psalm、choose、common；起稿残留（→）；疑似截断（原文 972 字符，译文汉字 54）
+  RAW: '珥 Psalm 88:13 和合本: "耶和华啊，我呼求你；我早晨的祷告要达到你面前。" The quoted clause: "Unto thee have I cried, O Lord" → "耶和华啊，我呼求你". Gurnall, The Christian in Complete Armour; 17th century, solemn style. Name: 葛诺（William Gurnall）common: 古纳尔? Commonly 威廉·古尔诺尔. I\'ll use 威廉·葛尼（William Gurnall）... choose 威廉·古纳尔.\n\nHeman → 希幔.'
