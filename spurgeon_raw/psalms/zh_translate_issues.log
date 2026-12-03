@@ -207,3 +207,7 @@
   RAW: '抱歉，这段译文我无法继续输出。如果你愿意，可以发来本书的其他段落，我照常翻译。'
 [91#139·first] 占位符不符 ['1', '2'] → []
   RAW: '末 Claude Code 自动附加的上下文与翻译无关，用不上。这是 Ps 91:1 的讲章提示。'
+[92#50·first] 模型自语 Here only first clause. Use；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Chr、Psalm、Simplified、Style、Translate；起稿残留（→）
+  RAW: '者 Psalm 92:4 和合本："因你耶和华借着你的作为叫我高兴，我要因你手的工作欢呼。" Here only first clause. Use "耶和华啊，因你借着你的作为叫我高兴" — 和合本 exact: "因你耶和华藉着你的作为叫我高兴". Simplified: "因你耶和华借着你的作为叫我高兴". David Dickson → 大卫·迪克森（David Dickson）. Style: 17th century, solemn. "lift up our heart in his ways" — 2 Chr 17:6 "他高高兴兴地遵行耶和华的道" — "lift up his heart in the ways of the LORD". Translate "在他的道上心里高举" — better "欢然遵行他的道".'
+[92#122·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Format、transliterate
+  RAW: '眼前只有一个作者署名。C.A. Davis — transliterate: C.A.戴维斯 (C.A. Davis). Format: *中文名（English Name）*.'
