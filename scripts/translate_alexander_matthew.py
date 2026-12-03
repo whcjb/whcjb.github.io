@@ -772,6 +772,25 @@ def all_slugs():
     return ['preface'] + [str(n) for n in range(1, 29)]
 
 
+def preflight(slugs) -> None:
+    """开跑前：已译各篇的中文块数必须等于当前英文源的块数。不等说明英文源的分块变了（改了版式、换了底本、
+    校勘增删了段），接着跑只会成批译出对不上发布底本的稿子、白烧额度（司布真 12-03 夜：英文页套了印本版式，
+    翻译仍读已发布页，第 1–13 篇全部重译、全部发布失败）。铁律：先停，查明再跑。"""
+    bad = []
+    for s in slugs:
+        f = OUT_DIR / f'{s}.md'
+        if not f.exists():
+            continue
+        z = sum(1 for b in f.read_text(encoding='utf-8').split('\n\n') if b.strip())
+        u = len(units_of(s))
+        if z != u:
+            bad.append(f'{s}（英文源 {u} 块 / 现有中文 {z} 块）')
+    if bad:
+        print('⛔ 开跑前检查：英文源与已译中文块数不等，一段未译即停止：\n  ' + '\n  '.join(bad) +
+              '\n  先查英文源为什么变了（body_of 读的是不是发布用的底本），处理完再跑。', flush=True)
+        sys.exit(44)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--section', action='append', default=[])
@@ -789,6 +808,8 @@ def main():
     slugs = all_slugs() if a.all else a.section
     if not slugs:
         ap.error('--section 或 --all')
+    if not a.dry_run:
+        preflight(slugs)
     severe = []
     for s in slugs:
         if a.resume and not a.dry_run and (OUT_DIR / f'{s}.md').exists():

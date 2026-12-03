@@ -132,14 +132,16 @@ A.all_slugs = all_slugs
 
 
 def autopublish(slug):
-    """译完一篇立刻发布 + commit + push。只 add / commit 司布真这几条路径，不碰工作区别的改动；失败只告警，不中断翻译。"""
+    """译完一篇立刻发布 + commit + push。只 add / commit 司布真这几条路径，不碰工作区别的改动。
+    发布脚本失败 → 整批停（exit 43）：以前只告警接着译，12-03 夜连译 13 篇、篇篇发布失败才被发现。
+    提交 / 推送出错仍只告警（下一篇发布时会一并带上）。"""
     import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'publish_spurgeon_psalms_zh.py')], cwd=ROOT,
+                       capture_output=True, text=True, timeout=600)
+    if r.returncode != 0:
+        print(f'⛔ [autopublish] {slug} 发布失败，批次停止（已译段都在缓存里）：\n{r.stderr[-600:]}', flush=True)
+        sys.exit(43)
     try:
-        r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'publish_spurgeon_psalms_zh.py')], cwd=ROOT,
-                           capture_output=True, text=True, timeout=600)
-        if r.returncode != 0:
-            print(f'    [autopublish] 发布失败 {r.stderr[-300:]}', flush=True)
-            return
         paths = ['spurgeon/psalms', 'spurgeon_raw/psalms/zh_chapters', 'spurgeon_raw/psalms/zh_cache',
                  'spurgeon_raw/psalms/zh_meta.json', 'spurgeon_raw/psalms/zh_translate_issues.log',
                  'spurgeon_raw/psalms/zh_italic_notes.log']
