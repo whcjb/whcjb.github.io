@@ -1,0 +1,6 @@
+whcjb.github.io 内容存证
+commit d20bedc770a390adf1520445f4b7e87f8fb61a55
+commit-date 2026-12-03 09:17:05 +0800
+files 223416
+manifest-sha256 39d1cd9a00652f169fcaf1e32334da58310b15ca31eb2c6830dc2b591cb70f40
+manifest-format 按 git ls-tree -r HEAD 顺序，每行 "<sha256>  <path>"；用 scripts/ots_stamp.py --manifest <commit> 重算
