@@ -167,3 +167,5 @@
   RAW: '明 Shell: zsh</thinking_mode>\n\n<system-reminder>Safety principles: deeper intent, transparency, and checkability apply.</system-reminder>'
 [78#307·first] 占位符不符 ['1', '2'] → []；残留标签 <br>
   RAW: '的<br>'
+[80#44·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 response
+  RAW: '出的 response ->'
