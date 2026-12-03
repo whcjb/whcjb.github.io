@@ -171,3 +171,5 @@
   RAW: '出的 response ->'
 [82#41·first] 漏译的英文词 translation；残留标签 <translation>
   RAW: '<translation>⟦1⟧⟦2⟧第3节。⟦3⟧ 为孤儿求情。⟦4⟧</translation>'
+[84#156·first] 占位符不符 ['1', '2', '3'] → []
+  RAW: '格式: 已发表了'
