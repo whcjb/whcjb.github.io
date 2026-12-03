@@ -130,17 +130,11 @@ def main():
         dst.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
         set_fm(EN / f'{s}.md', 'zh_url', f'/spurgeon/psalms/zh/{s}/')
     hs = set(have)
-    n_num = sum(1 for s in have if s.isdigit())
-    idx = ['---', 'layout: spurgeon-psalms-book', 'book_id: psalms', 'book_name: "大卫的宝库"',
+    idx =['---', 'layout: spurgeon-psalms-book', 'book_id: psalms', 'book_name: "大卫的宝库"',
            'author: "司布真（Charles Haddon Spurgeon，1834–1892）"', 'edition: "七卷，伦敦，1869–1885"',
            'subtitle: "诗篇原创讲解；历代文献摘录；几乎逐节的讲章提示；各篇著作书目"',
            'title: "司布真《大卫的宝库》"', 'zh: true', 'en_url: "/spurgeon/psalms/"', '---', '',
-           toc_zh(hs), '',
-           '<div class="td-note">',
-           f'<p>中译逐篇推进中，已译 {n_num} 篇；深色格子已有中译，虚线格暂只有英文。'
-           '每篇含司布真本人的「释经」、他汇集的历代注释与古人语录（「解经札记与警句」），以及「给乡村传道人的提示」。'
-           '经文照和合本；所引作者首次出现括注英文原名。底本说明见<a href="{{ site.baseurl }}/spurgeon/psalms/">英文版首页</a>。</p>',
-           '</div>', '']
+           toc_zh(hs), '']
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'index.html').write_text('\n'.join(idx), encoding='utf-8')
     set_fm(EN / 'index.html', 'zh_url', '/spurgeon/psalms/zh/')
