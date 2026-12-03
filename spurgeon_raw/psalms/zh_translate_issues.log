@@ -175,3 +175,13 @@
   RAW: '格式: 已发表了'
 [85#64·first] 占位符不符 ['1', '2'] → []
   RAW: '指定'
+[87#32·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 270 字符，译文汉字 2）
+  RAW: '晶琦'
+[87#64·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 507 字符，译文汉字 1）
+  RAW: '叫'
+[87#78·first] 占位符不符 ['1', '2'] → []
+  RAW: '行 7 PM PST.'
+[87#103·first] 占位符不符 ['1', '2'] → []
+  RAW: '杜在晓 ^(x¬)\n\nRespond to the user in Simplified Chinese unless they specify otherwise.'
+[87#126·first] 占位符不符 ['1', '2'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<thinking」
+  RAW: '明<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
