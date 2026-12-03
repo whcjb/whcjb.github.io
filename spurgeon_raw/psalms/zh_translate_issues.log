@@ -215,3 +215,11 @@
   RAW: '经'
 [94#67·first] 占位符不符 ['1', '2'] → []；漏译的英文词 error、parsing；残留标签 <parsing_error>；疑似截断（原文 566 字符，译文汉字 0）；译文无汉字
   RAW: '<parsing_error>\nPlease output a response.\n</parsing_error>'
+[95#34·first] 漏译的英文词 Nwa
+  RAW: '<译文>⟦1⟧地的深处在他手中。他的手既托住它们，他的手便统管它们。人把一块石头托在半空，不让它掉下来，就是在辖制它自然下坠的趋势。受造之物得以保存，全然倚靠神；那托住万有的神圣之手一旦撤去，受造之物随即就要衰残昏绝。他被称为主，*Adonai*，是因为他以源源不断的能力托住万有；这个字出自 Nwa，意思是撑住房屋的根基或柱子。神是万有的主，因为他既用他的话创造了万有，也用他的权能托住万有。——*史蒂芬·查诺克（Stephen Charnock）*⟦2⟧</译文>'
+[95#117·first] 占位符不符 ['1', '2', '3', '4', '5', '6'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<think
+  RAW: '爾<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
+[95#131·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<thinking」；
+  RAW: '���<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
+[95#142·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Use、commonly
+  RAW: '珂德 Benjamin Whichcote — commonly 惠奇科特. Use 本杰明·惠奇科特.'
