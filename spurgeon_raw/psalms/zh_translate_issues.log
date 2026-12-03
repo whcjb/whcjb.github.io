@@ -281,3 +281,9 @@
   RAW: '<译文>⟦1⟧译作*“患难”*的那个字 hru（源自 dwu），与前面译作“痛苦”的字 dum（也源自 dwu）意思极为相近，所描述的苦楚也同样深重；不但如此，为了更加重其分量，经文还加上另一个字：*“愁苦”*。⟦2⟧</译文>'
 [116#229·first] 模型自语 is the user's name；占位符不符 ['1', '2'] → []
   RAW: "怀真 is the user's name."
+[118#189·first] 模型自语 This is the LORD's doing; it is marvellous in our eyes；占位符不符 ['1', '2'] → []；漏译的英文词 Psalm、keep；起稿残留（→）
+  RAW: '的 Psalm 118:23 "This is the LORD\'s doing; it is marvellous in our eyes." 和合本：“这是耶和华所做的，在我们眼中看为希奇。” G.R. is George Rogers; in hints, just keep *G.R.*? Format says author name → 中文名（English）. G.R. is initials; keep *G.R.* as is common.'
+[118#206·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Hyper、Mac
+  RAW: '给出一份具体的Mac配置指南：通过 Hyper（快捷键F18）设置一个快捷启动。'
+[118#218·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Keep、initials、rendering；起稿残留（→）
+  RAW: '的rendering: G.R. is George Rogers, author of sermon hints. Keep *G.R.* as initials? Format says name → 中文名(English). G.R. initials; typically keep as *G.R.*. I\'ll keep.\n\n"its requirements" — the psalm\'s requirements. "它所要求的，始于感恩，终于感恩。"'
