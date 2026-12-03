@@ -223,3 +223,5 @@
   RAW: '���<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>auto</thinking_mode>'
 [95#142·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Use、commonly
   RAW: '珂德 Benjamin Whichcote — commonly 惠奇科特. Use 本杰明·惠奇科特.'
+[96#40·first] 占位符不符 ['1', '2', '3', '4', '5'] → []
+  RAW: '明知'
