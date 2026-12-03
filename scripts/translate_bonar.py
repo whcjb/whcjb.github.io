@@ -5,7 +5,7 @@
 磁盘检查照 translate_foote。CLI 调用走 translate_filibi.call_claude → claude_usage.call_cli，
 自动带 --safe-mode --strict-mcp-config --disallowedTools '*' + --system-prompt。
 
-英文页是 publish_bonar_en.py 生成的 HTML 段落（<p>…</p>），这里逐段送模型：
+底本是 publish_bonar_en.py 写出的未套版式英文正文 bonar_raw/psalms/en_chapters/（发布页套了印本版式，不用），HTML 段落（<p>…</p>），这里逐段送模型：
   - 希伯来文 <span class="bn-he">…</span> 整个遮成一个占位符（模型碰不到希伯来字母）；
   - 脚注号 <sup class="bn-fn">…</sup> 换成 [^fN] 再遮；节号范围 <span class="bn-vr"> 是标签，照遮；
   - <em> 换成星号让模型对位，回来再换回 <em>；
@@ -34,7 +34,7 @@ import translate_filibi as tf          # noqa: E402
 import translate_alexander_acts as T   # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / 'bonar' / 'psalms'
+SRC = ROOT / 'bonar_raw' / 'psalms' / 'en_chapters'   # 未套版式的英文正文；发布页 bonar/psalms 套了 1859 印本版式，不能当底本
 RAW = ROOT / 'bonar_raw' / 'psalms'
 OUT_DIR = RAW / 'zh_chapters'
 CACHE = RAW / 'zh_cache'

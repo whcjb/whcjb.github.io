@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sect_names   # noqa: E402
+import publish_bonar_en   # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / 'bonar_raw' / 'psalms'
@@ -45,8 +46,9 @@ def main():
     meta = json.loads(META.read_text(encoding='utf-8')) if META.exists() else {}
     now = subprocess.run(['date', '+%Y-%m-%d %H:%M'], capture_output=True, text=True).stdout.strip()
     OUT.mkdir(parents=True, exist_ok=True)
+    quotes = json.loads((RAW / 'print_quotes.json').read_text(encoding='utf-8'))
     for k, s in enumerate(done):
-        en = (EN / f'{s}.md').read_text(encoding='utf-8')
+        en = (RAW / 'en_chapters' / f'{s}.md').read_text(encoding='utf-8')   # 未套版式的英文正文
         fm = ['---', 'layout: bonar-chapter', 'book_id: psalms', f'book_name: "{BOOK}"',
               f'title: "{title(s)}"', f'date: {meta.get(s, now)}']
         tn = fm_value(en, 'title_note')
@@ -56,29 +58,34 @@ def main():
             fm += [f'prev_url: "/bonar/psalms/zh/{done[k - 1]}/"', f'prev_label: "{short(done[k - 1])}"']
         if k + 1 < len(done):
             fm += [f'next_url: "/bonar/psalms/zh/{done[k + 1]}/"', f'next_label: "{short(done[k + 1])}"']
-        fm += [f'en_url: "/bonar/psalms/{s}/"', 'zh: true', '---']
+        fm += [f'en_url: "/bonar/psalms/{s}/"', 'zh: true', 'print: true']
+        if s == 'preface':
+            fm.append('print_cls: bn-pref')
+        fm.append('---')
         body = (ZH_RAW / f'{s}.md').read_text(encoding='utf-8').strip()
         body = ORIG_NAME.sub(r'<span class="bn-orig">（\1）</span>', body)
         body = sect_names.annotate(body, en, 'bn-orig')
+        # 译稿里偶有字落在 </p> 外（第 21 篇「这正是</p>的意思：」），套版式只收段内文字，先并回前一段，不丢字
+        body = re.sub(r'</p>([^<\n]+)(?=\n)', r'\1</p>', body)
+        # 版式照英文页（publish_bonar_en.print_format，1859 印本体例；用户 2026-12-03「中文的版式严格按照英文重新排版」）：
+        # 中英段落逐段对应才套，引文段号、注号记号都取英文的
+        shape = lambda t: [(c or '') + ('V' if 'bn-vr' in p[:40] else '') for c, p in
+                           re.findall(r'<p( class="[^"]*")?>(.*?)</p>', t.split('<div class="bn-notes">')[0], re.S)]
+        if shape(body) != shape(en.split('---\n', 2)[2]):
+            sys.exit(f'{s}：中英段落结构对不上，不能照英文套版式')
+        sym = dict(re.findall(r'href="#fn-(\d+)" id="fnref-\1">([^<]+)<', (EN / f'{s}.md').read_text(encoding='utf-8')))
+        body = publish_bonar_en.print_format(dict(slug=s, sym=sym, body=body, title_note=tn), quotes, zh_title=title(s))
         (OUT / f'{s}.md').write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
 
-    # 中文书首页：目录（已译的指中文，未译的标「英文」指英文页）+ 文本说明（中文段与改动表）
-    def cell(s):
-        if s in done:
-            return f'  <li><a href="{{{{ site.baseurl }}}}/bonar/psalms/zh/{s}/">{short(s)}</a></li>'
-        lab = {'preface': 'Preface', 'degrees': 'Songs of Degrees'}.get(s, f'Psalm {s}')
-        return f'  <li><a class="bn-other" href="{{{{ site.baseurl }}}}/bonar/psalms/{s}/">{lab}<small>英文</small></a></li>'
-    en_idx = (EN / 'index.html').read_text(encoding='utf-8')
-    note = re.search(r'<div class="bn-note">(.*?)</div>\s*$', en_idx, re.S).group(1)
-    note = re.sub(r'<p><b>About this text\.</b>.*?</p>\n?', '', note, flags=re.S)
+    # 中文书首页：目录（与英文版同一套五卷方块，未译的篇虚线指英文页）+ 文本说明（中文段与改动表）
+    ed = publish_bonar_en.editor_details(publish_bonar_en.tsv('manual_fixes.tsv'), '编者改动逐条表')
+    prog = '' if len(done) == len(ORDER) else f'<p class="bn-prog">中译已上线 {len(done)} / {len(ORDER)} 篇；未译的篇暂只有英文。</p>\n'
     idx = ['---', 'layout: bonar-book', 'book_id: psalms', f'book_name: "{BOOK}"', f'title: "{BOOK}"',
            'author: "安德鲁·博纳尔（Andrew A. Bonar，1810–1892）"',
            'edition: "Christ and His Church in the Book of Psalms · 伦敦 1859"',
            'en_url: "/bonar/psalms/"', 'zh: true', '---', '',
-           '<ul class="bn-toc bn-wide">', cell('preface'), '</ul>',
-           '<h2 class="bn-group">诗篇 <small>（一百五十篇，上行之诗总论在第 120 篇前）</small></h2>',
-           '<ul class="bn-toc">'] + [cell(s) for s in ORDER if s != 'preface'] + ['</ul>',
-           f'<div class="bn-note">\n<p>中译已上线 {len(done)} / {len(ORDER)} 篇；未译的篇暂只有英文。</p>\n{note.strip()}\n</div>', '']
+           publish_bonar_en.toc_html(set(done), zh=True),
+           f'<div class="bn-note">\n<h2 class="bn-group">版本与校勘</h2>\n{prog}{publish_bonar_en.note_html("zh")}\n{ed}\n</div>', '']
     (OUT / 'index.html').write_text('\n'.join(idx), encoding='utf-8')
 
     for cmd in (['publish_bonar_en.py'], ['build_commentaries_index.py']):

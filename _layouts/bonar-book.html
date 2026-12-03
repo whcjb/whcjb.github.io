@@ -2,22 +2,27 @@
 layout: default
 ---
 {%- comment -%}
-  博纳尔《诗篇中的基督与教会》书卷首页。配色与章节页同源（砖红 #a95c56 / #d2776f）。
-  目录：序言 / 第 1–150 篇（上行之诗总论排在第 120 篇前）；末尾是文本说明与编者改动表。
+  博纳尔《诗篇中的基督与教会》书卷首页。版式仿贺智书卷首页（返回条 + 书名细线 + 编号方块），
+  配色仍用本书砖红（#a95c56 / #d2776f，与章节页、_data/commentaries.yml 同源）。
+  目录由 publish_bonar_en.py 的 toc_html() 生成：诗篇五卷各一个 .bn-vol 区块，本页脚本做成五个标签
+  （照司布真诗篇首页 _layouts/spurgeon-psalms-book.html，用户 2026-12-03）；序言是卷一卷头右侧按钮，
+  上行之诗总论排在第 120 篇前、占两格；末尾是文本说明与编者改动表。
 {%- endcomment -%}
 
-<div class="container bonar-wrap bonar-book" style="padding-top: 70px;">
+<div class="container bonar-book" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
-      <div class="bn-booklang">
-        {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
-        {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      <div class="bn-bar">
+        <a href="{{ site.baseurl }}/commentaries/psalms/">&larr; {% if page.zh %}历代解经 · 诗篇{% else %}Commentaries on the Psalms{% endif %}</a>
+        {% if page.zh %}{% if page.en_url %}<a class="bn-lang" href="{{ site.baseurl }}{{ page.en_url }}">English &rarr;</a>{% endif %}
+        {% else %}{% if page.zh_url %}<a class="bn-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="bn-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="bn-hero-author">{{ page.author }}</p>
-        <p class="bn-hero-meta">{{ page.edition }}</p>
+
+      <h1 class="bn-title">{{ page.book_name }}</h1>
+      <div class="bn-sub">
+        {{ page.author }}<br>
+        <i>{{ page.edition }}</i>
       </div>
 
       {{ content }}
@@ -28,72 +33,169 @@ layout: default
 
 <style>
 .bonar-book {
-  --bn-ink: #d2776f;
-  --bn-ink-dark: #a95c56;
-  --bn-rule: #e8d6d3;
-  --bn-paper: #fdfaf9;
+  --bn-ink: #a95c56;
+  --bn-ink-lt: #d2776f;
+  --bn-rule: #e6d3cf;
+  font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif; color: #2c2c2c;
 }
-.bonar-book .bn-booklang { text-align: right; margin: 0 0 10px; font-size: 13px;
-  font-family: Georgia, "Times New Roman", serif; }
-.bonar-book .bn-booklang a { color: var(--bn-ink-dark); border: 1px solid var(--bn-rule);
-  border-radius: 4px; padding: 4px 10px; text-decoration: none; }
-.bonar-book .bn-booklang a:hover { background: var(--bn-ink); color: #fff; }
-/* 书首：不用大色块横幅（用户 2026-10-22），书名 + 作者 + 版本加细线 */
-.bonar-book .bn-hero {
-  margin: 4px 0 22px; padding: 0 0 12px; border-bottom: 2px solid var(--bn-ink);
-  font-family: Georgia, "Times New Roman", "Songti SC", serif;
-}
-.bonar-book .bn-hero h1 { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif; margin: 0 0 4px;
-  font-size: 26px; font-weight: normal; line-height: 1.3; color: var(--bn-ink-dark); }
-.bonar-book .bn-hero-author { margin: 0; font-size: 14.5px; color: #3e3e44; }
-.bonar-book .bn-hero-meta { margin: 2px 0 0; font-size: 13px; color: #85858f; font-style: italic; }
+body:has(.bonar-book) { background: #fbf9f7; }
 
-.bonar-book .bn-group {
-  font-family: Georgia, "Times New Roman", serif; margin: 30px 0 12px;
-  font-size: 15px; color: var(--bn-ink-dark); letter-spacing: .05em;
-  padding-bottom: 6px; border-bottom: 1px solid var(--bn-rule);
-}
-.bonar-book .bn-group small { color: #9aa4ad; letter-spacing: 0; font-size: 12px; }
+.bonar-book .bn-bar { display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; flex-wrap: wrap; margin: 18px 0 22px; }
+.bonar-book .bn-bar a { color: var(--bn-ink); text-decoration: none; font-size: 13.5px; }
+.bonar-book .bn-bar a:hover { text-decoration: underline; }
+.bonar-book .bn-bar .bn-lang { border: 1px solid var(--bn-rule); border-radius: 3px;
+  padding: 3px 11px; font-size: 12.5px; background: #fff; }
+.bonar-book .bn-bar .bn-lang:hover { background: var(--bn-ink); color: #fbf4f2; text-decoration: none; }
 
-.bonar-book .bn-toc {
-  list-style: none; padding: 0; margin: 0;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  gap: 8px;
-}
-.bonar-book .bn-toc li { margin: 0; }
-.bonar-book .bn-toc a {
-  display: block; padding: 10px 14px; border: 1px solid var(--bn-rule);
-  border-radius: 4px; background: var(--bn-paper); text-decoration: none;
-  font-family: Georgia, "Times New Roman", serif; font-size: 15px;
-  color: #2d3238; line-height: 1.45;
-}
-.bonar-book .bn-toc a:hover {
-  border-color: var(--bn-ink); background: #fff; color: var(--bn-ink-dark);
-}
-.bonar-book .bn-toc .bn-no {
-  color: var(--bn-ink); font-size: 12px; letter-spacing: .06em;
-  display: block; margin-bottom: 2px;
-}
-.bonar-book .bn-toc .bn-ref { color: #98a2aa; font-size: 12.5px; }
+.bonar-book .bn-title { font-family: inherit; font-size: 27px; color: var(--bn-ink); font-weight: 600;
+  letter-spacing: .03em; line-height: 1.35; border-bottom: 2px solid var(--bn-ink);
+  padding-bottom: 9px; margin: 0 0 8px; }
+.bonar-book .bn-sub { font-size: 13.5px; color: #6e6560; line-height: 1.7; margin-bottom: 28px; }
+.bonar-book .bn-sub i { font-size: 13px; color: #8a8275; }
 
-.bonar-book .bn-note {
-  font-family: Georgia, "Times New Roman", serif; font-size: 13.5px;
-  color: #6f7982; line-height: 1.8; margin: 34px 0 0;
-  padding-top: 16px; border-top: 1px solid var(--bn-rule);
+/* 分卷标题：卷名 + 篇号范围，右侧细线 */
+.bonar-book .bn-group { display: flex; align-items: baseline; gap: 10px; font-family: inherit;
+  margin: 30px 0 12px; font-size: 15px; font-weight: 600; color: var(--bn-ink); letter-spacing: .08em; }
+.bonar-book .bn-group small { font-size: 12px; font-weight: normal; color: #9a918c; letter-spacing: .02em; }
+.bonar-book .bn-group::after { content: ""; flex: 1; border-bottom: 1px solid var(--bn-rule); }
+
+.bonar-book .bn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 9px; }
+.bonar-book .bn-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  height: 62px; border: 1px solid var(--bn-rule); border-radius: 4px; background: #fff;
+  color: var(--bn-ink) !important; font-size: 20px; line-height: 1; text-decoration: none !important;
+  transition: background .15s ease, border-color .15s ease, transform .15s ease;
 }
-.bonar-book .bn-toc.bn-wide { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.bonar-book .bn-tile span { font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase;
+  opacity: .6; margin-bottom: 5px; }
+.bonar-book .bn-tile:hover { background: var(--bn-ink); border-color: var(--bn-ink);
+  color: #fbf4f2 !important; transform: translateY(-1px); }
+.bonar-book .bn-tile-wide { height: 58px; font-size: 16px; letter-spacing: .08em; background: #f6eeeb; }
+.bonar-book .bn-tile-span { grid-column: span 2; font-size: 15px; letter-spacing: .06em; background: #f6eeeb; }
+/* ── 五卷标签页（照司布真诗篇首页；没有脚本时五卷照常依次排开） ── */
+.bonar-book .bn-vol-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin: 30px 0 12px; }
+.bonar-book .bn-vol-no { font-family: inherit; margin: 0; font-size: 15px; font-weight: 600; color: var(--bn-ink); letter-spacing: .08em; }
+.bonar-book .bn-vol-range { font-size: 12px; color: #9a918c; letter-spacing: .02em; }
+.bonar-book .bn-vol-front { margin-left: auto; font-size: 13px; }
+.bonar-book .bn-vol-front a { display: inline-block; border: 1px solid var(--bn-rule); border-radius: 4px; padding: 5px 14px;
+  background: #f6eeeb; color: var(--bn-ink); text-decoration: none; letter-spacing: .04em;
+  transition: background .15s, color .15s, border-color .15s; }
+.bonar-book .bn-vol-front a:hover { background: var(--bn-ink); border-color: var(--bn-ink); color: #fbf4f2; }
+.bonar-book .bn-vol-front a.bn-tile-other { border-style: dashed; background: transparent; color: #b3a6a2; }
+.bonar-book .bn-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0 0; padding: 0;
+  border-bottom: 1px solid var(--bn-rule); font-family: Georgia, "Times New Roman", "Songti SC", serif; }
+.bonar-book .bn-tab { flex: 1 1 0; min-width: 84px; appearance: none; cursor: pointer; text-align: center;
+  background: transparent; border: 1px solid transparent; border-bottom: 0; border-radius: 6px 6px 0 0;
+  margin-bottom: -1px; padding: 8px 6px 7px; color: var(--bn-ink); line-height: 1.25; transition: background .15s, color .15s; }
+.bonar-book .bn-tab b { display: block; font-weight: normal; font-size: 15px; letter-spacing: .03em; }
+.bonar-book .bn-tab small { display: block; font-size: 11.5px; color: #a3948f; font-variant-numeric: lining-nums; }
+.bonar-book .bn-tab:hover { background: #f6eeeb; }
+.bonar-book .bn-tab[aria-selected="true"] { background: #fff; border-color: var(--bn-rule); box-shadow: inset 0 2px 0 var(--bn-ink); }
+.bonar-book .bn-tab:focus-visible { outline: 2px solid var(--bn-ink); outline-offset: -2px; }
+.bonar-book .bn-tabbed .bn-vol { display: none; padding: 18px 0 6px; }
+.bonar-book .bn-tabbed .bn-vol.is-active { display: block; }
+.bonar-book .bn-tabbed .bn-vol-head { align-items: center; gap: 8px 14px; margin: 0 0 14px; }
+.bonar-book .bn-tabbed .bn-vol-no { display: none; }          /* 标签上已有卷名 */
+.bonar-book .bn-tabbed .bn-vol-range { font-size: 13.5px; color: var(--bn-ink); letter-spacing: .03em; }
+.bonar-book .bn-tabbed .bn-grid { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 10px; margin-bottom: 8px; }
+.bonar-book .bn-tabbed .bn-tile { height: 68px; font-size: 21px; }
+.bonar-book .bn-tabbed .bn-tile-span { font-size: 15px; }
+/* 中文版里尚未翻译的篇：虚线，指向英文页 */
+.bonar-book .bn-tile-other { border-style: dashed; color: #b3a6a2 !important; background: transparent; }
+
+/* 版本与校勘：两栏条目 + 可展开的改动表 */
+.bonar-book .bn-note { font-size: 14px; color: #4f4945; line-height: 1.8; margin: 46px 0 44px; }
 .bonar-book .bn-note p { margin: 0 0 12px; }
-.bonar-book .bn-note ul { margin: 0 0 12px; padding-left: 20px; }
-.bonar-book .bn-ed { font-family: Georgia, "Times New Roman", serif; font-size: 13px; margin: 8px 0 0; color: #5d5856; }
-.bonar-book .bn-ed summary { cursor: pointer; color: var(--bn-ink-dark); }
-.bonar-book .bn-ed table { width: 100%; border-collapse: collapse; margin-top: 8px; }
-.bonar-book .bn-ed th, .bonar-book .bn-ed td { border-bottom: 1px solid var(--bn-rule); padding: 5px 6px; text-align: left; vertical-align: top; }
-.bonar-book .bn-toc a.bn-other { color: #a09895; }
-.bonar-book .bn-toc a.bn-other small { display: block; font-size: 11px; color: #b9b1ae; }
+.bonar-book .bn-note .bn-prog { color: var(--bn-ink); }
+.bonar-book .bn-facts { display: grid; grid-template-columns: 5.5em 1fr; margin: 0 0 18px;
+  border-top: 1px solid var(--bn-rule); }
+.bonar-book .bn-facts dt, .bonar-book .bn-facts dd { margin: 0; padding: 10px 0;
+  border-bottom: 1px solid var(--bn-rule); }
+.bonar-book .bn-facts dt { color: var(--bn-ink); font-weight: 600; font-size: 13px; letter-spacing: .06em; padding-top: 11px; }
+.bonar-book .bn-facts dd { color: #4f4945; }
+.bonar-book .bn-ed { margin: 0; border: 1px solid var(--bn-rule); border-radius: 4px; background: #fff; }
+.bonar-book .bn-ed summary { cursor: pointer; padding: 10px 14px; color: var(--bn-ink); font-size: 13.5px;
+  letter-spacing: .04em; list-style: none; display: flex; align-items: center; gap: 8px; }
+.bonar-book .bn-ed summary::-webkit-details-marker { display: none; }
+.bonar-book .bn-ed summary::before { content: "▸"; font-size: 11px; transition: transform .15s ease; }
+.bonar-book .bn-ed[open] summary::before { transform: rotate(90deg); }
+.bonar-book .bn-ed summary b { font-weight: normal; font-size: 11.5px; background: #f6eeeb;
+  border-radius: 10px; padding: 0 8px; }
+.bonar-book .bn-ed table { width: 100%; border-collapse: collapse; font-size: 13px; color: #4f4945; }
+.bonar-book .bn-ed th { background: #f6eeeb; color: var(--bn-ink); font-weight: 600; font-size: 12px;
+  letter-spacing: .06em; white-space: nowrap; }
+.bonar-book .bn-ed th, .bonar-book .bn-ed td { border-top: 1px solid var(--bn-rule); padding: 7px 12px;
+  text-align: left; vertical-align: top; line-height: 1.6; }
+.bonar-book .bn-ed td:first-child { white-space: nowrap; color: #6e6560; }
+.bonar-book .bn-ed td:nth-child(2) { color: #9a6b66; text-decoration: line-through; text-decoration-color: rgba(169,92,86,.45); }
+.bonar-book .bn-ed td:last-child { color: #7a726d; font-size: 12.5px; }
 .bonar-book .bn-he { unicode-bidi: isolate; font-family: "SBL Hebrew", "Times New Roman", serif; }
 @media (max-width: 767px) {
-  .bonar-book .bn-hero h1 { font-size: 22px; }
-  .bonar-book .bn-toc { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
-  .bonar-book .bn-toc.bn-wide { grid-template-columns: 1fr; }
+  .bonar-book .bn-tab { flex: 1 1 18%; min-width: 0; padding: 6px 2px; }
+  .bonar-book .bn-tab b { font-size: 13.5px; }
+  .bonar-book .bn-tabbed .bn-grid { grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
+  .bonar-book .bn-tabbed .bn-tile { height: 58px; font-size: 18px; }
+  .bonar-book .bn-tabbed .bn-vol-front { margin-left: 0; }
+}
+@media (max-width: 640px) {
+  .bonar-book .bn-title { font-size: 22px; }
+  .bonar-book .bn-grid { grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 7px; }
+  .bonar-book .bn-tile { height: 54px; font-size: 17px; }
+  .bonar-book .bn-tile-span { font-size: 13px; }
+  .bonar-book .bn-ed { overflow-x: auto; }
+  .bonar-book .bn-facts { grid-template-columns: 1fr; }
+  .bonar-book .bn-facts dt { border-bottom: 0; padding-bottom: 0; }
 }
 </style>
+
+<script>
+/* 五卷标签（照司布真诗篇首页）：按 .bn-vol 生成标签栏。选中哪卷：网址 #book-N → 从哪篇返回（referrer 指到的那卷）→ 卷一 */
+(function () {
+  var box = document.querySelector('.bonar-book .bn-vols');
+  if (!box) return;
+  var vols = Array.prototype.slice.call(box.querySelectorAll(':scope > .bn-vol'));
+  if (vols.length < 2) return;
+  var bar = document.createElement('div');
+  bar.className = 'bn-tabs';
+  bar.setAttribute('role', 'tablist');
+  var tabs = vols.map(function (v, i) {
+    var no = v.querySelector('.bn-vol-no'), rg = v.querySelector('.bn-vol-range');
+    var m = rg ? rg.textContent.match(/(\d+)\s*[–-]\s*(\d+)/) : null;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'bn-tab'; b.id = 'bn-tab-' + (i + 1);
+    b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'bn-vol-' + (i + 1));
+    b.innerHTML = '<b></b><small></small>';
+    b.firstChild.textContent = no ? no.textContent : String(i + 1);
+    b.lastChild.textContent = m ? m[1] + '–' + m[2] : '';
+    v.id = 'bn-vol-' + (i + 1); v.setAttribute('role', 'tabpanel'); v.setAttribute('aria-labelledby', b.id);
+    b.addEventListener('click', function () { show(i, true); });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); var j = (i + d + vols.length) % vols.length; show(j, true); tabs[j].focus(); }
+    });
+    bar.appendChild(b);
+    return b;
+  });
+  function show(i, push) {
+    vols.forEach(function (v, k) { v.classList.toggle('is-active', k === i); });
+    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+    if (push && history.replaceState) history.replaceState(null, '', '#book-' + (i + 1));
+  }
+  var pick = 0, h = location.hash.match(/^#book-(\d+)$/);
+  if (h && +h[1] >= 1 && +h[1] <= vols.length) pick = +h[1] - 1;
+  else if (document.referrer) {
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.host === location.host) vols.some(function (v, k) {
+        return Array.prototype.some.call(v.querySelectorAll('a[href]'), function (a) {
+          if (a.pathname === ref.pathname) { pick = k; return true; }
+        });
+      });
+    } catch (e) {}
+  }
+  box.parentNode.insertBefore(bar, box);
+  box.classList.add('bn-tabbed');
+  show(pick, false);
+})();
+</script>

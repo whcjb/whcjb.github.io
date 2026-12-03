@@ -1,0 +1,15 @@
+# 1859 Nisbet 印本版式核对账本（用户 2026-12-03：照 pdf 严格排字号、字体、缩进、标题）。读过的叶不再重读。
+# 注意：src/ia1859/pages/n{k}.jpg = hOCR 第 k+1 页（hOCR 页序比图号大 1）。
+# 图号	印本页码	看了什么	结论
+n18.jpg	3	正文页（第 1 篇）	近代罗马体（Scotch/Modern，近 Old Standard）；段首缩进约 1 字、段间无空；两端对齐、断词；页边小标题小号罗马体在外侧页边与段首齐（录入本无，不补）；正文斜体照印本（录入本无）
+n20.jpg	5	正文页（第 2 篇）	同上；页眉为篇名+页码（网页不出）
+n395.jpg	380	上行之诗总论末尾 + 第 120 篇起首	篇题「PSALM CXX.」全大写居中、约正文 1.4 倍、前空约 4 行；题下「A Song of degrees.」小号居中；篇首整篇经文小号（约正文 .75）、节号悬挂、首词小型大写（录入本缩成节号范围）；经文后正文首词大首字母+小型大写（WE）；脚注约正文 .75、首行缩进、星号注号、与正文间无横线
+# hOCR 量得（x_size，正文=55）：篇首经文/脚注/文中诗体引文 41（≈.75）；页边小标题 34；篇题 69（大写行，正文大写行≈48，故≈1.44 倍）；
+# 序言正文 62（≈1.13 倍、行距 88/68）、序言题「PREFACE.」97（≈2 倍）；「SONGS OF DEGREES.」48（与正文同号大写）。
+# 行距：正文行距 68px，一行约 57–62 字符 → line-height ≈1.4；段首缩进 58px ≈1.2em；文中诗体引文左缩约 100px、续行再缩。
+# 篇末小结（如 The blessed path of the Righteous One.）另起一行居中，前后不加空（hOCR 第 20、27 页）。
+n6.jpg	书名页	书名页（2026-12-03 补卷首时看）	自上而下居中：CHRIST AND HIS CHURCH（大号窄体大写）／IN THE（极小）／BOOK OF PSALMS.（大号、字距宽）／BY（极小）／REV. ANDREW A. BONAR,（中号窄体大写）／AUTHOR OF THE MEMOIR OF THE REV. R. M. M‘CHEYNE, ETC.（极小大写，M‘ 是反逗号）／LONDON :（中号）／JAMES NISBET & CO., BERNERS STREET.（中号）／MDCCCLIX.（极小）；右上普林斯顿神学院馆藏章不收
+n7.jpg	书名页背面	同上	页中一行极小大写：EDINBURGH : PRINTED BY JOHN GREIG AND SON.（透印的书名页不算）
+n473.jpg	全书末叶	同上	页中一行极小大写：EDINBURGH : PRINTED BY JOHN GREIG & SON.（此处作 &；左下铅笔字不收）
+n16.jpg	1	正文首页	篇题 PSALM I. 之上另印书名三行（CHRIST AND HIS CHURCH／IN THE／BOOK OF PSALMS.），其下居中短线；篇首整篇经文小号、节号悬挂、首词全大写（BLESSED）；页边小标题 The Theme.；脚注 * 小号
+# 印本没有献词、没有目录。序言末无署名。hOCR 474 页以后是馆藏章、索书号，非原书。

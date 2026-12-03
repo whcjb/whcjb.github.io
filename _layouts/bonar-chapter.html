@@ -17,18 +17,25 @@ layout: default
   - 希伯来文 `.bn-he`（dir=rtl），希腊文直接排。
   - 中文页（`zh: true`，publish_bonar_zh.py 生成）挂经文引用弹层；英文页不挂（弹层只认中文书卷名）。
     中文章节页不放英文入口（英文版只从书卷首页进，用户 2026-11-11 定）。
+  - 英文页（page.print）挂 `.bn-print`：照 1859 Nisbet 印本排（IA christhischurchi00bona，hOCR 量比例，看过的叶见
+    bonar_raw/psalms/layout_pages.tsv）。字号比例：篇首经文、文中引文、脚注 .75；篇题 1.44；题下副题 .62；序言正文 1.13。
+    Old Standard（近代罗马体）、黑墨、段首缩进 1.2em 无段距、行距 1.4；篇题写进正文 `.bn-ptitle`，灰色页名不出。
+    正文结构由 scripts/publish_bonar_en.py 的 print_format 生成。中文页同样挂（publish_bonar_zh.py 调同一函数），
+    字号、行距、缩进、斜体全用英文页的值，`.bn-print.bn-zh` 只给汉字补宋体回退、撤掉中文篇旨原有的粗体。
 {%- endcomment -%}
 
-<div class="container bonar-wrap{% if page.zh %} bn-zh{% endif %}" style="padding-top: 70px;">
+<div class="container bonar-wrap{% if page.zh %} bn-zh{% endif %}{% if page.print %} bn-print{% endif %}{% if page.print_cls %} {{ page.print_cls }}{% endif %}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
       <div class="bn-chrome">
         <a href="{{ site.baseurl }}/bonar/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
         {% unless page.zh %}{% if page.zh_url %}<a class="bn-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endunless %}
       </div>
 
+{% unless page.print %}
       <h1 class="bn-title">{{ page.title }}{% if page.title_note %}<sup class="bn-fn"><a href="#fn-{{ page.title_note }}" id="fnref-{{ page.title_note }}">{{ page.title_note }}</a></sup>{% endif %}</h1>
+      {% endunless %}
       {% if page.subtitle %}<p class="bn-subtitle">{{ page.subtitle }}</p>{% endif %}
 
       <div class="bn-nav">
@@ -38,9 +45,21 @@ layout: default
         {% else %}<span></span>{% endif %}
       </div>
 
+      {%- comment -%}
+        对比注释抽屉：只给第 1–150 篇（序言、上行之诗总论不接）。不接组件的页被别家嵌进对比栏时，
+        组件认不到 .cmp-calvin，会一律显示「本章暂无博纳尔讲论」。
+      {%- endcomment -%}
+      {%- assign bn_ch = page.url | split: '/' | last | times: 1 -%}
+      {% if bn_ch > 0 %}
+      {% if page.zh %}{% assign cc_self = "bonar" %}{% else %}{% assign cc_self = "bonar-en" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="bn-content" self_label="博纳尔" %}
+        {{ content }}
+      {% include compare-commentary-foot.html %}
+      {% else %}
       <div class="bn-content">
         {{ content }}
       </div>
+      {% endif %}
 
       {% if page.date %}
       <div class="bn-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>
@@ -132,4 +151,70 @@ layout: default
   .bonar-wrap .bn-title { font-size: 24px; }
   .bonar-wrap .bn-content { font-size: 16px; }
 }
+/* ── 英文页：照 1859 Nisbet 印本（.bn-print）──
+   hOCR 量得（正文 x_size 55、行距 68px、一行约 60 字）：篇首经文/引文/脚注 41 → .75；篇题大写 69 对正文大写 48 → 1.44；
+   119 篇副题 34 → .62；序言正文 62、行距 88 → 1.13 倍、行距 1.6；段首缩进 58px ≈ 1.2em；引文左缩约 100px ≈ 2em，前后各多约 .35 行；
+   脚注与正文间多约 .3 行、无横线；篇末小结另起一行居中斜体、不加空。 */
+.bonar-wrap.bn-print .bn-content { font-family: "Old Standard TT", Georgia, "Times New Roman", serif;
+  font-size: 18px; line-height: 1.4; color: #1e1c1a; }
+.bonar-wrap.bn-print.bn-pref .bn-content { font-size: 20.3px; line-height: 1.6; }
+.bonar-wrap.bn-print .bn-content p { margin: 0; text-indent: 1.2em; text-align: justify; hyphens: auto; }
+.bonar-wrap.bn-print .bn-ptitle { font-family: inherit; font-weight: normal; color: inherit; text-align: center;
+  font-size: 1.44em; letter-spacing: .03em; line-height: 1.2; margin: .4em 0 .9em; }
+.bonar-wrap.bn-print .bn-ptitle.bn-pt-pref { font-size: 2em; margin-bottom: 1.1em; }
+.bonar-wrap.bn-print .bn-ptitle.bn-pt-deg { font-size: 1em; letter-spacing: .04em; margin: .6em 0 1.2em; }
+.bonar-wrap.bn-print .bn-ptitle sup.bn-fn { font-size: .5em; }
+.bonar-wrap.bn-print .bn-content p.bn-pssub { font-size: .62em; text-align: center; text-indent: 0; letter-spacing: .04em;
+  line-height: 1.5; margin: -.4em 1% 1.6em; }
+.bonar-wrap.bn-print .bn-content p.bn-range { font-size: .75em; text-align: center; text-indent: 0; margin: 0 0 1.2em; }
+.bonar-wrap.bn-print .bn-content p.bn-range + p { margin-top: 0; }
+.bonar-wrap.bn-print .bn-lead { font-variant: small-caps; letter-spacing: .03em; }
+.bonar-wrap.bn-print .bn-content p.bn-q { font-size: .75em; line-height: 1.45; text-indent: 0; text-align: left;
+  margin-left: 2.7em; }
+.bonar-wrap.bn-print .bn-content p:not(.bn-q) + p.bn-q { margin-top: .47em; }
+.bonar-wrap.bn-print .bn-content p.bn-q + p:not(.bn-q) { margin-top: .35em; }
+.bonar-wrap.bn-print .bn-content p.bn-sum { font-style: italic; text-align: center; text-indent: 0; color: inherit;
+  font-size: 1em; margin: 0; }
+.bonar-wrap.bn-print .bn-content p.bn-syn { text-indent: -5.4em; padding-left: 5.4em; text-align: left; }
+.bonar-wrap.bn-print .bn-content p.bn-syn-hd { text-align: center; text-indent: 0; margin: .7em 0 .5em; }
+.bonar-wrap.bn-print .bn-content p.bn-syn + p:not(.bn-syn) { margin-top: .8em; }
+.bonar-wrap.bn-print sup.bn-fn { font-size: .62em; line-height: 0; margin-left: 0; vertical-align: baseline; position: relative; top: -.55em; }
+.bonar-wrap.bn-print sup.bn-fn a { color: inherit; padding: 0 1px; }
+.bonar-wrap.bn-print .bn-notes { border-top: 0; margin-top: 1.3em; padding-top: 0; font-size: .75em; line-height: 1.45; color: inherit; }
+.bonar-wrap.bn-print .bn-notes p { text-indent: 1.6em; margin: 0; text-align: justify; }
+.bonar-wrap.bn-print .bn-notes .bn-back { color: inherit; font-size: 1em; margin-right: .3em; }
+/* 中文页：一律与英文页相同（用户 2026-12-03），只补汉字字体回退；中文篇旨原为粗体正体，照英文改回斜体 */
+.bonar-wrap.bn-print.bn-zh .bn-content { font-family: "Old Standard TT", "Songti SC", STSong, "Noto Serif SC", serif; }
+.bonar-wrap.bn-print.bn-zh .bn-content p.bn-sum { font-style: italic; font-weight: normal; }
+.bonar-wrap.bn-print .bn-he { font-size: 1.05em; line-height: 0; }   /* 希伯来字体高，不让它撑开行距 */
+/* 卷首卷末（照印本补，只在英文页）：书名页、书名页背面、卷末印刷所行做成纸页；正文首页书名三行 + 短线 */
+.bonar-wrap .bn-fm-lab { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #a9a29f; text-align: center;
+  font-weight: normal; margin: 0 0 10px; font-family: Georgia, serif; }
+.bonar-wrap .bn-tp { margin: 0 auto 26px; padding: clamp(30px, 7vw, 64px) 12px clamp(28px, 6vw, 52px); max-width: 560px;
+  background: #f8f4ea; color: #222; box-shadow: 0 1px 4px rgba(0,0,0,.12); font-family: "Old Standard TT", Georgia, serif;
+  text-align: center; line-height: 1.25; }
+.bonar-wrap .bn-content .bn-tp p, .bonar-wrap .bn-content .bn-head1 p { text-align: center; text-indent: 0; margin: 0; }
+.bonar-wrap .bn-tp .tp-big, .bonar-wrap .bn-head1 .tp-big { font-size: clamp(20px, 5.4vw, 36px); letter-spacing: .02em; transform: scaleX(.86); }
+.bonar-wrap .bn-tp .tp-wide { letter-spacing: .14em; transform: none; font-size: clamp(17px, 4.4vw, 30px); }
+.bonar-wrap .bn-tp .tp-tiny, .bonar-wrap .bn-head1 .tp-tiny { font-size: clamp(7px, 1.5vw, 10px); letter-spacing: .1em; margin: 2.6em 0 !important; }
+.bonar-wrap .bn-tp .tp-by { margin: 4.5em 0 1.4em !important; }
+.bonar-wrap .bn-tp .tp-auth { font-size: clamp(13px, 3.2vw, 21px); letter-spacing: .06em; transform: scaleX(.9); }
+.bonar-wrap .bn-tp .tp-auth + .tp-tiny { margin: .9em 0 0 !important; }
+.bonar-wrap .bn-tp .tp-city { font-size: clamp(12px, 2.9vw, 19px); letter-spacing: .1em; margin-top: 5.5em !important; }
+.bonar-wrap .bn-tp .tp-pub { font-size: clamp(10px, 2.5vw, 16.5px); letter-spacing: .04em; margin-top: .7em !important; }
+.bonar-wrap .bn-tp .tp-year { margin: 1em 0 0 !important; }
+.bonar-wrap .bn-verso { padding: clamp(70px, 16vw, 150px) 12px; }
+.bonar-wrap .bn-verso .tp-tiny { margin: 0 !important; }
+.bonar-wrap .bn-colophon { margin-top: 40px; }
+.bonar-wrap .bn-head1 { margin: 1.2em 0 1.6em; font-family: inherit; color: inherit; }
+.bonar-wrap .bn-head1 .tp-tiny { margin: 1.4em 0 !important; }
+.bonar-wrap .bn-content .bn-head1 p.tp-rule { width: 4.5em; border-top: 1px solid currentColor; margin: 1.6em auto 0; }
+@media (max-width: 767px) {
+  .bonar-wrap.bn-print .bn-content { font-size: 16.5px; }
+  .bonar-wrap.bn-print.bn-pref .bn-content { font-size: 18.5px; }
+  .bonar-wrap.bn-print .bn-content p.bn-q { margin-left: 1.6em; }
+}
 </style>
+{% if page.print %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">
+{% endif %}
