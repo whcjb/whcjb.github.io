@@ -23,8 +23,10 @@ permalink: /404.html
 <script>
 	// 已合并的旧网址：赫奇森约翰中英两版原按讲解段分页 /hutcheson/john/[zh/]<章>-<节>/，2026-12-03 起整章一页
 	(function () {
-		var m = location.pathname.match(/^(.*\/hutcheson\/john\/(?:zh\/)?)(\d+)-(\d+)\/?$/);
-		if (m) location.replace(m[1] + m[2] + '/#john-' + m[2] + '-' + m[3]);
+		// 只认本站绝对路径、自己拼目标：不能把 pathname 的前缀原样带进跳转地址——
+		// `//evil.com/hutcheson/john/2-3/` 这种路径拼出来是协议相对地址，会跳出本站
+		var m = location.pathname.match(/^\/hutcheson\/john\/(zh\/)?(\d{1,2})-(\d{1,2})\/?$/);
+		if (m) location.replace('/hutcheson/john/' + (m[1] || '') + m[2] + '/#john-' + m[2] + '-' + m[3]);
 	})();
 	document.body.classList.add('page-fullscreen');
 </script>
