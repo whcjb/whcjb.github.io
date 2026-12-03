@@ -9,12 +9,14 @@ prev_label: "导论 5"
 next_url: "/owen/hebrews/exercitations/7/zh/"
 next_label: "导论 7"
 en_url: "/owen/hebrews/exercitations/6/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation VI</div>
 
-# 教会的合一
+<h1 class="ow-ex">导论第六篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 教会的合一性——犹太人在应许之性质上的错谬</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 弥赛亚的应许乃教会的根基；然此应许乃包含圣约在内而言</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 教会被限于亚伯拉罕本人及其后裔——他的呼召与分别为圣具双重目的</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 谁才真正是亚伯拉罕的后裔</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 犹太人在圣约上的错谬</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 亚伯拉罕何以为众信者之父、为承受世界的嗣子</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 教会始终是同一个教会</a></div></details>
+<h2 class="ow-ex-t">教会的合一</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 教会的合一性——犹太人在应许之性质上的错谬。 <a href="#sec-2">2.</a> 弥赛亚的应许乃教会的根基；然此应许乃包含圣约在内而言。 <a href="#sec-3">3.</a> 教会被限于亚伯拉罕本人及其后裔——他的呼召与分别为圣具双重目的。 <a href="#sec-4">4.</a> 谁才真正是亚伯拉罕的后裔。 <a href="#sec-5">5.</a> 犹太人在圣约上的错谬。 <a href="#sec-6">6.</a> 亚伯拉罕何以为众信者之父、为承受世界的嗣子。 <a href="#sec-7">7.</a> 教会始终是同一个教会。</p>
 
 <p id="sec-1">1. 犹太人在本书信写作之时（其后裔历代相承，亦效其榜样、守其遗传），因误解旧约应许的真义与性质，其顽梗与不信便大得坚固；因为他们既见有许多荣耀的应许，是在弥赛亚的日子赐给教会的，尤其是关乎外邦人大批归入教会的应许，便自视为亚伯拉罕的后裔，凭着按肉体作他子孙这一名分，乃是这些应许首要的、正当的、实在说来是唯一的领受者；及至应许成就之时，别人只当归化前来，附属于他们，而教会的本体与根基仍旧存于他们之中。然而事情的结局并不应其所望。他们所盼望的、直到今日仍旧盼望的，是单凭其属肉体的名分与特权承受一切应许；结果却发现自己必须凭一个新的名分进来，与别人一同有分于这些应许，否则就要被弃绝，而那些别人反倒得以承受产业。这就使他们满心忿怒嫉妒，他们的不信因此大为加增。凡提及要将葡萄园租给别的园户的话，他们都不能忍受。使徒在《罗马书》9-11 章，正是直接对付他们这一成见与偏见。</p>
 

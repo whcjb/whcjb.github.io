@@ -9,12 +9,14 @@ prev_label: "导论 32"
 next_url: "/owen/hebrews/exercitations/34/zh/"
 next_label: "导论 34"
 en_url: "/owen/hebrews/exercitations/33/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXXIII</div>
 
-# 论基督祭司职任的诸般作为、其对象，以及施行的时间与处所
+<h1 class="ow-ex">导论第三十三篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 基督祭司职分之诸般作为与附随事项，提出以供考究——其作为大体有二：献祭与代求——泛泛而立的信条，其言辞含混而未定其义，实属虚妄</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 基督献祭之真正性质——苏西尼派（Socinians）论此之见解</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 其代求之性质，并彼等对此之揣度</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 提出诸事以待further详加辩论</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 基督承受并履行祭司职分之时与地</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 论此职分行使之时，第一论据，取自论敌自身之承认</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 第二，取自其祭物成就挽回之功效，及律法诸祭对此之预表</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 第三，取自其以大祭司身分进入天上，乃系于所已献之祭</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 第四，其余未进入至圣所之祭司，在其职任与献祭上仍为基督之预表，并驳克雷利乌斯（Crellius）之异议</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 考察瓦伦提努斯·斯马尔奇乌斯（Valentinus Smalcius）对基督祭司职分所作之陈述</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 沃尔佐根（Woolzogenius）为同一宗旨所作之论辩</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 斥责斯马尔奇乌斯之狂妄与不敬</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 神乃基督一切祭司作为之直接对象。14–19. 证明此事，并驳克雷利乌斯之异议。20. 如此行之诸缘由</a></div></details>
+<h2 class="ow-ex-t">论基督祭司职任的诸般作为、其对象，以及施行的时间与处所</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 基督祭司职分之诸般作为与附随事项，提出以供考究——其作为大体有二：献祭与代求——泛泛而立的信条，其言辞含混而未定其义，实属虚妄。 <a href="#sec-2">2.</a> 基督献祭之真正性质——苏西尼派（Socinians）论此之见解。 <a href="#sec-3">3.</a> 其代求之性质，并彼等对此之揣度。 <a href="#sec-4">4.</a> 提出诸事以待further详加辩论。 <a href="#sec-5">5.</a> 基督承受并履行祭司职分之时与地。 <a href="#sec-6">6.</a> 论此职分行使之时，第一论据，取自论敌自身之承认。 <a href="#sec-7">7.</a> 第二，取自其祭物成就挽回之功效，及律法诸祭对此之预表。 <a href="#sec-8">8.</a> 第三，取自其以大祭司身分进入天上，乃系于所已献之祭。 <a href="#sec-9">9.</a> 第四，其余未进入至圣所之祭司，在其职任与献祭上仍为基督之预表，并驳克雷利乌斯（Crellius）之异议。 <a href="#sec-10">10.</a> 考察瓦伦提努斯·斯马尔奇乌斯（Valentinus Smalcius）对基督祭司职分所作之陈述。 <a href="#sec-11">11.</a> 沃尔佐根（Woolzogenius）为同一宗旨所作之论辩。 <a href="#sec-12">12.</a> 斥责斯马尔奇乌斯之狂妄与不敬。 <a href="#sec-13">13.</a> 神乃基督一切祭司作为之直接对象。14–19. 证明此事，并驳克雷利乌斯之异议。20. 如此行之诸缘由。</p>
 
 <p id="sec-1">1. 既已阐明并辩正我们主耶稣基督祭司职任之性质，余下所当为者，乃是分别考究此职分之各样行动，并其运用中若干至为紧要的相关事项。我所存意的，与其说是对这些真理作教义上的阐述（此事前文已足够料理），毋宁说是要将它们从索西努派（Socinians）所强加的乖谬解释中辩正过来。</p>
 

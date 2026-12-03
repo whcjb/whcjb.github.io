@@ -9,12 +9,14 @@ prev_label: "导论 23"
 next_url: "/owen/hebrews/exercitations/25/"
 next_label: "导论 25"
 zh_url: "/owen/hebrews/exercitations/24/zh/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXIV</div>
 
-# Sacrifices of the old law
+<h1 class="ow-ex">EXERCITATION XXIV.</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> Sacrifices the principal worship of God</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> Three sorts of them: (1.) Of the brazen altar; (2.) Of the sanctuary; (</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> ) Of the most holy place. 3. Referred to by the apostle</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> All sacrifices of the altar were 5 .קָיְבָּנִים. Every Corban either Isha or Terumah. 6. אִשִׁים of six sorts: (1.) Ghola; (2.) Mincha; (3.) Chataath; (4.) Asham; (</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> ) Milluim; (</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> ) Shelamim</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> A second distinction of fire-offerings—Either Zebach or Mincha. 8–12. These distinctions and differences explained at large. 13. The matter of all sacrifices. 14. עוֹלָה, the first particular sacrifice—The rise, use, and direction of it. 15. Use of it among the heathen. 16, 17. What of ancient tradition, what of their own invention. 18–21. The manner of this sacrifice. 22. The end of it—To make expiation or atonement, what. 23. Seasons and occasions of this sacrifice. 24. מִנְחָה, a meat-offering. 25. The use of that name; general, particular. 26, 27. The matter of this offering</a></div></details>
+<h2 class="ow-ex-t">Sacrifices of the old law</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> Sacrifices the principal worship of God. <a href="#sec-2">2.</a> Three sorts of them: (1.) Of the brazen altar; (2.) Of the sanctuary; (<a href="#sec-3">3.</a>) Of the most holy place. 3. Referred to by the apostle. <a href="#sec-4">4.</a> All sacrifices of the altar were 5 .קָיְבָּנִים. Every Corban either Isha or Terumah. 6. אִשִׁים of six sorts: (1.) Ghola; (2.) Mincha; (3.) Chataath; (4.) Asham; (<a href="#sec-5">5.</a>) Milluim; (<a href="#sec-6">6.</a>) Shelamim. <a href="#sec-7">7.</a> A second distinction of fire-offerings—Either Zebach or Mincha. 8–12. These distinctions and differences explained at large. 13. The matter of all sacrifices. 14. עוֹלָה, the first particular sacrifice—The rise, use, and direction of it. 15. Use of it among the heathen. 16, 17. What of ancient tradition, what of their own invention. 18–21. The manner of this sacrifice. 22. The end of it—To make expiation or atonement, what. 23. Seasons and occasions of this sacrifice. 24. מִנְחָה, a meat-offering. 25. The use of that name; general, particular. 26, 27. The matter of this offering.</p>
 
 <p id="sec-28">28. נֵסֶךְ, the drink-offering—The matter of it. 29. The Mincha not the most ancient kind of sacrifice. 30. שְׁלָמִים זֶבַח, peace-offerings. 31. Reason of the name. 32. Matter of this offering. 33, 34. Things peculiar to this kind of sacrifice. 35. The use of it among the heathen. 36. חַטָּאת, the sin-offering— The name and causes of it. 37. Sins בִּשְׁגָגָה, what. 38. The persons to offer this sacrifice. 39. The anointed priest, who, Lev. 4:3; 40. The whole congregation; the ruler; a private person. 41. The time and season of this sacrifice. 42. The sprinkling of blood in it. 43. אָשָׁם, the trespass-offering— Its difference from the sin-offering. 44. מִלוּאִים, consecration-offerings. 45. Second sort of Corbans—Terumoth.</p>
 
@@ -38,7 +40,7 @@ zh_url: "/owen/hebrews/exercitations/24/zh/"
 
 <p>which the poet [Ovid. Art. Amat. iii. 653] translates,—</p>
 
-<p>&quot;Munera (crede mihi) capiunt hominesque Deosque:</p>
+<p class="ow-sm">&quot;Munera (crede mihi) capiunt hominesque Deosque:</p>
 
 <p>Placatur donis Juppiter ipse datis.&quot;</p>
 
@@ -84,11 +86,11 @@ zh_url: "/owen/hebrews/exercitations/24/zh/"
 
 <p>16. Sheep also they sacrificed, especially lambs, to Jupiter, Minerva, and Diana; and goats or kids to Bacchus. Whence is that of the poet, [Ovid. Fast. lib. i. 357]:—</p>
 
-<p>&quot;Rode, caper, vitem: tamen hinc, cum stabis ad aram,</p>
+<p class="ow-sm">&quot;Rode, caper, vitem: tamen hinc, cum stabis ad aram,</p>
 
 <p>In tua quod spargi cornua possit, erit;&quot;—</p>
 
-<p>&quot;The vines cropt by the goat yet wine suffice</p>
+<p class="ow-sm">&quot;The vines cropt by the goat yet wine suffice</p>
 
 <p>To sprinkle him when made a sacrifice;&quot;</p>
 
@@ -100,19 +102,19 @@ zh_url: "/owen/hebrews/exercitations/24/zh/"
 
 <p>Δεῖ γὰρ μυηθῆναί με πρὶν τεθνηκέναι·—</p>
 
-<p>&quot;Money I want, a sacred swine to buy;</p>
+<p class="ow-sm">&quot;Money I want, a sacred swine to buy;</p>
 
 <p>I would be consecrate before I die.&quot;</p>
 
 <p>And in case of lustration or expiation, Plautus speaks to the same purpose in his Maenechmi, [Act. ii. Sc. ii. 15]:—</p>
 
-<p>&quot;Adolescens, quibus hic pretiis porci veneunt sacres, sinceri?</p>
+<p class="ow-sm">&quot;Adolescens, quibus hic pretiis porci veneunt sacres, sinceri?</p>
 
-<p>Nummum unum en a me accipe; jube te piari de mea pecunia;</p>
+<p class="ow-sm">Nummum unum en a me accipe; jube te piari de mea pecunia;</p>
 
 <p>Nam ego quidem insanum esse te certe scio;&quot;—</p>
 
-<p>&quot;Young man, what is here the price of swine fit for sacrifice? take a piece of silver of me, and get thyself expiated&quot; (or &quot;freed from thy malady by sacrifice&quot;) &quot;with my money; for I know certainly that thou art mad.&quot;</p>
+<p class="ow-sm">&quot;Young man, what is here the price of swine fit for sacrifice? take a piece of silver of me, and get thyself expiated&quot; (or &quot;freed from thy malady by sacrifice&quot;) &quot;with my money; for I know certainly that thou art mad.&quot;</p>
 
 <p>And another says concerning covenants, [Aen. viii. 645]:—</p>
 
@@ -140,7 +142,7 @@ zh_url: "/owen/hebrews/exercitations/24/zh/"
 
 <p>Ἢ μὲν ὁτʼ εὐνάζῃ καὶ ὅταν φάος ἱερὸν ἔλθῃ·—</p>
 
-<p>&quot;Let offerings and sacrifices burn</p>
+<p class="ow-sm">&quot;Let offerings and sacrifices burn</p>
 
 <p>At evening and at sacred light&#x27;s return.&quot;</p>
 
@@ -203,8 +205,6 @@ zh_url: "/owen/hebrews/exercitations/24/zh/"
 <p id="sec-45">45. There was yet a second sort of corbans, or offerings unto God, under the law, which were of things, or parts of things, not burned on the altar, but one way or other devoted or consecrated to God and his service. These were the תְּרוּמוֹת, &quot;terumoth;&quot; which we have rendered sometimes &quot;offerings&quot; in general, and sometimes &quot;heave-offerings;&quot; under which kind the תְּנוּפוֹת, or &quot;wave-offerings,&quot; also were comprised. Concerning these, because the handling of them is not without its difficulties, being diffused in their use throughout the whole worship of God, and that some things not vulgarly known might have been declared concerning them, I thought to have treated at large; but whereas they are not directly referred unto by our apostle in this Epistle, and these discourses being increased much beyond my first design, I shall here wholly omit all further disquisition about them.</p>
 
 <p>------</p>
-
-<h2>MONERGISM BOOKS</h2>
 
 <p>An Exposition of the Epistle to the Hebrews, Vol. 1, by John Owen, Copyright © 2019</p>
 

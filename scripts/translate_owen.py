@@ -156,7 +156,10 @@ def split_page(text):
 
 def translate_page(page_path, resume, publish, review=False, limit=0):
     src = ROOT / page_path
-    text = src.read_text(encoding='utf-8')
+    # 底本取未套版式的英文正文（owen_raw/hebrews/en_pages/，owen_hebrews_print.py 写）：发布页套了 Goold 印本版式，
+    # 拆了经节组、加了标题，拿它当底本已译各段就对不上了（司布真 12-03 踩过）。中文页仍写到 <发布页>/zh/。
+    base = ROOT / 'owen_raw' / 'hebrews' / 'en_pages' / Path(page_path).relative_to('owen/hebrews')
+    text = (base if base.exists() else src).read_text(encoding='utf-8')
     fm, body = split_page(text)
     lines = body.split('\n')
 
@@ -330,11 +333,14 @@ def translate_page(page_path, resume, publish, review=False, limit=0):
         zh_out.write_text(zh_page, encoding='utf-8')
         print(f'✓ 中文页 → {zh_out}', flush=True)
         # 3) 英文页回填 zh_url(仅当尚无), 使其显示「中文版」切换
-        en_txt = src.read_text(encoding='utf-8')
-        if 'zh_url:' not in en_txt:
-            en_txt = re.sub(r'\n---\n', f'\nzh_url: "{zh_url}"\n---\n', en_txt, count=1)
-            src.write_text(en_txt, encoding='utf-8')
-            print(f'✓ 英文页回填 zh_url → {page_path}', flush=True)
+        for f in (src, base):                     # 发布页与底本都回填，重出版式时不丢
+            if not f.exists():
+                continue
+            en_txt = f.read_text(encoding='utf-8')
+            if 'zh_url:' not in en_txt:
+                en_txt = re.sub(r'\n---\n', f'\nzh_url: "{zh_url}"\n---\n', en_txt, count=1)
+                f.write_text(en_txt, encoding='utf-8')
+                print(f'✓ 英文页回填 zh_url → {f.relative_to(ROOT)}', flush=True)
         # 4) 回填上一篇中文页的 next(本页新出现, 让上一页能翻到本页)
         try:
             prev_zh = exdir / f'{int(seqn)-1}/zh/index.md'

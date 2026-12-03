@@ -9,12 +9,14 @@ prev_label: "导论 29"
 next_url: "/owen/hebrews/exercitations/31/"
 next_label: "导论 31"
 zh_url: "/owen/hebrews/exercitations/30/zh/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXX</div>
 
-# The necessity of the priesthood of Christ on the supposition of sin and grace
+<h1 class="ow-ex">EXERCITATION XXX.</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> The vindictive justice of God confirmed by other arguments</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> The common suffrage of mankind herein</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> Expressed in sacrifices</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> The anger of God, wherein it consists</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> Arguments proving it necessary that sin should be punished</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> Sum of the reasons for the necessity of the priesthood of Christ</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> No necessity nor use of his death on any other supposition</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> Conclusion</a></div></details>
+<h2 class="ow-ex-t">The necessity of the priesthood of Christ on the supposition of sin and grace</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> The vindictive justice of God confirmed by other arguments. <a href="#sec-2">2.</a> The common suffrage of mankind herein; <a href="#sec-3">3.</a> Expressed in sacrifices. <a href="#sec-4">4.</a> The anger of God, wherein it consists. <a href="#sec-5">5.</a> Arguments proving it necessary that sin should be punished. <a href="#sec-6">6.</a> Sum of the reasons for the necessity of the priesthood of Christ. <a href="#sec-7">7.</a> No necessity nor use of his death on any other supposition. <a href="#sec-8">8.</a> Conclusion.</p>
 
 <p id="sec-1">1. That which is proposed unto confirmation in these Exercitation is, that the justice or righteousness from whence it is that God punisheth sin, and which he exerciseth in so doing, is an essential property of his nature. There yet remain some other argument whereby the truth hereof is confirmed, which I shall only briefly represent, that we be not too long detained on this particular head of our design. Besides, I have both urged and vindicated these arguments already in another way.</p>
 

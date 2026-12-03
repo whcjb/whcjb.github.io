@@ -1,0 +1,11 @@
+# Goold 编《欧文全集》第 18–24 卷（希伯来书 1–7 卷，Johnstone & Hunter 1854–55）印本版式核对账本（用户 2026-12-03）。读过的叶不再重读。
+# 扫描：IA worksofjohnowend00{18,19,20,21,23}owen；第 22、24 卷（希伯来书第 5、7 卷 = 第 6–7、11–13 章）IA 无，按规则推定（用户选定）。
+# 页图 n{k}.jpg = hOCR 第 k+1 页（与博纳同）。hOCR/行表在 owen_raw/hebrews/src/goold/（不入库）。
+# 卷	图号	看了什么	结论
+20	n8	第一章首页	书名三行 AN EXPOSITION／OF THE（极小）／EPISTLE TO THE HEBREWS.，下短线；CHAPTER I. 大写居中（约正文大小）；首词 THE 小型大写；节题「VERSES 1, 2.」大首字母+小型大写居中；希腊原文段与正文同行距、首行缩进；开场白正文号；字义考证小号（行距 45 对正文 54 ≈ .83）、首行缩进、首词希腊文
+20	n10	Ver. 译文 + Goold 页脚注	「Ver. 1, 2.—By sundry parts…」大一号（行距 62 对 54 ≈ 1.15）、悬挂缩进约 1em、「Ver.」斜体、方括号内异读斜体；正文段首缩进约 1em 无段距、两端对齐断词；Goold 编者注在页脚小号（行距 40）、横线隔开（录入本无此注，不补）
+20	n223	第 13 节起首	「VERSE 13.」同上节题；希腊文经节行以「Ver. 13.—」起头（正文号，Ver. 正体）；分点 1. 2. 3. 都是首行缩进的普通段
+18	n42	绪论第一篇首页	系列书名 EXERCITATIONS／ON THE（极小）／EPISTLE TO THE HEBREWS.，下短线；EXERCITATION I. 大写居中；篇名全大写小号居中；纲目一整段小号（行距 44）、悬挂缩进约 1.6em、各节号连排；正文「1. THE canonical…」节号后首词小型大写
+18	n22	欧文序言首页	PREFATORY NOTICES. 大号字距宽，下短线；「I.—TO THE CHRISTIAN READER.」大写居中；称呼 CHRISTIAN READER, 小型大写缩进；序言全文小号（行距 45）；首词 IF 小型大写
+18	n20	献词	TO THE RIGHT HONOURABLE 小号大写；SIR WILLIAM MORRICE, KNIGHT, 大号（Sir/Knight 小型大写）；下两行极小大写；短线；称呼 SIR, 小型大写；正文小号（行距 45）；拉丁短引居中极小斜体
+18	n12	编者总序首页	GENERAL PREFACE. 字距宽，下短线；正文略小（行距 49）；首词 IT 小型大写

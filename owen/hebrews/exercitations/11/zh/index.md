@@ -9,12 +9,14 @@ prev_label: "导论 10"
 next_url: "/owen/hebrews/exercitations/12/zh/"
 next_label: "导论 12"
 en_url: "/owen/hebrews/exercitations/11/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XI</div>
 
-# 古时犹太教会论弥赛亚的信仰
+<h1 class="ow-ex">导论第十一篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 弥赛亚自古已应许</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 犹太古教会论他的信仰</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 他降临时犹太人的光景——因盼望他而易受冒充者的诱惑</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 列祖的信仰在他们中间已失落——撒都该人也期待一位弥赛亚——其根据何在——其诸原则的一贯性</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 真弥赛亚被他们弃绝——其总的缘由</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> Bar-Cosba（巴柯西巴）与 Rabbi Akiba（拉比亚基巴）的故事——弥赛亚当行的神迹</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> Bar-Cosba（巴柯西巴）之后犹太人的光景——列祖的信仰全然被弃</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> Hillel（希列）的意见，否认还有弥赛亚要来——此说的缘起——他们对他的评断</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 论弥赛亚之事乃是奥秘——诸预言与描述中似有的自相矛盾</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 在福音中得着调和——此调和为犹太人所弃绝</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 他们臆想有两位弥赛亚，即 Messiah Ben Joseph（约瑟之子弥赛亚）与 Messiah Ben David（大卫之子弥赛亚）——约瑟之子弥赛亚的传说</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 论 Armillus（亚米路）</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 关乎他的寓言之起因与由来——犹太人熟知启示录</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 他们所传罗马建城的故事——קלון אבא（意为"羞辱之父"），其义何在</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 约瑟之子的死。16, 17. 关乎他的寓言被驳倒——与罗马天主教徒论敌基督之说如出一辙。18. 论大卫之子弥赛亚——犹太人论他的信仰与期望。19. Maimonides（迈蒙尼德）的意见。20. 犹太教信条撮要。21. 他们今日不信的根由与缘故。22. 不知自己按本性所处的悲惨境地。23. 不知何为蒙悦纳的义；24. 亦不知神论罪的判断；25, 26. 并不知律法的性质与目的。27. 败坏的情欲。28. 因外邦人所自称的特权而生嫉恨；29. 并因所受的欺压。30. 犹太教论弥赛亚的信仰。31. 其愚妄。32. 论旧约的应许。33–35. 对这些应许的三重解释。36. 结论</a></div></details>
+<h2 class="ow-ex-t">古时犹太教会论弥赛亚的信仰</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 弥赛亚自古已应许。 <a href="#sec-2">2.</a> 犹太古教会论他的信仰。 <a href="#sec-3">3.</a> 他降临时犹太人的光景——因盼望他而易受冒充者的诱惑。 <a href="#sec-4">4.</a> 列祖的信仰在他们中间已失落——撒都该人也期待一位弥赛亚——其根据何在——其诸原则的一贯性。 <a href="#sec-5">5.</a> 真弥赛亚被他们弃绝——其总的缘由。 <a href="#sec-6">6.</a> Bar-Cosba（巴柯西巴）与 Rabbi Akiba（拉比亚基巴）的故事——弥赛亚当行的神迹。 <a href="#sec-7">7.</a> Bar-Cosba（巴柯西巴）之后犹太人的光景——列祖的信仰全然被弃。 <a href="#sec-8">8.</a> Hillel（希列）的意见，否认还有弥赛亚要来——此说的缘起——他们对他的评断。 <a href="#sec-9">9.</a> 论弥赛亚之事乃是奥秘——诸预言与描述中似有的自相矛盾。 <a href="#sec-10">10.</a> 在福音中得着调和——此调和为犹太人所弃绝。 <a href="#sec-11">11.</a> 他们臆想有两位弥赛亚，即 Messiah Ben Joseph（约瑟之子弥赛亚）与 Messiah Ben David（大卫之子弥赛亚）——约瑟之子弥赛亚的传说。 <a href="#sec-12">12.</a> 论 Armillus（亚米路）。 <a href="#sec-13">13.</a> 关乎他的寓言之起因与由来——犹太人熟知启示录。 <a href="#sec-14">14.</a> 他们所传罗马建城的故事——קלון אבא（意为"羞辱之父"），其义何在。 <a href="#sec-15">15.</a> 约瑟之子的死。16, 17. 关乎他的寓言被驳倒——与罗马天主教徒论敌基督之说如出一辙。18. 论大卫之子弥赛亚——犹太人论他的信仰与期望。19. Maimonides（迈蒙尼德）的意见。20. 犹太教信条撮要。21. 他们今日不信的根由与缘故。22. 不知自己按本性所处的悲惨境地。23. 不知何为蒙悦纳的义；24. 亦不知神论罪的判断；25, 26. 并不知律法的性质与目的。27. 败坏的情欲。28. 因外邦人所自称的特权而生嫉恨；29. 并因所受的欺压。30. 犹太教论弥赛亚的信仰。31. 其愚妄。32. 论旧约的应许。33–35. 对这些应许的三重解释。36. 结论。</p>
 
 <p id="sec-1">1. 我们已经证明，曾有应许指着一位要降生并受膏的位格，他要作那救人类脱离罪与愁苦、并将他们带回归神的工作；这位格当具何等的身分，我们也已阐明。所余下的，便是要考察犹太人古时的教会对他所存的信仰是何；并且这同一民族对这同一信仰对象，如今及历世历代以来所抱的见解与期望是何，连同他们今日不信与顽梗的由来与缘故。</p>
 

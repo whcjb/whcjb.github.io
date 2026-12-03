@@ -9,12 +9,14 @@ prev_label: "导论 29"
 next_url: "/owen/hebrews/exercitations/31/zh/"
 next_label: "导论 31"
 en_url: "/owen/hebrews/exercitations/30/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXX</div>
 
-# 在罪与恩典的前提之下，基督祭司职任的必要性
+<h1 class="ow-ex">导论第三十篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 神报应的公义由其他论据得以证实</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 人类在此事上的公共同意</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 此意见于献祭之中</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 神的忿怒及其所在</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 证明罪必受刑罚之必要的诸论据</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 基督祭司职分之必要性诸理由的总括</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 若立他说，则他的受死既无必要亦无功用</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 结论</a></div></details>
+<h2 class="ow-ex-t">在罪与恩典的前提之下，基督祭司职任的必要性</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 神报应的公义由其他论据得以证实。 <a href="#sec-2">2.</a> 人类在此事上的公共同意； <a href="#sec-3">3.</a> 此意见于献祭之中。 <a href="#sec-4">4.</a> 神的忿怒及其所在。 <a href="#sec-5">5.</a> 证明罪必受刑罚之必要的诸论据。 <a href="#sec-6">6.</a> 基督祭司职分之必要性诸理由的总括。 <a href="#sec-7">7.</a> 若立他说，则他的受死既无必要亦无功用。 <a href="#sec-8">8.</a> 结论。</p>
 
 <p id="sec-1">1. 这些专论中所提出待证的论点是：神据以刑罚罪恶、并在如此行时所施展的公义或正义，乃是他本性的一种本质属性。此外尚有别的一些论据可以证实此事之为真，我只略加陈述，免得我们在这一特定题目上耽延过久，妨碍全书的旨趣。况且，我先前已在别处以另一种方式申明并辩护过这些论据了。</p>
 

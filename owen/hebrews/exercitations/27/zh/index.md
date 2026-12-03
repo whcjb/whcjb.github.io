@@ -9,12 +9,14 @@ prev_label: "导论 26"
 next_url: "/owen/hebrews/exercitations/28/zh/"
 next_label: "导论 28"
 en_url: "/owen/hebrews/exercitations/27/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXVII</div>
 
-# 基督祭司职分在神旨意中的根源
+<h1 class="ow-ex">导论第二十七篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 本篇之旨趣</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 神在其一切作为中的目的；在造人之事上的目的——圣三一之中关乎人的位格间交涉</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 创世记 1:26</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 神圣本体中位格之复数于此首次得蒙启示</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 神并非以君王口吻说话（&quot;more regio&quot;，"依君王之式"）</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 犹太人对本节经文的见解，加以考究并予驳斥</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> Enjedinus（恩耶迪努斯）对此见证的驳难，详加察考</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 圣三一之中关乎人类的位格间内在交涉，得以证实</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 箴言 8:22–31——LXX（七十士译本）之误译——亚流派（Arians）之托辞被斥</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 犹太人对此处的解释，加以讨论并予驳斥——苏西尼派（Socinians）之诘难</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 此处所指乃一神圣位格；由本文与上下文数端加以证明</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 将此段经文归于神的儿子，详加辩明，以答 Enjedinus 之诘难</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 基督就父神而言，被称为 אָמוֹן אֶצְלוֹ，其意何指</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 神与智慧彼此间的喜悦与满足；其为何事，又系乎何事，诗篇 40:7, 8</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 智慧与世人同乐，乃系乎他们的救赎与得救</a><a class="owen-outline-item" href="#sec-16"><b>16.</b> 犹太人与穆罕默德教徒对诗篇 2:7 中所载基督为神儿子之见证的诘难</a><a class="owen-outline-item" href="#sec-17"><b>17.</b> Enjedinus 就同一意旨所发的反对，予以排除</a><a class="owen-outline-item" href="#sec-18"><b>18.</b> 由此确证父与子之间关乎人类救赎的永恒交涉</a></div></details>
+<h2 class="ow-ex-t">基督祭司职分在神旨意中的根源</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 本篇之旨趣。 <a href="#sec-2">2.</a> 神在其一切作为中的目的；在造人之事上的目的——圣三一之中关乎人的位格间交涉。 <a href="#sec-3">3.</a> 创世记 1:26。 <a href="#sec-4">4.</a> 神圣本体中位格之复数于此首次得蒙启示。 <a href="#sec-5">5.</a> 神并非以君王口吻说话（&quot;more regio&quot;，"依君王之式"）。 <a href="#sec-6">6.</a> 犹太人对本节经文的见解，加以考究并予驳斥。 <a href="#sec-7">7.</a> Enjedinus（恩耶迪努斯）对此见证的驳难，详加察考。 <a href="#sec-8">8.</a> 圣三一之中关乎人类的位格间内在交涉，得以证实。 <a href="#sec-9">9.</a> 箴言 8:22–31——LXX（七十士译本）之误译——亚流派（Arians）之托辞被斥。 <a href="#sec-10">10.</a> 犹太人对此处的解释，加以讨论并予驳斥——苏西尼派（Socinians）之诘难。 <a href="#sec-11">11.</a> 此处所指乃一神圣位格；由本文与上下文数端加以证明。 <a href="#sec-12">12.</a> 将此段经文归于神的儿子，详加辩明，以答 Enjedinus 之诘难。 <a href="#sec-13">13.</a> 基督就父神而言，被称为 אָמוֹן אֶצְלוֹ，其意何指。 <a href="#sec-14">14.</a> 神与智慧彼此间的喜悦与满足；其为何事，又系乎何事，诗篇 40:7, 8。 <a href="#sec-15">15.</a> 智慧与世人同乐，乃系乎他们的救赎与得救。 <a href="#sec-16">16.</a> 犹太人与穆罕默德教徒对诗篇 2:7 中所载基督为神儿子之见证的诘难。 <a href="#sec-17">17.</a> Enjedinus 就同一意旨所发的反对，予以排除。 <a href="#sec-18">18.</a> 由此确证父与子之间关乎人类救赎的永恒交涉。</p>
 
 <p id="sec-1">1. 由前所论，显然可见：神论到其子的祭司职分与献祭之筹算——为此缘故圣子取了肉身——乃是有关乎罪，并有关乎选民得脱离罪及罪一切的后果；此一真理，我们在解释本书信第二章时，亦曾逐一论列并加证实。如今摆在我们面前的，乃是要更明确地查考神在此事上诸般筹算的性质，以及这些筹算逐步施行的次第。在此番努力中，我们既要谨慎避免一切好奇之心，并避免徒然妄图智慧过于所记的，那么在另一面，我们也要以清醒的勤勉，竭力阐明并照亮此中所启示的，好叫我们在知识上得以长进，以致在信心与顺服上得以坚立。以下诸论，正是为此而作。</p>
 

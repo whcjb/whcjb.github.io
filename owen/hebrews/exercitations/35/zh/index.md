@@ -9,14 +9,18 @@ prev_label: "导论 34"
 next_url: "/owen/hebrews/exercitations/36/zh/"
 next_label: "导论 36"
 en_url: "/owen/hebrews/exercitations/35/"
+print: true
 ---
-<div class="owen-exer-eyebrow">安息日与主日专论（Day of Sacred Rest） · Exercitation I</div>
 
-# 关乎圣安息日之诸般争议——指导守此日之诸原则——论此日之名称
+<div class="ow-booktitle"><p class="bt-big bt-long">论圣安息日之名称、起源、性质、用处与延续</p><p class="bt-rule"></p></div>
 
-<p>Ἄρα ἀπολείπεται σαββατισμὸς τῷ λαῷ τοῦ Θεοῦ.（这样看来，必另有一安息日的安息，为神的子民存留。）——希伯来书 4:9</p>
+<h1 class="ow-ex">导论第一篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 人的种种发明所引起的困扰与混乱</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 以安息日安歇之教义与实践为例证</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 现今考究此事之缘由</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 关于此种安歇之争议所涉范围</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 逐一列举诸争议</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 于较普遍之原则上虽已一致，而在特殊之处仍有分歧的若干实例</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 此等争议在基督徒实践中所生之恶果</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 为正确查考此事之真理，所提出的原则与准则</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 圣安息之日的诸名称：הַשְׁבִיעִי יוֹם（第七日）、Ἡ ἑβδόμη（第七日）、Ἱερὰ ἑβδόμη（圣第七日），创世记 2:3，希伯来书 4:4</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> הַשַׁבָּת יוֹם、שַׁבָת、מִשְׁבָּת、שַׁבָּתלן，创世记 2:2；出埃及记 16:23,35:2；耶利米哀歌 1:7——犹太人称土星为 שבתי 与 שבתאי，并其缘由——此词之叠用——שַׁבָּתלן שַׁבַּת——其所以然之故</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 此词译入希腊文与拉丁文——Μία σαββάτων（七日的第一日）</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 外邦人将一切犹太节期皆称为 sabbata（安息日）——引 Suetonius（苏维托尼乌斯）、Horace（贺拉斯）、Juvenal（尤维纳利斯）为证</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> Ἡμέρα ἡλίου（太阳日），即 Sunday（主日）——Justin Martyr（游斯丁）、Tertullian（特土良）、Eusebius（优西比乌）皆曾用之——Austin（奥古斯丁）、Jerome（耶柔米）与 Philastrius（斐拉斯特利乌）则加以责难</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 一周各日名称之用法，源出古时外邦人——罗马教会的惯例</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 七日的第一日——主日——主日安息日</a></div></details>
+<h2 class="ow-ex-t">关乎圣安息日之诸般争议——指导守此日之诸原则——论此日之名称</h2>
+
+<p class="ow-epi">Ἄρα ἀπολείπεται σαββατισμὸς τῷ λαῷ τοῦ Θεοῦ.（这样看来，必另有一安息日的安息，为神的子民存留。）——希伯来书 4:9</p>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 人的种种发明所引起的困扰与混乱； <a href="#sec-2">2.</a> 以安息日安歇之教义与实践为例证。 <a href="#sec-3">3.</a> 现今考究此事之缘由。 <a href="#sec-4">4.</a> 关于此种安歇之争议所涉范围。 <a href="#sec-5">5.</a> 逐一列举诸争议。 <a href="#sec-6">6.</a> 于较普遍之原则上虽已一致，而在特殊之处仍有分歧的若干实例。 <a href="#sec-7">7.</a> 此等争议在基督徒实践中所生之恶果。 <a href="#sec-8">8.</a> 为正确查考此事之真理，所提出的原则与准则。 <a href="#sec-9">9.</a> 圣安息之日的诸名称：הַשְׁבִיעִי יוֹם（第七日）、Ἡ ἑβδόμη（第七日）、Ἱερὰ ἑβδόμη（圣第七日），创世记 2:3，希伯来书 4:4。 <a href="#sec-10">10.</a> הַשַׁבָּת יוֹם、שַׁבָת、מִשְׁבָּת、שַׁבָּתלן，创世记 2:2；出埃及记 16:23,35:2；耶利米哀歌 1:7——犹太人称土星为 שבתי 与 שבתאי，并其缘由——此词之叠用——שַׁבָּתלן שַׁבַּת——其所以然之故。 <a href="#sec-11">11.</a> 此词译入希腊文与拉丁文——Μία σαββάτων（七日的第一日）。 <a href="#sec-12">12.</a> 外邦人将一切犹太节期皆称为 sabbata（安息日）——引 Suetonius（苏维托尼乌斯）、Horace（贺拉斯）、Juvenal（尤维纳利斯）为证。 <a href="#sec-13">13.</a> Ἡμέρα ἡλίου（太阳日），即 Sunday（主日）——Justin Martyr（游斯丁）、Tertullian（特土良）、Eusebius（优西比乌）皆曾用之——Austin（奥古斯丁）、Jerome（耶柔米）与 Philastrius（斐拉斯特利乌）则加以责难。 <a href="#sec-14">14.</a> 一周各日名称之用法，源出古时外邦人——罗马教会的惯例。 <a href="#sec-15">15.</a> 七日的第一日——主日——主日安息日。</p>
 
 <p id="sec-1">1. 所罗门告诉我们，他在探究世上万物之性质与情状时，唯独寻得这一件——就是绝对地、足以使他心满意足地寻得——即"神造人原是正直，但他们寻出许多巧计"（传道书 7:29）。此言之真实，我们也从可痛可叹的经历中得着印证，不惟见于种种个别的事例，更见于世人在此世的全部行径，以及他们在与神、与自己相关的一切事上。凡他们所涉之事，无不寻出许多巧计，以致搅扰并颠倒了神造万物时所立的那和平安宁之境。不但如此，这乖僻的背道、这对我们受造时所处那普遍和谐之境的离弃，其果实与效验，不惟充满、甚且可说是淹没了这卧在恶者手下的全世界，就连我们在今生藉恩典得以有份的那修复了的光景之中，也仍有其残余，须与之争战。在我们一切的道路、行动与本分上，这些巧计中总有几样随时要混杂进来，以致搅扰我们自己，并颠倒神的正道。</p>
 

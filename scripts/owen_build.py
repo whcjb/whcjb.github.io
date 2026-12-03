@@ -7,6 +7,8 @@ owen_build.py — 把 owen_raw/hebrews/vol{N}_structured.txt 重组成:
 用「经节号重置」兜底(Ver.N 从高跳回低 = 新章), 起始章号按卷基准。
 
 先 --map 打印章映射核对; 再 --emit 生成 markdown 到 owen/hebrews/。
+⚠️ 英文发布页已改由 owen_hebrews_print.py 照 Goold 印本套版式（2026-12-03）：本脚本 --emit / --exer 的产物要写到
+owen_raw/hebrews/en_pages/（翻译底本），再跑 owen_hebrews_print.py 出发布页；直接写 owen/hebrews/ 会冲掉版式与章界修正。
 """
 import re, sys, os, glob
 from owen_outline import linkify as outline_linkify

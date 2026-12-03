@@ -9,12 +9,14 @@ prev_label: "导论 31"
 next_url: "/owen/hebrews/exercitations/33/zh/"
 next_label: "导论 33"
 en_url: "/owen/hebrews/exercitations/32/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXXII</div>
 
-# 基督祭司职任的性质
+<h1 class="ow-ex">导论第三十二篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 苏西尼派（Socinians）论基督祭司职分的意见，分八端逐一陈明</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 以其自己的言语表述之</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 神的教会与之相对的信仰</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 为基督祭司职分之全部教义辩护，以驳克雷利乌斯（Crellius）对此教义的曲解与攻击——此职分与基督君王之职、君王之权的同异</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 新约其余作者如何论及基督的祭司职分，以及此题何以主要在这希伯来书中加以处理</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 代求并非基督君王权能的作为——罗马书 8:34 之辩正——基督诸职分就同一总目的而言彼此的相互关联</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 约翰一书 2:2 之辩正——旧约与新约中所略去的见证——苏西尼派自称承认基督的祭司职分与献祭，其自信何如</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 圣经作者并未将基督的祭司职分包括在祂的君王之职内——欲证其如此，徒劳无功——赎罪之性质的辩正——希伯来书 4:16 之解释</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 诗篇作者所言"你是我的儿子，我今日生你"，使徒们就基督的诸职分如何引用、在何意义上引用</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 克雷利乌斯在基督君王之职与祭司之职之间所定差异的虚妄</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 检视他所定的诸差异</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 证明这两个职分之间实有真实的差异与分别</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 否认基督真实的祭司职分，乃是使基督的尊荣蒙羞</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 斯马尔奇乌斯（Smalcius）竟敢非议神圣的执笔者——他所举出他们将祭司职分归于基督的缘由</a></div></details>
+<h2 class="ow-ex-t">基督祭司职任的性质</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 苏西尼派（Socinians）论基督祭司职分的意见，分八端逐一陈明； <a href="#sec-2">2.</a> 以其自己的言语表述之。 <a href="#sec-3">3.</a> 神的教会与之相对的信仰。 <a href="#sec-4">4.</a> 为基督祭司职分之全部教义辩护，以驳克雷利乌斯（Crellius）对此教义的曲解与攻击——此职分与基督君王之职、君王之权的同异。 <a href="#sec-5">5.</a> 新约其余作者如何论及基督的祭司职分，以及此题何以主要在这希伯来书中加以处理。 <a href="#sec-6">6.</a> 代求并非基督君王权能的作为——罗马书 8:34 之辩正——基督诸职分就同一总目的而言彼此的相互关联。 <a href="#sec-7">7.</a> 约翰一书 2:2 之辩正——旧约与新约中所略去的见证——苏西尼派自称承认基督的祭司职分与献祭，其自信何如。 <a href="#sec-8">8.</a> 圣经作者并未将基督的祭司职分包括在祂的君王之职内——欲证其如此，徒劳无功——赎罪之性质的辩正——希伯来书 4:16 之解释。 <a href="#sec-9">9.</a> 诗篇作者所言"你是我的儿子，我今日生你"，使徒们就基督的诸职分如何引用、在何意义上引用。 <a href="#sec-10">10.</a> 克雷利乌斯在基督君王之职与祭司之职之间所定差异的虚妄。 <a href="#sec-11">11.</a> 检视他所定的诸差异。 <a href="#sec-12">12.</a> 证明这两个职分之间实有真实的差异与分别。 <a href="#sec-13">13.</a> 否认基督真实的祭司职分，乃是使基督的尊荣蒙羞。 <a href="#sec-14">14.</a> 斯马尔奇乌斯（Smalcius）竟敢非议神圣的执笔者——他所举出他们将祭司职分归于基督的缘由。</p>
 
 <p id="sec-1">1. 索西努派（Socinians）论到基督祭司的职任所持的见解，我们在前一篇讲论中已略述其大概；然而，为使人更清楚地领会并驳斥其说，必须就其最紧要的几端更加详细地陈明，同时也使其与教会所信之道相悖之处得以更明白地显出。他们在此事上自称所领会、所相信的，其大要可归纳为以下数端：——</p>
 

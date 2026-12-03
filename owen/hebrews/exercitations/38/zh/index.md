@@ -9,12 +9,14 @@ prev_label: "导论 37"
 next_url: "/owen/hebrews/exercitations/39/zh/"
 next_label: "导论 39"
 en_url: "/owen/hebrews/exercitations/38/"
+print: true
 ---
-<div class="owen-exer-eyebrow">安息日与主日专论（Day of Sacred Rest） · Exercitation IV</div>
 
-# 论犹太人的安息日
+<h1 class="ow-ex">导论第四篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 安息日，作为圣约的自然之律如何要求之</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 十诫第四条诫命中安息日之律的解释</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 创造之律与行为之约在以色列教会中的更新；并其中所有的更改</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 安息日何以称为特赐予以色列人</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 约的更改带来安息日的更改</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 犹太安息日的全部性质，及其如何被废除</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 犹太人论安息日起源的见解当予驳斥</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 此律首次专归于那民，出埃及记 16</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 他们在守此日上的种种错谬</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 律法在西奈山上的颁布，及其诸般目的</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 由此而来第四条诫命的性质；其中何者属摩西之制</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 安息日诫命的更新，出埃及记 31:12–17</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 此事的缘由</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 在此更新中安息日归予以色列教会所作的诸般专属规定</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 诫命再次更新，出埃及记 34:21——其上所加的新条款</a><a class="owen-outline-item" href="#sec-16"><b>16.</b> 出埃及记 35:2, 3 亦然</a><a class="owen-outline-item" href="#sec-17"><b>17.</b> 全案之陈述，申命记 5:15 18, 19. 结论</a></div></details>
+<h2 class="ow-ex-t">论犹太人的安息日</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 安息日，作为圣约的自然之律如何要求之。 <a href="#sec-2">2.</a> 十诫第四条诫命中安息日之律的解释。 <a href="#sec-3">3.</a> 创造之律与行为之约在以色列教会中的更新；并其中所有的更改。 <a href="#sec-4">4.</a> 安息日何以称为特赐予以色列人。 <a href="#sec-5">5.</a> 约的更改带来安息日的更改。 <a href="#sec-6">6.</a> 犹太安息日的全部性质，及其如何被废除。 <a href="#sec-7">7.</a> 犹太人论安息日起源的见解当予驳斥。 <a href="#sec-8">8.</a> 此律首次专归于那民，出埃及记 16。 <a href="#sec-9">9.</a> 他们在守此日上的种种错谬。 <a href="#sec-10">10.</a> 律法在西奈山上的颁布，及其诸般目的。 <a href="#sec-11">11.</a> 由此而来第四条诫命的性质；其中何者属摩西之制。 <a href="#sec-12">12.</a> 安息日诫命的更新，出埃及记 31:12–17。 <a href="#sec-13">13.</a> 此事的缘由。 <a href="#sec-14">14.</a> 在此更新中安息日归予以色列教会所作的诸般专属规定。 <a href="#sec-15">15.</a> 诫命再次更新，出埃及记 34:21——其上所加的新条款。 <a href="#sec-16">16.</a> 出埃及记 35:2, 3 亦然。 <a href="#sec-17">17.</a> 全案之陈述，申命记 5:15 18, 19. 结论。</p>
 
 <p id="sec-1">1. 我们已经说明，守第七日的圣安息，乃是道德律，或说我们受造之律所要求的。然而这并非单单绝对地就其为一条律法而言，乃是就其中包含了神与人之间的一个约而言。它本可以只是一条律法，而不具有约的性质；因为约的性质并不必然从律法的教导之能或诫命之能而来。但这律法在神的旨意中，原是为此目的而赐下的，又有应许与警戒随之，因此便具有约的性质。凭着这作为约的律法，安息日的遵守得以被规定、被要求，作为神在那约中安息的记号与凭据——神在那些立约所凭的工作既已成就便安息了——同时也作为人有分于那安息的记号与凭据，并作为进入那安息的一种途径。因此，在无罪的境地中本当遵守安息日，那律法原是在其中赐下并宣示的；因为安息日对那境地与光景的必需，并不亚于对神向人索取守约顺服的任何别的境地；而且，若思想圣安息或安息日的性质与目的，也说不出什么理由，可将它单单看作是律法颁布之后旧约施行之下所适合的一件事，虽有人如此将它归属于那时期。</p>
 

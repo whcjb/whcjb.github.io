@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div class="container" style="padding-top: 70px;">
+<div class="container{% if page.print %} ow-print{% endif %}{% if page.url contains '/zh/' %} ow-zh{% endif %}{% if page.print_cls %} {{ page.print_cls }}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -23,6 +23,7 @@ layout: default
         {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
       </div>
 
+      {% if page.print_presumed %}<p class="ow-presumed">{% if page.url contains '/zh/' %}本章所在的 Goold 版第 22、24 卷无扫描可据：小号字与节题位置按其余各卷推定。{% else %}Goold’s vols. XXII and XXIV (this chapter) are not available in scan: small type and the placing of verse-headings here are inferred from the other volumes.{% endif %}</p>{% endif %}
       {% assign cc_self = "owen-en" %}{% if page.url contains "/zh/" %}{% assign cc_self = "owen" %}{% endif %}
       {% include compare-commentary-head.html self=cc_self content_class="owen-content" self_label="欧文" %}
         {{ content }}
@@ -121,10 +122,82 @@ layout: default
 .owen-content .owen-secnum{font-weight:bold;font-size:16px;color:#1f5a4b;
   text-decoration:none !important;cursor:default;margin-right:6px;white-space:nowrap}
 .owen-content .owen-secnum:hover{text-decoration:none;color:#14382f}
+/* ── 英文页（page.print）：照 Goold 编《欧文全集》第 18–24 卷 1854–55 印本排（.ow-print）──
+   正文由 scripts/owen_hebrews_print.py 生成，hOCR 量比例（owen_raw/hebrews/print_map.json），看图记 layout_pages.tsv。
+   行距比例：正文 54px ＝ 1；字义考证等小号 45 → .83；「Ver.」译文 62 → 1.15；绪论纲目 44 → .82；编者总序 49 → .9；欧文序言、献词 45 → .83。
+   段首缩进约 1.2em、无段距；Ver. 译文首行缩 1.2em、续行 2.2em；纲目悬挂 1.6em。与欧文《诗篇 130 篇》英文页同一版本、同一套字体。 */
+.ow-print .owen-content{font-family:"Old Standard TT",Georgia,"Times New Roman",serif;font-size:18px;line-height:1.55;color:#1e1c1a}
+.ow-print.ow-s1 .owen-content{font-size:16.2px}
+.ow-print.ow-s2 .owen-content{font-size:15px}
+.ow-print .owen-content p{margin:0;text-indent:1.2em;text-align:justify;hyphens:auto;
+  content-visibility:auto;contain-intrinsic-size:auto 120px}
+.ow-print .owen-content p.ow-sm{font-size:.83em;line-height:1.5}
+.ow-print .owen-content p.ow-ver{font-size:1.15em;line-height:1.45;text-indent:-.9em;padding-left:1.95em;margin:.35em 0 .3em;text-align:justify}
+.ow-print .owen-content p.ow-ver em{font-style:italic}
+.ow-print .owen-content .ow-lead,.ow-print .owen-content .ow-sc{font-variant:small-caps;letter-spacing:.03em}
+.ow-print .owen-content .ow-booktitle{margin:.4em 0 1.6em}
+.ow-print .owen-content .ow-booktitle p{text-align:center;text-indent:0;content-visibility:visible}
+.ow-print .owen-content .bt-big{font-size:1.55em;letter-spacing:.03em;line-height:1.2}
+.ow-print .owen-content .bt-wide{letter-spacing:.06em}
+.ow-print .owen-content .bt-long{font-size:1.15em;line-height:1.35;padding:0 4%}
+.ow-print .owen-content .bt-tiny{font-size:.5em;letter-spacing:.12em;margin:.9em 0 !important}
+.ow-print .owen-content p.bt-rule{width:3.6em;border-top:1px solid currentColor;margin:1.6em auto 1.4em;text-indent:0}
+.ow-print .owen-content .ow-booktitle p.bt-rule{margin-bottom:0}
+.ow-print .owen-content h1.ow-ch,.ow-print .owen-content h1.ow-ex{font-family:inherit;font-weight:normal;color:inherit;
+  text-align:center;font-size:1.08em;letter-spacing:.04em;margin:1.3em 0 .9em}
+.ow-print .owen-content h1.ow-ex{margin-bottom:.5em}
+.ow-print .owen-content h2.ow-ex-t{font-family:inherit;font-weight:normal;color:inherit;text-align:center;text-transform:uppercase;
+  font-size:.74em;letter-spacing:.06em;line-height:1.5;margin:0 3% 1.2em}
+.ow-print .owen-content h2.ow-vh{font-family:inherit;font-weight:normal;color:inherit;text-align:center;font-variant:small-caps;
+  font-size:1em;letter-spacing:.04em;margin:1em 0 .6em}
+.ow-print .owen-content p.ow-anal{font-size:.82em;line-height:1.45;text-indent:-1.6em;padding-left:1.6em;margin:0 0 1.4em}
+.ow-print .owen-content p.ow-anal a{color:inherit;text-decoration:none}
+.ow-print .owen-content p.ow-anal a:hover{text-decoration:underline}
+.ow-print .owen-content p.ow-epi{text-align:center;text-indent:0;font-size:.82em;margin:-.4em 0 1.1em}
+.ow-print .owen-content h1.ow-pt{font-family:inherit;font-weight:normal;color:inherit;text-align:center;font-size:1.6em;
+  letter-spacing:.1em;margin:.6em 0 1.4em}
+.ow-print .owen-content h1.ow-pt::after{content:"";display:block;width:2.3em;margin:.7em auto 0;border-top:1px solid currentColor}
+.ow-print .owen-content h1.ow-pt-s{font-size:1.2em;letter-spacing:.06em}
+.ow-print .owen-content h2.ow-pn{font-family:inherit;font-weight:normal;color:inherit;text-align:center;font-size:1.12em;
+  letter-spacing:.03em;margin:1.2em 0 .8em}
+.ow-print .owen-content p.ow-salute{text-indent:2em;margin:0}
+.ow-print .owen-content p.ow-sig{text-align:right;text-indent:0;letter-spacing:.04em;margin:.3em 0 0}
+.ow-print .owen-content p.ow-date{font-style:italic;text-indent:2em;text-align:left}
+.ow-print .owen-content p.ow-yours{text-indent:0;padding-left:38%;text-align:left;margin-top:.6em}
+.ow-print .owen-content p.ow-close{text-align:center;text-indent:0;margin-top:.6em}
+.ow-print .owen-content p.ow-motto{text-align:center;text-indent:0;font-size:.78em;margin:.2em 0 .4em}
+.ow-print .owen-content p.ow-ded1{text-align:center;text-indent:0;font-size:.82em;letter-spacing:.08em;margin-top:1.4em}
+.ow-print .owen-content p.ow-ded2{text-align:center;text-indent:0;font-size:1.55em;letter-spacing:.06em;margin:.5em 0}
+.ow-print .owen-content p.ow-ded3{text-align:center;text-indent:0;font-size:.62em;letter-spacing:.08em;line-height:2.2;padding:0 10%}
+/* 章分拆页：本章各段讲论的经节号按钮，样式照欧文目录（_includes/owen-hebrews-index.html 的 .owen-tile-exer 描边方块） */
+.ow-print .owen-content .ow-vgrid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto 10px;max-width:640px}
+.ow-print .owen-content a.ow-vtile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;height:52px;
+  padding:0 8px;line-height:1;border:1.5px solid #1f5a4b;border-radius:8px;background:transparent;color:#1f5a4b;font-family:Georgia,serif;
+  font-size:19px;text-decoration:none;white-space:nowrap;transition:all .15s;box-sizing:border-box}
+.ow-print .owen-content a.ow-vtile span{font-size:9px;letter-spacing:.08em;text-transform:uppercase;opacity:.62;margin-bottom:3px}
+.ow-print .owen-content a.ow-vtile:hover{background:#1f5a4b;color:#fff}
+.ow-print .ow-presumed{font-size:12px;color:#9a9a92;text-align:center;margin:-14px 0 18px;font-family:Georgia,serif}
+.ow-print .owen-content .owen-rule{margin:1.2em 0}
+/* 中文页：字号、行距、缩进、斜体一律同英文页，只补汉字字体回退 */
+.ow-print.ow-zh .owen-content{font-family:"Old Standard TT","Songti SC",STSong,"Noto Serif SC",serif}
+@media (max-width:767px){
+  .ow-print .owen-content{font-size:16.5px}
+  .ow-print.ow-s1 .owen-content{font-size:15px}
+  .ow-print.ow-s2 .owen-content{font-size:14px}
+  .ow-print .owen-content .bt-big{font-size:1.3em}
+}
 </style>
+{% if page.print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">{% endif %}
 <script>
-// 纯破折号段(———) → 雅致花饰分隔符(中英页通用)
+// 纯破折号段(———) → 雅致花饰分隔符(中文页；英文页照印本，换成短线)
 (function(){
+  if(document.querySelector('.container.ow-print')){
+    document.querySelectorAll('.container .owen-content p').forEach(function(p){
+      var t=p.textContent.trim();
+      if(t.length>=3 && /^[—–\-―\s]+$/.test(t)){ p.className='bt-rule'; p.textContent=''; }
+    });
+    return;
+  }
   document.querySelectorAll('.container .owen-content p').forEach(function(p){
     var t=p.textContent.trim();
     if(t.length>=3 && /^[—–\-―\s]+$/.test(t)){
@@ -136,7 +209,7 @@ layout: default
 // 段落序号 → 「导论N.k」标签, 点击滚到顶部纲目(无下划线/无手指); 仅导论页
 (function(){
   var m=location.pathname.match(/\/exercitations\/(\d+)\//);
-  if(!m) return;
+  if(!m || document.querySelector('.container.ow-print')) return;   // 英文页照印本保留「1.」
   var isZh=/\/zh\/?$/.test(location.pathname);
   var prefix=(isZh?'导论'+m[1]:'Exer. '+m[1])+'.';
   var main=document.querySelector('.container .owen-content');

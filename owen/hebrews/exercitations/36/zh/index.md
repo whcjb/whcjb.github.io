@@ -9,12 +9,14 @@ prev_label: "导论 35"
 next_url: "/owen/hebrews/exercitations/37/zh/"
 next_label: "导论 37"
 en_url: "/owen/hebrews/exercitations/36/"
+print: true
 ---
-<div class="owen-exer-eyebrow">安息日与主日专论（Day of Sacred Rest） · Exercitation II</div>
 
-# 论安息日之起源
+<h1 class="ow-ex">导论第二篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 论安息日之起源——此项考究之重要</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 犹太律法师中有人论安息日起源之说，谓其始于玛拉</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 玛拉之驻扎及其所发生之事——评 Tacitus（塔西佗）之说——出埃及记 15:25, 26；犹太人对此之解释</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 以诸般见证与理据驳斥此等说法</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 古时犹太人论安息日起源之另一说，并 Mohammedans（伊斯兰教徒）之说</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 陈述基督徒论安息日起源之诸说</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 主张安息日起源于创世之初——为支持此说所引之第一项见证，创世记 2:1–3，予以辩明——答复 Heidegger（海德格）之异议</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> "分别为圣"并"赐福与第七日"何所指</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 除去其余异议——阐明摩西所述文脉之次序与连贯——为全篇见证辩护</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 为希伯来书 4:3, 4 辩明</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 律法颁布之前列祖对安息日之遵守——Manasseh Ben Israel（玛拿西·本·以色列）所辑之诸例证——并进一步之确证</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 外邦人中关乎此事之传统——七数之神圣性</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> Aristobulus（亚里斯多布罗）、Clemens（革利免）、Eusebius（优西比乌）所辑异教人士之见证</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 考察并辩明此等见证之分量</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 时间以七日为周而复始之根据——其遵守遍及普世</a><a class="owen-outline-item" href="#sec-16"><b>16.</b> 一周各日以行星命名，所自何来</a><a class="owen-outline-item" href="#sec-17"><b>17.</b> 陈述并考察相反之说，即谓安息日起源于旷野。18–26. 答复反对安息日如此起源之诸般论证，等等</a></div></details>
+<h2 class="ow-ex-t">论安息日之起源</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 论安息日之起源——此项考究之重要。 <a href="#sec-2">2.</a> 犹太律法师中有人论安息日起源之说，谓其始于玛拉。 <a href="#sec-3">3.</a> 玛拉之驻扎及其所发生之事——评 Tacitus（塔西佗）之说——出埃及记 15:25, 26；犹太人对此之解释。 <a href="#sec-4">4.</a> 以诸般见证与理据驳斥此等说法。 <a href="#sec-5">5.</a> 古时犹太人论安息日起源之另一说，并 Mohammedans（伊斯兰教徒）之说。 <a href="#sec-6">6.</a> 陈述基督徒论安息日起源之诸说。 <a href="#sec-7">7.</a> 主张安息日起源于创世之初——为支持此说所引之第一项见证，创世记 2:1–3，予以辩明——答复 Heidegger（海德格）之异议。 <a href="#sec-8">8.</a> "分别为圣"并"赐福与第七日"何所指。 <a href="#sec-9">9.</a> 除去其余异议——阐明摩西所述文脉之次序与连贯——为全篇见证辩护。 <a href="#sec-10">10.</a> 为希伯来书 4:3, 4 辩明。 <a href="#sec-11">11.</a> 律法颁布之前列祖对安息日之遵守——Manasseh Ben Israel（玛拿西·本·以色列）所辑之诸例证——并进一步之确证。 <a href="#sec-12">12.</a> 外邦人中关乎此事之传统——七数之神圣性。 <a href="#sec-13">13.</a> Aristobulus（亚里斯多布罗）、Clemens（革利免）、Eusebius（优西比乌）所辑异教人士之见证。 <a href="#sec-14">14.</a> 考察并辩明此等见证之分量。 <a href="#sec-15">15.</a> 时间以七日为周而复始之根据——其遵守遍及普世。 <a href="#sec-16">16.</a> 一周各日以行星命名，所自何来。 <a href="#sec-17">17.</a> 陈述并考察相反之说，即谓安息日起源于旷野。18–26. 答复反对安息日如此起源之诸般论证，等等。</p>
 
 <p id="sec-1">1. 名称既已定妥，事物本身便接续成为我们所要思考的。我们考究的次序是：先探其起源，次究其成因。前者若能确立，便大有光照及于后者，并及于其存续之久暂。因为它若与世界同始，则其成因大概与世界的存在及其目的相关，如此其存续也必与世界相等；它若是后世兴起，只在某一类人中间，则其成因乃是任意而偶然的，其延续亦无定准；因为凡在敬拜神之事上有这样开端的，都只限于某些时节，并且有定期届满。所以，这一点须先加以确定。实在说来，关乎此日的题目，没有一项曾受过更勤勉、更严谨、更博学的专论探讨。极博学之士在此各执相反的意见，并以极大的学识与广博的涉猎为之辩护。&quot;Summa sequar fastigia rerum&quot;（我只略举事情的梗概），我将简要地把犹太人与基督徒在此事上不同的见解，提到公正的审察之下。凡某种意见曾因其古老或其辩护者的权威而享有声誉的，我也不略去不论，纵然如今已被普遍摈弃；因为在我们所处的众说迭变之中，谁知它多快便会复兴。</p>
 
@@ -72,7 +74,7 @@ en_url: "/owen/hebrews/exercitations/36/"
 
 <p>Ἐν κυκλοῖς φανέντʼ ἐπιτελλομένοις ἐνιαυτοῖς·—（在周而复始、年复一年的循环中显现——）</p>
 
-<p>"万物在第七之数中得以成全，即诸星之天在其轨道或周天之内，于流转不息的岁月中所显明者。"</p>
+<p class="ow-sm">"万物在第七之数中得以成全，即诸星之天在其轨道或周天之内，于流转不息的岁月中所显明者。"</p>
 
 <p>他们关于七这个数目之神圣性的种种观念，其真正的本源即在于此。然而，正如人受造之初所领受的那些最伟大、最重要的神圣真理一样，此本源在他们中间或渐晦暗，或已失落；他们中有许多人虽仍持守圣数的原则，却为之另造出种种无关紧要的理由。其中有些是算学的，有些则是和声或音律方面的思辨。然而，纵使他们所举的理由何等薄弱，这事本身他们却始终持守不废。他们对这数目的种种称谓即由此而来。他们称之为"童贞女"，称之为 Pallas（帕拉斯），又称之为 Καρός；据 Hesychius（赫西基乌斯）说，此词在神圣的意义上即是 ὁ τῶν ἑπτὰ ἀριθμός（七之数）。除了上文所论的缘由之外，实难为这一切观念的产生另作解释。人受造时即被置于创造之律之下，那律的教训在人心上所留的原初印记，并世界六日创造、终以一日圣安息之日的传统，乃是这些观念以及对该数目之特殊性那些晦暗记忆的由来。至于创造之律作为我们行为的教导与准则，六日之工连同随之而来的安息之日对它有何等的影响，我们尚未加以查考；但众人都必承认：无论其影响如何，对那无罪状态中的人而言，既直接受此律的约束，又能在万事上明辨其声音，这影响必远比对后世之人更为清晰、更具约束之力；后世之人不过是从其余效中作些晦暗的追寻，却仍能断定七这数目里有某种神圣之处，虽然他们并不清楚那究竟是什么。</p>
 
@@ -120,7 +122,7 @@ en_url: "/owen/hebrews/exercitations/36/"
 
 <p>Ἑβδόμη ἐν πρωτοῖσι, καὶ ἑβδόμη ἐστὶ τελείη·—（第七日在诸首之列，第七日亦为完全。）</p>
 
-<p>&quot;第七日居于至美之列，第七乃万物之诞辰，第七在至尊者之中，且为完全之日。&quot;</p>
+<p class="ow-sm">&quot;第七日居于至美之列，第七乃万物之诞辰，第七在至尊者之中，且为完全之日。&quot;</p>
 
 <p>再者，——</p>
 
@@ -132,15 +134,15 @@ en_url: "/owen/hebrews/exercitations/36/"
 
 <p>同样的这些见证，他在下一章中又引自革利免（Clemens），仅改动了几个无关紧要的字；而在亚里斯多布罗（Aristobulus）那里归于利奴（Linus）的诗句，在革利免那里则说是卡利马库斯（Callimachus）所作，——此事与我们无涉。同类的见证亦可自若干罗马作家中取得。如提布卢斯（Tibullus），他在陈述自己不愿离开罗马所作的种种托辞时，说道——</p>
 
-<p>&quot;Aut ego sum causatus aves, aut omina dira（或是我托词于鸟卜之兆，或是那些凶险的预兆）</p>
+<p class="ow-sm">&quot;Aut ego sum causatus aves, aut omina dira（或是我托词于鸟卜之兆，或是那些凶险的预兆）</p>
 
 <p>Saturni sacra me tenuisse die;&quot;—（意谓："土星之日的圣礼羁绊了我"——）</p>
 
-<p>"我或推诿于飞鸟"（意即他未得吉兆），"或说凶兆已在土星的圣日拦阻了我"，lib. i. eleg. iii.（卷一，哀歌第三首）</p>
+<p class="ow-sm">"我或推诿于飞鸟"（意即他未得吉兆），"或说凶兆已在土星的圣日拦阻了我"，lib. i. eleg. iii.（卷一，哀歌第三首）</p>
 
 <p id="sec-14">14. 我并不打算凭这些以及类似的见证，断言外邦人普遍承认并自行守一周之内的一日为圣。但另一方面，我也不能承认赫西俄德（Hesiod）、荷马（Homer）与里努斯（Linus）那些古老的断语，可以用晚近的罗马作家——无论诗人或他人——来衡量；那些人是以讥诮的口吻，把第七日的圣节归给犹太人的，如奥维德（Ovid）所云，——</p>
 
-<p>——&quot;Nec te peregrina morentur</p>
+<p class="ow-sm">——&quot;Nec te peregrina morentur</p>
 
 <p>Sabbata（安息日）,&quot; Remed. Amoris（《爱的解药》）第219行；—</p>
 
@@ -206,19 +208,19 @@ en_url: "/owen/hebrews/exercitations/36/"
 
 <p id="sec-23">23. 他们招致憎恨的另一缘由，乃是犹太人在圣殿尚存之时，从各行省搜集巨额银钱，输往圣殿的圣库。同一位作者在同一处告诉我们：&quot;Cum aurum Judæorum nomine, quotannis ex Italia, et ex omnibus vestris provinciis Hierosolymam exportari soleret;&quot;（每年惯以犹太人的名义，将金银自意大利并你们所有的行省运往耶路撒冷）——&quot;素来有金银由犹太人自意大利及帝国其余各行省送往耶路撒冷&quot;；正如今日欧洲的犹太人捐资维持他们在同一地方的会堂一般。此事为 Philo（斐罗）, Legat. ad Caium，与 Josephus（约瑟夫）, Antiq. lib. xiv. cap. xi. 所承认，谓每年数额甚巨。然而他所谓 &quot;Judæorum nomine&quot;（以犹太人的名义），似不仅表明所述金银之输送乃以犹太人之名而行，亦暗示其中或有他人所出，即那些归入其宗教之信奉者；因为这正是他们遭人憎恨敌视的第三个、也是主要的缘由，就是他们招引各等各样的众人归从摩西的律法。此本是一件善工，只是因行此事者的邪恶与败坏的存心而受了玷污，正如我们的救主所宣示的，马太福音 23:15。此事在当日大大激怒了罗马人，他们每逢机会便严词埋怨。故 Dio Cassius（狄奥·卡西乌斯）论及他们时又说，Καὶ ἐστὶ καὶ παρὰ τοῖς Ῥωμαίοις τὸ γένος τοῦτο, κολασθὲν μὲν πολλάκις, αὐξηθὲν δὲ ἐπὶ πλεῖστόν, ὥστε καὶ ἐς παῤῥησίαν τῆς νομίσεως νικῆσαι·——&quot;这一类人&quot;（即持此信奉者，非血统上的犹太人）&quot;在罗马人中也有；他们虽屡受刑罚，却大体上有增无已，以致放胆为自己立法。&quot;论到他们所受的刑罚，Suetonius（苏维托尼乌斯）在 Domit. 中并其他人，记载了对受割礼之人所行的查究与搜捕。至于他们为自己立法一事，他所指的乃是犹太人要其归信者所当遵守的节期、安息日、禁戒之类的规条。Juvenal（尤维纳利斯）在 Sat. xiv. 100 中亦如此埋怨，——</p>
 
-<p>&quot;Romanas autem soliti contemnere leges,（他们向来惯于藐视罗马的律法，）</p>
+<p class="ow-sm">&quot;Romanas autem soliti contemnere leges,（他们向来惯于藐视罗马的律法，）</p>
 
-<p>Judaicum ediscunt, et servant, ac metuunt jus,（他们研习并遵守、且敬畏犹太人的律法，）</p>
+<p class="ow-sm">Judaicum ediscunt, et servant, ac metuunt jus,（他们研习并遵守、且敬畏犹太人的律法，）</p>
 
 <p>Tradidit arcano quodcunque volumine Moses;&quot;—（凡摩西在其秘传的书卷中所传授的；）——</p>
 
-<p>"他们藐视罗马的律法，反去学习犹太人的礼仪与风俗，谨守并研习摩西在其隐秘书卷中所传下的全部律例典章。"</p>
+<p class="ow-sm">"他们藐视罗马的律法，反去学习犹太人的礼仪与风俗，谨守并研习摩西在其隐秘书卷中所传下的全部律例典章。"</p>
 
 <p>塞涅卡（Seneca）的话更为严厉：&quot;Cum interim usque eo sceleratissima gentis consuetudo convaluit, ut per omnes jam terras recepta sit; victi victoribus leges dederunt;&quot;——&quot;这极恶之民的习俗竟得势至此，如今已通行于万国之中；被征服者反倒给征服者立了律法。&quot;塔西佗（Tacitus）《历史》第五卷第五章亦云：&quot;Pessimus quisque, spretis religionibus patriis, tributa et stipes illuc&quot;（即耶路撒冷）&quot;gerebant.&quot;（凡至恶之人，轻慢本国的宗教，却将贡银与献仪送往那里。）同样的报复之心，也见于鲁提利乌斯（Rutilius）《行纪》第一卷中的诗句，虽然他生在其后，活在基督教诸帝之世：——</p>
 
 <p>&quot;O utinam nunquam Judæa victa fuisset（但愿犹太从未被征服）</p>
 
-<p>Pompeii bellis, imperioque Titi;（庞培的诸般战事，与提多的统治；）</p>
+<p class="ow-sm">Pompeii bellis, imperioque Titi;（庞培的诸般战事，与提多的统治；）</p>
 
 <p>Lætius excisæ pestis contagia serpunt（瘟疫虽经剪除，其毒仍蔓延愈广）</p>
 

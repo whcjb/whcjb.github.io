@@ -21,6 +21,8 @@
   {%- assign zh_pages = site.pages | where_exp: "p", "p.path contains '/zh/index.md'" -%}
   {%- assign zh_paths = zh_pages | map: "path" | join: "," -%}
   {%- if include.en -%}{%- assign zh_paths = "" -%}{%- endif -%}
+  {%- comment -%} 中文首页导论按钮里的篇名（用户 2026-12-03）：取各篇中文页 title「导论 N · 篇名」的篇名；按钮大小不变，小字两行截断，全称在悬停提示 {%- endcomment -%}
+  {%- assign zh_ex_pages = zh_pages | where_exp: "p", "p.path contains 'owen/hebrews/exercitations/'" -%}
 
   <!-- 卷首·导论(全书之首, 置于逐章注释之前) -->
   <div class="owen-sec-hd">卷首 · 导论 Front Matter &amp; Exercitations
@@ -40,9 +42,10 @@
   <div class="owen-grid">
     {% for n in (1..34) %}
     {%- assign zk = "owen/hebrews/exercitations/" | append: n | append: "/zh/index.md" -%}
+    {%- assign zt = "" -%}{%- unless include.en -%}{%- assign zp = zh_ex_pages | where: "path", zk | first -%}{%- if zp -%}{%- assign zt = zp.title | split: " · " | last -%}{%- endif -%}{%- endunless -%}
     <a href="{{ site.baseurl }}/owen/hebrews/exercitations/{{ n }}/{% if zh_paths contains zk %}zh/{% endif %}"
-       class="owen-tile owen-tile-exer{% if zh_paths contains zk %} owen-tile-zh{% endif %}"
-       title="{% if include.en %}English{% elsif zh_paths contains zk %}中文版{% else %}仅英文（中译进行中）{% endif %}"><span>Exer</span>{{ n }}</a>
+       class="owen-tile owen-tile-exer{% if zh_paths contains zk %} owen-tile-zh{% endif %}{% if zt != "" %} owen-tile-titled{% endif %}"
+       title="{% if include.en %}English{% elsif zt != "" %}{{ zt }}{% elsif zh_paths contains zk %}中文版{% else %}仅英文（中译进行中）{% endif %}"><span>Exer</span>{{ n }}{% if zt != "" %}<em class="owen-tt">{{ zt }}</em>{% endif %}</a>
     {% endfor %}
   </div>
 
@@ -50,9 +53,10 @@
   <div class="owen-grid">
     {% for n in (35..40) %}
     {%- assign zk = "owen/hebrews/exercitations/" | append: n | append: "/zh/index.md" -%}
+    {%- assign zt = "" -%}{%- unless include.en -%}{%- assign zp = zh_ex_pages | where: "path", zk | first -%}{%- if zp -%}{%- assign zt = zp.title | split: " · " | last -%}{%- endif -%}{%- endunless -%}
     <a href="{{ site.baseurl }}/owen/hebrews/exercitations/{{ n }}/{% if zh_paths contains zk %}zh/{% endif %}"
-       class="owen-tile owen-tile-exer{% if zh_paths contains zk %} owen-tile-zh{% endif %}"
-       title="{% if include.en %}English{% elsif zh_paths contains zk %}中文版{% else %}仅英文（中译进行中）{% endif %}"><span>Exer</span>{{ n }}</a>
+       class="owen-tile owen-tile-exer{% if zh_paths contains zk %} owen-tile-zh{% endif %}{% if zt != "" %} owen-tile-titled{% endif %}"
+       title="{% if include.en %}English{% elsif zt != "" %}{{ zt }}{% elsif zh_paths contains zk %}中文版{% else %}仅英文（中译进行中）{% endif %}"><span>Exer</span>{{ n }}{% if zt != "" %}<em class="owen-tt">{{ zt }}</em>{% endif %}</a>
     {% endfor %}
   </div>
 
@@ -98,6 +102,12 @@
   opacity:.62;margin-bottom:2px}
 .owen-tile-exer:hover{background:#1f5a4b;color:#fff}
 .owen-tile-pref{border-style:dashed}
+/* 中文首页导论按钮：号码下加篇名小字，按钮尺寸不变（56×52），两行截断 */
+.owen-tile-titled{overflow:hidden;padding:0 3px;box-sizing:border-box;width:68px;height:62px}   /* 用户：按钮稍微大一些 */
+.owen-tile-titled span{margin-bottom:1px}
+.owen-tile-exer .owen-tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-style:normal;font-size:8.5px;line-height:1.15;letter-spacing:0;text-align:center;max-width:62px;margin-top:2px;
+  font-family:"Songti SC",STSong,serif;opacity:.85}
 
 /* ── 格子配色：已译清晰 / 未译朦胧 ─────────────────────────
    2026-09-03 三次调整后的终态，三条要求叠起来看才成立：
@@ -123,5 +133,6 @@
   .owen-tile-intro{width:42px;height:42px;font-size:14px}
   .owen-tile-exer{width:50px;height:46px;font-size:17px}
   .owen-tile-exer span{font-size:8px}
+  .owen-tile-titled{width:64px;height:60px}
 }
 </style>

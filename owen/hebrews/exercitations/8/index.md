@@ -9,14 +9,16 @@ prev_label: "导论 7"
 next_url: "/owen/hebrews/exercitations/9/"
 next_label: "导论 9"
 zh_url: "/owen/hebrews/exercitations/8/zh/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation VIII</div>
 
-# The first dissertation concerning the Messiah, proving him to be promised of old
+<h1 class="ow-ex">EXERCITATION VIII.</h1>
 
-<p id="sec-1">1. Principles presupposed in the apostle&#x27;s discourse in his Epistle to the Hebrews—First, a Messiah promised from the foundation of the world. 2, 3. Of the evil that is in the world. 4. Of sin and punishment—Original and entrance of them. 5. Ignorance of mankind about them. 6. The sin and fall of Adam—Their consequents. 7. Jews&#x27; opinion about the sin of Adam; also of the curse and corruption of nature. 8–12. Their sense of both at large evinced. 13. God not unjust if all mankind had perished in this condition. 14. Instance of the sin and punishment of angels—Difference between the sin of angels and man—Angels lost, mankind relieved. 15. Evidences of that deliverance. 16. How attainable—Not by men themselves; 17. Not by angels; 18. Nor by the law—That proved against the Jews. 19. Their fable of the law made before the world, with the occasion of it—The patriarchs saved before the giving of the law. 20. Observation of the moral precepts of the law no means of relief; 21. Nor the sacrifices of it. 22. The new covenant—God the author of it—How to be accomplished. 23, 24. The first promise of it, Gen. 3:15, discussed. 25. Sense of the Jews upon it manifested; 26, 27. Examined. 28. Promise of a deliverer, the foundation of all religion in the world. 29. The promise renewed unto Abraham, Gen. 12:1–3—Nature of it as given unto him. 30– 33. Testified unto and confirmed—Gen. 49:10; Num. 24:17, 19; Job 19:25, opened; with sundry other places—End of the separation of the posterity of Abraham unto a peculiar people and church. 34. This deliverer, the Messiah—Denotation of the word—The person who.</p>
+<h2 class="ow-ex-t">The first dissertation concerning the Messiah, proving him to be promised of old</h2>
 
-<p>1. WE proceed now unto our principal intendment in all these discourses, which is, the consideration and discussion of those great principles, as of all religion in general, so of the Christian in particular, which the apostle supposeth as a foundation of his whole treaty [reasoning] with the Hebrews, and which are the basis that he stands upon in the management of his whole design. For in all discourses that are parenetical, as this Epistle for the most part is, there are always some principles taken for granted, which give life and efficacy unto the exhortations in them, and whereinto they are resolved. For, as to persuade men unto particulars in faith, opinion, or practice, without a previous conviction of such general principles of truth as from which the persuasions used do naturally flow and arise, is a thing weak and inefficacious; so to be exercised in the demonstration of the principles themselves, when the especial end aimed at is to persuade, would bring confusion into all discourse.</p>
+<p class="ow-anal">1. Principles presupposed in the apostle&#x27;s discourse in his Epistle to the Hebrews—First, a Messiah promised from the foundation of the world. 2, 3. Of the evil that is in the world. 4. Of sin and punishment—Original and entrance of them. 5. Ignorance of mankind about them. 6. The sin and fall of Adam—Their consequents. 7. Jews&#x27; opinion about the sin of Adam; also of the curse and corruption of nature. 8–12. Their sense of both at large evinced. 13. God not unjust if all mankind had perished in this condition. 14. Instance of the sin and punishment of angels—Difference between the sin of angels and man—Angels lost, mankind relieved. 15. Evidences of that deliverance. 16. How attainable—Not by men themselves; 17. Not by angels; 18. Nor by the law—That proved against the Jews. 19. Their fable of the law made before the world, with the occasion of it—The patriarchs saved before the giving of the law. 20. Observation of the moral precepts of the law no means of relief; 21. Nor the sacrifices of it. 22. The new covenant—God the author of it—How to be accomplished. 23, 24. The first promise of it, Gen. 3:15, discussed. 25. Sense of the Jews upon it manifested; 26, 27. Examined. 28. Promise of a deliverer, the foundation of all religion in the world. 29. The promise renewed unto Abraham, Gen. 12:1–3—Nature of it as given unto him. 30– 33. Testified unto and confirmed—Gen. 49:10; Num. 24:17, 19; Job 19:25, opened; with sundry other places—End of the separation of the posterity of Abraham unto a peculiar people and church. 34. This deliverer, the Messiah—Denotation of the word—The person who.</p>
+
+<p id="sec-1">1. <span class="ow-lead">We</span> proceed now unto our principal intendment in all these discourses, which is, the consideration and discussion of those great principles, as of all religion in general, so of the Christian in particular, which the apostle supposeth as a foundation of his whole treaty [reasoning] with the Hebrews, and which are the basis that he stands upon in the management of his whole design. For in all discourses that are parenetical, as this Epistle for the most part is, there are always some principles taken for granted, which give life and efficacy unto the exhortations in them, and whereinto they are resolved. For, as to persuade men unto particulars in faith, opinion, or practice, without a previous conviction of such general principles of truth as from which the persuasions used do naturally flow and arise, is a thing weak and inefficacious; so to be exercised in the demonstration of the principles themselves, when the especial end aimed at is to persuade, would bring confusion into all discourse.</p>
 
 <p>Wherefore, although our apostle do assert and confirm those dogmata and articles of truth which he dealt with the Hebrews in a way of persuasion to embrace, yet he supposeth and takes for granted those more general κυρίας δόξας, or first maxims, which are the foundation both of the doctrines and exhortations insisted on, as all skill in teaching doth require. And these are those which now we aim to draw forth and consider, being these that follow:—</p>
 
@@ -38,11 +40,11 @@ zh_url: "/owen/hebrews/exercitations/8/zh/"
 
 <p>&quot;Post ignem aetheria domo</p>
 
-<p>Subductum, Macies et nova Febrium</p>
+<p class="ow-sm">Subductum, Macies et nova Febrium</p>
 
-<p>Terris incubuit cohors;</p>
+<p class="ow-sm">Terris incubuit cohors;</p>
 
-<p>Semotique prius tarda necessitas</p>
+<p class="ow-sm">Semotique prius tarda necessitas</p>
 
 <p>Leti corripuit gradum,&quot; Hor. Car. lib. i. Od. iii. 29,—</p>
 

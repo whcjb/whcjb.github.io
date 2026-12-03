@@ -9,12 +9,14 @@ prev_label: "导论 12"
 next_url: "/owen/hebrews/exercitations/14/zh/"
 next_label: "导论 14"
 en_url: "/owen/hebrews/exercitations/13/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XIII</div>
 
-# 证明弥赛亚已然降临的其他证据
+<h1 class="ow-ex">导论第十三篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 证明弥赛亚已经来到的其他证据——哈该书 2:3,6–9；玛拉基书 3:1</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 第二殿建造之时百姓的光景，事在大流士·希斯塔斯佩斯（Darius Hystaspes）之世，而非大流士·诺图斯（Nothus）之世</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 哈该所论之殿即第二殿</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 驳亚伯拉班尼（Abarbanel）以证此事</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 应许赐与此殿的荣耀</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 略述所罗门圣殿的荣耀——其规划</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 其宏伟</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 建殿所耗之财宝</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 所用工匠之数</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 其装饰</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 其中的敬拜</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 第二殿与之相较——辩驳拉比论其宏大与久存的种种主张——应许赐与第二殿的荣耀究为何事——犹太人的见解</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 此应许并非有条件的——经文中 וַעֲשׂרּ 之义——考察亚伯拉班尼、金希（Kimchi）与亚本·以斯拉（Aben Ezra）的推诿之辞</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 彼等论应许赐与第二殿之荣耀的见解——论其宏大——按其自己所认，此殿所缺者何</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 此殿的荣耀不在哈斯蒙尼（Asmonaeans）诸王或希律家（Herodians）之世</a><a class="owen-outline-item" href="#sec-16"><b>16.</b> 亦不在其存续之久 17–24. 证明真弥赛亚即是此荣耀的诸般情形——解明经文中不合常规的文法结构 25, 26. 玛拉基书 3:1 之解释 27–29. 古犹太人的供认</a></div></details>
+<h2 class="ow-ex-t">证明弥赛亚已然降临的其他证据</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 证明弥赛亚已经来到的其他证据——哈该书 2:3,6–9；玛拉基书 3:1。 <a href="#sec-2">2.</a> 第二殿建造之时百姓的光景，事在大流士·希斯塔斯佩斯（Darius Hystaspes）之世，而非大流士·诺图斯（Nothus）之世。 <a href="#sec-3">3.</a> 哈该所论之殿即第二殿； <a href="#sec-4">4.</a> 驳亚伯拉班尼（Abarbanel）以证此事。 <a href="#sec-5">5.</a> 应许赐与此殿的荣耀。 <a href="#sec-6">6.</a> 略述所罗门圣殿的荣耀——其规划； <a href="#sec-7">7.</a> 其宏伟。 <a href="#sec-8">8.</a> 建殿所耗之财宝。 <a href="#sec-9">9.</a> 所用工匠之数。 <a href="#sec-10">10.</a> 其装饰。 <a href="#sec-11">11.</a> 其中的敬拜。 <a href="#sec-12">12.</a> 第二殿与之相较——辩驳拉比论其宏大与久存的种种主张——应许赐与第二殿的荣耀究为何事——犹太人的见解。 <a href="#sec-13">13.</a> 此应许并非有条件的——经文中 וַעֲשׂרּ 之义——考察亚伯拉班尼、金希（Kimchi）与亚本·以斯拉（Aben Ezra）的推诿之辞。 <a href="#sec-14">14.</a> 彼等论应许赐与第二殿之荣耀的见解——论其宏大——按其自己所认，此殿所缺者何。 <a href="#sec-15">15.</a> 此殿的荣耀不在哈斯蒙尼（Asmonaeans）诸王或希律家（Herodians）之世； <a href="#sec-16">16.</a> 亦不在其存续之久 17–24. 证明真弥赛亚即是此荣耀的诸般情形——解明经文中不合常规的文法结构 25, 26. 玛拉基书 3:1 之解释 27–29. 古犹太人的供认。</p>
 
 <p id="sec-1">1. 我们现今要进而讨论其余的见证，其明证与分量与前所论者相同。神呼召犹太民族、使之与世上万民分别出来，将他们形成一国，并在他们中间设立政体与治理，其目的，正如我们已经宣明的，惟在于藉他们生出所应许的弥赛亚，并预表他属灵的国度；故此，弥赛亚必须在他们彻底荒凉、终被弃于那地位与光景之先来到。他也确实如此来了，正合乎前面已经详论并解明的应许与预言。他们的教会体制，连同其中所设立的一切宗教敬拜，其目的亦复如是。所以，当那体制仍然存留、仍在神所指定之处蒙神悦纳之时，弥赛亚就当被生出，并在世上成就他的工作。这一点，旧约多处也早有预言。其中最显著的一两处，我们要加以考察，并从中显明：真弥赛亚早已来临，已向世人显现，正合乎古时为此所赐的应许。我们首先要引用的，是哈该书 2:3、6–9，再加上玛拉基书 3:1。前一处的话是："你们中间存留的，有谁见过这殿从前的荣耀呢？现在你们看着如何？岂不在眼中看如无有吗？万军之耶和华如此说：过不多时，我必再一次震动天地、沧海与旱地。我必震动万国；万国所羡慕的必来到，我就使这殿充满了荣耀。这是万军之耶和华说的。万军之耶和华说：银子是我的，金子也是我的。这殿后来的荣耀必大过先前的荣耀；在这地方我必赐平安。这是万军之耶和华说的。"后一处的话是："万军之耶和华说：我要差遣我的使者在我前面预备道路。你们所寻求的主必忽然进入他的殿；立约的使者，就是你们所仰慕的，快要来到。"两处所指，同归一意。</p>
 

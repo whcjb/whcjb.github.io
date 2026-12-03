@@ -9,12 +9,14 @@ prev_label: "导论 15"
 next_url: "/owen/hebrews/exercitations/17/zh/"
 next_label: "导论 17"
 en_url: "/owen/hebrews/exercitations/16/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XVI</div>
 
-# 犹太人论弥赛亚降临的传统
+<h1 class="ow-ex">导论第十六篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 证明弥赛亚早已降临的其他考量</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 犹太人对弥赛亚之位格与工作的游移不定</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 他们十六个世代以来在世上的境况</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 昔日与他们所立之约的应许，直至该约期满，已尽都应验</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 如今不再向他们应验——其缘由——迦南地的应许已然落空</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 论保护与暂时的拯救</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 预言的灵已然离去</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 圣约已然期满</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 犹太人的辩驳——他们的兴盛</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 他们列祖的罪；11–13. 他们自身的罪——这些辩驳之虚妄——古时犹太人的承认——他勒目诸博士之愚妄。14. 论弥赛亚于第二圣殿被毁之前降生的传统。15, 16. 以利亚学派论世界存续之传统——犹太人以退让之方式对我们论证所作的回答。17. 因他们的罪而使时日延迟——此托辞之虚妄。18. 弥赛亚的降临不仅关乎犹太人，亦关乎外邦人。19. 该应许并非有条件的——时间的限定不容附加条件。20. 全无提及任何此类条件。21. 所设想的条件反推翻了应许本身。22. 犹太人使用此辩词，乃是自证其罪。23. 圣约因此被推翻。24. 依此而论，弥赛亚或永不降临</a></div></details>
+<h2 class="ow-ex-t">犹太人论弥赛亚降临的传统</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 证明弥赛亚早已降临的其他考量。 <a href="#sec-2">2.</a> 犹太人对弥赛亚之位格与工作的游移不定。 <a href="#sec-3">3.</a> 他们十六个世代以来在世上的境况。 <a href="#sec-4">4.</a> 昔日与他们所立之约的应许，直至该约期满，已尽都应验。 <a href="#sec-5">5.</a> 如今不再向他们应验——其缘由——迦南地的应许已然落空； <a href="#sec-6">6.</a> 论保护与暂时的拯救。 <a href="#sec-7">7.</a> 预言的灵已然离去。 <a href="#sec-8">8.</a> 圣约已然期满。 <a href="#sec-9">9.</a> 犹太人的辩驳——他们的兴盛； <a href="#sec-10">10.</a> 他们列祖的罪；11–13. 他们自身的罪——这些辩驳之虚妄——古时犹太人的承认——他勒目诸博士之愚妄。14. 论弥赛亚于第二圣殿被毁之前降生的传统。15, 16. 以利亚学派论世界存续之传统——犹太人以退让之方式对我们论证所作的回答。17. 因他们的罪而使时日延迟——此托辞之虚妄。18. 弥赛亚的降临不仅关乎犹太人，亦关乎外邦人。19. 该应许并非有条件的——时间的限定不容附加条件。20. 全无提及任何此类条件。21. 所设想的条件反推翻了应许本身。22. 犹太人使用此辩词，乃是自证其罪。23. 圣约因此被推翻。24. 依此而论，弥赛亚或永不降临。</p>
 
 <p id="sec-1">1. 在前面所坚持的那些无可辩驳的凭证之外，我们尚可加上若干别的考量，是取自犹太人自身的；这些考量既足以使他们知罪，亦有助于坚固信者的信心。首先呈于我们眼前的，便是他们自弥赛亚降临、他们弃绝他之时以来，在关乎弥赛亚的全部教义上那可悲的摇摆与游移不定。</p>
 

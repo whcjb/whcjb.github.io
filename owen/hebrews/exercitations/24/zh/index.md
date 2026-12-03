@@ -9,12 +9,14 @@ prev_label: "导论 23"
 next_url: "/owen/hebrews/exercitations/25/zh/"
 next_label: "导论 25"
 en_url: "/owen/hebrews/exercitations/24/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXIV</div>
 
-# 旧约律法之下的献祭
+<h1 class="ow-ex">导论第二十四篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 献祭乃敬拜神之要务</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 献祭有三类：（1.）属铜坛的；（2.）属圣所的；（</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> ）属至圣所的。3. 使徒对此的提说</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 凡坛上之祭皆为</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> קָיְבָּנִים（供物）。凡 Corban（供物）非 Isha 即 Terumah</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> אִשִׁים（火祭）有六种：（1.） Ghola（燔祭）;(2.) Mincha（素祭）;(3.) Chataath（赎罪祭）;(4.) Asham（赎愆祭）;(5.) Milluim（承接圣职之祭）;(6.) Shelamim（平安祭）</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 火祭的第二种分别——非 Zebach（牲祭）即 Mincha（素祭）。8–12. 详论此诸般分别与差异。13. 一切献祭所用之物。14. עוֹלָה（燔祭），第一种个别的祭——其起源、用处与所立之规。15. 此祭在外邦人中的沿用。16, 17. 其中何者出于古时相传，何者出于己意杜撰。18–21. 此祭举行之法。22. 此祭之目的——即成就赎罪或挽回，其义为何。23. 献此祭的时节与因由。24. מִנְחָה（素祭）。25. 此名之用法；通称与专称。26, 27. 此祭所用之物</a></div></details>
+<h2 class="ow-ex-t">旧约律法之下的献祭</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 献祭乃敬拜神之要务。 <a href="#sec-2">2.</a> 献祭有三类：（1.）属铜坛的；（2.）属圣所的；（。 <a href="#sec-3">3.</a> ）属至圣所的。3. 使徒对此的提说。 <a href="#sec-4">4.</a> 凡坛上之祭皆为。 <a href="#sec-5">5.</a> קָיְבָּנִים（供物）。凡 Corban（供物）非 Isha 即 Terumah。 <a href="#sec-6">6.</a> אִשִׁים（火祭）有六种：（1.） Ghola（燔祭）;(2.) Mincha（素祭）;(3.) Chataath（赎罪祭）;(4.) Asham（赎愆祭）;(5.) Milluim（承接圣职之祭）;(6.) Shelamim（平安祭）。 <a href="#sec-7">7.</a> 火祭的第二种分别——非 Zebach（牲祭）即 Mincha（素祭）。8–12. 详论此诸般分别与差异。13. 一切献祭所用之物。14. עוֹלָה（燔祭），第一种个别的祭——其起源、用处与所立之规。15. 此祭在外邦人中的沿用。16, 17. 其中何者出于古时相传，何者出于己意杜撰。18–21. 此祭举行之法。22. 此祭之目的——即成就赎罪或挽回，其义为何。23. 献此祭的时节与因由。24. מִנְחָה（素祭）。25. 此名之用法；通称与专称。26, 27. 此祭所用之物。</p>
 
 <p id="sec-28">28. נֵסֶךְ（奠祭），即浇奠之祭——其所用之物。29. Mincha（素祭）并非最古之祭。30. שְׁלָמִים זֶבַח（平安祭）。31. 此名之由来。32. 此祭所用之物。33、34. 此类献祭所独有之事。35. 外邦人中此祭之用。36. חַטָּאת（赎罪祭）——其名称与缘由。37. בִּשְׁגָגָה（误犯）之罪，何所指。38. 当献此祭者为何人。39. 受膏的祭司，指谁，利未记 4:3;40. 全会众；官长；平民。41. 此祭之时候与节期。42. 其中弹血之礼。43. אָשָׁם（赎愆祭）——其与赎罪祭之别。44. מִלוּאִים（承接圣职之祭）。45. Corbans（供物）之第二类——Terumoth（举祭）。</p>
 
@@ -38,7 +40,7 @@ en_url: "/owen/hebrews/exercitations/24/"
 
 <p>诗人〔Ovid. Art. Amat. iii. 653〕将其译作：——</p>
 
-<p>&quot;Munera (crede mihi) capiunt hominesque Deosque:（礼物——请信我——能俘获人，也能俘获诸神：）</p>
+<p class="ow-sm">&quot;Munera (crede mihi) capiunt hominesque Deosque:（礼物——请信我——能俘获人，也能俘获诸神：）</p>
 
 <p>Placatur donis Juppiter ipse datis.&quot;（纵是主神朱庇特，也因所献之礼而息怒。）</p>
 
@@ -84,11 +86,11 @@ en_url: "/owen/hebrews/exercitations/24/"
 
 <p>16. 他们也献绵羊为祭，尤其是羔羊，献与 Jupiter（朱庇特）、Minerva（密涅瓦）与 Diana（狄安娜）；又以山羊或山羊羔献与 Bacchus（巴克斯）。诗人所言即由此而来 [Ovid. Fast. lib. i. 357]（奥维德《岁时记》卷一，357）:——</p>
 
-<p>&quot;Rode, caper, vitem: tamen hinc, cum stabis ad aram,（山羊啊，尽管啃这葡萄藤罢；然而他日你立于祭坛之前，）</p>
+<p class="ow-sm">&quot;Rode, caper, vitem: tamen hinc, cum stabis ad aram,（山羊啊，尽管啃这葡萄藤罢；然而他日你立于祭坛之前，）</p>
 
 <p>In tua quod spargi cornua possit, erit;&quot;—（必有可撒在你角上之物）——</p>
 
-<p>&quot;葡萄树虽为山羊所啃啮，所出之酒犹足敷用</p>
+<p class="ow-sm">&quot;葡萄树虽为山羊所啃啮，所出之酒犹足敷用</p>
 
 <p>在他成为祭牲时，将他洒上；&quot;</p>
 
@@ -100,19 +102,19 @@ en_url: "/owen/hebrews/exercitations/24/"
 
 <p>Δεῖ γὰρ μυηθῆναί με πρὶν τεθνηκέναι·—（我必须在死之前受此奥秘之教导。）</p>
 
-<p>&quot;我需要银钱，好买一头献祭的猪；</p>
+<p class="ow-sm">&quot;我需要银钱，好买一头献祭的猪；</p>
 
 <p>我愿在临死之前先被分别为圣。&quot;</p>
 
 <p>至于洁净或赎罪之事，Plautus（普劳图斯）在其《Maenechmi》（《孪生兄弟》）一剧中亦有同样的说法，[Act. ii. Sc. ii. 15]:——</p>
 
-<p>&quot;Adolescens, quibus hic pretiis porci veneunt sacres, sinceri?（少年人，此地献祭之洁净无瑕的猪，售价几何？）</p>
+<p class="ow-sm">&quot;Adolescens, quibus hic pretiis porci veneunt sacres, sinceri?（少年人，此地献祭之洁净无瑕的猪，售价几何？）</p>
 
-<p>Nummum unum en a me accipe; jube te piari de mea pecunia;（看哪，从我这里取一枚钱罢；可吩咐人用我的钱为你行洁净赎罪之礼；）</p>
+<p class="ow-sm">Nummum unum en a me accipe; jube te piari de mea pecunia;（看哪，从我这里取一枚钱罢；可吩咐人用我的钱为你行洁净赎罪之礼；）</p>
 
 <p>Nam ego quidem insanum esse te certe scio;&quot;—（因为我确知你是疯了；）——</p>
 
-<p>"少年人，此处适于献祭的猪价几何？且从我手中取一枚银钱，用我的银子为你自己行赎罪之礼"（或作"藉献祭得脱你的疯疾"），"因我确知你是疯了。"</p>
+<p class="ow-sm">"少年人，此处适于献祭的猪价几何？且从我手中取一枚银钱，用我的银子为你自己行赎罪之礼"（或作"藉献祭得脱你的疯疾"），"因我确知你是疯了。"</p>
 
 <p>另有一位论到盟约，如此说道〔《埃涅阿斯纪》（Aen.）viii. 645〕:—</p>
 
@@ -140,7 +142,7 @@ en_url: "/owen/hebrews/exercitations/24/"
 
 <p>Ἢ μὲν ὁτʼ εὐνάζῃ καὶ ὅταν φάος ἱερὸν ἔλθῃ·—（无论是你就寝之时，或是圣洁之光来临之际）</p>
 
-<p>&quot;愿祭物与燔祭焚烧</p>
+<p class="ow-sm">&quot;愿祭物与燔祭焚烧</p>
 
 <p>黄昏时分，及至圣光重临。"</p>
 
@@ -203,8 +205,6 @@ en_url: "/owen/hebrews/exercitations/24/"
 <p id="sec-45">45. 律法之下还有第二类的 corban（供物)，或曰献与神的祭物，乃是那些不焚烧于坛上、却以这样或那样的方式分别为圣、归与神并其事奉的物品或物品的一部分。这就是 תְּרוּמוֹת（terumoth，举祭），我们有时泛译作"供物"，有时译作"举祭"；תְּנוּפוֹת（摇祭）亦包括在这一类之内。论到这些祭物，因其处理起来并非没有难处——它们的用法遍及神敬拜的全部——又因其中有些不为常人所知的事本可加以阐明，我原想详加论述；但既然使徒在本书信中并未直接提及它们，而这些论述又已远超我起初的规模，我在此便将一切进一步的探讨全然略去。</p>
 
 <p>------</p>
-
-<h2>MONERGISM BOOKS</h2>
 
 <p>《希伯来书注释》第一卷，约翰·欧文著，版权所有 © 2019</p>
 

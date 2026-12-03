@@ -9,12 +9,14 @@ prev_label: "导论 30"
 next_url: "/owen/hebrews/exercitations/32/zh/"
 next_label: "导论 32"
 en_url: "/owen/hebrews/exercitations/31/"
+print: true
 ---
-<div class="owen-exer-eyebrow">约翰欧文希伯来书导论（Exercitations） · Exercitation XXXI</div>
 
-# 基督祭司职任的性质
+<h1 class="ow-ex">导论第三十一篇</h1>
 
-<details class="owen-outline" markdown="0"><summary class="owen-outline-hd">本篇纲目 · Argument</summary><div class="owen-outline-body"><a class="owen-outline-item" href="#sec-1"><b>1.</b> 基督祭司职分的性质，为何提出加以考究——苏西尼派（Socinians）论基督祭司职分的见解，及其所导致的后果</a><a class="owen-outline-item" href="#sec-2"><b>2.</b> 基督乃真正意义上的大祭司——证实此点之诸论据的提出与辩护——为此而解释希伯来书 5:1,7:11–16</a><a class="owen-outline-item" href="#sec-3"><b>3.</b> 神乃基督祭司性作为的直接对象，由预表性的祭司职任与献祭之用途得证</a><a class="owen-outline-item" href="#sec-4"><b>4.</b> 再由基督一切职分的性质加以证实</a><a class="owen-outline-item" href="#sec-5"><b>5.</b> 由祭司性职责与作为的性质加以证实</a><a class="owen-outline-item" href="#sec-6"><b>6.</b> 为同一目的援引若干特定的见证——结论</a><a class="owen-outline-item" href="#sec-7"><b>7.</b> 基督蒙召承受其祭司之职</a><a class="owen-outline-item" href="#sec-8"><b>8.</b> 他的受职就任与实际承担此职</a><a class="owen-outline-item" href="#sec-9"><b>9.</b> 古时祭司献祭中当考量的诸事</a><a class="owen-outline-item" href="#sec-10"><b>10.</b> 这些事在主基督执行其祭司职分时的成全</a><a class="owen-outline-item" href="#sec-11"><b>11.</b> 此真理的进一步阐明与证实</a><a class="owen-outline-item" href="#sec-12"><b>12.</b> 为此目的所援引、解释并辩护的圣经见证——以弗所书 5:2</a><a class="owen-outline-item" href="#sec-13"><b>13.</b> 希伯来书 5:6, 7</a><a class="owen-outline-item" href="#sec-14"><b>14.</b> 希伯来书 1:3 的辩护</a><a class="owen-outline-item" href="#sec-15"><b>15.</b> 希伯来书 9:12 的辩护</a><a class="owen-outline-item" href="#sec-16"><b>16.</b> 基督一次献上，即在他担当我们罪孽之时</a><a class="owen-outline-item" href="#sec-17"><b>17.</b> 受苦对于献祭之必要，希伯来书 9:25, 26,7:27,10:11, 12</a></div></details>
+<h2 class="ow-ex-t">基督祭司职任的性质</h2>
+
+<p class="ow-anal"><a href="#sec-1">1.</a> 基督祭司职分的性质，为何提出加以考究——苏西尼派（Socinians）论基督祭司职分的见解，及其所导致的后果。 <a href="#sec-2">2.</a> 基督乃真正意义上的大祭司——证实此点之诸论据的提出与辩护——为此而解释希伯来书 5:1,7:11–16。 <a href="#sec-3">3.</a> 神乃基督祭司性作为的直接对象，由预表性的祭司职任与献祭之用途得证。 <a href="#sec-4">4.</a> 再由基督一切职分的性质加以证实； <a href="#sec-5">5.</a> 由祭司性职责与作为的性质加以证实。 <a href="#sec-6">6.</a> 为同一目的援引若干特定的见证——结论。 <a href="#sec-7">7.</a> 基督蒙召承受其祭司之职。 <a href="#sec-8">8.</a> 他的受职就任与实际承担此职。 <a href="#sec-9">9.</a> 古时祭司献祭中当考量的诸事。 <a href="#sec-10">10.</a> 这些事在主基督执行其祭司职分时的成全。 <a href="#sec-11">11.</a> 此真理的进一步阐明与证实。 <a href="#sec-12">12.</a> 为此目的所援引、解释并辩护的圣经见证——以弗所书 5:2； <a href="#sec-13">13.</a> 希伯来书 5:6, 7； <a href="#sec-14">14.</a> 希伯来书 1:3 的辩护。 <a href="#sec-15">15.</a> 希伯来书 9:12 的辩护。 <a href="#sec-16">16.</a> 基督一次献上，即在他担当我们罪孽之时。 <a href="#sec-17">17.</a> 受苦对于献祭之必要，希伯来书 9:25, 26,7:27,10:11, 12。</p>
 
 <p id="sec-1">1. 我们的主耶稣基督乃是教会真实且独一的大祭司，这一点前已申明，凡人在言语上也都或此或彼地承认。至于这一职分的一般性质，从我们所论及的其起源、其目的，以及祂受立于此职一事，也已充分显明。若不先将那些根基彻底推倒，则人一切攻击这一职分之真实本然性质（此职既已授予祂）的图谋，都是软弱无能的。祂作为祭司所献之祭，其性质、用处与目的，当另立专处，后文再考。至于祂位格的资格，以及祂在执行此职时所施行的爱、眷顾与恩典，都须分别申论，一如使徒在本书信中向我们所陈明的。因此，本无必要在此另行论述这一职分的性质，若非因着有人对它的攻击，以及有人企图败坏福音中关乎此职的教义；因为苏西尼派（Socinians）在这些事上的主要用意，乃是要推翻祂作为祭司所献的祭，而他们下手的根基，便是反对这一职分本身。所以我在此提出这一职分的性质供人思量，主要正是针对他们而发；我在其辩护上所费的笔墨，将多于其陈述，盖其陈述为大多数基督徒所素知。我将按此次序而行：——第一，我要申明他们对这一职分大体上的看法；针对这些看法，圣经中所显明的真理必被教导并得辩护。第二，我要更详细地陈明他们在此职各项相关事宜上的意见，既考察他们对己见的解释与论证，也考察他们对神的教会所信之道的攻击与非难。</p>
 

@@ -138,3 +138,17 @@ python3 -u scripts/translate_owen.py --page owen/hebrews/exercitations/N/index.m
 6. □ 缓存已入 git、raw chmod 444(§5)
 7. □ 忠实平铺,未擅自做层级缩进(§2 层级不可自动还原)
 8. □ mhenry/calvin 既有未提交改动不误提交,`date` 不改已有文件
+
+## 英文页印本版式（2026-12-03）
+
+英文发布页 `owen/hebrews/` 照 Goold 编《欧文全集》第 18–24 卷（1854–55）印本排，由 `scripts/owen_hebrews_print.py` 生成：
+- 底本 `owen_raw/hebrews/en_pages/`（owen_build 产物原样，`translate_owen.py` 也读这里）；版式依据 `owen_raw/hebrews/print_map.json`
+  （`owen_hebrews_print_map.py` 据 IA `worksofjohnowend00{18,19,20,21,23}owen` 的 hOCR 量行距、节题位置）；看图账本 `owen_raw/hebrews/layout_pages.tsv`。
+- 第 22、24 卷（第 6–7、11–13 章）IA 无扫描，小号与节题按规则推定，页面注明（有扫描 8 章检验吻合 99.8%，规则本身约 95%）。
+- 去掉经节组折叠；章界照印本改正（录入本各章开头挂在上一章末、第 3–5 章跨卷切乱、5 处 Monergism 版权页）。
+- 按讲论分页：首页照旧点章号；章页 `/owen/hebrews/N/` 是分拆页，只放本章各段讲论的经节号按钮（欧文目录的描边方块）；
+  每个印本节题一页 `/owen/hebrews/N/v1-2/` 等，章题与本章引言在第一段；讲论页全书按序串上下页。
+- 中文页同构（同一脚本）：结构全由英文底本定，逐段换中文（中英逐段对应）；中文底本 `owen_raw/hebrews/zh_pages/`，
+  `translate_owen.py --publish` 重出的未套版式中文页会被脚本自动收为底本。中文分拆页 `/owen/hebrews/N/zh/`，讲论页 `/owen/hebrews/N/v1-2/zh/`。
+- 中文首页导论按钮带篇名小字（取各篇中文页 title）。
+
