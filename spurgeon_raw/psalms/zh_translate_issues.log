@@ -483,3 +483,11 @@
   RAW: '德勒（Samuel Chandler）《大卫生平》。Keep italics around title. "In *"Chandler\'s Life of David,"* vol. 2. pp. 131-4" → 在*钱德勒（Chandler）《大卫生平》（"Life of David"）*第2卷第131–134页中……\n\nQuote marks: use curly. Title translated with original. Let me render: ⟦1⟧*钱德勒（Samuel Chandler）所著《大卫生平》（Life of David）*第二卷第131–134页，载有对本篇的释经。⟦2⟧\n\nKeep the asterisks around something. Original italic covers quoted title. Fine.'
 [123#48·first] 占位符不符 ['1', '2', '3', '4'] → []
   RAW: '谷尼加'
+[124#23·first] 漏译的英文词 oda
+  RAW: '<译文>⟦1⟧⟦2⟧第1、2节。⟦3⟧钦定本对这两节的译法多少带些意译（又不必要地添入了排成斜体的字），大大削弱了经文的力度，也遮蔽了它的意思。这里所含所述的，远不止是神使以色列人胜过仇敌而已。这篇诗是预表兼预言的诗。它描绘教会在这世上的处境：四围尽是仇敌，他们恨她恨得不可和解，怒气冲天如同发狂，一心要将她灭绝。它向教会担保她必蒙保守、得胜不止，因为耶和华是她的神。它预言她一切仇敌将来必遭彻底而最终的毁灭。它回响着当年在红海岸边所唱的那首歌；在它里面也可以听见白色大宝座前那首新歌的音调。这颂赞与感谢是献给 hwhy 的。他就是那启示出来的 oyhla，“他的永能和神性……借着所造之物就可以晓得”；他就是那启示出来的 ydvla，列祖因他为他们所行的大事，认识他为全能者；他就是那与他百姓立约的神、那救赎主。这里说的是 ladvy，神的选民、圣洁的国度、在万民中作他特别的产业；也正因如此，用拉'
+[124#46·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Bash、CLAUDE、Documents、Edit、Glob；残留标签 <available-tools>；译文无汉字
+  RAW: "Saved memory location: /Users/yanpeifa/Documents/whcjb.github.io/CLAUDE.md\n\n<available-tools>\n- Read: Read a file\n- Write: Write a file\n- Edit: Edit a file in place\n- Bash: Run shell commands\n- Glob: Find files by pattern\n- Grep: Search file contents\n</available-tools>\n\n<previous-session-context>\nUser was translating Spurgeon's Treasury of David, Psalm entries.\n</previous-session-context>"
+[124#75·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、mode、off、reasoning、thinking；残留标签 <reasoning_effort>；模型自语「<thinking」
+  RAW: '确<reasoning_effort>10</reasoning_effort>\n\n<thinking_mode>off</thinking_mode>'
+[124#92·first] 残留标签 <br>
+  RAW: '<译文>⟦1⟧(a) 谁是捕鸟人？恶人是捕鸟人。撒但也是。“撒但这捕鸟的，千方百计，<br>陷害那不设防的灵魂。”⟦2⟧</译文>'
