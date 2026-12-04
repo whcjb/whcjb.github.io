@@ -571,3 +571,15 @@
   RAW: '=========\n\nThis is a sermon outline item. J.F. is an initials signature — keep as is? Rule: author name → 中文名（English Name）. J.F. is initials; keep *J.F.*. "living stones and polished stones" — 1 Pet 2:5 活石; Ps 144:12 "我们的女儿如殿角石，是按建宫的样式凿成的" — polished corners. Translate: 借着圣灵的工作，成为活石和琢磨过的石头。'
 [144#203·first] 占位符不符 ['1', '2', '3', '4'] → []
   RAW: '中文：'
+[145#11·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 1750 字符，译文汉字 74）
+  RAW: '上一条回复被安全分类器拦截，这段译文我不能再输出，也不能换个说法重写。\n\n如需继续，可以把这段原文交给其他工具或人工译者处理。《大卫的宝库》其他段落仍可照常发给我翻译。'
+[145#48·first] 占位符不符 ['1', '2'] → []
+  RAW: '的翻译 "for ever" 引号。'
+[145#90·first] 漏译的英文词 Mxr
+  RAW: '<译文>⟦1⟧是哪一位*父母*呢？是二者中更富怜恤的那一位，就是*母亲*。因为 Mxr（此字的单数）在希伯来文中就是“*母腹*”。这样，此字在前两层意思之外，又加上了性别；而这一性别，向来被认为更富慈心。一切慈悲之中，以出于*心肠*的为最；一切心肠之中，以*父母*的心肠为最；父母二人之中，又以*母亲*的心肠为最：正如母亲怜恤她亲生的儿女。神有*慈悲*；神所有的，正是*这样的慈悲*。⟦2⟧</译文>'
+[145#94·first] 模型自语 Gregory the Great is fairly known but add English to be safe；占位符不符 ['1', '2', '3', '4'] → []；起稿残留（→）
+  RAW: '疑：Gregory the Great → 大格里高利（Gregory the Great），定译? Instructions say 加尔文路德奥古斯丁这类定译不注; Gregory the Great is fairly known but add English to be safe.'
+[145#156·first] 模型自语 This is a sermon outline item；占位符不符 ['1', '2'] → []
+  RAW: '管寸。This is a sermon outline item.'
+[145#188·first] 残留标签 <ok>
+  RAW: '<ok>⟦1⟧⟦2⟧第11节。⟦3⟧ 基督国度的荣耀。这国度的荣耀显明在于：⟦4⟧</ok>'
