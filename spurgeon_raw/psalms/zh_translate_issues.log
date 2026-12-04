@@ -555,3 +555,11 @@
   RAW: 'AI实验室内部 ...'
 [142#111·first] 占位符不符 ['1', '2'] → []；漏译的英文词 kernel
   RAW: '和kernel'
+[143#149·first] 占位符不符 ['1', '2'] → []
+  RAW: '有“prudent foresight” — sermon outline item.'
+[143#163·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 effort、reasoning；残留标签 <reasoning_effort>；起稿残留（→）
+  RAW: '锐 "latter half" → （下半节）.\n\n<reasoning_effort>10</reasoning_effort>'
+[143#165·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Assistant；残留标签 <br>
+  RAW: '的的的的<br>Assistant: The Assistant'
+[143#172·first] 占位符不符 ['1', '2'] → []
+  RAW: '的'
