@@ -523,3 +523,11 @@
   RAW: '的手法：“The Employment”——工作/职事。讲章提纲。Praise three times commended — 赞美三次受嘱咐（如诗篇135:1“你们要赞美耶和华……你们要赞美……赞美”），且从三方面。'
 [135#123·first] 模型自语 This is a sermon outline item；占位符不符 ['1', '2'] → []
   RAW: '尽行为: This is a sermon outline item. "Be awed by its majesty: God\'s way is strewn with crowns and the bones of kings."'
+[136#27·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 955 字符，译文汉字 54）
+  RAW: '上一次回复被安全分类器拦截，按要求我不能再生成同样的内容，所以这段译文无法在这里给出。如果需要，可以换另一段继续翻译。'
+[136#28·first] 占位符不符 ['1', '2', '3'] → []；译文无汉字
+  RAW: '（Ps 136 hymn）.'
+[136#138·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Jer
+  RAW: '尼 Nu = 民数记; Jer = 耶利米书.'
+[136#209·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 auto、effort、mode、reasoning、thinking；残留标签 <thinking_mode>；模型自语「<thi
+  RAW: '��<thinking_mode>auto</thinking_mode>\n\n<reasoning_effort>10</reasoning_effort>\n<thinking_mode>auto</thinking_mode>'
