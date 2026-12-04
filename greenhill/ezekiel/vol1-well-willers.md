@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol1-dedication/"
 prev_label: "Vol. I · The Epistle Dedicatory"
 next_url: "/greenhill/ezekiel/vol1-introduction/"
 next_label: "Vol. I · The Introduction to the Work"
+zh_url: "/greenhill/ezekiel/zh/vol1-well-willers/"
 ---
 
 ### <span class="gh-pb" data-facs="6"></span>To all Wel-willers of TRUTH; Especially to the <span class="gh-up">Authours</span> and <span class="gh-up">Fautors</span> of the Expository Lectures in this Citie.
