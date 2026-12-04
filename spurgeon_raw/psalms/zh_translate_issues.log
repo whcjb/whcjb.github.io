@@ -301,3 +301,5 @@
   RAW: '<译文>⟦1⟧⟦2⟧第41—48节。⟦3⟧——诗篇在此开始新的一段，这一段每节都以字母 Vau（即 *v*）起首。希伯来文中几乎没有以这个字母开头的词；这个字母本是一个连词，所以本段各节在原文中都以连词 vau 开头。——*巴恩斯（Albert Barnes）*⟦4⟧</译文>'
 [119/41-48#92·first] 占位符不符 ['1', '2'] → []
   RAW: '出现。'
+[119/57-64#45·first] 占位符不符 ['1', '2', '3', '4'] → ['3']；漏译的英文词 Format、Psalm、effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '敏?Solomon Gessler — 所罗门·格斯勒.\n\nPsalm 119:57 和合本: "耶和华是我的福分；我曾说，我要遵守你的言语。" Not quoted here though.\n\nFormat: 第57节。⟦3⟧—...</reasoning_effort>'
