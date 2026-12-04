@@ -126,5 +126,5 @@ Reader, if thou hast found any *benefit* by the four <span class="gh-pb" data-fa
 
 [^51]: *Hos. 4.15. Ier 23.16.* Per ministeristerium verbale, *saith. Boderianus* λογικὴν λατρείαν id est κατὰ λόγον Leigh in critica. sacr. service of the word id. in Rom. *12.1.* if λογικὸν γάλα be the milke of the word λογικὴ λατρεία it the service of the Word.
 
-[^52]: *Vt caelum terrae m sceri contingu, merito tat<span class="gh-gap" title="TCP: illegible in source">•</span>m plu<span class="gh-gap" title="TCP: illegible in source">••</span>s esse nobis debet sincerus Dei cultas & sacro sancta ejus veritas, in quo nobis reposita est <span class="gh-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[aeterna salus]</span>, quam centum mundi. *Calv. Epist. Com. in Tot. Col. 2 98.
+[^52]: *Vt caelum terrae m sceri contingu, merito tat<span class="gh-gap" title="TCP: illegible in source">•</span>m plu<span class="gh-gap" title="TCP: illegible in source">••</span>s esse nobis debet sincerus Dei cultas & sacro sancta ejus veritas, in quo nobis reposita est <span class="gh-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[aeterna salus]</span>, quam centum mundi.* Calv. Epist. Com. in Tot. Col. 2 98.
 

@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol1-title/"
 prev_label: "Vol. I · Title Page"
 next_url: "/greenhill/ezekiel/vol1-well-willers/"
 next_label: "Vol. I · To All Well-willers of Truth"
+zh_url: "/greenhill/ezekiel/zh/vol1-dedication/"
 ---
 
 ### <span class="gh-pb" data-facs="3"></span><span class="gh-pb" data-facs="3"></span>TO THE EXCELLENT PRINCESSE, And most hopefull Lady, THE PRINCESSE <span class="gh-up">ELIZABETH</span> HER HIGHNESSE.
