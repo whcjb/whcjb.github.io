@@ -303,3 +303,9 @@
   RAW: '出现。'
 [119/57-64#45·first] 占位符不符 ['1', '2', '3', '4'] → ['3']；漏译的英文词 Format、Psalm、effort、reasoning；残留标签 </reasoning_effort>
   RAW: '敏?Solomon Gessler — 所罗门·格斯勒.\n\nPsalm 119:57 和合本: "耶和华是我的福分；我曾说，我要遵守你的言语。" Not quoted here though.\n\nFormat: 第57节。⟦3⟧—...</reasoning_effort>'
+[119/73-80#15·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 575 字符，译文汉字 48）
+  RAW: '怒是诗篇119:78："愿骄傲人蒙羞，因为他们无理地倾覆我；但我要思想你的训词。"\n\n这是第78节下半节。和合本："但我要思想你的训词。"'
+[119/73-80#21·first] 漏译的英文词 Jot
+  RAW: '<thinking_mode>\nPsalm 119 Jod section. Mat 5:18 和合本: "就是一点一画也不能废去，都要成全。" Actually "就是到天地都废去了，律法的一点一画也不能废去，都要成全。" Quote: "one jot or tittle shall in no wise pass from the law" → 律法的一点一画也不能废去。Hebrew letter: Jot, or i — English "i" representing Yod. Keep.\n</thinking_mode>\n\n<译文>⟦1⟧本段每节都以希伯来字母 Jot（即 i）开头。这是希伯来字母表中最小的一个字母，马太福音5:18 称之为“一点”：“律法的一点一画也不能废去。”——*艾伯特·巴恩斯（Albert Barnes）*⟦2⟧</译文>'
+[119/73-80#80·first] 占位符不符 ['1', '2', '3', '4'] → []
+  RAW: '允发现的'
