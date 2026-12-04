@@ -543,3 +543,5 @@
   RAW: '<actions>\n<translation>\n⟦1⟧“至少有一柄剑，必护卫你的权柄，⟦2⟧ 有一张忠心的琴，必将你颂扬。”⟦3⟧\n</translation>\n</actions>'
 [138#79·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
   RAW: '者。</reasoning_effort>'
+[139#187·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 1838 字符，译文汉字 29）
+  RAW: '抱歉，这段译文无法继续输出。如有需要，可以换一段文字，我再帮你翻译。'
