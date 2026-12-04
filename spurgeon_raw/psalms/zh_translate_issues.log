@@ -583,3 +583,5 @@
   RAW: '管寸。This is a sermon outline item.'
 [145#188·first] 残留标签 <ok>
   RAW: '<ok>⟦1⟧⟦2⟧第11节。⟦3⟧ 基督国度的荣耀。这国度的荣耀显明在于：⟦4⟧</ok>'
+[146#98·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Model、claude-opus-、mode、preference、response；残留标签 <response_mode>；译文无汉字
+  RAW: 'Model: claude-opus-5-5\n\n<response_mode>no_preference</response_mode>'
