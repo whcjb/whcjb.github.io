@@ -475,3 +475,5 @@
   RAW: '的思考过程。'
 [119/169-176#2473·first] 占位符不符 ['1', '2'] → []；漏译的英文词 none
   RAW: "明 for the user's future questions: none."
+[120#50·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '明</reasoning_effort>'
