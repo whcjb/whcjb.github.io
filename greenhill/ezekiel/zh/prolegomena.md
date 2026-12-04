@@ -7,6 +7,8 @@ subtitle: "全书总论（第一卷，1645）"
 date: 2026-12-05 03:52
 prev_url: "/greenhill/ezekiel/zh/vol1-introduction/"
 prev_label: "第一卷 · 全书引言"
+next_url: "/greenhill/ezekiel/zh/1-1/"
+next_label: "以西结书 1:1–3"
 en_url: "/greenhill/ezekiel/prolegomena/"
 zh: true
 ---
