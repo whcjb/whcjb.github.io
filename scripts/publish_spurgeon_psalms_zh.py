@@ -57,6 +57,44 @@ def fix_stray(slug: str, body: str) -> str:
     return '\n\n'.join(zh_blocks)
 
 
+def sec_titles(slug: str, body: str) -> str:
+    """节标题（<h2 class="td-sec">）一律按英文底本查表重写，不用模型译的：第 119 篇每组的
+    「EXPOSITION OF VERSES 1 TO 8」「NOTES ON VERSES 1 TO 8」不在翻译脚本的表里，曾送模型，
+    译出「札记 / 注释 / 解经札记 / 解经札记与警句」四种（12-04 查出）。中英逐块对应，按块号取英文标题。"""
+    from translate_spurgeon_psalms import sec_zh
+    if slug == 'preface' or slug.startswith('vol'):
+        return body
+    en = [b.strip() for b in PF.base_body(slug).split('\n\n') if b.strip() and not b.strip().startswith('<div class="td-fm">')]
+    zh = body.split('\n\n')
+    if len(en) != len(zh):
+        return body                                   # 块数不等由 apply_zh 报错
+    for i, (e, z) in enumerate(zip(en, zh)):
+        m = re.match(r'^(<h2 class="td-sec"[^>]*>)([^<]*)</h2>$', e)
+        if m and not z.startswith('<h2'):
+            continue
+        if m:
+            t = sec_zh(slug, m.group(2))
+            if t:
+                zh[i] = f'{m.group(1)}{t}</h2>'
+            continue
+        # 第 119 篇札记的「Whole eight verses, 1-8.」：印本版式表不改这种标签，模型各译各的（「第1至8节全段。」
+        # 「全段八节，第1至8节。」），按英文统一
+        m = re.match(r'<p><b class="td-v">Whole eight verses, (\d+)\s*[-–—]\s*(\d+)\.</b>', e)
+        if m:
+            zh[i] = re.sub(r'^<p><b class="td-v">[^<]*</b>[—\s]*', f'<p><b class="td-v">全段八节，第 {m.group(1)}—{m.group(2)} 节</b>——', z)
+    return '\n\n'.join(zh)
+
+
+def lord(t: str) -> str:
+    """英文 L<small>ORD</small> 的小型大写被模型搬进中文，成了「耶<small>和华</small>」「*耶*<small>*和华*</small>」
+    「耶和华<small></small>」，页面上「耶」大「和华」小。中文「耶和华」不用小字：拆掉只包着「耶和华」片段（或空）的
+    <small>，拆开后相邻的斜体（`**`）并回一段。"""
+    t2 = re.sub(r'<small>(\*?(?:耶和华|耶和|和华|耶|和|华)?\*?)</small>', r'\1', t)
+    if t2 != t:
+        t2 = re.sub(r'(?<=[耶和华])\*\*|\*\*(?=[耶和华])', '', t2)
+    return t2
+
+
 def label(slug: str) -> str:
     if slug == 'preface':
         return '序'
@@ -110,15 +148,21 @@ def main():
     order = all_slugs()
     have = [s for s in order if (SRC / f'{s}.md').exists()]
     for s in have:
-        body = fix_stray(s, em((SRC / f'{s}.md').read_text(encoding='utf-8')).strip())
-        if s.isdigit():
+        printed = s.isdigit() or s.startswith('119/')   # 各篇与第 119 篇各组都套印本版式（12-04 前漏了 119 各组）
+        body = fix_stray(s, em(lord((SRC / f'{s}.md').read_text(encoding='utf-8'))).strip())
+        body = sec_titles(s, body)
+        if printed:
             body = PF.apply_zh(s, body)                # 照英文印本版式（经文块、分段、诗行、标签）
+            en_vb = (EN / f'{s}.md').read_text(encoding='utf-8').count('class="td-vb"')
+            zh_vb = body.count('class="td-vb"')
+            if zh_vb != en_vb:                         # 版式没套上就别发：12-04 前 119 各组漏套，15 组上线才发现
+                raise SystemExit(f'中文 {s}：经文块 {zh_vb}/{en_vb} 与英文不符，版式没套上')
         i = order.index(s)
         prev = next((x for x in reversed(order[:i]) if x in have), None)
         nxt = next((x for x in order[i + 1:] if x in have), None)
         fm = ['---', 'layout: spurgeon-psalms-chapter', 'book_id: psalms', 'book_name: "大卫的宝库"',
               f'title: "{label(s)}"', f'date: {meta[s]}', 'zh: true', f'en_url: "/spurgeon/psalms/{s}/"']
-        if s.isdigit():
+        if printed:
             fm.append('print: true')
         if prev:
             fm += [f'prev_url: "/spurgeon/psalms/zh/{prev}/"', f'prev_label: "{label(prev)}"']

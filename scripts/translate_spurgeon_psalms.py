@@ -86,6 +86,9 @@ def sec_zh(slug: str, title: str) -> str:
     t = title.strip()
     if t in SEC:
         return SEC[t]
+    m = re.match(r'^(EXPOSITION OF|NOTES ON) VERSES (\d+) TO (\d+)$', t)   # 第 119 篇各组
+    if m:
+        return f'第 {m.group(2)} 至 {m.group(3)} 节' + ('释经' if m.group(1) == 'EXPOSITION OF' else '札记')
     if re.match(r'^WORKS? UPON THE .*PSALM$', t):
         n = slug.split('/')[0]
         return f'论诗篇第 {n} 篇的著作' if n.isdigit() else '相关著作'

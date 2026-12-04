@@ -975,6 +975,10 @@ class Plan:
                 continue
             b = p.sp[k][0]
             pos = 0 if k == 0 or p.sp[k - 1][0] != b or b in self.label_end and p.sp[k][1] < 12 else None
+            if p.vrange:
+                # 第 119 篇：印本每组只有一块 8 节经文，紧接组标题、在诠释首段之前。按词片锚会落进首段的
+                # 「Verses 17-24.」标签里或组标题里（12-04 查出 9 组：首段剩「In」「This」、标签残成「b>—」、组标题断成两个）
+                b, pos = next(b for b, blk in enumerate(p.blocks) if p.sec[b] == 'expo' and blk['tag'] == 'p'), 0
             if pos is None:
                 gb, gs, ge = p.sgap(k)
                 pos = p.hpos(b, gs)
@@ -1559,7 +1563,10 @@ def apply_plan(blocks, edits, cuts, merge, attrs=None, order=None):
         inner = blk['inner']
         marks = [(s, e, t) for s, e, t, _ in edits.get(b, [])]
         for i, c in enumerate(cuts.get(b, [])):
-            marks.append((c[0], c[0], f'\x00{i}\x00'))
+            # 插入点落在某处改写（如节号标签）中间，改写会把标记吞掉：经文块整块丢失（第 7 篇 3–5 节），
+            # 或标签被截成「b>—」（119/33-40）。挪到改写起点
+            p = next((s for s, e, _ in marks if s < c[0] < e), c[0])
+            marks.append((p, p, f'\x00{i}\x00'))
         # 同点插入按登记序；倒序套
         marks = sorted(enumerate(marks), key=lambda x: (x[1][0], x[1][1], x[0]))
         for _, (s, e, t) in reversed(marks):
@@ -1755,9 +1762,17 @@ def zh_label(new_en, sec):
     return f'<b class="td-v">第 {ns} 节</b>——'
 
 
-ZH_LABEL = re.compile(r'(?:<b class="td-v">)?\s*(?:第\s*[\d、，,\-–—至和及\s]+\s*节|全篇|[\d、\-–—]+)[。．.:：]?\s*(?:</b>)?'
+ZH_LABEL = re.compile(r'(?:<b class="td-v">)?\s*(?:第\s*[\d、，,\-–—～~至和及\s]+\s*节|全篇|[\d、\-–—～~]+)[。．.:：]?\s*(?:</b>)?'
                       r'\s*(?:(?:<em>)?\s*(（[^）<]{1,12}）|\([^)<]{1,12}\))\s*(?:</em>)?)?\s*[。．.:：]?\s*(?:——|—)?\s*')
 ENUM = re.compile(r'(?:(?<=[\s>—。；：，;:,])|^)(?:\(([a-h])\)|(\d{1,2})\.(?!\d))')
+
+
+# 版式表里插入的英文小标题（目前只有 119/169-176 重排时补的两个）→ 中文
+ZH_SUB = {
+    '<h3 class="td-sub">OUTLINES UPON KEY WORDS OF THE PSALM, BY C. A. DAVIS, OF BRADFORD.</h3>':
+        '<h3 class="td-sub">本篇关键词提纲（布拉德福德的戴维斯〔C. A. Davis〕）</h3>',
+    '<h3 class="td-sub">NOTES ON SEPARATE VERSES.</h3>': '<h3 class="td-sub">逐节札记</h3>',
+}
 
 
 def apply_zh(slug, zh_body):
@@ -1765,9 +1780,19 @@ def apply_zh(slug, zh_body):
     if not f.exists():
         return zh_body
     d = json.loads(f.read_text(encoding='utf-8'))
-    if d.get('pre'):
-        return zh_body                                 # 第 119 篇末页另有重排；中文暂无第 119 篇
-    en = site_blocks(base_body(slug))
+    en_body = base_body(slug)
+    if len(site_blocks(en_body)) != len(site_blocks(zh_body)):
+        raise SystemExit(f'中文 {slug}：与英文底本块数不等（{len(site_blocks(zh_body))}/{len(site_blocks(en_body))}）')
+    if d.get('pre'):                                   # 先重排块次序（119/169-176），中英同样排，再按排后的块号套编辑表
+        pc = {int(b): [tuple(x) for x in v] for b, v in d['pre']['cuts'].items()}
+        po = {int(b): r for b, r in d['pre']['order'].items()}
+        en_body = '\n\n'.join(apply_plan(site_blocks(en_body), {}, pc, set(), {}, po))
+        pc_zh = {b: [(c[0], ZH_SUB.get(c[1], c[1])) + tuple(c[2:]) for c in v] for b, v in pc.items()}
+        miss = [c[1] for v in pc.values() for c in v if c[1] and c[1] not in ZH_SUB]
+        if miss:
+            raise SystemExit(f'中文 {slug}：版式表插入的英文小标题未译，先补 ZH_SUB：{miss}')
+        zh_body = '\n\n'.join(apply_plan(site_blocks(zh_body), {}, pc_zh, set(), {}, po))
+    en = site_blocks(en_body)
     zh = site_blocks(zh_body)
     if len(en) != len(zh):
         raise SystemExit(f'中文 {slug}：与英文底本块数不等（{len(zh)}/{len(en)}）')
