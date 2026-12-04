@@ -499,3 +499,15 @@
   RAW: '刻乔遑。'
 [128#19·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 702 字符，译文汉字 49）
   RAW: '上一条回复被安全分类器中断，被截去的内容我不会再输出，改写后也不会。如果你需要这段的译文，可以重新发起请求。'
+[130#11·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Adapt、Fine、adapted、plural、use；疑似截断（原文 1083 字符，译文汉字 57）
+  RAW: '和合本诗篇130:8：“他必救赎以色列脱离一切的罪孽。”\n"Now, Lord, what wait we for?" — 诗39:7 “主啊，如今我等什么呢？” Here "we" plural; use 和合本 adapted: “主啊，如今我们等什么呢？” Fine.\n"our heart and our flesh cry out" — 诗84:2 “我的心肠，我的肉体向永生神呼吁”. Adapt.'
+[130#49·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 653 字符，译文汉字 1）
+  RAW: '耳'
+[130#107·first] 占位符不符 ['1', '2', '3'] → []
+  RAW: '此是讲章提示条目。'
+[130#154·first] 占位符不符 ['1', '2'] → []；漏译的英文词 context、outline
+  RAW: '罪赦免 context, likely Psalm 130:4 outline. "e)" list item.'
+[130#157·first] 模型自语 This is from Psalm；占位符不符 ['1', '2'] → []；漏译的英文词 Translate
+  RAW: '曰：This is from Psalm 130:4 "But there is forgiveness with thee" — 和合本：“但在你有赦免之恩，要叫人敬畏你。” Quote should follow 和合本: “在你有赦免之恩”.\n\nTranslate: 1. 宝座旁的天使：“在你有赦免之恩。”'
+[130#187·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 287 字符，译文汉字 20）
+  RAW: '明白，这是书目条目。译出书名、作者，括注英文原名。'
