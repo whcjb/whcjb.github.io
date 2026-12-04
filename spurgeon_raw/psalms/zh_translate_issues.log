@@ -549,3 +549,9 @@
   RAW: '恩·'
 [140#116·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
   RAW: '明</reasoning_effort>'
+[142#81·first] 占位符不符 ['1', '2'] → []
+  RAW: '生成】'
+[142#85·first] 占位符不符 ['1', '2'] → []
+  RAW: 'AI实验室内部 ...'
+[142#111·first] 占位符不符 ['1', '2'] → []；漏译的英文词 kernel
+  RAW: '和kernel'
