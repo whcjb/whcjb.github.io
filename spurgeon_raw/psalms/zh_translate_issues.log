@@ -585,3 +585,11 @@
   RAW: '<ok>⟦1⟧⟦2⟧第11节。⟦3⟧ 基督国度的荣耀。这国度的荣耀显明在于：⟦4⟧</ok>'
 [146#98·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Model、claude-opus-、mode、preference、response；残留标签 <response_mode>；译文无汉字
   RAW: 'Model: claude-opus-5-5\n\n<response_mode>no_preference</response_mode>'
+[147#31·first] 占位符不符 ['1', '2'] → []
+  RAW: '抱歉，上一条回复被安全分类器中断，我不能再次输出那段内容，换个说法也不行，所以这一段暂时无法提供译文。您可以把下一段文本发给我，我会照原有的格式与体例继续翻译。'
+[147#102·first] 模型自语 the wool is as white as snow in those countries；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Actually、Fine、Hmm、Meaning、Ps
+  RAW: '的语境——\n\nPsalm 147:16 "He giveth snow like wool" 和合本：“他降雪如羊毛”。*Like wool* → *如羊毛*。\n\nDiodati: 约翰·迪奥达蒂（John Diodati）。经文引用：Isa 1:18 Re 1:14 → 赛1:18；启1:14。\n\n"curled and tufted" 卷曲成簇。"as white as the snow in those countries" — the wool is as white as snow in those countries? Meaning: snow in those countries is curled and tufted like wool, and wool white as snow. Translate: 就是说，那些地方的雪卷曲成簇，洁白如羊毛。Actually "'
+[147#119·first] 模型自语 This is a sermon outline heading；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Romans、title
+  RAW: '珂 "The Reasonable Service" — Romans 12:1 和合本 "你们如此事奉乃是理所当然的" ; title "理所当然的事奉". This is a sermon outline heading.'
+[147#151·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、reasoning；残留标签 <reasoning_effort>
+  RAW: '代码时间。\n\n<reasoning_effort>10</reasoning_effort>'
