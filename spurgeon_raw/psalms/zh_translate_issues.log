@@ -511,3 +511,5 @@
   RAW: '曰：This is from Psalm 130:4 "But there is forgiveness with thee" — 和合本：“但在你有赦免之恩，要叫人敬畏你。” Quote should follow 和合本: “在你有赦免之恩”.\n\nTranslate: 1. 宝座旁的天使：“在你有赦免之恩。”'
 [130#187·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 287 字符，译文汉字 20）
   RAW: '明白，这是书目条目。译出书名、作者，括注英文原名。'
+[131#41·first] 占位符不符 ['1', '2', '3', '4'] → []；残留标签 <br>
+  RAW: '中文<br>'
