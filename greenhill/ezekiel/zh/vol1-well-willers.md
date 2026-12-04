@@ -7,6 +7,8 @@ subtitle: "第 1–5 章 · 1645"
 date: 2026-12-05 03:36
 prev_url: "/greenhill/ezekiel/zh/vol1-dedication/"
 prev_label: "第一卷 · 献辞"
+next_url: "/greenhill/ezekiel/zh/vol1-introduction/"
+next_label: "第一卷 · 全书引言"
 en_url: "/greenhill/ezekiel/vol1-well-willers/"
 zh: true
 ---

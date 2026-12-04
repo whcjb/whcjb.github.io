@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol1-well-willers/"
 prev_label: "Vol. I · To All Well-willers of Truth"
 next_url: "/greenhill/ezekiel/prolegomena/"
 next_label: "The Antiquity, Scope and Parts of this Prophecy"
+zh_url: "/greenhill/ezekiel/zh/vol1-introduction/"
 ---
 
 ### <span class="gh-pb" id="p1" data-p="1" data-facs="9" title="Page 1 of the 1645 edition begins here (原书第 1 页起)"></span>The Introduction to the Work.
