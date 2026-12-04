@@ -7,6 +7,8 @@ subtitle: "第 1–5 章 · 1645"
 date: 2026-12-05 03:37
 prev_url: "/greenhill/ezekiel/zh/vol1-well-willers/"
 prev_label: "第一卷 · 致一切爱慕真理的人"
+next_url: "/greenhill/ezekiel/zh/prolegomena/"
+next_label: "本书的年代、宗旨与段落（总论）"
 en_url: "/greenhill/ezekiel/vol1-introduction/"
 zh: true
 ---

@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol1-introduction/"
 prev_label: "Vol. I · The Introduction to the Work"
 next_url: "/greenhill/ezekiel/vol2-title/"
 next_label: "Vol. II · Title Page"
+zh_url: "/greenhill/ezekiel/zh/prolegomena/"
 ---
 
 ## <span class="gh-pb" id="p3" data-p="3" data-facs="11" title="Page 3 of the 1645 edition begins here (原书第 3 页起)"></span>The Antiquity, Scope and Occasion of Writing, Nature, Benefit and Parts of this Prophecie handled in the Title.
