@@ -67,6 +67,7 @@ A.SYSTEM = (
     "原文里没有的希腊文、希伯来文一个字母也不许添。\n"
     "· 引文后的 &c. 译成省略号……。\n"
     "· 引号一律用弯引号“”（嵌套时内层用‘’）。\n"
+    "【定译】Substitute / substitute（指基督代替罪人）→ 替代者（不用「替身」）；scapegoat → 替罪羊。\n"
     "【固定格式，已定，直接照用】Verse N / *Verse* N → 第N节；Verses N, M → 第N、M节；*Whole Psalm.* → 全篇。；"
     "(*first clause*) / (*second clause*) → （上半节）/（下半节）；段末作者署名 *Name* → *中文名（English Name）*；"
     "出版注记（年份、版本、页码、B.M. Cat. 之类）照意思译出，缩写照录；讲章提示条目一句照一句直译。"
