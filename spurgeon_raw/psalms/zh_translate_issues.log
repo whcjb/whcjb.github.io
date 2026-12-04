@@ -563,3 +563,11 @@
   RAW: '的的的的<br>Assistant: The Assistant'
 [143#172·first] 占位符不符 ['1', '2'] → []
   RAW: '的'
+[144#65·first] 占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Psalm、Translate、Use
+  RAW: '】Psalm 144:7 和合本: "求你从上伸手救拔我，救我出离大水，脱离外邦人的手。" "Rid me, and deliver me" — 和合本 verse 11 "求你救拔我，救我脱离外邦人的手". For verse 7, the phrase "rid me, and deliver me" corresponds to "救拔我，救我". Use *救拔我，救我*。\n\nE. De Pressensé — 艾德蒙·德·普雷桑塞 (Edmond de Pressensé).\n\nTranslate.'
+[144#193·first] 占位符不符 ['1', '2'] → []
+  RAW: '文'
+[144#202·first] 模型自语 This is a sermon outline item. J.F. is an initials signature；占位符不符 ['1', '2'] → []；漏译的英文词 Pet、Rule、Translate、keep；起
+  RAW: '=========\n\nThis is a sermon outline item. J.F. is an initials signature — keep as is? Rule: author name → 中文名（English Name）. J.F. is initials; keep *J.F.*. "living stones and polished stones" — 1 Pet 2:5 活石; Ps 144:12 "我们的女儿如殿角石，是按建宫的样式凿成的" — polished corners. Translate: 借着圣灵的工作，成为活石和琢磨过的石头。'
+[144#203·first] 占位符不符 ['1', '2', '3', '4'] → []
+  RAW: '中文：'
