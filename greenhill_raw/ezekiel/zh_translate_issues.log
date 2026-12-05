@@ -122,3 +122,9 @@
   RAW: ', 第 10 章 Cherubims description. "From their faces" — 一、从它们的脸。'
 [10-13#45·first] 漏译的英文词 Jab；残留标签 <br>
   RAW: '乐 Jab<br>'
+[11-1#1·first] 占位符不符 ['1', '2', '3'] → []；译文无汉字
+  RAW: '给出 <译文>…</译文>。'
+[11-1#19·first] 模型自语 Your branch is up to date with；占位符不符 ['1', '2'] → []；漏译的英文词 bash、main'、origin、stdout；残留标签 <bash_stdout>
+  RAW: "仲瑜\n\nContext from external tools:<bash_stdout>\nOn branch main\nYour branch is up to date with 'origin/main'.\n</bash_stdout>"
+[11-1#26·first] 疑似截断（原文 332 字符，译文汉字 10）
+  RAW: '得自然，以西结、耶路撒冷 keep italics.'
