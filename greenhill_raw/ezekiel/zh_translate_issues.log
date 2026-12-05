@@ -44,3 +44,7 @@
   RAW: '抱歉，这段译文我这次无法提供。您可以换一段，或把这段拆成较短的部分再发给我，我会继续翻译。'
 [4-8#61·first] 模型自语 italic too. Rule: book name asterisks removed. Output；漏译的英文词 Hmm、Output、Probably、Rule、See；模型自语「Hmm」
   RAW: '析：Whole line italic; book names\' asterisks removed. "See" italic too. Rule: book name asterisks removed. Output: ⟦1⟧ *见* 利未记 27:25；民数记 3:47。 Hmm, keep italics for "See"? The whole thing italic; removing book names leaves "See". Probably *参* … fine.'
+[5-14#6·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2'] → []；漏译的英文词 refusal；残留标签 <refusal>；译文无汉字
+  RAW: '��<refusal>\n</refusal>'
+[5-14#19·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Actually、Context、Ezekiel、also、and
+  RAW: '明：这是 Ezekiel 5:15 结尾的小标题。和合本 5:15 末："这是我耶和华说的。"(5:15 "...这是我耶和华说的。") Actually 5:15 ends "这是我耶和华说的" and 5:17 also "这是我耶和华说的"。 Context: rebukes of heat (5:15 "忿怒的责备"). So heading: 这是我耶和华说的。'
