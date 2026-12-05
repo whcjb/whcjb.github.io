@@ -60,3 +60,5 @@
   RAW: '成_heading: Ezekiel 7:7 和合本: "这地的居民哪，你的厄运临到你，时候到了，日子近了，是哭嚷的日子，不是在山上欢呼的日子。" KJV: "The morning is come unto thee, O thou that dwellest in the land". 和合本 "你的厄运临到你". Heading must follow 和合本: "你的厄运临到你". But the commentary discusses "morning" so... rule 5 says heading follows 和合本. Use "你的厄运临到你".'
 [7-12#41·first] 模型自语 The text paraphrases; not direct quote, so translate per his；占位符不符 ['1'] → []；漏译的英文词 Starting、Translate
   RAW: '. This refers to Ezek 7:14: "他们已经吹角，预备齐全，却无一人出战，因我的烈怒临到他们众人。" The text paraphrases; not direct quote, so translate per his English but can align. It\'s his paraphrase, keep close to 和合本 wording maybe. I\'ll render naturally.\n\nStarting "That when God is wrath" — an observation point. Translate: 神发怒的时候，一切预备、一切图谋都是徒然。'
+[7-15#15·first] 漏译的英文词 auto、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」；疑似截断（原文 345 字符，译文汉字 2）
+  RAW: '辛劳\n\n<thinking_mode>auto</thinking_mode>'
