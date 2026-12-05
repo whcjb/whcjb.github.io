@@ -4,8 +4,12 @@
     python3 scripts/publish_petter_en.py            # 试跑
     python3 scripts/publish_petter_en.py --apply
 
-乔治·佩特《马可福音注释》1661。共用 tcp_publish.Book：**一讲一页**（页名 `<章>-<首节>[b|c…]`，同一首节连讲几讲
-依次加字母），每章一页目录 `<章>.md`。每讲原是一次主日讲道，经文框里有讲道日期（页边旁注），章目录逐讲注出。
+乔治·佩特《马可福音注释》1661。共用 tcp_publish.Book：讲次单位 `<章>-<首节>[b|c…]`（同一首节连讲几讲依次加字母），
+每章一页目录 `<章>.md`。每讲原是一次主日讲道，经文框里有讲道日期（页边旁注），章目录注出。
+
+**同一首节、在原书里紧挨着的几讲合成一页**（用户 2026-12-04 定），页名取第一讲的 slug，页内每讲前一行
+`.pt-lecture` 讲题（id `lecture-N`）；被并掉的旧网址出跳转页。原书交替讲两节的（10:29 / 10:30 / 10:29 第三讲）不并。
+翻译仍按讲：每讲单独渲染一份到 petter_raw/mark/en_pages/<slug>.md（translate_petter.py 读它）。
 
 录入本只到原书 p.884（第十一章末）：书首页第 12–16 章标灰并注明；第十一章末讲 `〈MISSING:1〉` 换成一行说明。
 卷首字母索引的页码是原书页码：≤ 884 的链到那一讲页里的页码锚点，其余照录。
@@ -26,6 +30,47 @@ END_NOTE = ('<p class="pt-endnote">The transcription ends here. The copy filmed 
             'after p. 884, so the commentary on chapters 12–16 is not available on this site. '
             '录入本所据大英图书馆藏本缺原书第 884 页以后的全部内容，第 12–16 章的注释本站暂缺。</p>')
 ORD = ['', '', '2nd', '3rd'] + [f'{k}th' for k in range(4, 20)]
+ORD_WORD = ['', 'First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth']
+EN_PAGES = tc.RAW / 'en_pages'
+REDIRECT = '''---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Redirecting…</title>
+<link rel="canonical" href="{{{{ site.baseurl }}}}{url}">
+<meta http-equiv="refresh" content="0; url={{{{ site.baseurl }}}}{url}">
+<script>location.replace('{{{{ site.baseurl }}}}{url}' + location.hash.replace(/^$/, '{hash}'));</script>
+</head><body><a href="{{{{ site.baseurl }}}}{url}{hash}">{url}{hash}</a></body></html>
+'''
+
+
+def nth_of(slug):
+    """讲次：'1-40' → 1，'1-40b' → 2。"""
+    k = re.search(r'\d([a-z])$', slug)
+    return ord(k.group(1)) - ord('a') + 1 if k else 1
+
+
+def base_of(slug):
+    return re.sub(r'(?<=\d)[a-z]$', '', slug)
+
+
+def with_head(head, body):
+    """讲题行插在本讲经文框前（讲首若是章题 ##，讲题行在章题之后）；没有经文框就放最前。"""
+    k = body.find('<div class="pt-text"')
+    if 0 <= k < 3000:
+        return body[:k] + head + '\n\n' + body[k:]
+    return head + '\n\n' + body
+
+
+def merge_runs(od):
+    """讲 slug → 合并后所在页 slug（同一首节、原书里紧挨着的几讲并成一页，取第一讲的 slug）。"""
+    run, head = {}, None
+    for x in od['sections']:
+        if not (head and base_of(x['slug']) == base_of(head)):
+            head = x['slug']
+        run[x['slug']] = head
+    return run
 
 
 def date_of(body):
@@ -50,9 +95,10 @@ class Petter(tcp_publish.Book):
         """原书页码 → 所在发布页 slug。"""
         if not hasattr(self, '_pm'):
             pm = {}
+            run = merge_runs(self.tc.order())
             for slug in self.tc.order()['order']:
                 for n in re.findall(r'<span class="pt-pb" id="p(\d+)"', self.tc.read_src(slug)):
-                    pm.setdefault(int(n), slug)
+                    pm.setdefault(int(n), run.get(slug, slug))
             self._pm = pm
         return self._pm
 
@@ -73,18 +119,82 @@ class Petter(tcp_publish.Book):
             return m.group(1) + txt[:k.start()] + re.sub(r'\b\d{1,4}\b', one, txt[k.start():]) + m.group(3)
         return re.sub(r'(<p class="pt-ix(?:term|sub)" markdown="1">)(.*?)(</p>)', para, md)
 
-    def build_pages(self):
+    def lectures(self):
+        """一讲一份（翻译单位）：title / short / rng 带讲次与讲道日期。"""
         pages = super().build_pages()
         for p in pages:
             if p['group'] != 'section':
                 continue
-            k = re.search(r'([a-z])$', p['slug'])
-            nth = ORD[ord(k.group(1)) - ord('a') + 1] if k else ''
+            n = nth_of(p['slug'])
             d = date_of(p['body'])
-            if nth:
-                p['title'] = f'{p["rng"]} ({nth} lecture)'
-                p['short'] = f'{p["short"]} ({nth})'
+            p['nth'], p['preached'] = n, d
+            if n > 1:
+                p['title'] = f'{p["rng"]} ({ORD[n]} lecture)'
+                p['short'] = f'{p["short"]} ({ORD[n]})'
             p['rng'] = p['rng'] + (f' · preached {d}' if d else '')
+        return pages
+
+    def build_pages(self):
+        """同一首节紧挨着的几讲并成一页（slug 取第一讲）；单讲页照旧。p['lects'] = 本页各讲。"""
+        out = []
+        for p in self.lectures():
+            last = out[-1] if out else None
+            if (p['group'] == 'section' and last and last['group'] == 'section'
+                    and base_of(p['slug']) == base_of(last['lects'][0]['slug'])):
+                last['lects'].append(p)
+                continue
+            p = dict(p, lects=[p]) if p['group'] == 'section' else p
+            out.append(p)
+        for p in out:
+            ls = p.get('lects')
+            if not ls:
+                continue
+            if len(ls) == 1:                      # 单讲页：讲题行只写讲道日期（经文框旁的日期旁注由 layout 隐去）
+                if ls[0]['preached']:
+                    p['body'] = with_head(self.lecture_head(ls[0], single=True), p['body'])
+                continue
+            ch, v1, v2 = p['ch'], min(x['v1'] for x in ls), max(x['v2'] for x in ls)
+            p.update(v1=v1, v2=v2, title=self.rng(ch, v1, v2),
+                     short=f'{ch}:{v1}' + ('' if v1 == v2 else f'–{v2}'))
+            d = ls[0]['preached']
+            p['rng'] = f'{self.rng(ch, v1, v2)} · {len(ls)} lectures' + (f', from {d}' if d else '')
+            p['body'] = '\n\n'.join(with_head(self.lecture_head(x), x['body']) for x in ls)
+        return out
+
+    @staticmethod
+    def lecture_head(x, single=False):
+        if single:
+            return f'<p class="pt-lecture" id="lecture-{x["nth"]}"><span class="pt-lecdate">Preached {x["preached"]}</span></p>'
+        d = f' · <span class="pt-lecdate">preached {x["preached"]}</span>' if x['preached'] else ''
+        return f'<p class="pt-lecture" id="lecture-{x["nth"]}">The {ORD_WORD[x["nth"]]} Lecture{d}</p>'
+
+    def _anchor(self, slug, page):              # 首页逐条说明的位置链接：讲 → 合并页
+        return super()._anchor(merge_runs(self.tc.order()).get(slug, slug), page)
+
+    def merged_map(self, pages=None):
+        """讲 slug → (所在页 slug, 页内锚点)。并掉的讲指向 #lecture-N，独立成页的指向自己。"""
+        m = {}
+        for p in pages or self.build_pages():
+            for x in p.get('lects', []):
+                m[x['slug']] = (p['slug'], f'#lecture-{x["nth"]}' if len(p['lects']) > 1 else '')
+        return m
+
+    def publish(self, apply):
+        pages = super().publish(apply)
+        if not apply:
+            return pages
+        # 翻译底本：每讲单独渲染一份（与合并前的发布页正文逐字相同，zh_cache 才对得上）
+        EN_PAGES.mkdir(exist_ok=True)
+        for x in self.lectures():
+            if x['group'] == 'section':
+                (EN_PAGES / f'{x["slug"]}.md').write_text(
+                    f'---\ntitle: "{x["title"]}"\n---\n\n' + self.render_body(x['body'], x) + '\n', encoding='utf-8')
+        # 被并掉的旧网址 → 跳转页（.html：pretty 网址不变，也不让历代解经扫描当正文页）
+        for slug, (to, h) in self.merged_map(pages).items():
+            if to != slug:
+                (self.OUT / f'{slug}.md').unlink(missing_ok=True)
+                (self.OUT / f'{slug}.html').write_text(
+                    REDIRECT.format(url=f'/{self.slug}/{self.book}/{to}/', hash=h), encoding='utf-8')
         return pages
 
     def build_index(self, pages):

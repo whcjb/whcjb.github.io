@@ -35,13 +35,13 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">儿子的名分</p>
 
-<p class="pt-ixsub" markdown="1">唯独属于信徒，<a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a></p>
+<p class="pt-ixsub" markdown="1">唯独属于信徒，<a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a></p>
 
 <p class="pt-ixsub" markdown="1">借着基督的儿子身份而得，911</p>
 
 <p class="pt-ixterm" markdown="1">商议</p>
 
-<p class="pt-ixsub" markdown="1">行事之前当先商议，<a href="{{ site.baseurl }}/petter/mark/5-27b/#p278">278</a></p>
+<p class="pt-ixsub" markdown="1">行事之前当先商议，<a href="{{ site.baseurl }}/petter/mark/5-27/#p278">278</a></p>
 
 <p class="pt-ixterm" markdown="1">奸淫</p>
 
@@ -57,13 +57,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督徒并非被要求全无情感，<a href="{{ site.baseurl }}/petter/mark/3-5/#p137">137</a></p>
 
-<p class="pt-ixterm" markdown="1">苦难。<a href="{{ site.baseurl }}/petter/mark/8-33d/#p532">532</a>，<a href="{{ site.baseurl }}/petter/mark/10-31b/#p776">776</a>，<a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>，1317, 1320, 1349, 1490, 1491, 1518, 1519, 1533, 1539, 1590, 1604.</p>
+<p class="pt-ixterm" markdown="1">苦难。<a href="{{ site.baseurl }}/petter/mark/8-33/#p532">532</a>，<a href="{{ site.baseurl }}/petter/mark/10-31/#p776">776</a>，<a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>，1317, 1320, 1349, 1490, 1491, 1518, 1519, 1533, 1539, 1590, 1604.</p>
 
 <p class="pt-ixsub" markdown="1">信徒不能免于苦难，<a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>，<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>，<a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>，<a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a></p>
 
 <p class="pt-ixsub" markdown="1">遭遇苦难时当禁食，<a href="{{ site.baseurl }}/petter/mark/2-19/#p123">123</a></p>
 
-<p class="pt-ixsub" markdown="1">神有时似乎不顾念他儿女的*苦难*。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>，<a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a></p>
+<p class="pt-ixsub" markdown="1">神有时似乎不顾念他儿女的*苦难*。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>，<a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a></p>
 
 <p class="pt-ixsub" markdown="1">在苦难中必须信靠神，1535</p>
 
@@ -81,11 +81,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">苦难使信心增长。<a href="{{ site.baseurl }}/petter/mark/7-28/#p453">453</a></p>
 
-<p class="pt-ixsub" markdown="1">基督徒当预备承受苦难。<a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>，<a href="{{ site.baseurl }}/petter/mark/8-34c/#p539">539</a>，1227, 1281, 1282, 1286</p>
+<p class="pt-ixsub" markdown="1">基督徒当预备承受苦难。<a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p539">539</a>，1227, 1281, 1282, 1286</p>
 
-<p class="pt-ixsub" markdown="1">跟从基督的人必受苦难。<a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>，<a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a></p>
+<p class="pt-ixsub" markdown="1">跟从基督的人必受苦难。<a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>，<a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a></p>
 
-<p class="pt-ixsub" markdown="1">舍己有助于忍受苦难。<a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a></p>
+<p class="pt-ixsub" markdown="1">舍己有助于忍受苦难。<a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a></p>
 
 <p class="pt-ixsub" markdown="1">祷告乃苦难的果效。<a href="{{ site.baseurl }}/petter/mark/10-47/#p803">803</a></p>
 
@@ -95,17 +95,17 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神以此试验他的百姓。<a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>，<a href="{{ site.baseurl }}/petter/mark/4-17/#p210">210</a></p>
 
-<p class="pt-ixsub" markdown="1">神使之有美好的结局。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a>，<a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>，<a href="{{ site.baseurl }}/petter/mark/7-29/#p455">455</a>，1328</p>
+<p class="pt-ixsub" markdown="1">神使之有美好的结局。<a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a>，<a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>，<a href="{{ site.baseurl }}/petter/mark/7-29/#p455">455</a>，1328</p>
 
 <p class="pt-ixsub" markdown="1">祷告：*患难*时的本分。<a href="{{ site.baseurl }}/petter/mark/1-40/#p85">85</a>，<a href="{{ site.baseurl }}/petter/mark/3-10/#p148">148</a>，<a href="{{ site.baseurl }}/petter/mark/10-47/#p803">803</a>，<a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a>，<a href="{{ site.baseurl }}/petter/mark/10-49/#p807">807</a>，1118</p>
 
-<p class="pt-ixsub" markdown="1">患难是假冒为善者的绊脚石。<a href="{{ site.baseurl }}/petter/mark/4-17b/#p212">212</a></p>
+<p class="pt-ixsub" markdown="1">患难是假冒为善者的绊脚石。<a href="{{ site.baseurl }}/petter/mark/4-17/#p212">212</a></p>
 
-<p class="pt-ixsub" markdown="1">防备患难之害的保守之方。<a href="{{ site.baseurl }}/petter/mark/4-17b/#p213">213</a>，1282</p>
+<p class="pt-ixsub" markdown="1">防备患难之害的保守之方。<a href="{{ site.baseurl }}/petter/mark/4-17/#p213">213</a>，1282</p>
 
 <p class="pt-ixsub" markdown="1">人在患难中易于不信靠神。<a href="{{ site.baseurl }}/petter/mark/4-38/#p243">243</a></p>
 
-<p class="pt-ixsub" markdown="1">患难成圣之后的益处。<a href="{{ site.baseurl }}/petter/mark/5-21/#p268">268</a>，<a href="{{ site.baseurl }}/petter/mark/7-25/#p443">443</a>，<a href="{{ site.baseurl }}/petter/mark/8-34d/#p541">541</a></p>
+<p class="pt-ixsub" markdown="1">患难成圣之后的益处。<a href="{{ site.baseurl }}/petter/mark/5-21/#p268">268</a>，<a href="{{ site.baseurl }}/petter/mark/7-25/#p443">443</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p541">541</a></p>
 
 <p class="pt-ixsub" markdown="1">基督徒的患难出于神的护理。<a href="{{ site.baseurl }}/petter/mark/6-37/#p360">360</a>，1259</p>
 
@@ -121,11 +121,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们当帮助受苦的人。<a href="{{ site.baseurl }}/petter/mark/6-53/#p388">388</a>，<a href="{{ site.baseurl }}/petter/mark/6-53/#p389">389</a>，<a href="{{ site.baseurl }}/petter/mark/7-31/#p458">458</a>，<a href="{{ site.baseurl }}/petter/mark/7-31/#p459">459</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p466">466</a>，1316</p>
 
-<p class="pt-ixsub" markdown="1">忍受患难是我们的本分。<a href="{{ site.baseurl }}/petter/mark/8-34d/#p540">540</a>，<a href="{{ site.baseurl }}/petter/mark/8-34d/#p541">541</a>，<a href="{{ site.baseurl }}/petter/mark/8-34e/#p542">542</a>，1080，1171，1331，1384</p>
+<p class="pt-ixsub" markdown="1">忍受患难是我们的本分。<a href="{{ site.baseurl }}/petter/mark/8-34/#p540">540</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p541">541</a>，<a href="{{ site.baseurl }}/petter/mark/8-34/#p542">542</a>，1080，1171，1331，1384</p>
 
-<p class="pt-ixsub" markdown="1">基督徒在患难中效法基督。<a href="{{ site.baseurl }}/petter/mark/9-12e/#p603">603</a>，<a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>，1312，1322</p>
+<p class="pt-ixsub" markdown="1">基督徒在患难中效法基督。<a href="{{ site.baseurl }}/petter/mark/9-12/#p603">603</a>，<a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>，1312，1322</p>
 
-<p class="pt-ixsub" markdown="1">不可对得救脱离绝望。<a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">不可对得救脱离绝望。<a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
 <p class="pt-ixsub" markdown="1">预备我们承受患难的助益。1288，1298</p>
 
@@ -139,7 +139,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">抵挡患难的安慰。1409</p>
 
-<p class="pt-ixterm" markdown="1">施舍。<a href="{{ site.baseurl }}/petter/mark/10-21b/#p745">745</a></p>
+<p class="pt-ixterm" markdown="1">施舍。<a href="{{ site.baseurl }}/petter/mark/10-21/#p745">745</a></p>
 
 <p class="pt-ixsub" markdown="1">施舍可与公共敬拜神之事并行。1046</p>
 
@@ -147,13 +147,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">野心乃人天性所有。<a href="{{ site.baseurl }}/petter/mark/9-33/#p652">652</a>，1036</p>
 
-<p class="pt-ixsub" markdown="1">医治野心之方。<a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a>，<a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a>，1036</p>
+<p class="pt-ixsub" markdown="1">医治野心之方。<a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a>，<a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a>，1036</p>
 
 <p class="pt-ixsub" markdown="1">野心的恶果。<a href="{{ site.baseurl }}/petter/mark/10-41/#p793">793</a>，1038</p>
 
 <p class="pt-ixterm" markdown="1">天使。</p>
 
-<p class="pt-ixsub" markdown="1">天使护卫信徒。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a></p>
+<p class="pt-ixsub" markdown="1">天使护卫信徒。<a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a></p>
 
 <p class="pt-ixsub" markdown="1">并安慰信徒。1589</p>
 
@@ -175,7 +175,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">医治轻率怒气之法。<a href="{{ site.baseurl }}/petter/mark/7-11/#p414">414</a>, 1376</p>
 
-<p class="pt-ixsub" markdown="1">对罪的怒气。<a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>, <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>, 1413</p>
+<p class="pt-ixsub" markdown="1">对罪的怒气。<a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>, <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>, 1413</p>
 
 <p class="pt-ixsub" markdown="1">关于对罪之怒气的规则。<a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a></p>
 
@@ -189,11 +189,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">背道的记号。1235, <a href="{{ site.baseurl }}/petter/mark/3-19/#p159">159</a></p>
 
-<p class="pt-ixsub" markdown="1">背道的危险。<a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">背道的危险。<a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="7"></span>使徒。<a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a></p>
 
-<p class="pt-ixsub" markdown="1">使徒是基督家中的一部分。<a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a></p>
+<p class="pt-ixsub" markdown="1">使徒是基督家中的一部分。<a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a></p>
 
 <p class="pt-ixsub" markdown="1">使徒是否靠基督供给度日。同上。</p>
 
@@ -205,9 +205,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">使徒中间的次序与位分。<a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a></p>
 
-<p class="pt-ixsub" markdown="1">使徒并非总能行神迹。<a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">使徒并非总能行神迹。<a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
-<p class="pt-ixsub" markdown="1">基督对使徒的看顾。<a href="{{ site.baseurl }}/petter/mark/10-32c/#p778">778</a></p>
+<p class="pt-ixsub" markdown="1">基督对使徒的看顾。<a href="{{ site.baseurl }}/petter/mark/10-32/#p778">778</a></p>
 
 <p class="pt-ixsub" markdown="1">使徒如何得着行神迹的恩赐。<a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a></p>
 
@@ -241,11 +241,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">施行洗礼唯独属于传道人。<a href="{{ site.baseurl }}/petter/mark/1-4/#p13">13</a></p>
 
-<p class="pt-ixsub" markdown="1">为何称为悔改的*洗礼*。<a href="{{ site.baseurl }}/petter/mark/1-4b/#p15">15</a></p>
+<p class="pt-ixsub" markdown="1">为何称为悔改的*洗礼*。<a href="{{ site.baseurl }}/petter/mark/1-4/#p15">15</a></p>
 
 <p class="pt-ixsub" markdown="1">洗礼的目的。1632</p>
 
-<p class="pt-ixsub" markdown="1">洗礼印证赦罪。<a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a></p>
+<p class="pt-ixsub" markdown="1">洗礼印证赦罪。<a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a></p>
 
 <p class="pt-ixsub" markdown="1">洗礼从前以浸水施行。<a href="{{ site.baseurl }}/petter/mark/1-5/#p19">19</a></p>
 
@@ -253,19 +253,19 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">洒水施洗是否有根据。<a href="{{ site.baseurl }}/petter/mark/1-9/#p29">29</a></p>
 
-<p class="pt-ixsub" markdown="1">婴孩有权领受此礼。<a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a>，1634，1635</p>
+<p class="pt-ixsub" markdown="1">婴孩有权领受此礼。<a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a>，1634，1635</p>
 
 <p class="pt-ixterm" markdown="1">信徒。<a href="{{ site.baseurl }}/petter/mark/10-33/#p780">780</a> 1351</p>
 
 <p class="pt-ixsub" markdown="1">基督对信徒的看顾。<a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>，<a href="{{ site.baseurl }}/petter/mark/9-42/#p673">673</a>，1090，1091，1092，1219，1293，1294，1347</p>
 
-<p class="pt-ixsub" markdown="1">儿子的名分唯独属于信徒。<a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a></p>
+<p class="pt-ixsub" markdown="1">儿子的名分唯独属于信徒。<a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a></p>
 
-<p class="pt-ixsub" markdown="1">信徒不过尝死味而已。<a href="{{ site.baseurl }}/petter/mark/9-1b/#p565">565</a></p>
+<p class="pt-ixsub" markdown="1">信徒不过尝死味而已。<a href="{{ site.baseurl }}/petter/mark/9-1/#p565">565</a></p>
 
 <p class="pt-ixsub" markdown="1">信徒必须像小孩子。<a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>，<a href="{{ site.baseurl }}/petter/mark/9-42/#p673">673</a>，<a href="{{ site.baseurl }}/petter/mark/10-15/#p723">723</a>，<a href="{{ site.baseurl }}/petter/mark/10-15/#p724">724</a></p>
 
-<p class="pt-ixsub" markdown="1">信徒遭受苦难。<a href="{{ site.baseurl }}/petter/mark/2-19/#p121">121</a>。<a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>。<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>。<a href="{{ site.baseurl }}/petter/mark/3-22/#p164">164</a>。<a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>。<a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a>。<a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>。<a href="{{ site.baseurl }}/petter/mark/5-25/#p273">273</a>。<a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>。<a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>。<a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>。<a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a>。<a href="{{ site.baseurl }}/petter/mark/6-50/#p382">382</a>。<a href="{{ site.baseurl }}/petter/mark/6-50/#p383">383</a>。<a href="{{ site.baseurl }}/petter/mark/7-25/#p442">442</a>。<a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a>。<a href="{{ site.baseurl }}/petter/mark/10-46/#p802">802</a>。916。917。1083。1091。1093。1097。1171。1233。1388。1530。1531。1534。</p>
+<p class="pt-ixsub" markdown="1">信徒遭受苦难。<a href="{{ site.baseurl }}/petter/mark/2-19/#p121">121</a>。<a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>。<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>。<a href="{{ site.baseurl }}/petter/mark/3-22/#p164">164</a>。<a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>。<a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a>。<a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>。<a href="{{ site.baseurl }}/petter/mark/5-25/#p273">273</a>。<a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>。<a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>。<a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>。<a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a>。<a href="{{ site.baseurl }}/petter/mark/6-50/#p382">382</a>。<a href="{{ site.baseurl }}/petter/mark/6-50/#p383">383</a>。<a href="{{ site.baseurl }}/petter/mark/7-25/#p442">442</a>。<a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a>。<a href="{{ site.baseurl }}/petter/mark/10-46/#p802">802</a>。916。917。1083。1091。1093。1097。1171。1233。1388。1530。1531。1534。</p>
 
 <p class="pt-ixsub" markdown="1">信徒渴慕领受圣礼。<a href="{{ site.baseurl }}/petter/mark/1-5/#p19">19</a></p>
 
@@ -273,7 +273,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">魔鬼必攻击信徒。<a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>，<a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a></p>
 
-<p class="pt-ixsub" markdown="1">天使守护信徒。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a>，1158</p>
+<p class="pt-ixsub" markdown="1">天使守护信徒。<a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a>，1158</p>
 
 <p class="pt-ixsub" markdown="1">信徒竭力使他人归正。<a href="{{ site.baseurl }}/petter/mark/2-15/#p113">113</a></p>
 
@@ -291,11 +291,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒与基督有属灵的亲属关系。<a href="{{ site.baseurl }}/petter/mark/3-34/#p180">180</a>，<a href="{{ site.baseurl }}/petter/mark/3-34/#p181">181</a></p>
 
-<p class="pt-ixsub" markdown="1">信徒应当教导他人。<a href="{{ site.baseurl }}/petter/mark/4-20b/#p224">224</a>，<a href="{{ site.baseurl }}/petter/mark/5-14/#p260">260</a></p>
+<p class="pt-ixsub" markdown="1">信徒应当教导他人。<a href="{{ site.baseurl }}/petter/mark/4-20/#p224">224</a>，<a href="{{ site.baseurl }}/petter/mark/5-14/#p260">260</a></p>
 
 <p class="pt-ixsub" markdown="1">信徒必得享荣耀。<a href="{{ site.baseurl }}/petter/mark/4-27/#p233">233</a></p>
 
-<p class="pt-ixsub" markdown="1">信徒的无辜使恶人惊惧。<a href="{{ site.baseurl }}/petter/mark/6-14/#p326">326</a>，<a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">信徒的无辜使恶人惊惧。<a href="{{ site.baseurl }}/petter/mark/6-14/#p326">326</a>，<a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
 <p class="pt-ixsub" markdown="1">神容许信徒暂息职事。<a href="{{ site.baseurl }}/petter/mark/6-30/#p353">353</a></p>
 
@@ -311,7 +311,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒当预备经受试炼。<a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a></p>
 
-<p class="pt-ixsub" markdown="1">最好的信徒也有几分体贴肉体。<a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>，<a href="{{ site.baseurl }}/petter/mark/10-35/#p784">784</a>，1346，1347</p>
+<p class="pt-ixsub" markdown="1">最好的信徒也有几分体贴肉体。<a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>，<a href="{{ site.baseurl }}/petter/mark/10-35/#p784">784</a>，1346，1347</p>
 
 <p class="pt-ixsub" markdown="1">最好的信徒也有无知之处。<a href="{{ site.baseurl }}/petter/mark/9-10/#p595">595</a></p>
 
@@ -323,7 +323,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒常沾染时代的谬误。<a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a></p>
 
-<p class="pt-ixsub" markdown="1">信徒必须作基督的门徒。<a href="{{ site.baseurl }}/petter/mark/10-21e/#p748">748</a></p>
+<p class="pt-ixsub" markdown="1">信徒必须作基督的门徒。<a href="{{ site.baseurl }}/petter/mark/10-21/#p748">748</a></p>
 
 <p class="pt-ixsub" markdown="1">基督遮掩信徒的软弱。<a href="{{ site.baseurl }}/petter/mark/10-29/#p767">767</a></p>
 
@@ -333,7 +333,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神使信徒胜任艰难的工作。<a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a>，<a href="{{ site.baseurl }}/petter/mark/11-23/#p858">858</a></p>
 
-<p class="pt-ixsub" markdown="1">神是他们的父。 <a href="{{ site.baseurl }}/petter/mark/11-25d/#p871">871</a></p>
+<p class="pt-ixsub" markdown="1">神是他们的父。 <a href="{{ site.baseurl }}/petter/mark/11-25/#p871">871</a></p>
 
 <p class="pt-ixsub" markdown="1">他们必须防备假师傅。 1034, 1062, 1081</p>
 
@@ -425,7 +425,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">蒙召的人须摆脱拦阻。<a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>，<a href="{{ site.baseurl }}/petter/mark/10-49/#p807">807</a></p>
 
-<p class="pt-ixsub" markdown="1">呼召当顺从。<a href="{{ site.baseurl }}/petter/mark/6-11c/#p320">320</a></p>
+<p class="pt-ixsub" markdown="1">呼召当顺从。<a href="{{ site.baseurl }}/petter/mark/6-11/#p320">320</a></p>
 
 <p class="pt-ixsub" markdown="1">有时未蒙合法呼召而行的事也得成功。<a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a></p>
 
@@ -441,7 +441,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督徒当勤守本分。<a href="{{ site.baseurl }}/petter/mark/10-1/#p696">696</a>，1195，1511</p>
 
-<p class="pt-ixsub" markdown="1">不可离弃职分。<a href="{{ site.baseurl }}/petter/mark/11-27b/#p875">875</a></p>
+<p class="pt-ixsub" markdown="1">不可离弃职分。<a href="{{ site.baseurl }}/petter/mark/11-27/#p875">875</a></p>
 
 <p class="pt-ixsub" markdown="1">外在的呼召是大特权。<a href="{{ site.baseurl }}/petter/mark/7-27/#p448">448</a></p>
 
@@ -451,7 +451,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">挂虑</p>
 
-<p class="pt-ixsub" markdown="1">挂虑分两种。<a href="{{ site.baseurl }}/petter/mark/4-17b/#p214">214</a></p>
+<p class="pt-ixsub" markdown="1">挂虑分两种。<a href="{{ site.baseurl }}/petter/mark/4-17/#p214">214</a></p>
 
 <p class="pt-ixsub" markdown="1">过度的挂虑是拦阻。<a href="{{ site.baseurl }}/petter/mark/4-18/#p215">215</a></p>
 
@@ -459,7 +459,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">挂虑何时为过度。<a href="{{ site.baseurl }}/petter/mark/6-37/#p362">362</a></p>
 
-<p class="pt-ixsub" markdown="1">不可因挂虑而心神纷乱。<a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a>，<a href="{{ site.baseurl }}/petter/mark/8-16b/#p486">486</a></p>
+<p class="pt-ixsub" markdown="1">不可因挂虑而心神纷乱。<a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a>，<a href="{{ site.baseurl }}/petter/mark/8-16/#p486">486</a></p>
 
 <p class="pt-ixsub" markdown="1">医治纷乱挂虑之方。<a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a></p>
 
@@ -515,15 +515,15 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">儿女生来就沾染罪污。<a href="{{ site.baseurl }}/petter/mark/9-21/#p624">624</a></p>
 
-<p class="pt-ixsub" markdown="1">儿女对父母的本分。<a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a>，<a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">儿女对父母的本分。<a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a>，<a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
-<p class="pt-ixsub" markdown="1">儿女不可咒骂父母。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixsub" markdown="1">儿女不可咒骂父母。<a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">儿女理当帮补父母。<a href="{{ site.baseurl }}/petter/mark/1-29/#p74">74</a>，<a href="{{ site.baseurl }}/petter/mark/7-12/#p416">416</a></p>
 
 <p class="pt-ixterm" markdown="1">基督。1224，1230</p>
 
-<p class="pt-ixsub" markdown="1">基督管辖众鬼。<a href="{{ site.baseurl }}/petter/mark/1-23b/#p65">65</a>，<a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a></p>
+<p class="pt-ixsub" markdown="1">基督管辖众鬼。<a href="{{ site.baseurl }}/petter/mark/1-23/#p65">65</a>，<a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a></p>
 
 <p class="pt-ixsub" markdown="1">魔鬼为何宣称认识基督。<a href="{{ site.baseurl }}/petter/mark/1-24/#p67">67</a>，<a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a></p>
 
@@ -539,11 +539,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信心使人与基督联合。<a href="{{ site.baseurl }}/petter/mark/5-34/#p285">285</a></p>
 
-<p class="pt-ixsub" markdown="1">神对基督的爱。<a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>，<a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a></p>
+<p class="pt-ixsub" markdown="1">神对基督的爱。<a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>，<a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a></p>
 
-<p class="pt-ixsub" markdown="1">基督是首要的教师。<a href="{{ site.baseurl }}/petter/mark/3-27/#p370">370</a>，<a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a>，<a href="{{ site.baseurl }}/petter/mark/9-7d/#p587">587</a>，<a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a>，<a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>，1033</p>
+<p class="pt-ixsub" markdown="1">基督是首要的教师。<a href="{{ site.baseurl }}/petter/mark/3-27/#p370">370</a>，<a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a>，<a href="{{ site.baseurl }}/petter/mark/9-7/#p587">587</a>，<a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a>，<a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>，1033</p>
 
-<p class="pt-ixsub" markdown="1">众人都当听从基督。<a href="{{ site.baseurl }}/petter/mark/9-7e/#p588">588</a></p>
+<p class="pt-ixsub" markdown="1">众人都当听从基督。<a href="{{ site.baseurl }}/petter/mark/9-7/#p588">588</a></p>
 
 <p class="pt-ixsub" markdown="1">基督的仇敌。<a href="{{ site.baseurl }}/petter/mark/3-22/#p163">163</a>，<a href="{{ site.baseurl }}/petter/mark/6-53/#p390">390</a>，1028，1029，1030，1058，1085，1377</p>
 
@@ -559,15 +559,15 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督为何受试探四十天。<a href="{{ site.baseurl }}/petter/mark/1-13/#p38">38</a>，<a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a></p>
 
-<p class="pt-ixsub" markdown="1">基督对我们的爱。<a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a>，<a href="{{ site.baseurl }}/petter/mark/2-25/#p127">127</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>，<a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>，<a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>，<a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>，<a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a>，<a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a>，1311，1332，1335</p>
+<p class="pt-ixsub" markdown="1">基督对我们的爱。<a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a>，<a href="{{ site.baseurl }}/petter/mark/2-25/#p127">127</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>，<a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>，<a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>，<a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>，<a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>，<a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a>，<a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a>，1311，1332，1335</p>
 
-<p class="pt-ixsub" markdown="1">基督是万物之主。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a>，<a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a></p>
+<p class="pt-ixsub" markdown="1">基督是万物之主。<a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a>，<a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a></p>
 
-<p class="pt-ixsub" markdown="1">基督治理教会。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a>，<a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a></p>
+<p class="pt-ixsub" markdown="1">基督治理教会。<a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a>，<a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a></p>
 
-<p class="pt-ixsub" markdown="1">基督的国度。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>，<a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>，1027，1550，1564</p>
+<p class="pt-ixsub" markdown="1">基督的国度。<a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>，<a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>，1027，1550，1564</p>
 
-<p class="pt-ixsub" markdown="1">基督的权能。<a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>，<a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>，<a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>，<a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>，<a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>，<a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>，<a href="{{ site.baseurl }}/petter/mark/11-1/#p813">813</a>，<a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>，1247，1649</p>
+<p class="pt-ixsub" markdown="1">基督的权能。<a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>，<a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>，<a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>，<a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>，<a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>，<a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>，<a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>，<a href="{{ site.baseurl }}/petter/mark/11-1/#p813">813</a>，<a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>，1247，1649</p>
 
 <p class="pt-ixsub" markdown="1">基督的圣洁。<a href="{{ site.baseurl }}/petter/mark/1-24/#p68">68</a></p>
 
@@ -575,7 +575,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他属灵的同在。<a href="{{ site.baseurl }}/petter/mark/1-36/#p82">82</a></p>
 
-<p class="pt-ixsub" markdown="1">他是属灵的医生。<a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>。<a href="{{ site.baseurl }}/petter/mark/2-16/#p115">115</a>。<a href="{{ site.baseurl }}/petter/mark/3-7/#p147">147</a>。<a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a>。279。<a href="{{ site.baseurl }}/petter/mark/7-33b/#p463">463</a></p>
+<p class="pt-ixsub" markdown="1">他是属灵的医生。<a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>。<a href="{{ site.baseurl }}/petter/mark/2-16/#p115">115</a>。<a href="{{ site.baseurl }}/petter/mark/3-7/#p147">147</a>。<a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a>。279。<a href="{{ site.baseurl }}/petter/mark/7-33/#p463">463</a></p>
 
 <p class="pt-ixsub" markdown="1">他为何不愿百姓蜂拥而来。<a href="{{ site.baseurl }}/petter/mark/1-44/#p93">93</a></p>
 
@@ -587,13 +587,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他在地上时能赦罪。<a href="{{ site.baseurl }}/petter/mark/2-10/#p106">106</a></p>
 
-<p class="pt-ixsub" markdown="1">他降世的目的之一：使罪人回转。<a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a>。<a href="{{ site.baseurl }}/petter/mark/2-17b/#p118">118</a></p>
+<p class="pt-ixsub" markdown="1">他降世的目的之一：使罪人回转。<a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a>。<a href="{{ site.baseurl }}/petter/mark/2-17/#p118">118</a></p>
 
 <p class="pt-ixsub" markdown="1">他的门徒与*约翰*门徒的区别。<a href="{{ site.baseurl }}/petter/mark/2-18/#p119">119</a></p>
 
 <p class="pt-ixsub" markdown="1">他是属灵的新郎。<a href="{{ site.baseurl }}/petter/mark/2-19/#p122">122</a></p>
 
-<p class="pt-ixsub" markdown="1">他的人性。<a href="{{ site.baseurl }}/petter/mark/2-27/#p131">131</a>，<a href="{{ site.baseurl }}/petter/mark/8-31b/#p515">515</a>，<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>，<a href="{{ site.baseurl }}/petter/mark/11-12/#p829">829</a>，1040，1147，1309</p>
+<p class="pt-ixsub" markdown="1">他的人性。<a href="{{ site.baseurl }}/petter/mark/2-27/#p131">131</a>，<a href="{{ site.baseurl }}/petter/mark/8-31/#p515">515</a>，<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>，<a href="{{ site.baseurl }}/petter/mark/11-12/#p829">829</a>，1040，1147，1309</p>
 
 <p class="pt-ixsub" markdown="1">他有权柄管安息日。<a href="{{ site.baseurl }}/petter/mark/2-28/#p132">132</a></p>
 
@@ -603,11 +603,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他为何拣选*犹大*为使徒。<a href="{{ site.baseurl }}/petter/mark/3-16/#p155">155</a></p>
 
-<p class="pt-ixsub" markdown="1">他担当我们的软弱。<a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a>。1309</p>
+<p class="pt-ixsub" markdown="1">他担当我们的软弱。<a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a>。1309</p>
 
 <p class="pt-ixsub" markdown="1">我们当寻求认识他。<a href="{{ site.baseurl }}/petter/mark/4-10/#p190">190</a></p>
 
-<p class="pt-ixsub" markdown="1">他在传道职分上的殷勤。<a href="{{ site.baseurl }}/petter/mark/4-35/#p238">238</a>。<a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>。<a href="{{ site.baseurl }}/petter/mark/9-50b/#p694">694</a></p>
+<p class="pt-ixsub" markdown="1">他在传道职分上的殷勤。<a href="{{ site.baseurl }}/petter/mark/4-35/#p238">238</a>。<a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>。<a href="{{ site.baseurl }}/petter/mark/9-50/#p694">694</a></p>
 
 <p class="pt-ixsub" markdown="1">他有人的情感。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>。<a href="{{ site.baseurl }}/petter/mark/6-33/#p356">356</a>。<a href="{{ site.baseurl }}/petter/mark/8-12/#p474">474</a></p>
 
@@ -625,7 +625,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他祷告时为何举目望天。<a href="{{ site.baseurl }}/petter/mark/6-41/#p365">365</a></p>
 
-<p class="pt-ixsub" markdown="1">他是灵魂属灵的牧者。<a href="{{ site.baseurl }}/petter/mark/6-41b/#p369">369</a>。1290</p>
+<p class="pt-ixsub" markdown="1">他是灵魂属灵的牧者。<a href="{{ site.baseurl }}/petter/mark/6-41/#p369">369</a>。1290</p>
 
 <p class="pt-ixsub" markdown="1">他在山上所求的。<a href="{{ site.baseurl }}/petter/mark/6-45/#p372">372</a></p>
 
@@ -635,31 +635,31 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他的谦卑。<a href="{{ site.baseurl }}/petter/mark/8-23/#p496">496</a>。<a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>。<a href="{{ site.baseurl }}/petter/mark/10-43/#p797">797</a>。<a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a></p>
 
-<p class="pt-ixsub" markdown="1">他是真弥赛亚。<a href="{{ site.baseurl }}/petter/mark/8-29c/#p510">510</a>。<a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>。1406。1409。1447</p>
+<p class="pt-ixsub" markdown="1">他是真弥赛亚。<a href="{{ site.baseurl }}/petter/mark/8-29/#p510">510</a>。<a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>。1406。1409。1447</p>
 
-<p class="pt-ixsub" markdown="1">他蒙神所召。<a href="{{ site.baseurl }}/petter/mark/8-29c/#p510">510</a>。<a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a></p>
+<p class="pt-ixsub" markdown="1">他蒙神所召。<a href="{{ site.baseurl }}/petter/mark/8-29/#p510">510</a>。<a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a></p>
 
 <p class="pt-ixsub" markdown="1">他的预知。<a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>。1057</p>
 
-<p class="pt-ixsub" markdown="1">他的受苦。<a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>。<a href="{{ site.baseurl }}/petter/mark/8-31b/#p516">516</a>。<a href="{{ site.baseurl }}/petter/mark/8-31d/#p518">518</a>。<a href="{{ site.baseurl }}/petter/mark/8-31e/#p520">520</a>。<a href="{{ site.baseurl }}/petter/mark/8-31e/#p521">521</a>。<a href="{{ site.baseurl }}/petter/mark/9-12b/#p601">601</a>。<a href="{{ site.baseurl }}/petter/mark/9-12c/#p602">602</a>。<a href="{{ site.baseurl }}/petter/mark/10-38c/#p788">788</a>。<a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>。932。1202 1240。1246。1253。1258。1290。1303。1306。1310。1323。1329。1381。1485。1506。1508</p>
+<p class="pt-ixsub" markdown="1">他的受苦。<a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>。<a href="{{ site.baseurl }}/petter/mark/8-31/#p516">516</a>。<a href="{{ site.baseurl }}/petter/mark/8-31/#p518">518</a>。<a href="{{ site.baseurl }}/petter/mark/8-31/#p520">520</a>。<a href="{{ site.baseurl }}/petter/mark/8-31/#p521">521</a>。<a href="{{ site.baseurl }}/petter/mark/9-12/#p601">601</a>。<a href="{{ site.baseurl }}/petter/mark/9-12/#p602">602</a>。<a href="{{ site.baseurl }}/petter/mark/10-38/#p788">788</a>。<a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>。932。1202 1240。1246。1253。1258。1290。1303。1306。1310。1323。1329。1381。1485。1506。1508</p>
 
-<p class="pt-ixsub" markdown="1">他的复活。<a href="{{ site.baseurl }}/petter/mark/8-31g/#p523">523</a></p>
+<p class="pt-ixsub" markdown="1">他的复活。<a href="{{ site.baseurl }}/petter/mark/8-31/#p523">523</a></p>
 
-<p class="pt-ixsub" markdown="1">他为何预言自己受难。<a href="{{ site.baseurl }}/petter/mark/8-31g/#p525">525</a>。<a href="{{ site.baseurl }}/petter/mark/9-12c/#p602">602</a></p>
+<p class="pt-ixsub" markdown="1">他为何预言自己受难。<a href="{{ site.baseurl }}/petter/mark/8-31/#p525">525</a>。<a href="{{ site.baseurl }}/petter/mark/9-12/#p602">602</a></p>
 
 <p class="pt-ixsub" markdown="1">我们当效法他。<a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>。<a href="{{ site.baseurl }}/petter/mark/8-34/#p535">535</a></p>
 
-<p class="pt-ixsub" markdown="1">他的荣耀。<a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>。<a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a>。<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>。<a href="{{ site.baseurl }}/petter/mark/9-2/#p567">567</a>。1408</p>
+<p class="pt-ixsub" markdown="1">他的荣耀。<a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>。<a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a>。<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>。<a href="{{ site.baseurl }}/petter/mark/9-2/#p567">567</a>。1408</p>
 
-<p class="pt-ixsub" markdown="1">跟从他的人必须受苦。<a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>。<a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">跟从他的人必须受苦。<a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>。<a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
-<p class="pt-ixsub" markdown="1">他的变像。 <a href="{{ site.baseurl }}/petter/mark/9-1/#p563">563</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p566">566</a>. <a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a></p>
+<p class="pt-ixsub" markdown="1">他的变像。 <a href="{{ site.baseurl }}/petter/mark/9-1/#p563">563</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p566">566</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a></p>
 
-<p class="pt-ixsub" markdown="1">他的神性。 <a href="{{ site.baseurl }}/petter/mark/9-7b/#p584">584</a>. <a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>. <a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>. 1024</p>
+<p class="pt-ixsub" markdown="1">他的神性。 <a href="{{ site.baseurl }}/petter/mark/9-7/#p584">584</a>. <a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>. <a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>. 1024</p>
 
-<p class="pt-ixsub" markdown="1">他在降卑之时为何不显明其神性。 <a href="{{ site.baseurl }}/petter/mark/9-7f/#p592">592</a></p>
+<p class="pt-ixsub" markdown="1">他在降卑之时为何不显明其神性。 <a href="{{ site.baseurl }}/petter/mark/9-7/#p592">592</a></p>
 
-<p class="pt-ixsub" markdown="1">他的忍耐。 <a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. 1451. 1452</p>
+<p class="pt-ixsub" markdown="1">他的忍耐。 <a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. 1451. 1452</p>
 
 <p class="pt-ixsub" markdown="1">他的智慧。 <a href="{{ site.baseurl }}/petter/mark/10-18/#p730">730</a>, <a href="{{ site.baseurl }}/petter/mark/11-1/#p812">812</a></p>
 
@@ -675,7 +675,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们当为他的国祷告。 <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a></p>
 
-<p class="pt-ixsub" markdown="1">他的恒久忍耐。 <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">他的恒久忍耐。 <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixsub" markdown="1">他的道成肉身。 908 910. 911</p>
 
@@ -815,19 +815,19 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">教会在地上处于争战的境况。1189</p>
 
-<p class="pt-ixsub" markdown="1">基督是教会的主。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a>。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>。926。1190</p>
+<p class="pt-ixsub" markdown="1">基督是教会的主。<a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a>。<a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>。926。1190</p>
 
 <p class="pt-ixsub" markdown="1">神常与教会同在。976</p>
 
-<p class="pt-ixsub" markdown="1">改革教会之难。<a href="{{ site.baseurl }}/petter/mark/9-12e/#p603">603</a>。<a href="{{ site.baseurl }}/petter/mark/11-15/#p835">835</a>。<a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">改革教会之难。<a href="{{ site.baseurl }}/petter/mark/9-12/#p603">603</a>。<a href="{{ site.baseurl }}/petter/mark/11-15/#p835">835</a>。<a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
-<p class="pt-ixsub" markdown="1">教会中贪心之危险。<a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">教会中贪心之危险。<a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
-<p class="pt-ixsub" markdown="1">无呼召不可改革教会。<a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">无呼召不可改革教会。<a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
-<p class="pt-ixsub" markdown="1">有关教会改革的规则。<a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a>。<a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">有关教会改革的规则。<a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a>。<a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
-<p class="pt-ixsub" markdown="1">无呼召者不可在教会中担任职分。<a href="{{ site.baseurl }}/petter/mark/11-27b/#p875">875</a></p>
+<p class="pt-ixsub" markdown="1">无呼召者不可在教会中担任职分。<a href="{{ site.baseurl }}/petter/mark/11-27/#p875">875</a></p>
 
 <p class="pt-ixsub" markdown="1">神栽植众教会。895</p>
 
@@ -841,19 +841,19 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">一切攻击教会的图谋皆属徒然。<a href="{{ site.baseurl }}/petter/mark/3-7/#p146">146</a>。936</p>
 
-<p class="pt-ixsub" markdown="1">教会常为败坏所玷污。<a href="{{ site.baseurl }}/petter/mark/9-12b/#p600">600</a></p>
+<p class="pt-ixsub" markdown="1">教会常为败坏所玷污。<a href="{{ site.baseurl }}/petter/mark/9-12/#p600">600</a></p>
 
-<p class="pt-ixsub" markdown="1">神对教会改革的看顾。<a href="{{ site.baseurl }}/petter/mark/9-12b/#p601">601</a></p>
+<p class="pt-ixsub" markdown="1">神对教会改革的看顾。<a href="{{ site.baseurl }}/petter/mark/9-12/#p601">601</a></p>
 
 <p class="pt-ixsub" markdown="1">教会可以设立外在礼仪。<a href="{{ site.baseurl }}/petter/mark/7-7/#p401">401</a></p>
 
-<p class="pt-ixsub" markdown="1">教会专有的特权不应公诸众人。<a href="{{ site.baseurl }}/petter/mark/7-27b/#p449">449</a></p>
+<p class="pt-ixsub" markdown="1">教会专有的特权不应公诸众人。<a href="{{ site.baseurl }}/petter/mark/7-27/#p449">449</a></p>
 
-<p class="pt-ixsub" markdown="1">被关在有形教会之外是大不幸。<a href="{{ site.baseurl }}/petter/mark/7-27b/#p449">449</a></p>
+<p class="pt-ixsub" markdown="1">被关在有形教会之外是大不幸。<a href="{{ site.baseurl }}/petter/mark/7-27/#p449">449</a></p>
 
 <p class="pt-ixsub" markdown="1">教会中无一职分可免于谬误或无知。<a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a></p>
 
-<p class="pt-ixsub" markdown="1">教会中从来不乏假冒为善的人。<a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a>。<a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">教会中从来不乏假冒为善的人。<a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a>。<a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
 <p class="pt-ixsub" markdown="1">教会中凡事都当规规矩矩地行。<a href="{{ site.baseurl }}/petter/mark/4-1/#p184">184</a></p>
 
@@ -873,11 +873,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒并非常享安慰。<a href="{{ site.baseurl }}/petter/mark/6-47/#p375">375</a></p>
 
-<p class="pt-ixterm" markdown="1">基督的再来。<a href="{{ site.baseurl }}/petter/mark/8-38e/#p557">557</a>。1153</p>
+<p class="pt-ixterm" markdown="1">基督的再来。<a href="{{ site.baseurl }}/petter/mark/8-38/#p557">557</a>。1153</p>
 
 <p class="pt-ixsub" markdown="1">基督再来必使恶人惊恐。1411</p>
 
-<p class="pt-ixsub" markdown="1">基督再来的荣耀。<a href="{{ site.baseurl }}/petter/mark/8-38f/#p559">559</a>。1412</p>
+<p class="pt-ixsub" markdown="1">基督再来的荣耀。<a href="{{ site.baseurl }}/petter/mark/8-38/#p559">559</a>。1412</p>
 
 <p class="pt-ixsub" markdown="1">基督再来必是可见的。1150。1412</p>
 
@@ -931,7 +931,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">怜悯。<a href="{{ site.baseurl }}/petter/mark/6-35/#p359">359</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p458">458</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p459">459</a>. <a href="{{ site.baseurl }}/petter/mark/8-1/#p466">466</a>.</p>
 
-<p class="pt-ixsub" markdown="1">我们当怜恤他人。<a href="{{ site.baseurl }}/petter/mark/1-40b/#p88">88</a></p>
+<p class="pt-ixsub" markdown="1">我们当怜恤他人。<a href="{{ site.baseurl }}/petter/mark/1-40/#p88">88</a></p>
 
 <p class="pt-ixterm" markdown="1">属灵的交谈。<a href="{{ site.baseurl }}/petter/mark/8-15/#p481">481</a></p>
 
@@ -945,9 +945,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">人天性不愿承认己罪。<a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a></p>
 
-<p class="pt-ixsub" markdown="1">信仰的告白。<a href="{{ site.baseurl }}/petter/mark/8-29b/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>.</p>
+<p class="pt-ixsub" markdown="1">信仰的告白。<a href="{{ site.baseurl }}/petter/mark/8-29/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>.</p>
 
-<p class="pt-ixsub" markdown="1">关于信仰告白的规则。<a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a></p>
+<p class="pt-ixsub" markdown="1">关于信仰告白的规则。<a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a></p>
 
 <p class="pt-ixsub" markdown="1">认罪。<a href="{{ site.baseurl }}/petter/mark/1-5/#p17">17</a>. <a href="{{ site.baseurl }}/petter/mark/1-8/#p26">26</a></p>
 
@@ -955,7 +955,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">自信。</p>
 
-<p class="pt-ixsub" markdown="1">我们易于过分自信。<a href="{{ site.baseurl }}/petter/mark/10-38c/#p789">789</a> 1296</p>
+<p class="pt-ixsub" markdown="1">我们易于过分自信。<a href="{{ site.baseurl }}/petter/mark/10-38/#p789">789</a> 1296</p>
 
 <p class="pt-ixsub" markdown="1">过分自信的危险。1422</p>
 
@@ -965,9 +965,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">良心。</p>
 
-<p class="pt-ixsub" markdown="1">良心的罪疚可怕。<a href="{{ site.baseurl }}/petter/mark/6-14b/#p327">327</a></p>
+<p class="pt-ixsub" markdown="1">良心的罪疚可怕。<a href="{{ site.baseurl }}/petter/mark/6-14/#p327">327</a></p>
 
-<p class="pt-ixsub" markdown="1">良心的惊恐并非悔改的确据。<a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">良心的惊恐并非悔改的确据。<a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
 <p class="pt-ixsub" markdown="1">良心的惊恐难以消除。<a href="{{ site.baseurl }}/petter/mark/6-15/#p331">331</a></p>
 
@@ -981,7 +981,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">藐视福音。<a href="{{ site.baseurl }}/petter/mark/5-18/#p263">263</a></p>
 
-<p class="pt-ixsub" markdown="1">藐视传道人。<a href="{{ site.baseurl }}/petter/mark/6-1/#p296">296</a>. <a href="{{ site.baseurl }}/petter/mark/6-3/#p302">302</a>. <a href="{{ site.baseurl }}/petter/mark/6-4/#p303">303</a> <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11b/#p317">317</a></p>
+<p class="pt-ixsub" markdown="1">藐视传道人。<a href="{{ site.baseurl }}/petter/mark/6-1/#p296">296</a>. <a href="{{ site.baseurl }}/petter/mark/6-3/#p302">302</a>. <a href="{{ site.baseurl }}/petter/mark/6-4/#p303">303</a> <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11/#p317">317</a></p>
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="8"></span>知足</p>
 
@@ -1003,9 +1003,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们本性的败坏。<a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a></p>
 
-<p class="pt-ixsub" markdown="1">本性的败坏应当弃绝。<a href="{{ site.baseurl }}/petter/mark/8-34b/#p536">536</a></p>
+<p class="pt-ixsub" markdown="1">本性的败坏应当弃绝。<a href="{{ site.baseurl }}/petter/mark/8-34/#p536">536</a></p>
 
-<p class="pt-ixsub" markdown="1">弃绝本性败坏的助益。<a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a></p>
+<p class="pt-ixsub" markdown="1">弃绝本性败坏的助益。<a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a></p>
 
 <p class="pt-ixterm" markdown="1">约</p>
 
@@ -1015,11 +1015,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">贪心。923. 1217</p>
 
-<p class="pt-ixsub" markdown="1">钱财是贪心的诱因。<a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">钱财是贪心的诱因。<a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
-<p class="pt-ixsub" markdown="1">贪心在教会中为害甚大。<a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a>. 1365</p>
+<p class="pt-ixsub" markdown="1">贪心在教会中为害甚大。<a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a>. 1365</p>
 
-<p class="pt-ixsub" markdown="1">贪心大大拦阻基督徒。<a href="{{ site.baseurl }}/petter/mark/4-18/#p216">216</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">贪心大大拦阻基督徒。<a href="{{ site.baseurl }}/petter/mark/4-18/#p216">216</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
 <p class="pt-ixsub" markdown="1">医治贪心的方法。<a href="{{ site.baseurl }}/petter/mark/4-19/#p217">217</a>. <a href="{{ site.baseurl }}/petter/mark/7-22/#p433">433</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. 1238</p>
 
@@ -1033,7 +1033,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">计谋</p>
 
-<p class="pt-ixsub" markdown="1">恶谋当憎恶。<a href="{{ site.baseurl }}/petter/mark/8-33b/#p530">530</a></p>
+<p class="pt-ixsub" markdown="1">恶谋当憎恶。<a href="{{ site.baseurl }}/petter/mark/8-33/#p530">530</a></p>
 
 <p class="pt-ixterm" markdown="1">家乡</p>
 
@@ -1055,21 +1055,21 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">十字架</p>
 
-<p class="pt-ixsub" markdown="1">基督徒必须背负十字架 <a href="{{ site.baseurl }}/petter/mark/10-21e/#p748">748</a></p>
+<p class="pt-ixsub" markdown="1">基督徒必须背负十字架 <a href="{{ site.baseurl }}/petter/mark/10-21/#p748">748</a></p>
 
-<p class="pt-ixsub" markdown="1">背负十字架的若干要求 <a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a></p>
+<p class="pt-ixsub" markdown="1">背负十字架的若干要求 <a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a></p>
 
-<p class="pt-ixsub" markdown="1">基督徒天性胆怯 <a href="{{ site.baseurl }}/petter/mark/10-32b/#p777">777</a></p>
+<p class="pt-ixsub" markdown="1">基督徒天性胆怯 <a href="{{ site.baseurl }}/petter/mark/10-32/#p777">777</a></p>
 
-<p class="pt-ixsub" markdown="1">背负十字架之难 <a href="{{ site.baseurl }}/petter/mark/10-38c/#p788">788</a></p>
+<p class="pt-ixsub" markdown="1">背负十字架之难 <a href="{{ site.baseurl }}/petter/mark/10-38/#p788">788</a></p>
 
-<p class="pt-ixsub" markdown="1">当预备背负十字架 <a href="{{ site.baseurl }}/petter/mark/10-38c/#p789">789</a></p>
+<p class="pt-ixsub" markdown="1">当预备背负十字架 <a href="{{ site.baseurl }}/petter/mark/10-38/#p789">789</a></p>
 
 <p class="pt-ixterm" markdown="1">残忍</p>
 
 <p class="pt-ixsub" markdown="1">恶人的残忍 1418</p>
 
-<p class="pt-ixterm" markdown="1">咒诅 <a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixterm" markdown="1">咒诅 <a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">咒诅是大罪 1431</p>
 
@@ -1087,7 +1087,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">定罪</p>
 
-<p class="pt-ixsub" markdown="1">因滥用蒙恩之道而加重 <a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">因滥用蒙恩之道而加重 <a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
 <p class="pt-ixterm" markdown="1">跳舞</p>
 
@@ -1119,13 +1119,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神有时容他的子民受辱而死 <a href="{{ site.baseurl }}/petter/mark/6-27/#p349">349</a></p>
 
-<p class="pt-ixsub" markdown="1">圣徒之死只是局部的 <a href="{{ site.baseurl }}/petter/mark/9-1b/#p565">565</a>. 980</p>
+<p class="pt-ixsub" markdown="1">圣徒之死只是局部的 <a href="{{ site.baseurl }}/petter/mark/9-1/#p565">565</a>. 980</p>
 
 <p class="pt-ixsub" markdown="1">死是睡了 <a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a></p>
 
-<p class="pt-ixsub" markdown="1">人人都难免一死 <a href="{{ site.baseurl }}/petter/mark/9-1b/#p564">564</a></p>
+<p class="pt-ixsub" markdown="1">人人都难免一死 <a href="{{ site.baseurl }}/petter/mark/9-1/#p564">564</a></p>
 
-<p class="pt-ixsub" markdown="1">如何预备死 <a href="{{ site.baseurl }}/petter/mark/9-1b/#p564">564</a>. 1165. 1303</p>
+<p class="pt-ixsub" markdown="1">如何预备死 <a href="{{ site.baseurl }}/petter/mark/9-1/#p564">564</a>. 1165. 1303</p>
 
 <p class="pt-ixsub" markdown="1">面对死亡的安慰 1159</p>
 
@@ -1143,9 +1143,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">预旨。</p>
 
-<p class="pt-ixsub" markdown="1">万事发生的时候皆由神定规。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a></p>
+<p class="pt-ixsub" markdown="1">万事发生的时候皆由神定规。<a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a></p>
 
-<p class="pt-ixsub" markdown="1">神的预旨必定成就。<a href="{{ site.baseurl }}/petter/mark/8-31c/#p517">517</a></p>
+<p class="pt-ixsub" markdown="1">神的预旨必定成就。<a href="{{ site.baseurl }}/petter/mark/8-31/#p517">517</a></p>
 
 <p class="pt-ixsub" markdown="1">拣选与弃绝的预旨。1123</p>
 
@@ -1157,17 +1157,17 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">拯救。</p>
 
-<p class="pt-ixsub" markdown="1">总不可对拯救绝望。<a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">总不可对拯救绝望。<a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
-<p class="pt-ixsub" markdown="1">拯救常是逐步成就的。<a href="{{ site.baseurl }}/petter/mark/8-23b/#p498">498</a></p>
+<p class="pt-ixsub" markdown="1">拯救常是逐步成就的。<a href="{{ site.baseurl }}/petter/mark/8-23/#p498">498</a></p>
 
-<p class="pt-ixsub" markdown="1">神常忽然施行拯救。<a href="{{ site.baseurl }}/petter/mark/9-14b/#p608">608</a></p>
+<p class="pt-ixsub" markdown="1">神常忽然施行拯救。<a href="{{ site.baseurl }}/petter/mark/9-14/#p608">608</a></p>
 
 <p class="pt-ixsub" markdown="1">拯救并非总是迅速赐下。<a href="{{ site.baseurl }}/petter/mark/9-20/#p623">623</a></p>
 
 <p class="pt-ixsub" markdown="1">拯救有时延迟。<a href="{{ site.baseurl }}/petter/mark/9-21/#p624">624</a></p>
 
-<p class="pt-ixsub" markdown="1">极危急之时，拯救往往最近。<a href="{{ site.baseurl }}/petter/mark/9-25b/#p638">638</a></p>
+<p class="pt-ixsub" markdown="1">极危急之时，拯救往往最近。<a href="{{ site.baseurl }}/petter/mark/9-25/#p638">638</a></p>
 
 <p class="pt-ixterm" markdown="1">不认。</p>
 
@@ -1187,7 +1187,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">魔鬼。</p>
 
-<p class="pt-ixsub" markdown="1">魔鬼必攻击信徒。<a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>. <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">魔鬼必攻击信徒。<a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>. <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>. <a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
 <p class="pt-ixsub" markdown="1">魔鬼不能拦阻福音。<a href="{{ site.baseurl }}/petter/mark/4-1/#p183">183</a></p>
 
@@ -1199,7 +1199,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">魔鬼为何想进入人的身体。<a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a></p>
 
-<p class="pt-ixsub" markdown="1">魔鬼的恶毒。<a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a>, <a href="{{ site.baseurl }}/petter/mark/1-23b/#p66">66</a>, <a href="{{ site.baseurl }}/petter/mark/5-6/#p255">255</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/4-40/#p249">249</a>, <a href="{{ site.baseurl }}/petter/mark/9-21/#p625">625</a>, <a href="{{ site.baseurl }}/petter/mark/9-29/#p640">640</a>, 1126</p>
+<p class="pt-ixsub" markdown="1">魔鬼的恶毒。<a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a>, <a href="{{ site.baseurl }}/petter/mark/1-23/#p66">66</a>, <a href="{{ site.baseurl }}/petter/mark/5-6/#p255">255</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/4-40/#p249">249</a>, <a href="{{ site.baseurl }}/petter/mark/9-21/#p625">625</a>, <a href="{{ site.baseurl }}/petter/mark/9-29/#p640">640</a>, 1126</p>
 
 <p class="pt-ixsub" markdown="1">魔鬼的权能。<a href="{{ site.baseurl }}/petter/mark/1-23/#p64">64</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p168">168</a>. <a href="{{ site.baseurl }}/petter/mark/5-9/#p257">257</a>. 1130</p>
 
@@ -1207,7 +1207,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">魔鬼的污秽。<a href="{{ site.baseurl }}/petter/mark/1-23/#p64">64</a>. <a href="{{ site.baseurl }}/petter/mark/5-9/#p258">258</a></p>
 
-<p class="pt-ixsub" markdown="1">基督辖制魔鬼。<a href="{{ site.baseurl }}/petter/mark/1-23b/#p65">65</a>. <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p169">169</a>. <a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a>. <a href="{{ site.baseurl }}/petter/mark/9-25b/#p637">637</a></p>
+<p class="pt-ixsub" markdown="1">基督辖制魔鬼。<a href="{{ site.baseurl }}/petter/mark/1-23/#p65">65</a>. <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p169">169</a>. <a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p637">637</a></p>
 
 <p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="9"></span> 众魔鬼尚未受到完全的定罪。<a href="{{ site.baseurl }}/petter/mark/1-24/#p67">67</a></p>
 
@@ -1229,9 +1229,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">一个鬼不能被另一个鬼赶出。<a href="{{ site.baseurl }}/petter/mark/3-23/#p166">166</a></p>
 
-<p class="pt-ixsub" markdown="1">他的行动。<a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">他的行动。<a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
-<p class="pt-ixsub" markdown="1">他在试探上十分活跃。<a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">他在试探上十分活跃。<a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
 <p class="pt-ixsub" markdown="1">他为何驱使被附之人住在坟茔中。<a href="{{ site.baseurl }}/petter/mark/5-1/#p251">251</a></p>
 
@@ -1281,7 +1281,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">殷勤是爱的果效。<a href="{{ site.baseurl }}/petter/mark/2-1/#p96">96</a></p>
 
-<p class="pt-ixsub" markdown="1">激励人殷勤尽本分的理由。<a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a></p>
+<p class="pt-ixsub" markdown="1">激励人殷勤尽本分的理由。<a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a></p>
 
 <p class="pt-ixsub" markdown="1">殷勤是属灵得益的途径。<a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a>，<a href="{{ site.baseurl }}/petter/mark/4-24/#p228">228</a></p>
 
@@ -1309,9 +1309,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">不信靠。</p>
 
-<p class="pt-ixsub" markdown="1">最好的人也易于不信靠神。<a href="{{ site.baseurl }}/petter/mark/8-16c/#p487">487</a></p>
+<p class="pt-ixsub" markdown="1">最好的人也易于不信靠神。<a href="{{ site.baseurl }}/petter/mark/8-16/#p487">487</a></p>
 
-<p class="pt-ixsub" markdown="1">对治之法。<a href="{{ site.baseurl }}/petter/mark/8-16c/#p487">487</a>，<a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a></p>
+<p class="pt-ixsub" markdown="1">对治之法。<a href="{{ site.baseurl }}/petter/mark/8-16/#p487">487</a>，<a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a></p>
 
 <p class="pt-ixsub" markdown="1">我们在患难中易于不信靠神。<a href="{{ site.baseurl }}/petter/mark/4-38/#p243">243</a></p>
 
@@ -1325,11 +1325,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们应向人提出疑问。<a href="{{ site.baseurl }}/petter/mark/9-28/#p639">639</a></p>
 
-<p class="pt-ixsub" markdown="1">信心可与某种疑惑并存。<a href="{{ site.baseurl }}/petter/mark/11-23b/#p860">860</a></p>
+<p class="pt-ixsub" markdown="1">信心可与某种疑惑并存。<a href="{{ site.baseurl }}/petter/mark/11-23/#p860">860</a></p>
 
 <p class="pt-ixterm" markdown="1">本分。947</p>
 
-<p class="pt-ixsub" markdown="1">魔鬼随时在尽本分上拦阻我们。<a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">魔鬼随时在尽本分上拦阻我们。<a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
 <p class="pt-ixsub" markdown="1">神容许人在本分之外有安息。<a href="{{ site.baseurl }}/petter/mark/6-30/#p353">353</a></p>
 
@@ -1383,7 +1383,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">天使必招聚选民。1154, 1157, 1158, 1159</p>
 
-<p class="pt-ixsub" markdown="1">神并不一时呼召全部选民。<a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">神并不一时呼召全部选民。<a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixsub" markdown="1">选民为数众多。<a href="{{ site.baseurl }}/petter/mark/10-45/#p800">800</a></p>
 
@@ -1399,9 +1399,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">嫉妒。1307</p>
 
-<p class="pt-ixsub" markdown="1">嫉妒是人的天性。<a href="{{ site.baseurl }}/petter/mark/9-38b/#p664">664</a></p>
+<p class="pt-ixsub" markdown="1">嫉妒是人的天性。<a href="{{ site.baseurl }}/petter/mark/9-38/#p664">664</a></p>
 
-<p class="pt-ixsub" markdown="1">对治嫉妒的良方。<a href="{{ site.baseurl }}/petter/mark/7-23/#p436">436</a>, <a href="{{ site.baseurl }}/petter/mark/9-38b/#p664">664</a>, 1465</p>
+<p class="pt-ixsub" markdown="1">对治嫉妒的良方。<a href="{{ site.baseurl }}/petter/mark/7-23/#p436">436</a>, <a href="{{ site.baseurl }}/petter/mark/9-38/#p664">664</a>, 1465</p>
 
 <p class="pt-ixsub" markdown="1">嫉妒的危险。1465</p>
 
@@ -1409,21 +1409,21 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">谬误。</p>
 
-<p class="pt-ixsub" markdown="1">教会中任何职分都不能免于谬误。<a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a>, <a href="{{ site.baseurl }}/petter/mark/8-31e/#p521">521</a>, <a href="{{ site.baseurl }}/petter/mark/9-11/#p597">597</a>, <a href="{{ site.baseurl }}/petter/mark/9-12/#p598">598</a>, 980</p>
+<p class="pt-ixsub" markdown="1">教会中任何职分都不能免于谬误。<a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a>, <a href="{{ site.baseurl }}/petter/mark/8-31/#p521">521</a>, <a href="{{ site.baseurl }}/petter/mark/9-11/#p597">597</a>, <a href="{{ site.baseurl }}/petter/mark/9-12/#p598">598</a>, 980</p>
 
 <p class="pt-ixsub" markdown="1">传道人必须远避谬误。<a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人应当驳斥谬误。<a href="{{ site.baseurl }}/petter/mark/9-12e/#p604">604</a></p>
+<p class="pt-ixsub" markdown="1">传道人应当驳斥谬误。<a href="{{ site.baseurl }}/petter/mark/9-12/#p604">604</a></p>
 
 <p class="pt-ixsub" markdown="1">最好的人也常沾染谬误。<a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>, <a href="{{ site.baseurl }}/petter/mark/10-13/#p718">718</a></p>
 
-<p class="pt-ixsub" markdown="1">忽略圣经是谬误的一个原因。<a href="{{ site.baseurl }}/petter/mark/6-14c/#p330">330</a>, 931, 964</p>
+<p class="pt-ixsub" markdown="1">忽略圣经是谬误的一个原因。<a href="{{ site.baseurl }}/petter/mark/6-14/#p330">330</a>, 931, 964</p>
 
 <p class="pt-ixsub" markdown="1">神的灵决不向谬误让步。1297</p>
 
-<p class="pt-ixsub" markdown="1">不明白圣经是谬误的一个原因。<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>, <a href="{{ site.baseurl }}/petter/mark/8-27b/#p505">505</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
+<p class="pt-ixsub" markdown="1">不明白圣经是谬误的一个原因。<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>, <a href="{{ site.baseurl }}/petter/mark/8-27/#p505">505</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
 
-<p class="pt-ixsub" markdown="1">谬误形形色色。<a href="{{ site.baseurl }}/petter/mark/6-14c/#p330">330</a></p>
+<p class="pt-ixsub" markdown="1">谬误形形色色。<a href="{{ site.baseurl }}/petter/mark/6-14/#p330">330</a></p>
 
 <p class="pt-ixsub" markdown="1">传讲谬误是犯罪行为的一个原因。<a href="{{ site.baseurl }}/petter/mark/7-7/#p400">400</a></p>
 
@@ -1437,9 +1437,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">谬误具有传染性。<a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
-<p class="pt-ixsub" markdown="1">基督徒应当识别谬误。<a href="{{ site.baseurl }}/petter/mark/8-27b/#p503">503</a></p>
+<p class="pt-ixsub" markdown="1">基督徒应当识别谬误。<a href="{{ site.baseurl }}/petter/mark/8-27/#p503">503</a></p>
 
-<p class="pt-ixsub" markdown="1">历代皆有谬误。<a href="{{ site.baseurl }}/petter/mark/8-27b/#p504">504</a></p>
+<p class="pt-ixsub" markdown="1">历代皆有谬误。<a href="{{ site.baseurl }}/petter/mark/8-27/#p504">504</a></p>
 
 <p class="pt-ixsub" markdown="1">应当用圣经抵挡谬误。1021</p>
 
@@ -1447,11 +1447,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">境况。</p>
 
-<p class="pt-ixsub" markdown="1">今生之后只有两种境况。<a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a></p>
+<p class="pt-ixsub" markdown="1">今生之后只有两种境况。<a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a></p>
 
 <p class="pt-ixterm" markdown="1">永恒。</p>
 
-<p class="pt-ixsub" markdown="1">天国的永恒。<a href="{{ site.baseurl }}/petter/mark/9-43c/#p682">682</a></p>
+<p class="pt-ixsub" markdown="1">天国的永恒。<a href="{{ site.baseurl }}/petter/mark/9-43/#p682">682</a></p>
 
 <p class="pt-ixsub" markdown="1">基督国度的永恒。1027</p>
 
@@ -1481,33 +1481,33 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">知识是信心的根基。<a href="{{ site.baseurl }}/petter/mark/6-53/#p387">387</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a></p>
 
-<p class="pt-ixsub" markdown="1">最好的人信心有时也软弱。<a href="{{ site.baseurl }}/petter/mark/9-22/#p626">626</a>. <a href="{{ site.baseurl }}/petter/mark/5-27b/#p278">278</a>. 1588. 1616</p>
+<p class="pt-ixsub" markdown="1">最好的人信心有时也软弱。<a href="{{ site.baseurl }}/petter/mark/9-22/#p626">626</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p278">278</a>. 1588. 1616</p>
 
-<p class="pt-ixsub" markdown="1">承认信仰。<a href="{{ site.baseurl }}/petter/mark/8-29b/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. 1090</p>
+<p class="pt-ixsub" markdown="1">承认信仰。<a href="{{ site.baseurl }}/petter/mark/8-29/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. 1090</p>
 
-<p class="pt-ixsub" markdown="1">祷告是信心的果效。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24b/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
+<p class="pt-ixsub" markdown="1">祷告是信心的果效。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
 
 <p class="pt-ixsub" markdown="1">认识律法是信心的预备。1016</p>
 
 <p class="pt-ixsub" markdown="1">受教的心是通往信心的好台阶。1015</p>
 
-<p class="pt-ixsub" markdown="1">信心是什么。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">信心是什么。<a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">信心的组成部分。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">信心的组成部分。<a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">信心的程度。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">信心的程度。<a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">信心的必要。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. 1627</p>
+<p class="pt-ixsub" markdown="1">信心的必要。<a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. 1627</p>
 
-<p class="pt-ixsub" markdown="1">信心的记号。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a>. 1017. 1628. 1629</p>
+<p class="pt-ixsub" markdown="1">信心的记号。<a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a>. 1017. 1628. 1629</p>
 
-<p class="pt-ixsub" markdown="1">得着信心的途径。<a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/5-34/#p286">286</a></p>
+<p class="pt-ixsub" markdown="1">得着信心的途径。<a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/5-34/#p286">286</a></p>
 
-<p class="pt-ixsub" markdown="1">增长信心的途径。<a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a></p>
+<p class="pt-ixsub" markdown="1">增长信心的途径。<a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a></p>
 
-<p class="pt-ixsub" markdown="1">信心的拦阻。<a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a>. 1517.</p>
+<p class="pt-ixsub" markdown="1">信心的拦阻。<a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a>. 1517.</p>
 
-<p class="pt-ixsub" markdown="1">信心的对象。<a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a></p>
+<p class="pt-ixsub" markdown="1">信心的对象。<a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a></p>
 
 <p class="pt-ixsub" markdown="1">没有信心就没有赦罪。<a href="{{ site.baseurl }}/petter/mark/2-5/#p98">98</a></p>
 
@@ -1515,7 +1515,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信心的能力。<a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p277">277</a>. <a href="{{ site.baseurl }}/petter/mark/7-28/#p452">452</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p629">629</a>. <a href="{{ site.baseurl }}/petter/mark/10-48/#p806">806</a></p>
 
-<p class="pt-ixsub" markdown="1">信心不是靠肉身出生传承的。<a href="{{ site.baseurl }}/petter/mark/3-19b/#p161">161</a>. <a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a></p>
+<p class="pt-ixsub" markdown="1">信心不是靠肉身出生传承的。<a href="{{ site.baseurl }}/petter/mark/3-19/#p161">161</a>. <a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a></p>
 
 <p class="pt-ixsub" markdown="1">信心必结果子。<a href="{{ site.baseurl }}/petter/mark/5-27/#p277">277</a>. <a href="{{ site.baseurl }}/petter/mark/6-53/#p388">388</a></p>
 
@@ -1527,7 +1527,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神为何容许信心受攻击。<a href="{{ site.baseurl }}/petter/mark/5-35/#p287">287</a></p>
 
-<p class="pt-ixsub" markdown="1">基督乐意帮助软弱的信心。<a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a></p>
+<p class="pt-ixsub" markdown="1">基督乐意帮助软弱的信心。<a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a></p>
 
 <p class="pt-ixsub" markdown="1">信心何时软弱。<a href="{{ site.baseurl }}/petter/mark/6-35/#p359">359</a></p>
 
@@ -1535,7 +1535,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神以诸多试炼操练信心。<a href="{{ site.baseurl }}/petter/mark/7-27/#p447">447</a></p>
 
-<p class="pt-ixsub" markdown="1">信心与谦卑相伴。<a href="{{ site.baseurl }}/petter/mark/7-27b/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">信心与谦卑相伴。<a href="{{ site.baseurl }}/petter/mark/7-27/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixsub" markdown="1">苦难使信心增长。<a href="{{ site.baseurl }}/petter/mark/7-28/#p453">453</a></p>
 
@@ -1545,9 +1545,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信心与为罪忧伤相连。<a href="{{ site.baseurl }}/petter/mark/9-24/#p631">631</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a></p>
 
-<p class="pt-ixsub" markdown="1">信心与某种程度的不信并非不能相容。<a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">信心与某种程度的不信并非不能相容。<a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
-<p class="pt-ixsub" markdown="1">信心是基督徒的特质。<a href="{{ site.baseurl }}/petter/mark/9-42b/#p675">675</a></p>
+<p class="pt-ixsub" markdown="1">信心是基督徒的特质。<a href="{{ site.baseurl }}/petter/mark/9-42/#p675">675</a></p>
 
 <p class="pt-ixsub" markdown="1">信心相信看不见的事。<a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a></p>
 
@@ -1571,7 +1571,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信心使我们能成就神所召我们去做的事。<a href="{{ site.baseurl }}/petter/mark/11-23/#p858">858</a></p>
 
-<p class="pt-ixsub" markdown="1">信心与某种疑惑可以并存。<a href="{{ site.baseurl }}/petter/mark/11-23b/#p860">860</a></p>
+<p class="pt-ixsub" markdown="1">信心与某种疑惑可以并存。<a href="{{ site.baseurl }}/petter/mark/11-23/#p860">860</a></p>
 
 <p class="pt-ixsub" markdown="1">信心把基督领受归己。1024</p>
 
@@ -1625,7 +1625,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">关于逃避的提醒。1109</p>
 
-<p class="pt-ixsub" markdown="1">逼迫之时逃避是合法的。<a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p145">145</a></p>
+<p class="pt-ixsub" markdown="1">逼迫之时逃避是合法的。<a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p145">145</a></p>
 
 <p class="pt-ixterm" markdown="1">愚妄。</p>
 
@@ -1655,7 +1655,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">节俭。</p>
 
-<p class="pt-ixsub" markdown="1">节俭是一项本分。<a href="{{ site.baseurl }}/petter/mark/6-41b/#p368">368</a></p>
+<p class="pt-ixsub" markdown="1">节俭是一项本分。<a href="{{ site.baseurl }}/petter/mark/6-41/#p368">368</a></p>
 
 <p class="pt-ixterm" markdown="1">丧葬。</p>
 
@@ -1665,7 +1665,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">得利。</p>
 
-<p class="pt-ixsub" markdown="1">以不正当手段得利就是偷窃。<a href="{{ site.baseurl }}/petter/mark/11-17d/#p845">845</a></p>
+<p class="pt-ixsub" markdown="1">以不正当手段得利就是偷窃。<a href="{{ site.baseurl }}/petter/mark/11-17/#p845">845</a></p>
 
 <p class="pt-ixterm" markdown="1">世代。</p>
 
@@ -1677,7 +1677,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督来也是为外邦人的益处。<a href="{{ site.baseurl }}/petter/mark/7-25/#p441">441</a></p>
 
-<p class="pt-ixsub" markdown="1">外邦人蒙召乃是神的旨意。<a href="{{ site.baseurl }}/petter/mark/11-17b/#p843">843</a></p>
+<p class="pt-ixsub" markdown="1">外邦人蒙召乃是神的旨意。<a href="{{ site.baseurl }}/petter/mark/11-17/#p843">843</a></p>
 
 <p class="pt-ixsub" markdown="1">外邦人的蒙召。1129</p>
 
@@ -1697,7 +1697,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">最不求荣耀的人，往往得着最多。<a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">基督的荣耀。1408，1410，<a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>，<a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a>，<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a></p>
+<p class="pt-ixsub" markdown="1">基督的荣耀。1408，1410，<a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>，<a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a>，<a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a></p>
 
 <p class="pt-ixsub" markdown="1">基督*的*再来之荣耀。1412</p>
 
@@ -1725,9 +1725,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神如何启示自己。<a href="{{ site.baseurl }}/petter/mark/9-7/#p583">583</a>，976</p>
 
-<p class="pt-ixsub" markdown="1">神对人的爱。<a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a>，<a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a>，1229，1242，1280，1550</p>
+<p class="pt-ixsub" markdown="1">神对人的爱。<a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a>，<a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a>，1229，1242，1280，1550</p>
 
-<p class="pt-ixsub" markdown="1">神对基督的爱。<a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a></p>
+<p class="pt-ixsub" markdown="1">神对基督的爱。<a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a></p>
 
 <p class="pt-ixsub" markdown="1">神的忍耐。<a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a>，907，1076</p>
 
@@ -1753,9 +1753,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">善行。</p>
 
-<p class="pt-ixsub" markdown="1">行善的人必得永生。<a href="{{ site.baseurl }}/petter/mark/10-21c/#p746">746</a></p>
+<p class="pt-ixsub" markdown="1">行善的人必得永生。<a href="{{ site.baseurl }}/petter/mark/10-21/#p746">746</a></p>
 
-<p class="pt-ixsub" markdown="1">行善时仰望赏赐是正当的。<a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a></p>
+<p class="pt-ixsub" markdown="1">行善时仰望赏赐是正当的。<a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a></p>
 
 <p class="pt-ixterm" markdown="1">福音。1200，1624</p>
 
@@ -1775,17 +1775,17 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">何时适于听福音。<a href="{{ site.baseurl }}/petter/mark/4-2/#p187">187</a></p>
 
-<p class="pt-ixsub" markdown="1">福音的教义是隐藏的。<a href="{{ site.baseurl }}/petter/mark/4-11b/#p193">193</a>. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a> <a href="{{ site.baseurl }}/petter/mark/8-32/#p526">526</a></p>
+<p class="pt-ixsub" markdown="1">福音的教义是隐藏的。<a href="{{ site.baseurl }}/petter/mark/4-11/#p193">193</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a> <a href="{{ site.baseurl }}/petter/mark/8-32/#p526">526</a></p>
 
 <p class="pt-ixsub" markdown="1">魔鬼与人听福音为敌。<a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a></p>
 
 <p class="pt-ixsub" markdown="1">神以收回福音惩罚藐视福音之罪。<a href="{{ site.baseurl }}/petter/mark/5-18/#p263">263</a>. <a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a></p>
 
-<p class="pt-ixsub" markdown="1">福音的真实。<a href="{{ site.baseurl }}/petter/mark/6-12b/#p323">323</a>. 1306</p>
+<p class="pt-ixsub" markdown="1">福音的真实。<a href="{{ site.baseurl }}/petter/mark/6-12/#p323">323</a>. 1306</p>
 
 <p class="pt-ixsub" markdown="1">听福音必须明白。<a href="{{ site.baseurl }}/petter/mark/7-14/#p419">419</a></p>
 
-<p class="pt-ixsub" markdown="1">福音当受珍重。<a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">福音当受珍重。<a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixsub" markdown="1">得享福音之福。1088</p>
 
@@ -1797,7 +1797,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">治理者。</p>
 
-<p class="pt-ixsub" markdown="1">治理者不可容让罪恶。<a href="{{ site.baseurl }}/petter/mark/8-33b/#p529">529</a></p>
+<p class="pt-ixsub" markdown="1">治理者不可容让罪恶。<a href="{{ site.baseurl }}/petter/mark/8-33/#p529">529</a></p>
 
 <p class="pt-ixterm" markdown="1">恩典。</p>
 
@@ -1821,11 +1821,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">增长恩典的途径。<a href="{{ site.baseurl }}/petter/mark/4-30/#p236">236</a></p>
 
-<p class="pt-ixsub" markdown="1">滥用恩典的途径，加重定罪。<a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">滥用恩典的途径，加重定罪。<a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
 <p class="pt-ixsub" markdown="1">恩典的途径是白白赐下的。<a href="{{ site.baseurl }}/petter/mark/6-53/#p387">387</a></p>
 
-<p class="pt-ixsub" markdown="1">恩典不藉肉身出生传承。<a href="{{ site.baseurl }}/petter/mark/8-38c/#p556">556</a></p>
+<p class="pt-ixsub" markdown="1">恩典不藉肉身出生传承。<a href="{{ site.baseurl }}/petter/mark/8-38/#p556">556</a></p>
 
 <p class="pt-ixterm" markdown="1">大人物。</p>
 
@@ -1859,13 +1859,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">当专心听道 983</p>
 
-<p class="pt-ixsub" markdown="1">最好的人也懈怠 <a href="{{ site.baseurl }}/petter/mark/10-22b/#p753">753</a></p>
+<p class="pt-ixsub" markdown="1">最好的人也懈怠 <a href="{{ site.baseurl }}/petter/mark/10-22/#p753">753</a></p>
 
 <p class="pt-ixsub" markdown="1">怎样明白地听道 <a href="{{ site.baseurl }}/petter/mark/7-14/#p419">419</a></p>
 
-<p class="pt-ixsub" markdown="1">恶人听道 <a href="{{ site.baseurl }}/petter/mark/6-20b/#p340">340</a></p>
+<p class="pt-ixsub" markdown="1">恶人听道 <a href="{{ site.baseurl }}/petter/mark/6-20/#p340">340</a></p>
 
-<p class="pt-ixsub" markdown="1">怎样听道得救 <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a></p>
+<p class="pt-ixsub" markdown="1">怎样听道得救 <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a></p>
 
 <p class="pt-ixsub" markdown="1">听道是悔改的途径 <a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
@@ -1881,11 +1881,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">心硬使人听道无益 <a href="{{ site.baseurl }}/petter/mark/4-15/#p202">202</a></p>
 
-<p class="pt-ixsub" markdown="1">魔鬼怎样拦阻听道者 <a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a>. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">魔鬼怎样拦阻听道者 <a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a>. <a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
-<p class="pt-ixsub" markdown="1">有的如石头地 <a href="{{ site.baseurl }}/petter/mark/4-15b/#p206">206</a></p>
+<p class="pt-ixsub" markdown="1">有的如石头地 <a href="{{ site.baseurl }}/petter/mark/4-15/#p206">206</a></p>
 
-<p class="pt-ixsub" markdown="1">有的暂时信 <a href="{{ site.baseurl }}/petter/mark/4-15b/#p206">206</a></p>
+<p class="pt-ixsub" markdown="1">有的暂时信 <a href="{{ site.baseurl }}/petter/mark/4-15/#p206">206</a></p>
 
 <p class="pt-ixsub" markdown="1">好的听道者 <a href="{{ site.baseurl }}/petter/mark/4-20/#p220">220</a>. <a href="{{ site.baseurl }}/petter/mark/4-20/#p221">221</a></p>
 
@@ -1901,17 +1901,17 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">罪使心刚硬 1425</p>
 
-<p class="pt-ixsub" markdown="1">心硬是罪 <a href="{{ site.baseurl }}/petter/mark/3-5b/#p139">139</a></p>
+<p class="pt-ixsub" markdown="1">心硬是罪 <a href="{{ site.baseurl }}/petter/mark/3-5/#p139">139</a></p>
 
 <p class="pt-ixsub" markdown="1">心硬是<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[审判]</span>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
-<p class="pt-ixsub" markdown="1">最好的人心有时也刚硬 <a href="{{ site.baseurl }}/petter/mark/6-51/#p386">386</a>. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a></p>
+<p class="pt-ixsub" markdown="1">最好的人心有时也刚硬 <a href="{{ site.baseurl }}/petter/mark/6-51/#p386">386</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a></p>
 
 <p class="pt-ixsub" markdown="1">心的败坏 <a href="{{ site.baseurl }}/petter/mark/7-20/#p428">428</a></p>
 
 <p class="pt-ixsub" markdown="1">怎样使心得洁净 <a href="{{ site.baseurl }}/petter/mark/7-21/#p429">429</a></p>
 
-<p class="pt-ixsub" markdown="1">医治心硬之法 <a href="{{ site.baseurl }}/petter/mark/8-17b/#p492">492</a></p>
+<p class="pt-ixsub" markdown="1">医治心硬之法 <a href="{{ site.baseurl }}/petter/mark/8-17/#p492">492</a></p>
 
 <p class="pt-ixsub" markdown="1">人心难知 1299</p>
 
@@ -1927,9 +1927,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">天国</p>
 
-<p class="pt-ixsub" markdown="1">寻求天国的人今生必不缺乏 <a href="{{ site.baseurl }}/petter/mark/6-41b/#p367">367</a></p>
+<p class="pt-ixsub" markdown="1">寻求天国的人今生必不缺乏 <a href="{{ site.baseurl }}/petter/mark/6-41/#p367">367</a></p>
 
-<p class="pt-ixsub" markdown="1">天国的美好 <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a>. <a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a>. <a href="{{ site.baseurl }}/petter/mark/9-43c/#p681">681</a>.</p>
+<p class="pt-ixsub" markdown="1">天国的美好 <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a>. <a href="{{ site.baseurl }}/petter/mark/9-43/#p681">681</a>.</p>
 
 <p class="pt-ixsub" markdown="1">天国的荣耀 <a href="{{ site.baseurl }}/petter/mark/9-5/#p576">576</a></p>
 
@@ -1937,11 +1937,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">圣徒在那里必彼此相认。<a href="{{ site.baseurl }}/petter/mark/9-5/#p578">578</a></p>
 
-<p class="pt-ixsub" markdown="1">当如何寻求天国。<a href="{{ site.baseurl }}/petter/mark/9-5b/#p579">579</a></p>
+<p class="pt-ixsub" markdown="1">当如何寻求天国。<a href="{{ site.baseurl }}/petter/mark/9-5/#p579">579</a></p>
 
-<p class="pt-ixsub" markdown="1">天国的永恒。<a href="{{ site.baseurl }}/petter/mark/9-43c/#p682">682</a></p>
+<p class="pt-ixsub" markdown="1">天国的永恒。<a href="{{ site.baseurl }}/petter/mark/9-43/#p682">682</a></p>
 
-<p class="pt-ixsub" markdown="1">何人得进天国。<a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a></p>
+<p class="pt-ixsub" markdown="1">何人得进天国。<a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a></p>
 
 <p class="pt-ixsub" markdown="1">天上荣耀的不同等次。<a href="{{ site.baseurl }}/petter/mark/10-40/#p791">791</a></p>
 
@@ -1957,9 +1957,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">地狱。</p>
 
-<p class="pt-ixsub" markdown="1">地狱里刑罚的等次。<a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">地狱里刑罚的等次。<a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
-<p class="pt-ixsub" markdown="1">地狱的刑罚。<a href="{{ site.baseurl }}/petter/mark/9-42c/#p677">677</a>。<a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a>。<a href="{{ site.baseurl }}/petter/mark/9-43e/#p686">686</a>。1264</p>
+<p class="pt-ixsub" markdown="1">地狱的刑罚。<a href="{{ site.baseurl }}/petter/mark/9-42/#p677">677</a>。<a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a>。<a href="{{ site.baseurl }}/petter/mark/9-43/#p686">686</a>。1264</p>
 
 <p class="pt-ixsub" markdown="1">地狱是罪的果子。1043。1044</p>
 
@@ -2013,13 +2013,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督的降卑。1468。1480</p>
 
-<p class="pt-ixterm" markdown="1">谦卑。<a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a>。<a href="{{ site.baseurl }}/petter/mark/7-27b/#p451">451</a>。<a href="{{ site.baseurl }}/petter/mark/9-35/#p655">655</a>。<a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
+<p class="pt-ixterm" markdown="1">谦卑。<a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a>。<a href="{{ site.baseurl }}/petter/mark/7-27/#p451">451</a>。<a href="{{ site.baseurl }}/petter/mark/9-35/#p655">655</a>。<a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
 
 <p class="pt-ixsub" markdown="1">基督安慰谦卑的人。<a href="{{ site.baseurl }}/petter/mark/5-31/#p284">284</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
 
 <p class="pt-ixsub" markdown="1">基督的谦卑。<a href="{{ site.baseurl }}/petter/mark/8-23/#p496">496</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p797">797</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a>. 1389. 1417</p>
 
-<p class="pt-ixsub" markdown="1">谦卑与信心相连。<a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">谦卑与信心相连。<a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixsub" markdown="1">得着谦卑的途径。<a href="{{ site.baseurl }}/petter/mark/7-28/#p452">452</a></p>
 
@@ -2027,17 +2027,17 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">谦卑是通往真尊荣之路。<a href="{{ site.baseurl }}/petter/mark/9-35/#p654">654</a></p>
 
-<p class="pt-ixsub" markdown="1">谦卑的特征。<a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>. <a href="{{ site.baseurl }}/petter/mark/9-42b/#p674">674</a></p>
+<p class="pt-ixsub" markdown="1">谦卑的特征。<a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p674">674</a></p>
 
 <p class="pt-ixterm" markdown="1">假冒为善的人。1368. 1401</p>
 
-<p class="pt-ixsub" markdown="1">以冠冕堂皇的借口掩饰己罪。<a href="{{ site.baseurl }}/petter/mark/11-17d/#p845">845</a>. 1216. 1517</p>
+<p class="pt-ixsub" markdown="1">以冠冕堂皇的借口掩饰己罪。<a href="{{ site.baseurl }}/petter/mark/11-17/#p845">845</a>. 1216. 1517</p>
 
-<p class="pt-ixsub" markdown="1">在宗教表白上走得很远。1016. <a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p394">394</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p337">337</a></p>
+<p class="pt-ixsub" markdown="1">在宗教表白上走得很远。1016. <a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p394">394</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p337">337</a></p>
 
 <p class="pt-ixsub" markdown="1">以宗教为罪的遮盖。1042. 945</p>
 
-<p class="pt-ixsub" markdown="1">他们的悲惨。<a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">他们的悲惨。<a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixsub" markdown="1">止步于外表的顺从。<a href="{{ site.baseurl }}/petter/mark/10-19/#p735">735</a></p>
 
@@ -2057,13 +2057,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">照人的吩咐事奉神。<a href="{{ site.baseurl }}/petter/mark/7-7/#p400">400</a></p>
 
-<p class="pt-ixsub" markdown="1">他们的外表只是一时的。<a href="{{ site.baseurl }}/petter/mark/4-17/#p209">209</a>. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p213">213</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p158">158</a></p>
+<p class="pt-ixsub" markdown="1">他们的外表只是一时的。<a href="{{ site.baseurl }}/petter/mark/4-17/#p209">209</a>. <a href="{{ site.baseurl }}/petter/mark/4-17/#p213">213</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p158">158</a></p>
 
 <p class="pt-ixsub" markdown="1">好论断人。<a href="{{ site.baseurl }}/petter/mark/2-23/#p126">126</a></p>
 
-<p class="pt-ixsub" markdown="1">教会中从不缺少假冒为善的人。<a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a> <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">教会中从不缺少假冒为善的人。<a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a> <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
-<p class="pt-ixsub" markdown="1">苦难是他们的绊脚石。<a href="{{ site.baseurl }}/petter/mark/4-17b/#p212">212</a></p>
+<p class="pt-ixsub" markdown="1">苦难是他们的绊脚石。<a href="{{ site.baseurl }}/petter/mark/4-17/#p212">212</a></p>
 
 <p class="pt-ixsub" markdown="1">极力维护旧有习俗。1460. 1461</p>
 
@@ -2089,19 +2089,19 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">无知是谬误的根源。<a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>. <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
 
-<p class="pt-ixsub" markdown="1">无知是神的审判。<a href="{{ site.baseurl }}/petter/mark/4-11c/#p195">195</a></p>
+<p class="pt-ixsub" markdown="1">无知是神的审判。<a href="{{ site.baseurl }}/petter/mark/4-11/#p195">195</a></p>
 
-<p class="pt-ixsub" markdown="1">无知未必总能借着道得医治。<a href="{{ site.baseurl }}/petter/mark/4-11c/#p196">196</a></p>
+<p class="pt-ixsub" markdown="1">无知未必总能借着道得医治。<a href="{{ site.baseurl }}/petter/mark/4-11/#p196">196</a></p>
 
 <p class="pt-ixsub" markdown="1">无知讥诮美善之事。<a href="{{ site.baseurl }}/petter/mark/4-11/#p192">192</a></p>
 
 <p class="pt-ixsub" markdown="1">无知是我们与生俱来的。 <a href="{{ site.baseurl }}/petter/mark/6-51/#p385">385</a>. <a href="{{ site.baseurl }}/petter/mark/8-16/#p485">485</a></p>
 
-<p class="pt-ixsub" markdown="1">承认自己无知不当以为羞耻。 <a href="{{ site.baseurl }}/petter/mark/7-15/#p420">420</a>. <a href="{{ site.baseurl }}/petter/mark/9-30b/#p645">645</a></p>
+<p class="pt-ixsub" markdown="1">承认自己无知不当以为羞耻。 <a href="{{ site.baseurl }}/petter/mark/7-15/#p420">420</a>. <a href="{{ site.baseurl }}/petter/mark/9-30/#p645">645</a></p>
 
-<p class="pt-ixsub" markdown="1">智慧人在属灵的事上无知。 <a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a></p>
+<p class="pt-ixsub" markdown="1">智慧人在属灵的事上无知。 <a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a></p>
 
-<p class="pt-ixsub" markdown="1">基督能医治无知。 <a href="{{ site.baseurl }}/petter/mark/8-24/#p499">499</a>. <a href="{{ site.baseurl }}/petter/mark/10-51/#p809">809</a>. <a href="{{ site.baseurl }}/petter/mark/11-18d/#p850">850</a></p>
+<p class="pt-ixsub" markdown="1">基督能医治无知。 <a href="{{ site.baseurl }}/petter/mark/8-24/#p499">499</a>. <a href="{{ site.baseurl }}/petter/mark/10-51/#p809">809</a>. <a href="{{ site.baseurl }}/petter/mark/11-18/#p850">850</a></p>
 
 <p class="pt-ixsub" markdown="1">不可任凭别人留在无知之中。 <a href="{{ site.baseurl }}/petter/mark/10-18/#p730">730</a></p>
 
@@ -2117,11 +2117,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">喜乐。</p>
 
-<p class="pt-ixsub" markdown="1">何为真诚的喜乐。 <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixsub" markdown="1">何为真诚的喜乐。 <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixsub" markdown="1">天上的喜乐。 1283. <a href="{{ site.baseurl }}/petter/mark/9-5/#p577">577</a></p>
 
-<p class="pt-ixsub" markdown="1">因神所设的典章而喜乐。 <a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixsub" markdown="1">因神所设的典章而喜乐。 <a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixterm" markdown="1">乱伦。 <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>.</p>
 
@@ -2137,9 +2137,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">婴孩。</p>
 
-<p class="pt-ixsub" markdown="1">教会中的婴孩属于神*的*国。 <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a></p>
+<p class="pt-ixsub" markdown="1">教会中的婴孩属于神*的*国。 <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a></p>
 
-<p class="pt-ixsub" markdown="1">婴孩有受洗礼的权利。 <a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a></p>
+<p class="pt-ixsub" markdown="1">婴孩有受洗礼的权利。 <a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a></p>
 
 <p class="pt-ixterm" markdown="1">不信。</p>
 
@@ -2147,7 +2147,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">不信的危险。 892</p>
 
-<p class="pt-ixterm" markdown="1">软弱。 <a href="{{ site.baseurl }}/petter/mark/10-32b/#p777">777</a></p>
+<p class="pt-ixterm" markdown="1">软弱。 <a href="{{ site.baseurl }}/petter/mark/10-32/#p777">777</a></p>
 
 <p class="pt-ixsub" markdown="1">基督洞悉我们的软弱。 1287</p>
 
@@ -2163,7 +2163,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">饶恕伤害的动因。 <a href="{{ site.baseurl }}/petter/mark/11-25/#p867">867</a></p>
 
-<p class="pt-ixsub" markdown="1">饶恕别人的伤害，是蒙神赦免之道。 <a href="{{ site.baseurl }}/petter/mark/11-25b/#p870">870</a>. <a href="{{ site.baseurl }}/petter/mark/11-25d/#p872">872</a></p>
+<p class="pt-ixsub" markdown="1">饶恕别人的伤害，是蒙神赦免之道。 <a href="{{ site.baseurl }}/petter/mark/11-25/#p870">870</a>. <a href="{{ site.baseurl }}/petter/mark/11-25/#p872">872</a></p>
 
 <p class="pt-ixsub" markdown="1">伤害如何加在基督身上。 1254</p>
 
@@ -2179,7 +2179,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">意图。</p>
 
-<p class="pt-ixsub" markdown="1">良善的意图不能为不合法的行为开脱。<a href="{{ site.baseurl }}/petter/mark/8-33/#p528">528</a>. <a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">良善的意图不能为不合法的行为开脱。<a href="{{ site.baseurl }}/petter/mark/8-33/#p528">528</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
 <p class="pt-ixterm" markdown="1">代求。</p>
 
@@ -2209,7 +2209,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">末日的审判。1371</p>
 
-<p class="pt-ixsub" markdown="1">审判已有定日。<a href="{{ site.baseurl }}/petter/mark/6-11c/#p319">319</a></p>
+<p class="pt-ixsub" markdown="1">审判已有定日。<a href="{{ site.baseurl }}/petter/mark/6-11/#p319">319</a></p>
 
 <p class="pt-ixsub" markdown="1">神的审判与人的审判不同。1052</p>
 
@@ -2237,7 +2237,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">国度。</p>
 
-<p class="pt-ixsub" markdown="1">基督的国度。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a>. 1564</p>
+<p class="pt-ixsub" markdown="1">基督的国度。<a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a>. 1564</p>
 
 <p class="pt-ixsub" markdown="1">基督*的*国度永存。1027</p>
 
@@ -2257,7 +2257,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒有时也违背知识而犯罪。1422</p>
 
-<p class="pt-ixsub" markdown="1">魔鬼与认识基督为敌。<a href="{{ site.baseurl }}/petter/mark/6-14c/#p329">329</a></p>
+<p class="pt-ixsub" markdown="1">魔鬼与认识基督为敌。<a href="{{ site.baseurl }}/petter/mark/6-14/#p329">329</a></p>
 
 <p class="pt-ixsub" markdown="1">敬虔人与恶人违背知识而犯罪的分别。1422</p>
 
@@ -2315,7 +2315,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">慷慨施舍。1559</p>
 
-<p class="pt-ixsub" markdown="1">施舍是善行。<a href="{{ site.baseurl }}/petter/mark/10-21d/#p747">747</a></p>
+<p class="pt-ixsub" markdown="1">施舍是善行。<a href="{{ site.baseurl }}/petter/mark/10-21/#p747">747</a></p>
 
 <p class="pt-ixsub" markdown="1">施舍蒙神喜悦。1219. 1220</p>
 
@@ -2327,13 +2327,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">生命的无常。961. 1164</p>
 
-<p class="pt-ixsub" markdown="1">为基督舍命之难。<a href="{{ site.baseurl }}/petter/mark/8-34e/#p542">542</a></p>
+<p class="pt-ixsub" markdown="1">为基督舍命之难。<a href="{{ site.baseurl }}/petter/mark/8-34/#p542">542</a></p>
 
 <p class="pt-ixsub" markdown="1">爱惜性命过于基督的危险。<a href="{{ site.baseurl }}/petter/mark/8-35/#p543">543</a></p>
 
 <p class="pt-ixsub" markdown="1">甘愿为基督舍弃性命是我们的本分。<a href="{{ site.baseurl }}/petter/mark/8-35/#p544">544</a></p>
 
-<p class="pt-ixsub" markdown="1">为基督丧掉生命的益处。<a href="{{ site.baseurl }}/petter/mark/8-35/#p545">545</a>. <a href="{{ site.baseurl }}/petter/mark/8-35b/#p546">546</a></p>
+<p class="pt-ixsub" markdown="1">为基督丧掉生命的益处。<a href="{{ site.baseurl }}/petter/mark/8-35/#p545">545</a>. <a href="{{ site.baseurl }}/petter/mark/8-35/#p546">546</a></p>
 
 <p class="pt-ixsub" markdown="1">基督徒应当爱惜生命。1111</p>
 
@@ -2345,7 +2345,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神的忍耐宽容。<a href="{{ site.baseurl }}/petter/mark/6-27/#p350">350</a></p>
 
-<p class="pt-ixsub" markdown="1">基督的忍耐宽容。<a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">基督的忍耐宽容。<a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixterm" markdown="1">主的晚餐。</p>
 
@@ -2387,11 +2387,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">探望是爱的一种表达。<a href="{{ site.baseurl }}/petter/mark/3-29/#p176">176</a></p>
 
-<p class="pt-ixsub" markdown="1">恶人有时也爱神*的*仆人。<a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">恶人有时也爱神*的*仆人。<a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
-<p class="pt-ixsub" markdown="1">基督的爱。<a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a>. <a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a>. 1311. 1332. 1575. 1576. 1600</p>
+<p class="pt-ixsub" markdown="1">基督的爱。<a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a>. <a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a>. 1311. 1332. 1575. 1576. 1600</p>
 
-<p class="pt-ixsub" markdown="1">神的爱。<a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a>. 1229. 1242. 1280</p>
+<p class="pt-ixsub" markdown="1">神的爱。<a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a>. 1229. 1242. 1280</p>
 
 <p class="pt-ixsub" markdown="1">对儿女的爱。<a href="{{ site.baseurl }}/petter/mark/10-16/#p725">725</a>. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
@@ -2405,7 +2405,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">哪里有真爱，哪里就有殷勤。<a href="{{ site.baseurl }}/petter/mark/2-1/#p96">96</a></p>
 
-<p class="pt-ixsub" markdown="1">爱邻舍。<a href="{{ site.baseurl }}/petter/mark/10-21b/#p744">744</a></p>
+<p class="pt-ixsub" markdown="1">爱邻舍。<a href="{{ site.baseurl }}/petter/mark/10-21/#p744">744</a></p>
 
 <p class="pt-ixsub" markdown="1">爱是当归给基督的。<a href="{{ site.baseurl }}/petter/mark/11-10/#p823">823</a></p>
 
@@ -2455,7 +2455,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">爱基督徒。<a href="{{ site.baseurl }}/petter/mark/9-37/#p660">660</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p669">669</a></p>
 
-<p class="pt-ixsub" markdown="1">这爱必得赏赐。<a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a>. <a href="{{ site.baseurl }}/petter/mark/9-41b/#p671">671</a></p>
+<p class="pt-ixsub" markdown="1">这爱必得赏赐。<a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p671">671</a></p>
 
 <p class="pt-ixsub" markdown="1">爱罪使人瞎眼。1262</p>
 
@@ -2513,7 +2513,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">人生来是奴仆。<a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a></p>
 
-<p class="pt-ixsub" markdown="1">人生来是悲惨的。<a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a>。<a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a></p>
+<p class="pt-ixsub" markdown="1">人生来是悲惨的。<a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a>。<a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a></p>
 
 <p class="pt-ixsub" markdown="1">人生来是有罪的。<a href="{{ site.baseurl }}/petter/mark/9-30/#p643">643</a>。1370</p>
 
@@ -2525,7 +2525,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">婚姻的目的。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">父母在婚姻上的权柄。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p409">409</a>。<a href="{{ site.baseurl }}/petter/mark/10-6/#p709">709</a></p>
+<p class="pt-ixsub" markdown="1">父母在婚姻上的权柄。<a href="{{ site.baseurl }}/petter/mark/7-10/#p409">409</a>。<a href="{{ site.baseurl }}/petter/mark/10-6/#p709">709</a></p>
 
 <p class="pt-ixsub" markdown="1">乱伦的婚姻不合律法。<a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>。<a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a></p>
 
@@ -2533,7 +2533,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">婚姻的古老。<a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a></p>
 
-<p class="pt-ixsub" markdown="1">婚姻的设立者。<a href="{{ site.baseurl }}/petter/mark/10-5b/#p705">705</a>。<a href="{{ site.baseurl }}/petter/mark/10-8/#p711">711</a></p>
+<p class="pt-ixsub" markdown="1">婚姻的设立者。<a href="{{ site.baseurl }}/petter/mark/10-5/#p705">705</a>。<a href="{{ site.baseurl }}/petter/mark/10-8/#p711">711</a></p>
 
 <p class="pt-ixsub" markdown="1">夫妻如何成为一体。<a href="{{ site.baseurl }}/petter/mark/10-7/#p710">710</a></p>
 
@@ -2579,7 +2579,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">祷告是得怜悯的途径。<a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a></p>
 
-<p class="pt-ixsub" markdown="1">我们当存怜悯。 <a href="{{ site.baseurl }}/petter/mark/9-20/#p622">622</a>. <a href="{{ site.baseurl }}/petter/mark/9-36b/#p659">659</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p668">668</a></p>
+<p class="pt-ixsub" markdown="1">我们当存怜悯。 <a href="{{ site.baseurl }}/petter/mark/9-20/#p622">622</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p659">659</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p668">668</a></p>
 
 <p class="pt-ixsub" markdown="1">我们当使他人知晓。 <a href="{{ site.baseurl }}/petter/mark/5-18/#p265">265</a></p>
 
@@ -2589,9 +2589,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">心思。</p>
 
-<p class="pt-ixsub" markdown="1">属地的心思妨碍属灵之事。 <a href="{{ site.baseurl }}/petter/mark/8-33d/#p533">533</a></p>
+<p class="pt-ixsub" markdown="1">属地的心思妨碍属灵之事。 <a href="{{ site.baseurl }}/petter/mark/8-33/#p533">533</a></p>
 
-<p class="pt-ixterm" markdown="1">传道人。 <a href="{{ site.baseurl }}/petter/mark/10-1/#p695">695</a>. 1106. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p757">757</a>. 1621. 1622</p>
+<p class="pt-ixterm" markdown="1">传道人。 <a href="{{ site.baseurl }}/petter/mark/10-1/#p695">695</a>. 1106. <a href="{{ site.baseurl }}/petter/mark/10-23/#p757">757</a>. 1621. 1622</p>
 
 <p class="pt-ixsub" markdown="1">传道人如今可否用比喻。 <a href="{{ site.baseurl }}/petter/mark/4-2/#p186">186</a></p>
 
@@ -2603,7 +2603,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恶人对传道人的恶意。 <a href="{{ site.baseurl }}/petter/mark/11-28/#p876">876</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人当看顾教会。 903 <a href="{{ site.baseurl }}/petter/mark/7-1/#p392">392</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p753">753</a>. 1051</p>
+<p class="pt-ixsub" markdown="1">传道人当看顾教会。 903 <a href="{{ site.baseurl }}/petter/mark/7-1/#p392">392</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p753">753</a>. 1051</p>
 
 <p class="pt-ixsub" markdown="1">传道人是神*的*仆人。 <a href="{{ site.baseurl }}/petter/mark/10-6/#p707">707</a></p>
 
@@ -2619,7 +2619,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">传道人的品格。 943</p>
 
-<p class="pt-ixsub" markdown="1">传道人当驳斥谬误。 <a href="{{ site.baseurl }}/petter/mark/9-12e/#p604">604</a>. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
+<p class="pt-ixsub" markdown="1">传道人当驳斥谬误。 <a href="{{ site.baseurl }}/petter/mark/9-12/#p604">604</a>. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
 <p class="pt-ixsub" markdown="1">会众当爱传道人。 <a href="{{ site.baseurl }}/petter/mark/9-15/#p609">609</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p660">660</a></p>
 
@@ -2633,11 +2633,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">传道人必须始终忠心。 <a href="{{ site.baseurl }}/petter/mark/9-50/#p692">692</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人必须保守和睦。 <a href="{{ site.baseurl }}/petter/mark/9-50b/#p693">693</a></p>
+<p class="pt-ixsub" markdown="1">传道人必须保守和睦。 <a href="{{ site.baseurl }}/petter/mark/9-50/#p693">693</a></p>
 
 <p class="pt-ixsub" markdown="1">会众的忘恩不当使传道人灰心。 <a href="{{ site.baseurl }}/petter/mark/8-22/#p493">493</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人当浅白施教。 <a href="{{ site.baseurl }}/petter/mark/7-19/#p426">426</a>. <a href="{{ site.baseurl }}/petter/mark/4-11c/#p195">195</a></p>
+<p class="pt-ixsub" markdown="1">传道人当浅白施教。 <a href="{{ site.baseurl }}/petter/mark/7-19/#p426">426</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p195">195</a></p>
 
 <p class="pt-ixsub" markdown="1">传道人的蒙召。 <a href="{{ site.baseurl }}/petter/mark/3-13/#p152">152</a>. <a href="{{ site.baseurl }}/petter/mark/1-2/#p5">5</a>.</p>
 
@@ -2671,9 +2671,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">传道人应避免轻浮。<a href="{{ site.baseurl }}/petter/mark/6-8/#p313">313</a></p>
 
-<p class="pt-ixsub" markdown="1">藐视传道人是可憎之罪。<a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>。<a href="{{ site.baseurl }}/petter/mark/6-11b/#p317">317</a></p>
+<p class="pt-ixsub" markdown="1">藐视传道人是可憎之罪。<a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>。<a href="{{ site.baseurl }}/petter/mark/6-11/#p317">317</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人常因忠心而受逼迫。<a href="{{ site.baseurl }}/petter/mark/4-27/#p232">232</a>。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a></p>
+<p class="pt-ixsub" markdown="1">传道人常因忠心而受逼迫。<a href="{{ site.baseurl }}/petter/mark/4-27/#p232">232</a>。<a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a></p>
 
 <p class="pt-ixsub" markdown="1">恶人有时也喜爱传道人。<a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a></p>
 
@@ -2681,7 +2681,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">传道人的罪有传染之害。1034</p>
 
-<p class="pt-ixsub" markdown="1">传道人应爱自己的羊群。<a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">传道人应爱自己的羊群。<a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
 <p class="pt-ixsub" markdown="1">传道人不可贪图高位。<a href="{{ site.baseurl }}/petter/mark/10-42/#p795">795</a>，<a href="{{ site.baseurl }}/petter/mark/10-43/#p796">796</a>。<a href="{{ site.baseurl }}/petter/mark/1-6/#p23">23</a>。<a href="{{ site.baseurl }}/petter/mark/1-41/#p90">90</a></p>
 
@@ -2699,9 +2699,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">传道人必须谦卑。<a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a></p>
 
-<p class="pt-ixsub" markdown="1">传道人应努力得人灵魂。<a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a>。<a href="{{ site.baseurl }}/petter/mark/1-17/#p59">59</a>。<a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
+<p class="pt-ixsub" markdown="1">传道人应努力得人灵魂。<a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a>。<a href="{{ site.baseurl }}/petter/mark/1-17/#p59">59</a>。<a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">基督装备传道人。<a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a></p>
+<p class="pt-ixsub" markdown="1">基督装备传道人。<a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a></p>
 
 <p class="pt-ixsub" markdown="1">传道人必须以正当方式施教。<a href="{{ site.baseurl }}/petter/mark/1-22/#p62">62</a></p>
 
@@ -2723,15 +2723,15 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们必须殷勤赴会领受圣职的服事。<a href="{{ site.baseurl }}/petter/mark/1-5/#p18">18</a>。<a href="{{ site.baseurl }}/petter/mark/1-9/#p27">27</a>。<a href="{{ site.baseurl }}/petter/mark/1-44/#p93">93</a>。<a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">圣职的尊贵。<a href="{{ site.baseurl }}/petter/mark/1-14/#p44">44</a>。<a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a>。<a href="{{ site.baseurl }}/petter/mark/6-11c/#p320">320</a>。909</p>
+<p class="pt-ixsub" markdown="1">圣职的尊贵。<a href="{{ site.baseurl }}/petter/mark/1-14/#p44">44</a>。<a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a>。<a href="{{ site.baseurl }}/petter/mark/6-11/#p320">320</a>。909</p>
 
 <p class="pt-ixsub" markdown="1">圣职不能被胜过。<a href="{{ site.baseurl }}/petter/mark/6-14/#p325">325</a></p>
 
 <p class="pt-ixsub" markdown="1">圣职是重大的工作。<a href="{{ site.baseurl }}/petter/mark/3-13/#p153">153</a></p>
 
-<p class="pt-ixsub" markdown="1">基督*的*劳苦于圣职。<a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a>。<a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>。<a href="{{ site.baseurl }}/petter/mark/9-50b/#p694">694</a>。1379</p>
+<p class="pt-ixsub" markdown="1">基督*的*劳苦于圣职。<a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a>。<a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>。<a href="{{ site.baseurl }}/petter/mark/9-50/#p694">694</a>。1379</p>
 
-<p class="pt-ixsub" markdown="1">圣职是神的典章。1229。<a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>。<a href="{{ site.baseurl }}/petter/mark/11-31b/#p882">882</a>。903</p>
+<p class="pt-ixsub" markdown="1">圣职是神的典章。1229。<a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>。<a href="{{ site.baseurl }}/petter/mark/11-31/#p882">882</a>。903</p>
 
 <p class="pt-ixsub" markdown="1">*施洗的约翰*圣职的尊贵。<a href="{{ site.baseurl }}/petter/mark/11-30/#p879">879</a></p>
 
@@ -2745,7 +2745,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督为何有时禁止传扬神迹。<a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
 
-<p class="pt-ixsub" markdown="1">使徒并非总能行神迹。<a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">使徒并非总能行神迹。<a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
 <p class="pt-ixsub" markdown="1">使徒有行神迹的恩赐。<a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a></p>
 
@@ -2765,9 +2765,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">治死老我。</p>
 
-<p class="pt-ixsub" markdown="1">治死老我之难。<a href="{{ site.baseurl }}/petter/mark/9-43b/#p680">680</a></p>
+<p class="pt-ixsub" markdown="1">治死老我之难。<a href="{{ site.baseurl }}/petter/mark/9-43/#p680">680</a></p>
 
-<p class="pt-ixsub" markdown="1">哪些私欲必须治死。<a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">哪些私欲必须治死。<a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixterm" markdown="1">摩西。</p>
 
@@ -2787,9 +2787,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">谋杀的种类。<a href="{{ site.baseurl }}/petter/mark/7-21/#p431">431</a></p>
 
-<p class="pt-ixsub" markdown="1">防治谋杀之法。<a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">防治谋杀之法。<a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
-<p class="pt-ixsub" markdown="1">谋杀重压良心。<a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">谋杀重压良心。<a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
 <p class="pt-ixsub" markdown="1">恶毒导致谋杀。<a href="{{ site.baseurl }}/petter/mark/6-19/#p336">336</a></p>
 
@@ -2811,7 +2811,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">不合法的誓言。<a href="{{ site.baseurl }}/petter/mark/7-11/#p413">413</a>。<a href="{{ site.baseurl }}/petter/mark/7-11/#p415">415</a></p>
 
-<p class="pt-ixsub" markdown="1">起誓去做不合法的事是罪。<a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">起誓去做不合法的事是罪。<a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">履行不合法的誓愿是罪。<a href="{{ site.baseurl }}/petter/mark/6-26/#p348">348</a></p>
 
@@ -2825,17 +2825,17 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督的顺服。1382. 1662</p>
 
-<p class="pt-ixsub" markdown="1">当归于基督。1248. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p589">589</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p814">814</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p58">58</a>. <a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a>. 594. <a href="{{ site.baseurl }}/petter/mark/6-37/#p363">363</a></p>
+<p class="pt-ixsub" markdown="1">当归于基督。1248. <a href="{{ site.baseurl }}/petter/mark/9-7/#p589">589</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p814">814</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p58">58</a>. <a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a>. 594. <a href="{{ site.baseurl }}/petter/mark/6-37/#p363">363</a></p>
 
-<p class="pt-ixsub" markdown="1">其障碍。<a href="{{ site.baseurl }}/petter/mark/9-7f/#p590">590</a></p>
+<p class="pt-ixsub" markdown="1">其障碍。<a href="{{ site.baseurl }}/petter/mark/9-7/#p590">590</a></p>
 
-<p class="pt-ixsub" markdown="1">其助益。<a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a></p>
+<p class="pt-ixsub" markdown="1">其助益。<a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a></p>
 
 <p class="pt-ixsub" markdown="1">必须纯正。<a href="{{ site.baseurl }}/petter/mark/4-19/#p218">218</a></p>
 
-<p class="pt-ixsub" markdown="1">其特性。<a href="{{ site.baseurl }}/petter/mark/4-20b/#p222">222</a></p>
+<p class="pt-ixsub" markdown="1">其特性。<a href="{{ site.baseurl }}/petter/mark/4-20/#p222">222</a></p>
 
-<p class="pt-ixsub" markdown="1">激励人行此的动机。<a href="{{ site.baseurl }}/petter/mark/4-20b/#p223">223</a></p>
+<p class="pt-ixsub" markdown="1">激励人行此的动机。<a href="{{ site.baseurl }}/petter/mark/4-20/#p223">223</a></p>
 
 <p class="pt-ixsub" markdown="1">它有两种。<a href="{{ site.baseurl }}/petter/mark/3-34/#p181">181</a></p>
 
@@ -2875,13 +2875,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">此罪耗损人的身家。1041</p>
 
-<p class="pt-ixterm" markdown="1">典章。<a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a>，<a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixterm" markdown="1">典章。<a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a>，<a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixsub" markdown="1">假冒为善的人藐视这些典章。<a href="{{ site.baseurl }}/petter/mark/8-11/#p472">472</a></p>
 
-<p class="pt-ixsub" markdown="1">不可将它们献给亵慢的人。<a href="{{ site.baseurl }}/petter/mark/8-12c/#p478">478</a></p>
+<p class="pt-ixsub" markdown="1">不可将它们献给亵慢的人。<a href="{{ site.baseurl }}/petter/mark/8-12/#p478">478</a></p>
 
-<p class="pt-ixsub" markdown="1">在其下不结果子，是危险的。<a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a>。<a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a>。<a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>。<a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
+<p class="pt-ixsub" markdown="1">在其下不结果子，是危险的。<a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a>。<a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a>。<a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>。<a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
 
 <p class="pt-ixsub" markdown="1">我们怎样才能结出果子。<a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a></p>
 
@@ -2909,7 +2909,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">"比喻"一词的几种含义。<a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a></p>
 
-<p class="pt-ixsub" markdown="1">基督为何用比喻。<a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a>。<a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">基督为何用比喻。<a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a>。<a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
 <p class="pt-ixsub" markdown="1">比喻是有益的教导方式。<a href="{{ site.baseurl }}/petter/mark/4-2/#p186">186</a></p>
 
@@ -2919,13 +2919,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">当渴慕赦免。<a href="{{ site.baseurl }}/petter/mark/11-25/#p868">868</a></p>
 
-<p class="pt-ixsub" markdown="1">如何得着赦免。<a href="{{ site.baseurl }}/petter/mark/11-25b/#p869">869</a></p>
+<p class="pt-ixsub" markdown="1">如何得着赦免。<a href="{{ site.baseurl }}/petter/mark/11-25/#p869">869</a></p>
 
 <p class="pt-ixsub" markdown="1">无信心则无赦免。<a href="{{ site.baseurl }}/petter/mark/2-5/#p98">98</a></p>
 
 <p class="pt-ixsub" markdown="1">何以说传道人赦人的罪。*同上。*</p>
 
-<p class="pt-ixsub" markdown="1">无悔改则无赦免。<a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a>。<a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a></p>
+<p class="pt-ixsub" markdown="1">无悔改则无赦免。<a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a>。<a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a></p>
 
 <p class="pt-ixsub" markdown="1">基督在地上有赦罪的权柄。<a href="{{ site.baseurl }}/petter/mark/2-10/#p106">106</a></p>
 
@@ -2935,35 +2935,35 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">父母当把儿女带到基督面前。<a href="{{ site.baseurl }}/petter/mark/10-13/#p717">717</a></p>
 
-<p class="pt-ixsub" markdown="1">父母当用心看顾儿女。<a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a>。<a href="{{ site.baseurl }}/petter/mark/9-17/#p611">611</a></p>
+<p class="pt-ixsub" markdown="1">父母当用心看顾儿女。<a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a>。<a href="{{ site.baseurl }}/petter/mark/9-17/#p611">611</a></p>
 
-<p class="pt-ixsub" markdown="1">顺从父母是本性之理。<a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">顺从父母是本性之理。<a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
-<p class="pt-ixsub" markdown="1">恶父母给儿女出恶主意。<a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">恶父母给儿女出恶主意。<a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">当顺从父母。<a href="{{ site.baseurl }}/petter/mark/7-10/#p408">408</a></p>
 
-<p class="pt-ixsub" markdown="1">父母对儿女婚姻的权柄。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p409">409</a></p>
+<p class="pt-ixsub" markdown="1">父母对儿女婚姻的权柄。<a href="{{ site.baseurl }}/petter/mark/7-10/#p409">409</a></p>
 
 <p class="pt-ixsub" markdown="1">当尊敬父母。<a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
-<p class="pt-ixsub" markdown="1">当感谢父母。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">当感谢父母。<a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
 <p class="pt-ixterm" markdown="1">情感。</p>
 
 <p class="pt-ixsub" markdown="1">基督在地上时受情感支配。<a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>。<a href="{{ site.baseurl }}/petter/mark/6-33/#p356">356</a>。<a href="{{ site.baseurl }}/petter/mark/8-12/#p474">474</a></p>
 
-<p class="pt-ixterm" markdown="1">忍耐。<a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a></p>
+<p class="pt-ixterm" markdown="1">忍耐。<a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a></p>
 
 <p class="pt-ixsub" markdown="1">神的忍耐。907。1076。<a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a></p>
 
 <p class="pt-ixsub" markdown="1">助人忍耐之法。1331</p>
 
-<p class="pt-ixsub" markdown="1">基督的忍耐。<a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>。1451。1452</p>
+<p class="pt-ixsub" markdown="1">基督的忍耐。<a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>。1451。1452</p>
 
 <p class="pt-ixterm" markdown="1">和睦。</p>
 
-<p class="pt-ixsub" markdown="1">众人都当维持和睦。<a href="{{ site.baseurl }}/petter/mark/9-50b/#p693">693</a></p>
+<p class="pt-ixsub" markdown="1">众人都当维持和睦。<a href="{{ site.baseurl }}/petter/mark/9-50/#p693">693</a></p>
 
 <p class="pt-ixsub" markdown="1">保守和睦的规则。*同上。*</p>
 
@@ -3003,7 +3003,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">遭逼迫时的安慰。1390</p>
 
-<p class="pt-ixsub" markdown="1">基督徒设法保全自身安全是正当的。<a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a></p>
+<p class="pt-ixsub" markdown="1">基督徒设法保全自身安全是正当的。<a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a></p>
 
 <p class="pt-ixsub" markdown="1">教会不因逼迫而减损。<a href="{{ site.baseurl }}/petter/mark/3-7/#p146">146</a></p>
 
@@ -3019,7 +3019,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">人的情面。</p>
 
-<p class="pt-ixsub" markdown="1">神不偏待人。1210. <a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">神不偏待人。1210. <a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixterm" markdown="1">彼得。</p>
 
@@ -3055,7 +3055,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">顾念穷人是善行。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">神*的*眷顾穷人。<a href="{{ site.baseurl }}/petter/mark/10-21b/#p745">745</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
+<p class="pt-ixsub" markdown="1">神*的*眷顾穷人。<a href="{{ site.baseurl }}/petter/mark/10-21/#p745">745</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
 
 <p class="pt-ixsub" markdown="1">我们应当周济穷人。<a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
 
@@ -3075,11 +3075,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">权能。</p>
 
-<p class="pt-ixsub" markdown="1">基督的权能。<a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>. <a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p613">613</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1649</p>
+<p class="pt-ixsub" markdown="1">基督的权能。<a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>. <a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p613">613</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1649</p>
 
 <p class="pt-ixsub" markdown="1">神的权能不可局限于方法。<a href="{{ site.baseurl }}/petter/mark/6-53/#p389">389</a></p>
 
-<p class="pt-ixsub" markdown="1">神的权能是祷告的动力。<a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a></p>
+<p class="pt-ixsub" markdown="1">神的权能是祷告的动力。<a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a></p>
 
 <p class="pt-ixsub" markdown="1">神的权能。1326. 1433. 1434. 1485</p>
 
@@ -3095,7 +3095,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">基督祷告时为何举目望天。<a href="{{ site.baseurl }}/petter/mark/6-41/#p365">365</a></p>
 
-<p class="pt-ixsub" markdown="1">信心借祷告显明出来。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a></p>
+<p class="pt-ixsub" markdown="1">信心借祷告显明出来。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a></p>
 
 <p class="pt-ixsub" markdown="1">信心使人常常祷告。<a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
 
@@ -3117,7 +3117,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">当存谦卑祷告。<a href="{{ site.baseurl }}/petter/mark/1-40/#p86">86</a></p>
 
-<p class="pt-ixsub" markdown="1">求属世的福分当附条件。<a href="{{ site.baseurl }}/petter/mark/1-40b/#p87">87</a></p>
+<p class="pt-ixsub" markdown="1">求属世的福分当附条件。<a href="{{ site.baseurl }}/petter/mark/1-40/#p87">87</a></p>
 
 <p class="pt-ixsub" markdown="1">祷告当恳切迫切。<a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p270">270</a></p>
 
@@ -3125,9 +3125,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">祷告的必要。<a href="{{ site.baseurl }}/petter/mark/9-29/#p641">641</a>. 1305. 1182</p>
 
-<p class="pt-ixsub" markdown="1">祷告是敬拜的主要部分。<a href="{{ site.baseurl }}/petter/mark/11-17b/#p842">842</a></p>
+<p class="pt-ixsub" markdown="1">祷告是敬拜的主要部分。<a href="{{ site.baseurl }}/petter/mark/11-17/#p842">842</a></p>
 
-<p class="pt-ixsub" markdown="1">没有信心不能正确祷告。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24b/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p271">271</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
+<p class="pt-ixsub" markdown="1">没有信心不能正确祷告。<a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p271">271</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
 
 <p class="pt-ixsub" markdown="1">祷告是得着所求的方法。<a href="{{ site.baseurl }}/petter/mark/11-24/#p862">862</a> <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a></p>
 
@@ -3149,7 +3149,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">应当殷勤祷告。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">神*的*大能是激励祷告的动因。<a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a></p>
+<p class="pt-ixsub" markdown="1">神*的*大能是激励祷告的动因。<a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a></p>
 
 <p class="pt-ixsub" markdown="1">神并不总是迅速应允。<a href="{{ site.baseurl }}/petter/mark/7-27/#p446">446</a></p>
 
@@ -3161,7 +3161,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">祷告只当向神献上。<a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1324</p>
 
-<p class="pt-ixsub" markdown="1">祷告的益处。<a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a></p>
+<p class="pt-ixsub" markdown="1">祷告的益处。<a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a></p>
 
 <p class="pt-ixsub" markdown="1">基督怎能向神祷告。1319</p>
 
@@ -3197,9 +3197,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">必须紧守认信。1387. 1388</p>
 
-<p class="pt-ixsub" markdown="1">认信基督。<a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. <a href="{{ site.baseurl }}/petter/mark/8-38b/#p553">553</a></p>
+<p class="pt-ixsub" markdown="1">认信基督。<a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p553">553</a></p>
 
-<p class="pt-ixsub" markdown="1">不可以认信基督为耻。<a href="{{ site.baseurl }}/petter/mark/8-38b/#p553">553</a>. <a href="{{ site.baseurl }}/petter/mark/8-38e/#p557">557</a></p>
+<p class="pt-ixsub" markdown="1">不可以认信基督为耻。<a href="{{ site.baseurl }}/petter/mark/8-38/#p553">553</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p557">557</a></p>
 
 <p class="pt-ixsub" markdown="1">认信何时是真诚的。<a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a></p>
 
@@ -3207,7 +3207,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">认信可能没有恩典。<a href="{{ site.baseurl }}/petter/mark/11-12/#p831">831</a></p>
 
-<p class="pt-ixsub" markdown="1">假冒为善的人在认信上能走得很远。<a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a>. 1016</p>
+<p class="pt-ixsub" markdown="1">假冒为善的人在认信上能走得很远。<a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a>. 1016</p>
 
 <p class="pt-ixsub" markdown="1">并非所有认信者都坚忍到底。<a href="{{ site.baseurl }}/petter/mark/10-31/#p774">774</a></p>
 
@@ -3227,11 +3227,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">亵渎。</p>
 
-<p class="pt-ixsub" markdown="1">亵渎圣物是大罪。 <a href="{{ site.baseurl }}/petter/mark/11-15c/#p838">838</a>. <a href="{{ site.baseurl }}/petter/mark/11-17c/#p844">844</a></p>
+<p class="pt-ixsub" markdown="1">亵渎圣物是大罪。 <a href="{{ site.baseurl }}/petter/mark/11-15/#p838">838</a>. <a href="{{ site.baseurl }}/petter/mark/11-17/#p844">844</a></p>
 
 <p class="pt-ixterm" markdown="1">预言。</p>
 
-<p class="pt-ixsub" markdown="1">神圣预言的确实。 <a href="{{ site.baseurl }}/petter/mark/11-17b/#p843">843</a>. 1058. 1106</p>
+<p class="pt-ixsub" markdown="1">神圣预言的确实。 <a href="{{ site.baseurl }}/petter/mark/11-17/#p843">843</a>. 1058. 1106</p>
 
 <p class="pt-ixsub" markdown="1">当考究预言应验的时候。 1061</p>
 
@@ -3259,13 +3259,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神有时在刑罚之前先使人知罪。 315</p>
 
-<p class="pt-ixterm" markdown="1">炼狱。 <a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a></p>
+<p class="pt-ixterm" markdown="1">炼狱。 <a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a></p>
 
 #### Q.
 
 <p class="pt-ixterm" markdown="1">问题。</p>
 
-<p class="pt-ixsub" markdown="1">哪些问题最宜提出。 <a href="{{ site.baseurl }}/petter/mark/10-17b/#p729">729</a></p>
+<p class="pt-ixsub" markdown="1">哪些问题最宜提出。 <a href="{{ site.baseurl }}/petter/mark/10-17/#p729">729</a></p>
 
 <p class="pt-ixsub" markdown="1">宗教上的问题。 982. 945. <a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>. 1337. 1404. <a href="{{ site.baseurl }}/petter/mark/10-2/#p697">697</a>. <a href="{{ site.baseurl }}/petter/mark/10-2/#p698">698</a>. <a href="{{ site.baseurl }}/petter/mark/10-2/#p699">699</a></p>
 
@@ -3273,7 +3273,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">救赎。 1385. 1542</p>
 
-<p class="pt-ixsub" markdown="1">救赎的卓越。 <a href="{{ site.baseurl }}/petter/mark/8-31c/#p517">517</a></p>
+<p class="pt-ixsub" markdown="1">救赎的卓越。 <a href="{{ site.baseurl }}/petter/mark/8-31/#p517">517</a></p>
 
 <p class="pt-ixsub" markdown="1">撒但与救赎为敌。 1511</p>
 
@@ -3301,7 +3301,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">悔改。 1434. 1436. 1439</p>
 
-<p class="pt-ixsub" markdown="1">洗礼何以称为悔改的洗礼。<a href="{{ site.baseurl }}/petter/mark/1-4b/#p15">15</a></p>
+<p class="pt-ixsub" markdown="1">洗礼何以称为悔改的洗礼。<a href="{{ site.baseurl }}/petter/mark/1-4/#p15">15</a></p>
 
 <p class="pt-ixsub" markdown="1">罪人需要悔改。<a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a></p>
 
@@ -3309,13 +3309,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">听道是悔改的途径。<a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
-<p class="pt-ixsub" markdown="1">良心的惊恐并非悔改的确实记号。<a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">良心的惊恐并非悔改的确实记号。<a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
-<p class="pt-ixsub" markdown="1">悔改的教义是必需的。<a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>。<a href="{{ site.baseurl }}/petter/mark/6-12/#p321">321</a></p>
+<p class="pt-ixsub" markdown="1">悔改的教义是必需的。<a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>。<a href="{{ site.baseurl }}/petter/mark/6-12/#p321">321</a></p>
 
-<p class="pt-ixsub" markdown="1">悔改的教义属于福音，不属于律法。<a href="{{ site.baseurl }}/petter/mark/6-12b/#p322">322</a></p>
+<p class="pt-ixsub" markdown="1">悔改的教义属于福音，不属于律法。<a href="{{ site.baseurl }}/petter/mark/6-12/#p322">322</a></p>
 
-<p class="pt-ixsub" markdown="1">不悔改就无赦免。<a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a>。<a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a>。1444</p>
+<p class="pt-ixsub" markdown="1">不悔改就无赦免。<a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a>。<a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a>。1444</p>
 
 <p class="pt-ixsub" markdown="1">悔改必须与认罪相连。<a href="{{ site.baseurl }}/petter/mark/1-5/#p20">20</a>。1437。1438</p>
 
@@ -3325,23 +3325,23 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">悔改分为两种。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">悔改的必要。<a href="{{ site.baseurl }}/petter/mark/1-15b/#p49">49</a></p>
+<p class="pt-ixsub" markdown="1">悔改的必要。<a href="{{ site.baseurl }}/petter/mark/1-15/#p49">49</a></p>
 
 <p class="pt-ixsub" markdown="1">悔改的记号。*同上*</p>
 
 <p class="pt-ixsub" markdown="1">促人悔改的动因。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">悔改的拦阻。<a href="{{ site.baseurl }}/petter/mark/1-15b/#p50">50</a>。1429。1434</p>
+<p class="pt-ixsub" markdown="1">悔改的拦阻。<a href="{{ site.baseurl }}/petter/mark/1-15/#p50">50</a>。1429。1434</p>
 
 <p class="pt-ixterm" markdown="1">被弃绝的人。</p>
 
 <p class="pt-ixsub" markdown="1">被弃绝之人的悲惨。1260</p>
 
-<p class="pt-ixterm" markdown="1">责备。<a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a>。<a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>。<a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a>。939。<a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>。<a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>。1218。1252。946。<a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a>。964。1335。</p>
+<p class="pt-ixterm" markdown="1">责备。<a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a>。<a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>。<a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a>。939。<a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>。<a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>。1218。1252。946。<a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a>。964。1335。</p>
 
 <p class="pt-ixsub" markdown="1">责备的益处。<a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a></p>
 
-<p class="pt-ixsub" markdown="1">人生来不愿受责备。<a href="{{ site.baseurl }}/petter/mark/9-30b/#p645">645</a></p>
+<p class="pt-ixsub" markdown="1">人生来不愿受责备。<a href="{{ site.baseurl }}/petter/mark/9-30/#p645">645</a></p>
 
 <p class="pt-ixsub" markdown="1">责备招致怨恨。<a href="{{ site.baseurl }}/petter/mark/6-17/#p334">334</a></p>
 
@@ -3349,11 +3349,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恶人受责备反而越发败坏。*同上*</p>
 
-<p class="pt-ixsub" markdown="1">责备是一项本分。<a href="{{ site.baseurl }}/petter/mark/8-12b/#p476">476</a>。<a href="{{ site.baseurl }}/petter/mark/8-17/#p488">488</a>。<a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a>。<a href="{{ site.baseurl }}/petter/mark/8-32/#p527">527</a>。1335。1353。1354。<a href="{{ site.baseurl }}/petter/mark/4-39/#p247">247</a>。<a href="{{ site.baseurl }}/petter/mark/2-8/#p105">105</a></p>
+<p class="pt-ixsub" markdown="1">责备是一项本分。<a href="{{ site.baseurl }}/petter/mark/8-12/#p476">476</a>。<a href="{{ site.baseurl }}/petter/mark/8-17/#p488">488</a>。<a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a>。<a href="{{ site.baseurl }}/petter/mark/8-32/#p527">527</a>。1335。1353。1354。<a href="{{ site.baseurl }}/petter/mark/4-39/#p247">247</a>。<a href="{{ site.baseurl }}/petter/mark/2-8/#p105">105</a></p>
 
-<p class="pt-ixsub" markdown="1">何时蒙召去责备人。<a href="{{ site.baseurl }}/petter/mark/8-12b/#p476">476</a></p>
+<p class="pt-ixsub" markdown="1">何时蒙召去责备人。<a href="{{ site.baseurl }}/petter/mark/8-12/#p476">476</a></p>
 
-<p class="pt-ixsub" markdown="1">关于责备的规则。<a href="{{ site.baseurl }}/petter/mark/4-39/#p248">248</a>。<a href="{{ site.baseurl }}/petter/mark/8-12b/#p477">477</a>。<a href="{{ site.baseurl }}/petter/mark/8-17/#p489">489</a>。<a href="{{ site.baseurl }}/petter/mark/8-33b/#p529">529</a></p>
+<p class="pt-ixsub" markdown="1">关于责备的规则。<a href="{{ site.baseurl }}/petter/mark/4-39/#p248">248</a>。<a href="{{ site.baseurl }}/petter/mark/8-12/#p477">477</a>。<a href="{{ site.baseurl }}/petter/mark/8-17/#p489">489</a>。<a href="{{ site.baseurl }}/petter/mark/8-33/#p529">529</a></p>
 
 <p class="pt-ixsub" markdown="1">责备当以神*的*道为根据。<a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a></p>
 
@@ -3371,7 +3371,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">复活。969。<a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>。955。1156。1607。1608</p>
 
-<p class="pt-ixsub" markdown="1">基督的复活。<a href="{{ site.baseurl }}/petter/mark/8-31g/#p523">523</a></p>
+<p class="pt-ixsub" markdown="1">基督的复活。<a href="{{ site.baseurl }}/petter/mark/8-31/#p523">523</a></p>
 
 <p class="pt-ixsub" markdown="1">复活的根据。965</p>
 
@@ -3399,31 +3399,31 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">当敬畏父母。<a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
-<p class="pt-ixterm" markdown="1">辱骂。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixterm" markdown="1">辱骂。<a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">抵挡辱骂的良方。<a href="{{ site.baseurl }}/petter/mark/7-23/#p437">437</a></p>
 
 <p class="pt-ixterm" markdown="1">赏赐。</p>
 
-<p class="pt-ixsub" markdown="1">行善时可以存望赏赐。<a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a></p>
+<p class="pt-ixsub" markdown="1">行善时可以存望赏赐。<a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a></p>
 
 <p class="pt-ixterm" markdown="1">钱财。</p>
 
 <p class="pt-ixsub" markdown="1">钱财是虚谎迷惑人的。<a href="{{ site.baseurl }}/petter/mark/4-19/#p217">217</a></p>
 
-<p class="pt-ixsub" markdown="1">享用钱财可到何种地步。<a href="{{ site.baseurl }}/petter/mark/10-21b/#p743">743</a></p>
+<p class="pt-ixsub" markdown="1">享用钱财可到何种地步。<a href="{{ site.baseurl }}/petter/mark/10-21/#p743">743</a></p>
 
 <p class="pt-ixsub" markdown="1">钱财的最好用处。*同上。*</p>
 
-<p class="pt-ixsub" markdown="1">钱财是贪心的一大起因。<a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">钱财是贪心的一大起因。<a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
 <p class="pt-ixsub" markdown="1">财主难以得救。<a href="{{ site.baseurl }}/petter/mark/10-23/#p754">754</a></p>
 
 <p class="pt-ixsub" markdown="1">财主得救并非不可能。<a href="{{ site.baseurl }}/petter/mark/10-23/#p755">755</a>. <a href="{{ site.baseurl }}/petter/mark/10-27/#p761">761</a></p>
 
-<p class="pt-ixsub" markdown="1">财主容易倚靠钱财。<a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">财主容易倚靠钱财。<a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
-<p class="pt-ixsub" markdown="1">抵挡倚靠钱财的良方。<a href="{{ site.baseurl }}/petter/mark/10-23b/#p757">757</a></p>
+<p class="pt-ixsub" markdown="1">抵挡倚靠钱财的良方。<a href="{{ site.baseurl }}/petter/mark/10-23/#p757">757</a></p>
 
 <p class="pt-ixsub" markdown="1">钱财之危险的教义似乎难以置信。<a href="{{ site.baseurl }}/petter/mark/10-26/#p758">758</a></p>
 
@@ -3439,7 +3439,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">安息日是为人的益处设立的。<a href="{{ site.baseurl }}/petter/mark/2-27/#p130">130</a></p>
 
-<p class="pt-ixsub" markdown="1">安息日不可亵渎。<a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">安息日不可亵渎。<a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
 <p class="pt-ixsub" markdown="1">安息日为何改换。1577</p>
 
@@ -3461,7 +3461,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">圣徒永不会失去天国。<a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a></p>
 
-<p class="pt-ixsub" markdown="1">他们在天上必得享与圣徒交谈之乐。<a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a></p>
+<p class="pt-ixsub" markdown="1">他们在天上必得享与圣徒交谈之乐。<a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a></p>
 
 <p class="pt-ixsub" markdown="1">他们必像天使。971</p>
 
@@ -3471,7 +3471,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">救恩。</p>
 
-<p class="pt-ixsub" markdown="1">其卓越。<a href="{{ site.baseurl }}/petter/mark/8-35b/#p547">547</a>. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a></p>
+<p class="pt-ixsub" markdown="1">其卓越。<a href="{{ site.baseurl }}/petter/mark/8-35/#p547">547</a>. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a></p>
 
 <p class="pt-ixsub" markdown="1">我们当关切他人的救恩。<a href="{{ site.baseurl }}/petter/mark/10-26/#p759">759</a></p>
 
@@ -3483,9 +3483,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="13"></span>绊倒人。</p>
 
-<p class="pt-ixsub" markdown="1">绊倒人是大罪。<a href="{{ site.baseurl }}/petter/mark/9-42/#p672">672</a>. <a href="{{ site.baseurl }}/petter/mark/9-42b/#p674">674</a></p>
+<p class="pt-ixsub" markdown="1">绊倒人是大罪。<a href="{{ site.baseurl }}/petter/mark/9-42/#p672">672</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p674">674</a></p>
 
-<p class="pt-ixsub" markdown="1">神必惩罚绊倒人的事。<a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">神必惩罚绊倒人的事。<a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixterm" markdown="1">讥诮。</p>
 
@@ -3513,7 +3513,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">忽略圣经是谬误之因。931</p>
 
-<p class="pt-ixsub" markdown="1">不明白圣经是谬误之因。964. <a href="{{ site.baseurl }}/petter/mark/8-27b/#p505">505</a></p>
+<p class="pt-ixsub" markdown="1">不明白圣经是谬误之因。964. <a href="{{ site.baseurl }}/petter/mark/8-27/#p505">505</a></p>
 
 <p class="pt-ixsub" markdown="1">读圣经的动因。1107</p>
 
@@ -3525,7 +3525,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">圣经是争议最好的裁判。<a href="{{ site.baseurl }}/petter/mark/10-3/#p700">700</a></p>
 
-<p class="pt-ixsub" markdown="1">圣经在何种意义上是明白的。<a href="{{ site.baseurl }}/petter/mark/4-11b/#p193">193</a></p>
+<p class="pt-ixsub" markdown="1">圣经在何种意义上是明白的。<a href="{{ site.baseurl }}/petter/mark/4-11/#p193">193</a></p>
 
 <p class="pt-ixsub" markdown="1">魔鬼对圣经的恶意。1020</p>
 
@@ -3565,19 +3565,19 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">舍己 <a href="{{ site.baseurl }}/petter/mark/10-27/#p761">761</a></p>
 
-<p class="pt-ixsub" markdown="1">乃背十字架的途径 <a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a>，1331</p>
+<p class="pt-ixsub" markdown="1">乃背十字架的途径 <a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a>，1331</p>
 
 <p class="pt-ixterm" markdown="1">两性</p>
 
-<p class="pt-ixsub" markdown="1">两性皆美好而必需 <a href="{{ site.baseurl }}/petter/mark/10-5b/#p705">705</a></p>
+<p class="pt-ixsub" markdown="1">两性皆美好而必需 <a href="{{ site.baseurl }}/petter/mark/10-5/#p705">705</a></p>
 
-<p class="pt-ixsub" markdown="1">两性皆当事奉神 <a href="{{ site.baseurl }}/petter/mark/10-5b/#p706">706</a></p>
+<p class="pt-ixsub" markdown="1">两性皆当事奉神 <a href="{{ site.baseurl }}/petter/mark/10-5/#p706">706</a></p>
 
 <p class="pt-ixsub" markdown="1">混淆两性乃大罪 *同上*</p>
 
 <p class="pt-ixsub" markdown="1">复活之后两性之别是否仍存 969</p>
 
-<p class="pt-ixterm" markdown="1">羞耻 <a href="{{ site.baseurl }}/petter/mark/10-33c/#p783">783</a></p>
+<p class="pt-ixterm" markdown="1">羞耻 <a href="{{ site.baseurl }}/petter/mark/10-33/#p783">783</a></p>
 
 <p class="pt-ixsub" markdown="1">乃罪的结果 <a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a></p>
 
@@ -3605,13 +3605,13 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">罪 1296，1434</p>
 
-<p class="pt-ixsub" markdown="1">洗礼印证赦罪 <a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a></p>
+<p class="pt-ixsub" markdown="1">洗礼印证赦罪 <a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a></p>
 
 <p class="pt-ixsub" markdown="1">疾病乃罪的结果 <a href="{{ site.baseurl }}/petter/mark/1-32/#p78">78</a>，<a href="{{ site.baseurl }}/petter/mark/3-10/#p148">148</a></p>
 
 <p class="pt-ixsub" markdown="1">当憎恶罪 <a href="{{ site.baseurl }}/petter/mark/6-8/#p313">313</a>，<a href="{{ site.baseurl }}/petter/mark/3-1/#p136">136</a></p>
 
-<p class="pt-ixsub" markdown="1">基督医治罪 <a href="{{ site.baseurl }}/petter/mark/7-33b/#p463">463</a>，<a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
+<p class="pt-ixsub" markdown="1">基督医治罪 <a href="{{ site.baseurl }}/petter/mark/7-33/#p463">463</a>，<a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
 
 <p class="pt-ixsub" markdown="1">在某种意义上讥笑罪是正当的 <a href="{{ site.baseurl }}/petter/mark/7-8/#p404">404</a></p>
 
@@ -3619,7 +3619,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">当避开犯罪的机缘 <a href="{{ site.baseurl }}/petter/mark/9-43/#p679">679</a>，1393，1394</p>
 
-<p class="pt-ixsub" markdown="1">向罪发怒 <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>，<a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>，<a href="{{ site.baseurl }}/petter/mark/10-13/#p719">719</a>，1413</p>
+<p class="pt-ixsub" markdown="1">向罪发怒 <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>，<a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>，<a href="{{ site.baseurl }}/petter/mark/10-13/#p719">719</a>，1413</p>
 
 <p class="pt-ixsub" markdown="1">律法显明罪 <a href="{{ site.baseurl }}/petter/mark/10-19/#p735">735</a></p>
 
@@ -3637,33 +3637,33 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恶人殷勤犯罪。1357</p>
 
-<p class="pt-ixsub" markdown="1">至善之人亦不免于罪。<a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a>. <a href="{{ site.baseurl }}/petter/mark/10-28b/#p766">766</a></p>
+<p class="pt-ixsub" markdown="1">至善之人亦不免于罪。<a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a>. <a href="{{ site.baseurl }}/petter/mark/10-28/#p766">766</a></p>
 
 <p class="pt-ixsub" markdown="1">罪之罪责。<a href="{{ site.baseurl }}/petter/mark/10-33/#p781">781</a>. 1493</p>
 
-<p class="pt-ixsub" markdown="1">罪当受羞辱。<a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a></p>
+<p class="pt-ixsub" markdown="1">罪当受羞辱。<a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a></p>
 
 <p class="pt-ixsub" markdown="1">人生来为罪之奴仆。<a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>. 1429. 1468</p>
 
-<p class="pt-ixsub" markdown="1">基督*的*忍耐加重罪。<a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. 1233</p>
+<p class="pt-ixsub" markdown="1">基督*的*忍耐加重罪。<a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. 1233</p>
 
-<p class="pt-ixsub" markdown="1">罪之污秽。<a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">罪之污秽。<a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
 <p class="pt-ixsub" markdown="1">羞辱乃罪之果效。<a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a></p>
 
 <p class="pt-ixsub" markdown="1">犯罪之诱因。<a href="{{ site.baseurl }}/petter/mark/9-43/#p679">679</a></p>
 
-<p class="pt-ixsub" markdown="1">蒙保守不犯罪之益处。<a href="{{ site.baseurl }}/petter/mark/9-43c/#p681">681</a></p>
+<p class="pt-ixsub" markdown="1">蒙保守不犯罪之益处。<a href="{{ site.baseurl }}/petter/mark/9-43/#p681">681</a></p>
 
 <p class="pt-ixsub" markdown="1">习于犯罪之危险。<a href="{{ site.baseurl }}/petter/mark/10-2/#p697">697</a></p>
 
 <p class="pt-ixsub" markdown="1">神*的*严厉对罪。1119</p>
 
-<p class="pt-ixsub" markdown="1">罪之可咒诅的果子。1168. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a>. <a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">罪之可咒诅的果子。1168. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">当儆醒防罪。1178</p>
 
-<p class="pt-ixsub" markdown="1">唯神能赦罪。<a href="{{ site.baseurl }}/petter/mark/11-25b/#p870">870</a></p>
+<p class="pt-ixsub" markdown="1">唯神能赦罪。<a href="{{ site.baseurl }}/petter/mark/11-25/#p870">870</a></p>
 
 <p class="pt-ixsub" markdown="1">罪之等次。918. <a href="{{ site.baseurl }}/petter/mark/6-19/#p335">335</a></p>
 
@@ -3677,7 +3677,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恒久犯罪加重其罪。<a href="{{ site.baseurl }}/petter/mark/8-17/#p490">490</a></p>
 
-<p class="pt-ixsub" markdown="1">不可姑息罪。<a href="{{ site.baseurl }}/petter/mark/8-38b/#p554">554</a></p>
+<p class="pt-ixsub" markdown="1">不可姑息罪。<a href="{{ site.baseurl }}/petter/mark/8-38/#p554">554</a></p>
 
 <p class="pt-ixsub" markdown="1">为罪忧伤。1314</p>
 
@@ -3725,7 +3725,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">真诚。<a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a></p>
 
-<p class="pt-ixsub" markdown="1">情感何时为真诚。<a href="{{ site.baseurl }}/petter/mark/4-16/#p208">208</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. 991. 1004</p>
+<p class="pt-ixsub" markdown="1">情感何时为真诚。<a href="{{ site.baseurl }}/petter/mark/4-16/#p208">208</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. 991. 1004</p>
 
 <p class="pt-ixterm" markdown="1">歌唱。1284. 1285</p>
 
@@ -3799,9 +3799,9 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">灵魂</p>
 
-<p class="pt-ixsub" markdown="1">丧失灵魂损失之大。<a href="{{ site.baseurl }}/petter/mark/8-36/#p548">548</a>. <a href="{{ site.baseurl }}/petter/mark/8-36b/#p549">549</a>. <a href="{{ site.baseurl }}/petter/mark/8-36c/#p550">550</a></p>
+<p class="pt-ixsub" markdown="1">丧失灵魂损失之大。<a href="{{ site.baseurl }}/petter/mark/8-36/#p548">548</a>. <a href="{{ site.baseurl }}/petter/mark/8-36/#p549">549</a>. <a href="{{ site.baseurl }}/petter/mark/8-36/#p550">550</a></p>
 
-<p class="pt-ixsub" markdown="1">灵魂一旦丧失便不能复得。<a href="{{ site.baseurl }}/petter/mark/8-36c/#p551">551</a></p>
+<p class="pt-ixsub" markdown="1">灵魂一旦丧失便不能复得。<a href="{{ site.baseurl }}/petter/mark/8-36/#p551">551</a></p>
 
 <p class="pt-ixsub" markdown="1">灵魂所受苦难之沉重。1532</p>
 
@@ -3819,7 +3819,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">属灵的事</p>
 
-<p class="pt-ixsub" markdown="1">属灵的事难以看透。<a href="{{ site.baseurl }}/petter/mark/9-5b/#p579">579</a></p>
+<p class="pt-ixsub" markdown="1">属灵的事难以看透。<a href="{{ site.baseurl }}/petter/mark/9-5/#p579">579</a></p>
 
 <p class="pt-ixterm" markdown="1">状态</p>
 
@@ -3841,7 +3841,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">受苦。1487. 1488. 1512</p>
 
-<p class="pt-ixsub" markdown="1">为基督受苦。<a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">为基督受苦。<a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixsub" markdown="1">为基督受苦必得赏赐。<a href="{{ site.baseurl }}/petter/mark/10-30/#p770">770</a>. <a href="{{ site.baseurl }}/petter/mark/10-29c/#p771">771</a>. <a href="{{ site.baseurl }}/petter/mark/10-30b/#p772">772</a></p>
 
@@ -3873,9 +3873,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">败坏的教师必须远避。1334. 1062. 1127</p>
 
-<p class="pt-ixsub" markdown="1">基督是至高的教师。<a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a>. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a></p>
+<p class="pt-ixsub" markdown="1">基督是至高的教师。<a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a>. <a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a></p>
 
-<p class="pt-ixsub" markdown="1">众人都当听基督*的*教导。<a href="{{ site.baseurl }}/petter/mark/9-7e/#p588">588</a></p>
+<p class="pt-ixsub" markdown="1">众人都当听基督*的*教导。<a href="{{ site.baseurl }}/petter/mark/9-7/#p588">588</a></p>
 
 <p class="pt-ixsub" markdown="1">假教师未蒙呼召而来。1066</p>
 
@@ -3949,13 +3949,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">饭前饭后都当感恩。1285</p>
 
-<p class="pt-ixsub" markdown="1">此乃父母所当得。<a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">此乃父母所当得。<a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
 <p class="pt-ixterm" markdown="1">偷窃。</p>
 
-<p class="pt-ixsub" markdown="1">偷窃的种类。<a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">偷窃的种类。<a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
-<p class="pt-ixsub" markdown="1">防治谋杀之法。<a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">防治谋杀之法。<a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
 <p class="pt-ixterm" markdown="1">思想。</p>
 
@@ -3993,7 +3993,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">为何当纳税。949</p>
 
-<p class="pt-ixterm" markdown="1">三位一体。<a href="{{ site.baseurl }}/petter/mark/1-10/#p32">32</a>. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>. 911. <a href="{{ site.baseurl }}/petter/mark/8-38g/#p560">560</a>. 1023. 1028. 1324. 1325</p>
+<p class="pt-ixterm" markdown="1">三位一体。<a href="{{ site.baseurl }}/petter/mark/1-10/#p32">32</a>. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>. 911. <a href="{{ site.baseurl }}/petter/mark/8-38/#p560">560</a>. 1023. 1028. 1324. 1325</p>
 
 <p class="pt-ixterm" markdown="1">忧扰。</p>
 
@@ -4033,7 +4033,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">须当合时合宜地宣认。<a href="{{ site.baseurl }}/petter/mark/8-24/#p500">500</a></p>
 
-<p class="pt-ixsub" markdown="1">可用恳切的郑重声明加以证实。<a href="{{ site.baseurl }}/petter/mark/8-38g/#p561">561</a></p>
+<p class="pt-ixsub" markdown="1">可用恳切的郑重声明加以证实。<a href="{{ site.baseurl }}/petter/mark/8-38/#p561">561</a></p>
 
 <p class="pt-ixsub" markdown="1">在人前宣认的动因。1406</p>
 
@@ -4043,7 +4043,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">虚荣。</p>
 
-<p class="pt-ixsub" markdown="1">不可追求。<a href="{{ site.baseurl }}/petter/mark/8-22b/#p495">495</a></p>
+<p class="pt-ixsub" markdown="1">不可追求。<a href="{{ site.baseurl }}/petter/mark/8-22/#p495">495</a></p>
 
 <p class="pt-ixterm" markdown="1">探望。</p>
 
@@ -4053,13 +4053,13 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">人人生来都是不信的人。<a href="{{ site.baseurl }}/petter/mark/1-3/#p10">10</a></p>
 
-<p class="pt-ixsub" markdown="1">不信的危险。<a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a>. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p619">619</a>. 1643. 1644</p>
+<p class="pt-ixsub" markdown="1">不信的危险。<a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p619">619</a>. 1643. 1644</p>
 
 <p class="pt-ixsub" markdown="1">使我们失去基督的恩惠。<a href="{{ site.baseurl }}/petter/mark/6-4/#p305">305</a></p>
 
-<p class="pt-ixterm" markdown="1">抹油。<a href="{{ site.baseurl }}/petter/mark/6-12b/#p322">322</a></p>
+<p class="pt-ixterm" markdown="1">抹油。<a href="{{ site.baseurl }}/petter/mark/6-12/#p322">322</a></p>
 
-<p class="pt-ixsub" markdown="1">抹油是否总能使病人得愈。<a href="{{ site.baseurl }}/petter/mark/6-12b/#p323">323</a></p>
+<p class="pt-ixsub" markdown="1">抹油是否总能使病人得愈。<a href="{{ site.baseurl }}/petter/mark/6-12/#p323">323</a></p>
 
 <p class="pt-ixsub" markdown="1">使徒的抹油与天主教徒的抹油不同。*ibid.*（同上）</p>
 
@@ -4073,7 +4073,7 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">缺乏。</p>
 
-<p class="pt-ixsub" markdown="1">寻求天国的人，必不缺乏地上之物。<a href="{{ site.baseurl }}/petter/mark/6-41b/#p367">367</a></p>
+<p class="pt-ixsub" markdown="1">寻求天国的人，必不缺乏地上之物。<a href="{{ site.baseurl }}/petter/mark/6-41/#p367">367</a></p>
 
 <p class="pt-ixsub" markdown="1">其理由。<a href="{{ site.baseurl }}/petter/mark/9-23/#p628">628</a></p>
 
@@ -4119,7 +4119,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">信徒可能处于恶人群中。<a href="{{ site.baseurl }}/petter/mark/2-16/#p114">114</a></p>
 
-<p class="pt-ixsub" markdown="1">恶人犯罪之殷勤。<a href="{{ site.baseurl }}/petter/mark/6-21/#p344">344</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p343">343</a>. <a href="{{ site.baseurl }}/petter/mark/7-1/#p391">391</a>. <a href="{{ site.baseurl }}/petter/mark/11-18b/#p848">848</a>. 921. 1239. 1240. 1574. 1357. 1364. 1404</p>
+<p class="pt-ixsub" markdown="1">恶人犯罪之殷勤。<a href="{{ site.baseurl }}/petter/mark/6-21/#p344">344</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p343">343</a>. <a href="{{ site.baseurl }}/petter/mark/7-1/#p391">391</a>. <a href="{{ site.baseurl }}/petter/mark/11-18/#p848">848</a>. 921. 1239. 1240. 1574. 1357. 1364. 1404</p>
 
 <p class="pt-ixsub" markdown="1">恶人对传道人之恶意。<a href="{{ site.baseurl }}/petter/mark/11-28/#p876">876</a>. 1429. 1430</p>
 
@@ -4139,9 +4139,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恶人在<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[犯]</span>罪上彼此同心。<a href="{{ site.baseurl }}/petter/mark/3-6/#p141">141</a>. 1359. 1456</p>
 
-<p class="pt-ixsub" markdown="1">恶人之诡计。<a href="{{ site.baseurl }}/petter/mark/3-6/#p142">142</a>. <a href="{{ site.baseurl }}/petter/mark/9-14b/#p608">608</a>. 942. 1204. 1660. 1442</p>
+<p class="pt-ixsub" markdown="1">恶人之诡计。<a href="{{ site.baseurl }}/petter/mark/3-6/#p142">142</a>. <a href="{{ site.baseurl }}/petter/mark/9-14/#p608">608</a>. 942. 1204. 1660. 1442</p>
 
-<p class="pt-ixsub" markdown="1">恶人行罪时心怀畏怯。<a href="{{ site.baseurl }}/petter/mark/11-18b/#p848">848</a>. 1361</p>
+<p class="pt-ixsub" markdown="1">恶人行罪时心怀畏怯。<a href="{{ site.baseurl }}/petter/mark/11-18/#p848">848</a>. 1361</p>
 
 <p class="pt-ixsub" markdown="1">爱罪使恶人眼瞎。1362</p>
 
@@ -4151,7 +4151,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">神限制恶人之狂怒。939. 1379.</p>
 
-<p class="pt-ixsub" markdown="1">与恶人结交乃犯罪之<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[诱因]</span>。<a href="{{ site.baseurl }}/petter/mark/8-38c/#p555">555</a>. 1394.</p>
+<p class="pt-ixsub" markdown="1">与恶人结交乃犯罪之<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[诱因]</span>。<a href="{{ site.baseurl }}/petter/mark/8-38/#p555">555</a>. 1394.</p>
 
 <p class="pt-ixsub" markdown="1">受恶人恩惠之危险。1395</p>
 
@@ -4165,9 +4165,9 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">恶人之残忍。1418. 1471</p>
 
-<p class="pt-ixsub" markdown="1">恶人怕危险过于怕罪。<a href="{{ site.baseurl }}/petter/mark/11-18c/#p849">849</a>. <a href="{{ site.baseurl }}/petter/mark/11-31/#p881">881</a>. 939. 944</p>
+<p class="pt-ixsub" markdown="1">恶人怕危险过于怕罪。<a href="{{ site.baseurl }}/petter/mark/11-18/#p849">849</a>. <a href="{{ site.baseurl }}/petter/mark/11-31/#p881">881</a>. 939. 944</p>
 
-<p class="pt-ixsub" markdown="1">恶人有时惧怕圣徒。<a href="{{ site.baseurl }}/petter/mark/11-18c/#p849">849</a></p>
+<p class="pt-ixsub" markdown="1">恶人有时惧怕圣徒。<a href="{{ site.baseurl }}/petter/mark/11-18/#p849">849</a></p>
 
 <p class="pt-ixsub" markdown="1">恶人恒久犯罪。917</p>
 
@@ -4197,23 +4197,23 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他们以罪为乐。1236. 1472</p>
 
-<p class="pt-ixsub" markdown="1">神*的*眼中看他们为卑贱。<a href="{{ site.baseurl }}/petter/mark/7-27b/#p450">450</a></p>
+<p class="pt-ixsub" markdown="1">神*的*眼中看他们为卑贱。<a href="{{ site.baseurl }}/petter/mark/7-27/#p450">450</a></p>
 
 <p class="pt-ixsub" markdown="1">他们身上常有许多美好的品质。<a href="{{ site.baseurl }}/petter/mark/10-20/#p740">740</a></p>
 
 <p class="pt-ixsub" markdown="1">我们对他们可存某种爱心。<a href="{{ site.baseurl }}/petter/mark/10-21/#p741">741</a></p>
 
-<p class="pt-ixsub" markdown="1">他们日后或可蒙召。<a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">他们日后或可蒙召。<a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixsub" markdown="1">我们不可把自己置于他们手下。<a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a></p>
 
-<p class="pt-ixsub" markdown="1">他们的儿女<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[效法]</span>他们。<a href="{{ site.baseurl }}/petter/mark/6-12b/#p324">324</a>. <a href="{{ site.baseurl }}/petter/mark/8-12b/#p477">477</a></p>
+<p class="pt-ixsub" markdown="1">他们的儿女<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[效法]</span>他们。<a href="{{ site.baseurl }}/petter/mark/6-12/#p324">324</a>. <a href="{{ site.baseurl }}/petter/mark/8-12/#p477">477</a></p>
 
 <p class="pt-ixsub" markdown="1">神有时任凭他们向他的仆人遂其所欲。<a href="{{ site.baseurl }}/petter/mark/9-13/#p605">605</a></p>
 
-<p class="pt-ixsub" markdown="1">他们虽有罪，我们仍当怜悯他们。<a href="{{ site.baseurl }}/petter/mark/9-19c/#p621">621</a></p>
+<p class="pt-ixsub" markdown="1">他们虽有罪，我们仍当怜悯他们。<a href="{{ site.baseurl }}/petter/mark/9-19/#p621">621</a></p>
 
-<p class="pt-ixsub" markdown="1">他们与魔鬼相似。<a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">他们与魔鬼相似。<a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
 <p class="pt-ixsub" markdown="1">落在他们手中是大苦难。<a href="{{ site.baseurl }}/petter/mark/9-30/#p644">644</a></p>
 
@@ -4227,15 +4227,15 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">他们的罪玷污地土。315</p>
 
-<p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="15"></span>神能使无知觉的受造物作见证攻击罪。<a href="{{ site.baseurl }}/petter/mark/6-11b/#p316">316</a></p>
+<p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="15"></span>神能使无知觉的受造物作见证攻击罪。<a href="{{ site.baseurl }}/petter/mark/6-11/#p316">316</a></p>
 
-<p class="pt-ixsub" markdown="1">他们有时爱神*的*<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[儿女]</span>。<a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">他们有时爱神*的*<span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[儿女]</span>。<a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
-<p class="pt-ixsub" markdown="1">他们有时拦阻别人犯罪。<a href="{{ site.baseurl }}/petter/mark/6-20b/#p340">340</a></p>
+<p class="pt-ixsub" markdown="1">他们有时拦阻别人犯罪。<a href="{{ site.baseurl }}/petter/mark/6-20/#p340">340</a></p>
 
-<p class="pt-ixsub" markdown="1">他们有时因传道职分而心生欢喜。<a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a></p>
+<p class="pt-ixsub" markdown="1">他们有时因传道职分而心生欢喜。<a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a></p>
 
-<p class="pt-ixsub" markdown="1">他们有时顺从道。<a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. 1562</p>
+<p class="pt-ixsub" markdown="1">他们有时顺从道。<a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. 1562</p>
 
 <p class="pt-ixsub" markdown="1">他们以罪为小事。<a href="{{ site.baseurl }}/petter/mark/6-24/#p347">347</a></p>
 
@@ -4283,11 +4283,11 @@ zh: true
 
 <p class="pt-ixterm" markdown="1">神的道。</p>
 
-<p class="pt-ixsub" markdown="1">道的功效。<a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p461">461</a>. <a href="{{ site.baseurl }}/petter/mark/11-20/#p851">851</a>.</p>
+<p class="pt-ixsub" markdown="1">道的功效。<a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p461">461</a>. <a href="{{ site.baseurl }}/petter/mark/11-20/#p851">851</a>.</p>
 
 <p class="pt-ixsub" markdown="1">道是患难中得安慰的途径。<a href="{{ site.baseurl }}/petter/mark/6-50/#p384">384</a></p>
 
-<p class="pt-ixsub" markdown="1">受道感动的人未必都从中得益。<a href="{{ site.baseurl }}/petter/mark/11-18d/#p850">850</a></p>
+<p class="pt-ixsub" markdown="1">受道感动的人未必都从中得益。<a href="{{ site.baseurl }}/petter/mark/11-18/#p850">850</a></p>
 
 <p class="pt-ixsub" markdown="1">道被传得晦涩不明，乃是一种审判。894</p>
 
@@ -4299,11 +4299,11 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">道好比种子。<a href="{{ site.baseurl }}/petter/mark/4-14/#p199">199</a></p>
 
-<p class="pt-ixsub" markdown="1">听道而无所感动是危险的。<a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">听道而无所感动是危险的。<a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
 <p class="pt-ixsub" markdown="1">当如何将道领受到心里。<a href="{{ site.baseurl }}/petter/mark/4-20/#p220">220</a>. <a href="{{ site.baseurl }}/petter/mark/4-20/#p221">221</a></p>
 
-<p class="pt-ixsub" markdown="1">道在众听者身上结果不一。<a href="{{ site.baseurl }}/petter/mark/4-20b/#p223">223</a></p>
+<p class="pt-ixsub" markdown="1">道在众听者身上结果不一。<a href="{{ site.baseurl }}/petter/mark/4-20/#p223">223</a></p>
 
 <p class="pt-ixsub" markdown="1">认识道的必要。<a href="{{ site.baseurl }}/petter/mark/4-21/#p225">225</a></p>
 
@@ -4337,7 +4337,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">我们当敬畏神的作为。<a href="{{ site.baseurl }}/petter/mark/5-40/#p294">294</a></p>
 
-<p class="pt-ixsub" markdown="1">我们不可忘记神的作为。<a href="{{ site.baseurl }}/petter/mark/8-17b/#p492">492</a></p>
+<p class="pt-ixsub" markdown="1">我们不可忘记神的作为。<a href="{{ site.baseurl }}/petter/mark/8-17/#p492">492</a></p>
 
 <p class="pt-ixsub" markdown="1">我们当将神的作为放在心上。<a href="{{ site.baseurl }}/petter/mark/2-10/#p107">107</a></p>
 
@@ -4349,7 +4349,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">世上财物的虚空。1112. 1168. 1057</p>
 
-<p class="pt-ixsub" markdown="1">贪求世界于灵魂有害。<a href="{{ site.baseurl }}/petter/mark/8-36c/#p550">550</a></p>
+<p class="pt-ixsub" markdown="1">贪求世界于灵魂有害。<a href="{{ site.baseurl }}/petter/mark/8-36/#p550">550</a></p>
 
 <p class="pt-ixsub" markdown="1">基督徒可以享有今世的权利与产业。<a href="{{ site.baseurl }}/petter/mark/1-29/#p73">73</a></p>
 
@@ -4357,7 +4357,7 @@ zh: true
 
 <p class="pt-ixsub" markdown="1">其贪婪。1214</p>
 
-<p class="pt-ixsub" markdown="1">其不肯舍弃自己的产业。<a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">其不肯舍弃自己的产业。<a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
 <p class="pt-ixterm" markdown="1">敬拜。</p>
 
@@ -4387,19 +4387,19 @@ zh: true
 
 #### Z.
 
-<p class="pt-ixterm" markdown="1">热心。<a href="{{ site.baseurl }}/petter/mark/1-3/#p9">9</a>. <a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p839">839</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p801">801</a>. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a></p>
+<p class="pt-ixterm" markdown="1">热心。<a href="{{ site.baseurl }}/petter/mark/1-3/#p9">9</a>. <a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p839">839</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p801">801</a>. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a></p>
 
 <p class="pt-ixsub" markdown="1">最好的人的热心也并非总是按着真知识。1376</p>
 
 <p class="pt-ixsub" markdown="1">热心在我们身上当占多大分量。1054</p>
 
-<p class="pt-ixsub" markdown="1">为基督*的*荣耀发的热心。<a href="{{ site.baseurl }}/petter/mark/3-11/#p150">150</a>. <a href="{{ site.baseurl }}/petter/mark/9-38b/#p665">665</a>. 1372</p>
+<p class="pt-ixsub" markdown="1">为基督*的*荣耀发的热心。<a href="{{ site.baseurl }}/petter/mark/3-11/#p150">150</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p665">665</a>. 1372</p>
 
-<p class="pt-ixsub" markdown="1">我们当如何显出热心。<a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a>. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p839">839</a></p>
+<p class="pt-ixsub" markdown="1">我们当如何显出热心。<a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p839">839</a></p>
 
-<p class="pt-ixsub" markdown="1">热心被世人视为愚拙。<a href="{{ site.baseurl }}/petter/mark/3-19b/#p162">162</a></p>
+<p class="pt-ixsub" markdown="1">热心被世人视为愚拙。<a href="{{ site.baseurl }}/petter/mark/3-19/#p162">162</a></p>
 
-<p class="pt-ixsub" markdown="1">热心当伴随我们一切所行。<a href="{{ site.baseurl }}/petter/mark/5-27b/#p479">479</a></p>
+<p class="pt-ixsub" markdown="1">热心当伴随我们一切所行。<a href="{{ site.baseurl }}/petter/mark/5-27/#p479">479</a></p>
 
 <p class="pt-ixsub" markdown="1">热心使善工蒙称许。1225</p>
 

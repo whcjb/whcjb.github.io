@@ -20,7 +20,11 @@ layout: default
   - 编者推补 → `.pt-conj`（方括号另色）；待定的缺字 → `.pt-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container petter-wrap{% if page.zh %} pt-zh{% endif %}" style="padding-top: 70px;">
+{%- comment -%} 讲次页与序言照 1661 印本版式（.pt-print，见文末样式注释），中文页同一套（2026-12-03 用户定）；扉页、字母索引、章目录页不套。
+  md 不动：translate_petter.py 读的就是英文页 petter/mark/<slug>.md。 {%- endcomment -%}
+{%- assign pt_print = false -%}
+{%- if page.title contains ':' or page.url contains '/preface/' -%}{%- assign pt_print = true -%}{%- endif -%}
+<div class="container petter-wrap{% if page.zh %} pt-zh{% endif %}{% if pt_print %} pt-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -131,14 +135,27 @@ layout: default
 /* 章目录页（/petter/<书>/<章>/）：本章各段 */
 .petter-wrap .pt-secrule { border: 0; border-top: 1px solid var(--pt-rule); margin: 22px 0 18px; }
 .petter-wrap .pt-sec { scroll-margin-top: 70px; }
+/* 按节分页的卡片：与书卷首页章格同一套现代风格（2026-12-04 用户定；见 petter-book.html .pt-chgrid） */
 .petter-wrap .pt-chtoc { list-style: none; padding: 0; margin: 10px 0; display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
-.petter-wrap .pt-chtoc a { display: block; padding: 9px 13px; border: 1px solid var(--pt-rule);
-  border-radius: 4px; background: var(--pt-paper); text-decoration: none; color: #1f2a1d; line-height: 1.45; }
-.petter-wrap .pt-chtoc a:hover { border-color: var(--pt-ink); color: var(--pt-ink-dark); }
-.petter-wrap .pt-chtoc small { display: block; color: #76857a; font-size: 12.5px; }
-.petter-wrap .pt-chtoc a.pt-other { border-style: dashed; color: #8a988b; }
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; }
+.petter-wrap .pt-chtoc li { margin: 0; }
+.petter-wrap .pt-chtoc a { display: flex; flex-direction: column; align-items: center; justify-content: center;
+  height: 100%; min-height: 76px; padding: 12px 8px; border: 1px solid #e6ebe4; border-radius: 12px;
+  background: #fff; box-shadow: 0 1px 2px rgba(16,24,20,.05), 0 1px 3px rgba(16,24,20,.04);
+  text-align: center; text-decoration: none; color: var(--pt-ink-dark); font-size: 18px; font-weight: 700;
+  line-height: 1.25; font-variant-numeric: tabular-nums;
+  transition: transform .2s, box-shadow .2s, border-color .2s, background .2s, color .2s; }
+.petter-wrap .pt-chtoc a:hover { transform: translateY(-2px); text-decoration: none;
+  box-shadow: 0 10px 24px -8px rgba(36,112,15,.22), 0 2px 6px rgba(16,24,20,.06);
+  border-color: var(--pt-ink); background: var(--pt-ink); color: #fff; }
+.petter-wrap .pt-chtoc small { display: block; margin-top: 4px; color: #6b7771; font-size: 11.5px; font-weight: 400; }
+.petter-wrap .pt-chtoc a:hover small { color: rgba(255,255,255,.8); }
+.petter-wrap .pt-chtoc a.pt-other { border-style: dashed; box-shadow: none; color: #8a988b; }
 
+.petter-wrap .pt-lecture { text-align: center; color: var(--pt-ink-dark); font-weight: bold; margin: 28px 0 8px; scroll-margin-top: 80px; }
+.petter-wrap .pt-lecture .pt-lecdate { font-weight: normal; color: #76857a; }
 /* 段前排出的经文：一节一行 */
 .petter-wrap .pt-text {
   background: var(--pt-paper); border-left: 3px solid var(--pt-ink);
@@ -285,4 +302,177 @@ layout: default
   .petter-wrap .pt-title { font-size: 24px; }
   .petter-wrap .pt-content { font-size: 16px; line-height: 1.8; }
 }
+/* ── 英文页（.pt-print）：照 1661 年 Streater 对开本（petter_raw/mark/witness/img，看图 bim_0028/0031/0032/0040/0121，
+   即原书第 1、4、5、13、94 页）——
+   单栏；原书页边的旁注（Quest. / Answ. / Use 1 / Observ. 等纲目、讲道日期、出处）一律改成页底脚注（用户 2026-12-03 定）；
+   各讲之间双细线；讲题「Mark 1. 2.」正体、经文接排斜体（经文里的专名回正体），续行悬挂缩进 1em；
+   讲首花饰大写首字占两行（录入本本身已作 HAving 式大写，不改字）；段首缩进 1em、无段距、两端对齐；
+   章首一道花饰带 + 「CHAP. II.」大写居中。印本近 solid，屏幕行距 1.32。字体 IM Fell English（17 世纪 Fell 铅字复刻）。
+   没做：书眉（Chap. / Ver. / 页码）、外框。 */
+.petter-wrap.pt-print .pt-title, .petter-wrap.pt-print .pt-subtitle { display: none; }
+.petter-wrap.pt-print .pt-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.32; color: #1b1a17;
+  max-width: 34em; margin: 0 auto;
+}
+.petter-wrap.pt-print .pt-content:not(.cmp-calvin) p { margin: 0; text-indent: 1em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.petter-wrap.pt-print .pt-content:not(.cmp-calvin) .pt-item { padding-left: 0; margin: 0 !important; }
+.petter-wrap.pt-print .pt-content:not(.cmp-calvin) a { color: inherit; }
+/* 页边旁注 → 页底脚注（2026-12-03 用户定）：正文留上标号，注文由下方 JS 收到正文末 */
+.petter-wrap.pt-print .pt-content .pt-fnref { font-size: .7em; line-height: 0; vertical-align: .6em; margin: 0 .08em; font-style: normal; }
+.petter-wrap.pt-print .pt-content .pt-fnref a { color: #6d675c !important; text-decoration: none; }
+.petter-wrap.pt-print .pt-content .pt-fnref a:hover { color: #1b1a17; }
+.petter-wrap.pt-print .pt-content .pt-fnotes { margin: 2em 0 0; padding: .9em 0 0 1.9em; border-top: 1px solid #b9b5ad;
+  font-size: 14.5px; line-height: 1.4; columns: 2 14em; column-gap: 2em; }
+.petter-wrap.pt-print .pt-content .pt-fnotes li { break-inside: avoid; margin: 0 0 .15em; padding-left: .2em; scroll-margin-top: 80px; }
+.petter-wrap.pt-print .pt-content .pt-fnotes li::marker { color: #8a8478; font-size: .9em; }
+.petter-wrap.pt-print .pt-content .pt-fnotes .pt-fnbody { font-style: italic; }
+.petter-wrap.pt-print .pt-content .pt-fnotes .pt-fnbody em { font-style: normal; }
+.petter-wrap.pt-print .pt-content .pt-fnotes .pt-fnback { margin-left: .4em; color: #8a8478; text-decoration: none; font-style: normal; }
+/* 讲题经文 */
+.petter-wrap.pt-print .pt-content .pt-text {
+  background: none; border: 0; padding: 0; margin: 1.4em 0 .6em; color: inherit;
+}
+.petter-wrap.pt-print .pt-content .pt-text::before {
+  content: ""; display: block; height: 3px; margin: 0 0 .8em;
+  border-top: 1px solid #1b1a17; border-bottom: 1px solid #1b1a17;
+}
+.petter-wrap.pt-print .pt-content h2 + .pt-text { margin-top: .8em; }
+/* 同一首节连讲几讲并成一页（2026-12-04 用户定）：每讲前一行讲题，双细线挪到讲题上方 */
+.petter-wrap.pt-print .pt-content p.pt-lecture {
+  text-indent: 0; text-align: center; margin: 2.2em 0 0; font-variant: small-caps; letter-spacing: .08em;
+  font-size: .95em; color: #3d3a33; scroll-margin-top: 80px;
+}
+.petter-wrap.pt-print .pt-content .pt-lecture:first-child { margin-top: .4em; }
+.petter-wrap.pt-print .pt-content .pt-lecture::before {
+  content: ""; display: block; height: 3px; margin: 0 0 .7em;
+  border-top: 1px solid #1b1a17; border-bottom: 1px solid #1b1a17;
+}
+.petter-wrap.pt-print .pt-content .pt-lecture .pt-lecdate { font-variant: normal; font-style: italic; letter-spacing: 0; color: #6d675c; }
+.petter-wrap.pt-print .pt-content .pt-lecture + .pt-text { margin-top: .7em; }
+.petter-wrap.pt-print .pt-content h2 + .pt-lecture { margin-top: .6em; }
+.petter-wrap.pt-print .pt-content h2 + .pt-lecture::before { display: none; }
+.petter-wrap.pt-print .pt-content .pt-lecture + .pt-text::before { display: none; }
+.petter-wrap.pt-print.pt-zh .pt-content p.pt-lecture { font-variant: normal; letter-spacing: .3em; font-weight: bold; font-size: 1em; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-lecture .pt-lecdate { font-style: normal; font-weight: normal; letter-spacing: 0; font-size: .85em; }
+.petter-wrap.pt-print .pt-content h2 + .pt-text::before { display: none; }
+.petter-wrap.pt-print .pt-content .pt-text p { text-indent: -1em; padding-left: 1em; font-style: italic; text-align: justify; }
+.petter-wrap.pt-print .pt-content .pt-text p + p { margin-top: 0; }
+.petter-wrap.pt-print .pt-content .pt-text em { font-style: normal; }
+.petter-wrap.pt-print .pt-content .pt-text .pt-ref {
+  display: inline; font-variant: normal; font-style: normal; letter-spacing: 0; font-size: 1em;
+  color: inherit; margin: 0 .55em 0 0;
+}
+/* 讲首大写首字 */
+.petter-wrap.pt-print .pt-content .pt-dropcap {
+  float: left; font-family: inherit; font-size: 2.62em; line-height: .78; margin: .07em .06em 0 0;
+  color: #1b1a17; text-indent: 0;
+}
+.petter-wrap.pt-print .pt-content p.pt-first { text-indent: 0; }
+/* 章首、书首 */
+.petter-wrap.pt-print .pt-content h2 {
+  font-family: inherit; font-size: 1.75em; letter-spacing: .06em; line-height: 1.25;
+  color: #1b1a17; margin: .4em 0 .2em;
+}
+.petter-wrap.pt-print .pt-content h2::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center;
+  font-size: .5em; letter-spacing: .35em; line-height: 1; margin: 0 0 1.1em; color: #3a3833;
+}
+.petter-wrap.pt-print .pt-content h3 {
+  font-family: inherit; font-size: 1.35em; font-weight: normal; text-align: center;
+  color: #1b1a17; margin: .4em 0 .9em; letter-spacing: .02em;
+}
+.petter-wrap.pt-print .pt-content h4, .petter-wrap.pt-print .pt-content h5 { font-family: inherit; color: #1b1a17; }
+.petter-wrap.pt-print .pt-closer { color: inherit; text-indent: 0 !important; }
+.petter-wrap.pt-print .pt-pb[data-p]::before { font-family: Georgia, serif; border-color: #e4e1da; color: #aaa49a; }
+.petter-wrap.pt-print .pt-stamp { max-width: 629px; margin-left: auto; margin-right: auto; }
+/* 中文页：结构同英文页（讲间双线、出处接经文悬挂缩进、两行大首字、旁注改页底脚注、章首花饰带）。
+   正文宋体（拉丁字母仍走 IM Fell），汉字没有斜体：经文、强调、脚注改楷体正体；段首缩进两字、行距 1.7。 */
+.petter-wrap.pt-print.pt-zh .pt-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-size: 18px; line-height: 1.7;
+}
+.petter-wrap.pt-print.pt-zh .pt-content:not(.cmp-calvin) p { text-indent: 2em; }
+.petter-wrap.pt-print.pt-zh .pt-content:not(.cmp-calvin) p.pt-first { text-indent: 0; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-text { font-family: inherit; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-text p { text-indent: -2em; padding-left: 2em; font-style: normal;
+  font-family: "IM Fell English", "Kaiti SC", STKaiti, KaiTi, serif; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-text .pt-ref { font-family: "IM Fell English", "Songti SC", STSong, serif; margin-right: .8em; }
+.petter-wrap.pt-print.pt-zh .pt-content em,
+.petter-wrap.pt-print.pt-zh .pt-content .pt-fnotes .pt-fnbody { font-style: normal; font-family: "IM Fell English", "Kaiti SC", STKaiti, KaiTi, serif; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-dropcap { font-family: "Songti SC", STSong, serif; font-size: 2.8em; line-height: 1; margin: .2em .1em 0 0; }
+.petter-wrap.pt-print.pt-zh .pt-content h2 { letter-spacing: .3em; }
+.petter-wrap.pt-print.pt-zh .pt-content h2, .petter-wrap.pt-print.pt-zh .pt-content h3 { font-family: "Songti SC", STSong, serif; }
+.petter-wrap.pt-print.pt-zh .pt-content .pt-fnotes { font-size: 14px; line-height: 1.55; }
+@media (max-width: 767px) {
+  .petter-wrap.pt-print .pt-content:not(.cmp-calvin) { font-size: 16.5px; line-height: 1.38; }
+  .petter-wrap.pt-print.pt-zh .pt-content:not(.cmp-calvin) { font-size: 16.5px; line-height: 1.7; }
+}
 </style>
+{% if pt_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+<script>
+// 1661 印本：讲题出处与经文接排一行；讲首正文第一字作大写首字（录入本已有 pt-dropcap 的不再加）；旁注改页底脚注
+(function () {
+  document.querySelectorAll('.petter-wrap.pt-print .pt-content .pt-text').forEach(function (box) {
+    var ps = box.querySelectorAll(':scope > p');
+    if (ps.length > 1 && ps[0].textContent.trim() === (ps[0].querySelector('.pt-ref') || {}).textContent) {
+      while (ps[0].lastChild) ps[1].insertBefore(ps[0].lastChild, ps[1].firstChild);
+      ps[0].remove();
+    }
+    var el = box.nextElementSibling;
+    while (el && el.tagName !== 'P') el = el.nextElementSibling;
+    if (!el || el.classList.contains('pt-item')) return;
+    el.classList.add('pt-first');
+    if (el.querySelector('.pt-dropcap')) return;
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        return n.parentNode.closest('.pt-mark, .pt-margin, .pt-pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var t;
+    while ((t = w.nextNode())) {
+      var i = t.nodeValue.search(/[A-Za-z\u4e00-\u9fff]/);
+      if (i < 0) { if (t.nodeValue.trim()) return; continue; }
+      if (t.parentNode !== el) return;        // 首字在斜体等内联里，不动
+      var rest = t.splitText(i), after = rest.splitText(1);
+      var cap = document.createElement('span');
+      cap.className = 'pt-dropcap';
+      cap.textContent = rest.nodeValue;
+      el.replaceChild(cap, rest);
+      return;
+    }
+  });
+  // 页边旁注 → 页底脚注：原处留上标号，注文按出现次序收进正文末的 ol
+  var body = document.querySelector('.petter-wrap.pt-print .pt-content:not(.cmp-calvin)');
+  // 不进脚注、直接去掉（2026-12-04 用户定）：纲目标记（Observ./Use/Quest./Answ.…，正文段首本就印着同一个词）；
+  // 经文框旁的讲道日期（发布时已写进每讲的讲题行 .pt-lecture）
+  if (body) body.querySelectorAll('.pt-mark, .pt-text .pt-margin').forEach(function (n) {
+    var prev = n.previousSibling;
+    if (prev && prev.nodeType === 3) prev.nodeValue = prev.nodeValue.replace(/\s+$/, ' ');
+    n.remove();
+  });
+  var notes = body ? body.querySelectorAll('.pt-mark, .pt-margin') : [];
+  if (notes.length) {
+    var ol = document.createElement('ol');
+    ol.className = 'pt-fnotes';
+    Array.prototype.forEach.call(notes, function (n, i) {
+      var k = i + 1;
+      var sup = document.createElement('sup');
+      sup.className = 'pt-fnref';
+      sup.id = 'ptfnr-' + k;
+      sup.innerHTML = '<a href="#ptfn-' + k + '">' + k + '</a>';
+      n.parentNode.replaceChild(sup, n);
+      var li = document.createElement('li');
+      li.id = 'ptfn-' + k;
+      li.innerHTML = '<span class="pt-fnbody">' + n.innerHTML.trim() + '</span><a class="pt-fnback" href="#ptfnr-' + k + '">&#8617;</a>';
+      ol.appendChild(li);
+    });
+    body.appendChild(ol);
+  }
+  document.querySelectorAll('.petter-wrap.pt-print .pt-content .pt-dropcap').forEach(function (d) {
+    var p = d.closest('p'); if (p) p.classList.add('pt-first');
+  });
+})();
+</script>
+{% endif %}

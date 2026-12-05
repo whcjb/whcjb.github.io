@@ -34,13 +34,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Adoption.</p>
 
-<p class="pt-ixsub" markdown="1">It belongs onely to Believers, <a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a></p>
+<p class="pt-ixsub" markdown="1">It belongs onely to Believers, <a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a></p>
 
 <p class="pt-ixsub" markdown="1">Derived by the Son-ship of Christ, 911</p>
 
 <p class="pt-ixterm" markdown="1">Advice.</p>
 
-<p class="pt-ixsub" markdown="1">It should precede our Actions, <a href="{{ site.baseurl }}/petter/mark/5-27b/#p278">278</a></p>
+<p class="pt-ixsub" markdown="1">It should precede our Actions, <a href="{{ site.baseurl }}/petter/mark/5-27/#p278">278</a></p>
 
 <p class="pt-ixterm" markdown="1">Adultery.</p>
 
@@ -56,13 +56,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Christians are not required to be altogether without them, <a href="{{ site.baseurl }}/petter/mark/3-5/#p137">137</a></p>
 
-<p class="pt-ixterm" markdown="1">Affliction. <a href="{{ site.baseurl }}/petter/mark/8-33d/#p532">532</a>, <a href="{{ site.baseurl }}/petter/mark/10-31b/#p776">776</a>, <a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>, 1317, 1320, 1349, 1490, 1491, 1518, 1519, 1533, 1539, 1590, 1604.</p>
+<p class="pt-ixterm" markdown="1">Affliction. <a href="{{ site.baseurl }}/petter/mark/8-33/#p532">532</a>, <a href="{{ site.baseurl }}/petter/mark/10-31/#p776">776</a>, <a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>, 1317, 1320, 1349, 1490, 1491, 1518, 1519, 1533, 1539, 1590, 1604.</p>
 
 <p class="pt-ixsub" markdown="1">Believers not exempt from it, <a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>, <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>, <a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>, <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a></p>
 
 <p class="pt-ixsub" markdown="1">Fasting should be used in time of Affliction, <a href="{{ site.baseurl }}/petter/mark/2-19/#p123">123</a></p>
 
-<p class="pt-ixsub" markdown="1">God sometimes seems not to observe the *Affliction* of his Children. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>, <a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a></p>
+<p class="pt-ixsub" markdown="1">God sometimes seems not to observe the *Affliction* of his Children. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>, <a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a></p>
 
 <p class="pt-ixsub" markdown="1">In it we must trust in God, 1535</p>
 
@@ -80,11 +80,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It encreaseth Faith. <a href="{{ site.baseurl }}/petter/mark/7-28/#p453">453</a></p>
 
-<p class="pt-ixsub" markdown="1">Christians should be prepared for it. <a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>, <a href="{{ site.baseurl }}/petter/mark/8-34c/#p539">539</a>, 1227, 1281, 1282, 1286</p>
+<p class="pt-ixsub" markdown="1">Christians should be prepared for it. <a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p539">539</a>, 1227, 1281, 1282, 1286</p>
 
-<p class="pt-ixsub" markdown="1">Such as follow Christ must suffer it. <a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>, <a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a></p>
+<p class="pt-ixsub" markdown="1">Such as follow Christ must suffer it. <a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a></p>
 
-<p class="pt-ixsub" markdown="1">Self-deniall a help to bear it. <a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a></p>
+<p class="pt-ixsub" markdown="1">Self-deniall a help to bear it. <a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a></p>
 
 <p class="pt-ixsub" markdown="1">Prayer an Effect of it. <a href="{{ site.baseurl }}/petter/mark/10-47/#p803">803</a></p>
 
@@ -94,17 +94,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">God tryeth his People with it. <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>, <a href="{{ site.baseurl }}/petter/mark/4-17/#p210">210</a></p>
 
-<p class="pt-ixsub" markdown="1">God gives a happy issue to it. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a>, <a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>, <a href="{{ site.baseurl }}/petter/mark/7-29/#p455">455</a>, 1328</p>
+<p class="pt-ixsub" markdown="1">God gives a happy issue to it. <a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a>, <a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>, <a href="{{ site.baseurl }}/petter/mark/7-29/#p455">455</a>, 1328</p>
 
 <p class="pt-ixsub" markdown="1">Prayer, a Duty in time of *Affliction.* <a href="{{ site.baseurl }}/petter/mark/1-40/#p85">85</a>, <a href="{{ site.baseurl }}/petter/mark/3-10/#p148">148</a>, <a href="{{ site.baseurl }}/petter/mark/10-47/#p803">803</a>, <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a>, <a href="{{ site.baseurl }}/petter/mark/10-49/#p807">807</a>, 1118</p>
 
-<p class="pt-ixsub" markdown="1">It is a stumbling-block to Hypocrites. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p212">212</a></p>
+<p class="pt-ixsub" markdown="1">It is a stumbling-block to Hypocrites. <a href="{{ site.baseurl }}/petter/mark/4-17/#p212">212</a></p>
 
-<p class="pt-ixsub" markdown="1">Preservatives against the evil of it. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p213">213</a>, 1282</p>
+<p class="pt-ixsub" markdown="1">Preservatives against the evil of it. <a href="{{ site.baseurl }}/petter/mark/4-17/#p213">213</a>, 1282</p>
 
 <p class="pt-ixsub" markdown="1">In it we are apt to distrust God. <a href="{{ site.baseurl }}/petter/mark/4-38/#p243">243</a></p>
 
-<p class="pt-ixsub" markdown="1">The benefit of it, when sanctified. <a href="{{ site.baseurl }}/petter/mark/5-21/#p268">268</a>, <a href="{{ site.baseurl }}/petter/mark/7-25/#p443">443</a>, <a href="{{ site.baseurl }}/petter/mark/8-34d/#p541">541</a></p>
+<p class="pt-ixsub" markdown="1">The benefit of it, when sanctified. <a href="{{ site.baseurl }}/petter/mark/5-21/#p268">268</a>, <a href="{{ site.baseurl }}/petter/mark/7-25/#p443">443</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p541">541</a></p>
 
 <p class="pt-ixsub" markdown="1">They come to Christians by Providence. <a href="{{ site.baseurl }}/petter/mark/6-37/#p360">360</a>, 1259</p>
 
@@ -120,11 +120,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We must help the afflicted. <a href="{{ site.baseurl }}/petter/mark/6-53/#p388">388</a>, <a href="{{ site.baseurl }}/petter/mark/6-53/#p389">389</a>, <a href="{{ site.baseurl }}/petter/mark/7-31/#p458">458</a>, <a href="{{ site.baseurl }}/petter/mark/7-31/#p459">459</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p466">466</a>, 1316</p>
 
-<p class="pt-ixsub" markdown="1">Our Duty to bear it. <a href="{{ site.baseurl }}/petter/mark/8-34d/#p540">540</a>, <a href="{{ site.baseurl }}/petter/mark/8-34d/#p541">541</a>, <a href="{{ site.baseurl }}/petter/mark/8-34e/#p542">542</a>, 1080, 1171, 1331, 1384</p>
+<p class="pt-ixsub" markdown="1">Our Duty to bear it. <a href="{{ site.baseurl }}/petter/mark/8-34/#p540">540</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p541">541</a>, <a href="{{ site.baseurl }}/petter/mark/8-34/#p542">542</a>, 1080, 1171, 1331, 1384</p>
 
-<p class="pt-ixsub" markdown="1">Christians therein conformable to Christ. <a href="{{ site.baseurl }}/petter/mark/9-12e/#p603">603</a>, <a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>, 1312, 1322</p>
+<p class="pt-ixsub" markdown="1">Christians therein conformable to Christ. <a href="{{ site.baseurl }}/petter/mark/9-12/#p603">603</a>, <a href="{{ site.baseurl }}/petter/mark/10-39/#p790">790</a>, 1312, 1322</p>
 
-<p class="pt-ixsub" markdown="1">We should not despaire of deliverance. <a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">We should not despaire of deliverance. <a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
 <p class="pt-ixsub" markdown="1">Helps to prepare us for it. 1288, 1298</p>
 
@@ -138,7 +138,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Comfort against it. 1409</p>
 
-<p class="pt-ixterm" markdown="1">Alms. <a href="{{ site.baseurl }}/petter/mark/10-21b/#p745">745</a></p>
+<p class="pt-ixterm" markdown="1">Alms. <a href="{{ site.baseurl }}/petter/mark/10-21/#p745">745</a></p>
 
 <p class="pt-ixsub" markdown="1">May be joyned with the publick Worship of God. 1046</p>
 
@@ -146,13 +146,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Naturally in men. <a href="{{ site.baseurl }}/petter/mark/9-33/#p652">652</a>, 1036</p>
 
-<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a>, <a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a>, 1036</p>
+<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a>, 1036</p>
 
 <p class="pt-ixsub" markdown="1">Its evill Effects. <a href="{{ site.baseurl }}/petter/mark/10-41/#p793">793</a>, 1038</p>
 
 <p class="pt-ixterm" markdown="1">Angels.</p>
 
-<p class="pt-ixsub" markdown="1">They guard Believers. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a></p>
+<p class="pt-ixsub" markdown="1">They guard Believers. <a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a></p>
 
 <p class="pt-ixsub" markdown="1">And comfort them. 1589</p>
 
@@ -174,7 +174,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Remedies against rash Anger. <a href="{{ site.baseurl }}/petter/mark/7-11/#p414">414</a>, 1376</p>
 
-<p class="pt-ixsub" markdown="1">Anger against Sin. <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>, <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>, 1413</p>
+<p class="pt-ixsub" markdown="1">Anger against Sin. <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>, <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>, 1413</p>
 
 <p class="pt-ixsub" markdown="1">Rules concerning Anger against Sin. <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a></p>
 
@@ -188,11 +188,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Signs of it. 1235, <a href="{{ site.baseurl }}/petter/mark/3-19/#p159">159</a></p>
 
-<p class="pt-ixsub" markdown="1">The danger of it. <a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">The danger of it. <a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="7"></span>Apostles. <a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a></p>
 
-<p class="pt-ixsub" markdown="1">A part of Christ's Family. <a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a></p>
+<p class="pt-ixsub" markdown="1">A part of Christ's Family. <a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a></p>
 
 <p class="pt-ixsub" markdown="1">Whether lived upon Christ's Charges. ibid.</p>
 
@@ -204,9 +204,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Order and precedence among them. <a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a></p>
 
-<p class="pt-ixsub" markdown="1">They could not alwayes work Miracles. <a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">They could not alwayes work Miracles. <a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ's care of them. <a href="{{ site.baseurl }}/petter/mark/10-32c/#p778">778</a></p>
+<p class="pt-ixsub" markdown="1">Christ's care of them. <a href="{{ site.baseurl }}/petter/mark/10-32/#p778">778</a></p>
 
 <p class="pt-ixsub" markdown="1">How they obtained the gift of Miracles. <a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a></p>
 
@@ -240,11 +240,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Administration thereof belongs onely to Ministers. <a href="{{ site.baseurl }}/petter/mark/1-4/#p13">13</a></p>
 
-<p class="pt-ixsub" markdown="1">Why called *Baptism* of Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p15">15</a></p>
+<p class="pt-ixsub" markdown="1">Why called *Baptism* of Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4/#p15">15</a></p>
 
 <p class="pt-ixsub" markdown="1">The ends of it. 1632</p>
 
-<p class="pt-ixsub" markdown="1">It seals Remission of Sins. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a></p>
+<p class="pt-ixsub" markdown="1">It seals Remission of Sins. <a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a></p>
 
 <p class="pt-ixsub" markdown="1">It was formerly administred by Dipping. <a href="{{ site.baseurl }}/petter/mark/1-5/#p19">19</a></p>
 
@@ -252,19 +252,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Whether sprinkling be warrantable <a href="{{ site.baseurl }}/petter/mark/1-9/#p29">29</a></p>
 
-<p class="pt-ixsub" markdown="1">Infants have a Right to it. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a>, 1634, 1635</p>
+<p class="pt-ixsub" markdown="1">Infants have a Right to it. <a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a>, 1634, 1635</p>
 
 <p class="pt-ixterm" markdown="1">Believers. <a href="{{ site.baseurl }}/petter/mark/10-33/#p780">780</a> 1351</p>
 
 <p class="pt-ixsub" markdown="1">Christ's care of them. <a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>, <a href="{{ site.baseurl }}/petter/mark/9-42/#p673">673</a>, 1090, 1091, 1092, 1219, 1293, 1294, 1347</p>
 
-<p class="pt-ixsub" markdown="1">Adoption belongs onely to them. <a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a></p>
+<p class="pt-ixsub" markdown="1">Adoption belongs onely to them. <a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a></p>
 
-<p class="pt-ixsub" markdown="1">They shall but taste of Death. <a href="{{ site.baseurl }}/petter/mark/9-1b/#p565">565</a></p>
+<p class="pt-ixsub" markdown="1">They shall but taste of Death. <a href="{{ site.baseurl }}/petter/mark/9-1/#p565">565</a></p>
 
 <p class="pt-ixsub" markdown="1">They must be like Children. <a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>, <a href="{{ site.baseurl }}/petter/mark/9-42/#p673">673</a>, <a href="{{ site.baseurl }}/petter/mark/10-15/#p723">723</a>, <a href="{{ site.baseurl }}/petter/mark/10-15/#p724">724</a></p>
 
-<p class="pt-ixsub" markdown="1">Suffer Afflictions. <a href="{{ site.baseurl }}/petter/mark/2-19/#p121">121</a>. <a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>. <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>. <a href="{{ site.baseurl }}/petter/mark/3-22/#p164">164</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>. <a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>. <a href="{{ site.baseurl }}/petter/mark/5-25/#p273">273</a>. <a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a>. <a href="{{ site.baseurl }}/petter/mark/6-50/#p382">382</a>. <a href="{{ site.baseurl }}/petter/mark/6-50/#p383">383</a>. <a href="{{ site.baseurl }}/petter/mark/7-25/#p442">442</a>. <a href="{{ site.baseurl }}/petter/mark/10-38b/#p787">787</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p802">802</a>. 916. 917. 1083. 1091. 1093. 1097. 1171. 1233. 1388. 1530. 1531. 1534.</p>
+<p class="pt-ixsub" markdown="1">Suffer Afflictions. <a href="{{ site.baseurl }}/petter/mark/2-19/#p121">121</a>. <a href="{{ site.baseurl }}/petter/mark/2-23/#p124">124</a>. <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>. <a href="{{ site.baseurl }}/petter/mark/3-22/#p164">164</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>. <a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p272">272</a>. <a href="{{ site.baseurl }}/petter/mark/5-25/#p273">273</a>. <a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p379">379</a>. <a href="{{ site.baseurl }}/petter/mark/6-50/#p382">382</a>. <a href="{{ site.baseurl }}/petter/mark/6-50/#p383">383</a>. <a href="{{ site.baseurl }}/petter/mark/7-25/#p442">442</a>. <a href="{{ site.baseurl }}/petter/mark/10-38/#p787">787</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p802">802</a>. 916. 917. 1083. 1091. 1093. 1097. 1171. 1233. 1388. 1530. 1531. 1534.</p>
 
 <p class="pt-ixsub" markdown="1">They desire the use of the Sacraments. <a href="{{ site.baseurl }}/petter/mark/1-5/#p19">19</a></p>
 
@@ -272,7 +272,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The Devill will assault them. <a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>, <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a></p>
 
-<p class="pt-ixsub" markdown="1">Angels guard them. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a>, 1158</p>
+<p class="pt-ixsub" markdown="1">Angels guard them. <a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a>, 1158</p>
 
 <p class="pt-ixsub" markdown="1">They endeavour to convert others. <a href="{{ site.baseurl }}/petter/mark/2-15/#p113">113</a></p>
 
@@ -290,11 +290,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They are of spirituall kindred with Christ. <a href="{{ site.baseurl }}/petter/mark/3-34/#p180">180</a>, <a href="{{ site.baseurl }}/petter/mark/3-34/#p181">181</a></p>
 
-<p class="pt-ixsub" markdown="1">They ought to instruct others. <a href="{{ site.baseurl }}/petter/mark/4-20b/#p224">224</a>, <a href="{{ site.baseurl }}/petter/mark/5-14/#p260">260</a></p>
+<p class="pt-ixsub" markdown="1">They ought to instruct others. <a href="{{ site.baseurl }}/petter/mark/4-20/#p224">224</a>, <a href="{{ site.baseurl }}/petter/mark/5-14/#p260">260</a></p>
 
 <p class="pt-ixsub" markdown="1">Shall be partakers of Glory. <a href="{{ site.baseurl }}/petter/mark/4-27/#p233">233</a></p>
 
-<p class="pt-ixsub" markdown="1">Their Innocence strikes terrour into the Wicked. <a href="{{ site.baseurl }}/petter/mark/6-14/#p326">326</a>, <a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">Their Innocence strikes terrour into the Wicked. <a href="{{ site.baseurl }}/petter/mark/6-14/#p326">326</a>, <a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
 <p class="pt-ixsub" markdown="1">God alloows them Rest from Duty. <a href="{{ site.baseurl }}/petter/mark/6-30/#p353">353</a></p>
 
@@ -310,7 +310,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They should be prepared for tryals. <a href="{{ site.baseurl }}/petter/mark/8-31/#p514">514</a></p>
 
-<p class="pt-ixsub" markdown="1">The best of them are in part carnally minded. <a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>, <a href="{{ site.baseurl }}/petter/mark/10-35/#p784">784</a>, 1346, 1347</p>
+<p class="pt-ixsub" markdown="1">The best of them are in part carnally minded. <a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>, <a href="{{ site.baseurl }}/petter/mark/10-35/#p784">784</a>, 1346, 1347</p>
 
 <p class="pt-ixsub" markdown="1">Ignorance in the best of them. <a href="{{ site.baseurl }}/petter/mark/9-10/#p595">595</a></p>
 
@@ -322,7 +322,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They are often tainted with the Errours of the times. <a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a></p>
 
-<p class="pt-ixsub" markdown="1">Must be Disciples of Christ. <a href="{{ site.baseurl }}/petter/mark/10-21e/#p748">748</a></p>
+<p class="pt-ixsub" markdown="1">Must be Disciples of Christ. <a href="{{ site.baseurl }}/petter/mark/10-21/#p748">748</a></p>
 
 <p class="pt-ixsub" markdown="1">Christ covers their infirmities. <a href="{{ site.baseurl }}/petter/mark/10-29/#p767">767</a></p>
 
@@ -332,7 +332,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">God fits them for difficult Work. <a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a>, <a href="{{ site.baseurl }}/petter/mark/11-23/#p858">858</a></p>
 
-<p class="pt-ixsub" markdown="1">God is their Father. <a href="{{ site.baseurl }}/petter/mark/11-25d/#p871">871</a></p>
+<p class="pt-ixsub" markdown="1">God is their Father. <a href="{{ site.baseurl }}/petter/mark/11-25/#p871">871</a></p>
 
 <p class="pt-ixsub" markdown="1">They must beware of false Teachers. 1034, 1062, 1081</p>
 
@@ -424,7 +424,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Those that are called must free themselvs from hinderances. <a href="{{ site.baseurl }}/petter/mark/6-8/#p311">311</a>, <a href="{{ site.baseurl }}/petter/mark/10-49/#p807">807</a></p>
 
-<p class="pt-ixsub" markdown="1">It ought to be obeyed. <a href="{{ site.baseurl }}/petter/mark/6-11c/#p320">320</a></p>
+<p class="pt-ixsub" markdown="1">It ought to be obeyed. <a href="{{ site.baseurl }}/petter/mark/6-11/#p320">320</a></p>
 
 <p class="pt-ixsub" markdown="1">Sometimes Actions are successful though performed without a lawfull Call. <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a></p>
 
@@ -440,7 +440,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Christians should ply their own Calling. <a href="{{ site.baseurl }}/petter/mark/10-1/#p696">696</a>, 1195, 1511</p>
 
-<p class="pt-ixsub" markdown="1">Calling should not be forsaken. <a href="{{ site.baseurl }}/petter/mark/11-27b/#p875">875</a></p>
+<p class="pt-ixsub" markdown="1">Calling should not be forsaken. <a href="{{ site.baseurl }}/petter/mark/11-27/#p875">875</a></p>
 
 <p class="pt-ixsub" markdown="1">Outward Calling a great Priviledge. <a href="{{ site.baseurl }}/petter/mark/7-27/#p448">448</a></p>
 
@@ -450,7 +450,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Care.</p>
 
-<p class="pt-ixsub" markdown="1">It is two-fold. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p214">214</a></p>
+<p class="pt-ixsub" markdown="1">It is two-fold. <a href="{{ site.baseurl }}/petter/mark/4-17/#p214">214</a></p>
 
 <p class="pt-ixsub" markdown="1">When immoderate it is a hindrance. <a href="{{ site.baseurl }}/petter/mark/4-18/#p215">215</a></p>
 
@@ -458,7 +458,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">When it is immoderate. <a href="{{ site.baseurl }}/petter/mark/6-37/#p362">362</a></p>
 
-<p class="pt-ixsub" markdown="1">We must not distract our selvs with it. <a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a>, <a href="{{ site.baseurl }}/petter/mark/8-16b/#p486">486</a></p>
+<p class="pt-ixsub" markdown="1">We must not distract our selvs with it. <a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a>, <a href="{{ site.baseurl }}/petter/mark/8-16/#p486">486</a></p>
 
 <p class="pt-ixsub" markdown="1">Remedies against distracting Care. <a href="{{ site.baseurl }}/petter/mark/8-14/#p480">480</a></p>
 
@@ -514,15 +514,15 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They are naturally tainted with Sin. <a href="{{ site.baseurl }}/petter/mark/9-21/#p624">624</a></p>
 
-<p class="pt-ixsub" markdown="1">Their Duties to Parents. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a>, <a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">Their Duties to Parents. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a>, <a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
-<p class="pt-ixsub" markdown="1">They should not curse their Parents. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixsub" markdown="1">They should not curse their Parents. <a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">They ought to help their Parents. <a href="{{ site.baseurl }}/petter/mark/1-29/#p74">74</a>, <a href="{{ site.baseurl }}/petter/mark/7-12/#p416">416</a></p>
 
 <p class="pt-ixterm" markdown="1">Christ. 1224, 1230</p>
 
-<p class="pt-ixsub" markdown="1">He rules the Devils. <a href="{{ site.baseurl }}/petter/mark/1-23b/#p65">65</a>, <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a></p>
+<p class="pt-ixsub" markdown="1">He rules the Devils. <a href="{{ site.baseurl }}/petter/mark/1-23/#p65">65</a>, <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a></p>
 
 <p class="pt-ixsub" markdown="1">Why the Devil professed his Knowledge of him. <a href="{{ site.baseurl }}/petter/mark/1-24/#p67">67</a>, <a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a></p>
 
@@ -538,11 +538,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Faith unites to him. <a href="{{ site.baseurl }}/petter/mark/5-34/#p285">285</a></p>
 
-<p class="pt-ixsub" markdown="1">God's Love to him. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>, <a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a></p>
+<p class="pt-ixsub" markdown="1">God's Love to him. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>, <a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ the chief Teacher. <a href="{{ site.baseurl }}/petter/mark/3-27/#p370">370</a>, <a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a>, <a href="{{ site.baseurl }}/petter/mark/9-7d/#p587">587</a>, <a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a>, <a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>, 1033</p>
+<p class="pt-ixsub" markdown="1">Christ the chief Teacher. <a href="{{ site.baseurl }}/petter/mark/3-27/#p370">370</a>, <a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a>, <a href="{{ site.baseurl }}/petter/mark/9-7/#p587">587</a>, <a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a>, <a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>, 1033</p>
 
-<p class="pt-ixsub" markdown="1">All ought to hear him. <a href="{{ site.baseurl }}/petter/mark/9-7e/#p588">588</a></p>
+<p class="pt-ixsub" markdown="1">All ought to hear him. <a href="{{ site.baseurl }}/petter/mark/9-7/#p588">588</a></p>
 
 <p class="pt-ixsub" markdown="1">His Enemies. <a href="{{ site.baseurl }}/petter/mark/3-22/#p163">163</a>, <a href="{{ site.baseurl }}/petter/mark/6-53/#p390">390</a>, 1028, 1029, 1030, 1058, 1085, 1377</p>
 
@@ -558,15 +558,15 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why he was nempted forty dayes. <a href="{{ site.baseurl }}/petter/mark/1-13/#p38">38</a>, <a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a></p>
 
-<p class="pt-ixsub" markdown="1">His Love to us. <a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a>, <a href="{{ site.baseurl }}/petter/mark/2-25/#p127">127</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>, <a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>, <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>, <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>, <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a>, <a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a>, 1311, 1332, 1335</p>
+<p class="pt-ixsub" markdown="1">His Love to us. <a href="{{ site.baseurl }}/petter/mark/1-13/#p39">39</a>, <a href="{{ site.baseurl }}/petter/mark/2-25/#p127">127</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p467">467</a>, <a href="{{ site.baseurl }}/petter/mark/8-1/#p468">468</a>, <a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>, <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>, <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>, <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a>, <a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a>, 1311, 1332, 1335</p>
 
-<p class="pt-ixsub" markdown="1">He is Lord of all the Creatures. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a></p>
+<p class="pt-ixsub" markdown="1">He is Lord of all the Creatures. <a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a></p>
 
-<p class="pt-ixsub" markdown="1">He governs the Church. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a>, <a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a></p>
+<p class="pt-ixsub" markdown="1">He governs the Church. <a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a>, <a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a></p>
 
-<p class="pt-ixsub" markdown="1">His Kingdom. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>, <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>, 1027, 1550, 1564</p>
+<p class="pt-ixsub" markdown="1">His Kingdom. <a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>, <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>, 1027, 1550, 1564</p>
 
-<p class="pt-ixsub" markdown="1">His Power. <a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>, <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>, <a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>, <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>, <a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>, <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>, <a href="{{ site.baseurl }}/petter/mark/11-1/#p813">813</a>, <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>, 1247, 1649</p>
+<p class="pt-ixsub" markdown="1">His Power. <a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>, <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>, <a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>, <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>, <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>, <a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>, <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>, <a href="{{ site.baseurl }}/petter/mark/11-1/#p813">813</a>, <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>, 1247, 1649</p>
 
 <p class="pt-ixsub" markdown="1">His Holiness. <a href="{{ site.baseurl }}/petter/mark/1-24/#p68">68</a></p>
 
@@ -574,7 +574,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">His spiritual presence. <a href="{{ site.baseurl }}/petter/mark/1-36/#p82">82</a></p>
 
-<p class="pt-ixsub" markdown="1">He is a spiritual Physitian. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/2-16/#p115">115</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p147">147</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a>. 279. <a href="{{ site.baseurl }}/petter/mark/7-33b/#p463">463</a></p>
+<p class="pt-ixsub" markdown="1">He is a spiritual Physitian. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/2-16/#p115">115</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p147">147</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a>. 279. <a href="{{ site.baseurl }}/petter/mark/7-33/#p463">463</a></p>
 
 <p class="pt-ixsub" markdown="1">Why he would not have the People to flock to him. <a href="{{ site.baseurl }}/petter/mark/1-44/#p93">93</a></p>
 
@@ -586,13 +586,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">When on Earth he could pardon. <a href="{{ site.baseurl }}/petter/mark/2-10/#p106">106</a></p>
 
-<p class="pt-ixsub" markdown="1">One end of his coming, to convert Sinners. <a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a>. <a href="{{ site.baseurl }}/petter/mark/2-17b/#p118">118</a></p>
+<p class="pt-ixsub" markdown="1">One end of his coming, to convert Sinners. <a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a>. <a href="{{ site.baseurl }}/petter/mark/2-17/#p118">118</a></p>
 
 <p class="pt-ixsub" markdown="1">Difference between his Disciples and *John*'s. <a href="{{ site.baseurl }}/petter/mark/2-18/#p119">119</a></p>
 
 <p class="pt-ixsub" markdown="1">He is a spirituall Bride-groom. <a href="{{ site.baseurl }}/petter/mark/2-19/#p122">122</a></p>
 
-<p class="pt-ixsub" markdown="1">His humune Nature. <a href="{{ site.baseurl }}/petter/mark/2-27/#p131">131</a>, <a href="{{ site.baseurl }}/petter/mark/8-31b/#p515">515</a>, <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>, <a href="{{ site.baseurl }}/petter/mark/11-12/#p829">829</a>, 1040, 1147, 1309</p>
+<p class="pt-ixsub" markdown="1">His humune Nature. <a href="{{ site.baseurl }}/petter/mark/2-27/#p131">131</a>, <a href="{{ site.baseurl }}/petter/mark/8-31/#p515">515</a>, <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>, <a href="{{ site.baseurl }}/petter/mark/11-12/#p829">829</a>, 1040, 1147, 1309</p>
 
 <p class="pt-ixsub" markdown="1">He hath Power over the Sabbath. <a href="{{ site.baseurl }}/petter/mark/2-28/#p132">132</a></p>
 
@@ -602,11 +602,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why he chose *Judas* among his Apostles. <a href="{{ site.baseurl }}/petter/mark/3-16/#p155">155</a></p>
 
-<p class="pt-ixsub" markdown="1">He was subject to our Infirmities. <a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a>. 1309</p>
+<p class="pt-ixsub" markdown="1">He was subject to our Infirmities. <a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a>. 1309</p>
 
 <p class="pt-ixsub" markdown="1">We should seek the Knowledge of him. <a href="{{ site.baseurl }}/petter/mark/4-10/#p190">190</a></p>
 
-<p class="pt-ixsub" markdown="1">His diligence in the Ministry. <a href="{{ site.baseurl }}/petter/mark/4-35/#p238">238</a>. <a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>. <a href="{{ site.baseurl }}/petter/mark/9-50b/#p694">694</a></p>
+<p class="pt-ixsub" markdown="1">His diligence in the Ministry. <a href="{{ site.baseurl }}/petter/mark/4-35/#p238">238</a>. <a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>. <a href="{{ site.baseurl }}/petter/mark/9-50/#p694">694</a></p>
 
 <p class="pt-ixsub" markdown="1">He was subject to humane Passions. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p356">356</a>. <a href="{{ site.baseurl }}/petter/mark/8-12/#p474">474</a></p>
 
@@ -624,7 +624,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why in Prayer he looked upward. <a href="{{ site.baseurl }}/petter/mark/6-41/#p365">365</a></p>
 
-<p class="pt-ixsub" markdown="1">He is a spiritual Pastor of Souls. <a href="{{ site.baseurl }}/petter/mark/6-41b/#p369">369</a>. 1290</p>
+<p class="pt-ixsub" markdown="1">He is a spiritual Pastor of Souls. <a href="{{ site.baseurl }}/petter/mark/6-41/#p369">369</a>. 1290</p>
 
 <p class="pt-ixsub" markdown="1">What he prayed for in the Mount. <a href="{{ site.baseurl }}/petter/mark/6-45/#p372">372</a></p>
 
@@ -634,31 +634,31 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">His Humility. <a href="{{ site.baseurl }}/petter/mark/8-23/#p496">496</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p797">797</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a></p>
 
-<p class="pt-ixsub" markdown="1">He is the true Messias. <a href="{{ site.baseurl }}/petter/mark/8-29c/#p510">510</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. 1406. 1409. 1447</p>
+<p class="pt-ixsub" markdown="1">He is the true Messias. <a href="{{ site.baseurl }}/petter/mark/8-29/#p510">510</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. 1406. 1409. 1447</p>
 
-<p class="pt-ixsub" markdown="1">He was called of God. <a href="{{ site.baseurl }}/petter/mark/8-29c/#p510">510</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a></p>
+<p class="pt-ixsub" markdown="1">He was called of God. <a href="{{ site.baseurl }}/petter/mark/8-29/#p510">510</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a></p>
 
 <p class="pt-ixsub" markdown="1">His fore-knowledge. <a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>. 1057</p>
 
-<p class="pt-ixsub" markdown="1">His Sufferings. <a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>. <a href="{{ site.baseurl }}/petter/mark/8-31b/#p516">516</a>. <a href="{{ site.baseurl }}/petter/mark/8-31d/#p518">518</a>. <a href="{{ site.baseurl }}/petter/mark/8-31e/#p520">520</a>. <a href="{{ site.baseurl }}/petter/mark/8-31e/#p521">521</a>. <a href="{{ site.baseurl }}/petter/mark/9-12b/#p601">601</a>. <a href="{{ site.baseurl }}/petter/mark/9-12c/#p602">602</a>. <a href="{{ site.baseurl }}/petter/mark/10-38c/#p788">788</a>. <a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>. 932. 1202 1240. 1246. 1253. 1258. 1290. 1303. 1306. 1310. 1323. 1329. 1381. 1485. 1506. 1508</p>
+<p class="pt-ixsub" markdown="1">His Sufferings. <a href="{{ site.baseurl }}/petter/mark/8-31/#p513">513</a>. <a href="{{ site.baseurl }}/petter/mark/8-31/#p516">516</a>. <a href="{{ site.baseurl }}/petter/mark/8-31/#p518">518</a>. <a href="{{ site.baseurl }}/petter/mark/8-31/#p520">520</a>. <a href="{{ site.baseurl }}/petter/mark/8-31/#p521">521</a>. <a href="{{ site.baseurl }}/petter/mark/9-12/#p601">601</a>. <a href="{{ site.baseurl }}/petter/mark/9-12/#p602">602</a>. <a href="{{ site.baseurl }}/petter/mark/10-38/#p788">788</a>. <a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>. 932. 1202 1240. 1246. 1253. 1258. 1290. 1303. 1306. 1310. 1323. 1329. 1381. 1485. 1506. 1508</p>
 
-<p class="pt-ixsub" markdown="1">His Resurrection. <a href="{{ site.baseurl }}/petter/mark/8-31g/#p523">523</a></p>
+<p class="pt-ixsub" markdown="1">His Resurrection. <a href="{{ site.baseurl }}/petter/mark/8-31/#p523">523</a></p>
 
-<p class="pt-ixsub" markdown="1">Why he fore-told his Passion. <a href="{{ site.baseurl }}/petter/mark/8-31g/#p525">525</a>. <a href="{{ site.baseurl }}/petter/mark/9-12c/#p602">602</a></p>
+<p class="pt-ixsub" markdown="1">Why he fore-told his Passion. <a href="{{ site.baseurl }}/petter/mark/8-31/#p525">525</a>. <a href="{{ site.baseurl }}/petter/mark/9-12/#p602">602</a></p>
 
 <p class="pt-ixsub" markdown="1">We must imitate him. <a href="{{ site.baseurl }}/petter/mark/8-34/#p534">534</a>. <a href="{{ site.baseurl }}/petter/mark/8-34/#p535">535</a></p>
 
-<p class="pt-ixsub" markdown="1">His Glory. <a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>. <a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a>. <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p567">567</a>. 1408</p>
+<p class="pt-ixsub" markdown="1">His Glory. <a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a>. <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p567">567</a>. 1408</p>
 
-<p class="pt-ixsub" markdown="1">Those that follow him must suffer. <a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>. <a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">Those that follow him must suffer. <a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>. <a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
-<p class="pt-ixsub" markdown="1">His Transfiguration. <a href="{{ site.baseurl }}/petter/mark/9-1/#p563">563</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p566">566</a>. <a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a></p>
+<p class="pt-ixsub" markdown="1">His Transfiguration. <a href="{{ site.baseurl }}/petter/mark/9-1/#p563">563</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p566">566</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a></p>
 
-<p class="pt-ixsub" markdown="1">His Divinity. <a href="{{ site.baseurl }}/petter/mark/9-7b/#p584">584</a>. <a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>. <a href="{{ site.baseurl }}/petter/mark/8-34c/#p538">538</a>. 1024</p>
+<p class="pt-ixsub" markdown="1">His Divinity. <a href="{{ site.baseurl }}/petter/mark/9-7/#p584">584</a>. <a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>. <a href="{{ site.baseurl }}/petter/mark/8-34/#p538">538</a>. 1024</p>
 
-<p class="pt-ixsub" markdown="1">Why his Divinity was not published in the time of his Humiliation. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p592">592</a></p>
+<p class="pt-ixsub" markdown="1">Why his Divinity was not published in the time of his Humiliation. <a href="{{ site.baseurl }}/petter/mark/9-7/#p592">592</a></p>
 
-<p class="pt-ixsub" markdown="1">His Patience. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. 1451. 1452</p>
+<p class="pt-ixsub" markdown="1">His Patience. <a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. 1451. 1452</p>
 
 <p class="pt-ixsub" markdown="1">His Wisdom. <a href="{{ site.baseurl }}/petter/mark/10-18/#p730">730</a>, <a href="{{ site.baseurl }}/petter/mark/11-1/#p812">812</a></p>
 
@@ -674,7 +674,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We should pray for his Kingdom. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a></p>
 
-<p class="pt-ixsub" markdown="1">His Long-suffering. <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">His Long-suffering. <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixsub" markdown="1">His Incarnation. 908 910. 911</p>
 
@@ -814,19 +814,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">On Earth it is in a warfaring Condition. 1189</p>
 
-<p class="pt-ixsub" markdown="1">Christ is Lord of it. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a>. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>. 926. 1190</p>
+<p class="pt-ixsub" markdown="1">Christ is Lord of it. <a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a>. <a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>. 926. 1190</p>
 
 <p class="pt-ixsub" markdown="1">God is alwayes present with it. 976</p>
 
-<p class="pt-ixsub" markdown="1">It is hard to reform it. <a href="{{ site.baseurl }}/petter/mark/9-12e/#p603">603</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p835">835</a>. <a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">It is hard to reform it. <a href="{{ site.baseurl }}/petter/mark/9-12/#p603">603</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p835">835</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
-<p class="pt-ixsub" markdown="1">Covetousness dangerous in it. <a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">Covetousness dangerous in it. <a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
-<p class="pt-ixsub" markdown="1">Not to be reformed without a Call. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">Not to be reformed without a Call. <a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
-<p class="pt-ixsub" markdown="1">Rules concerning its Reformation. <a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a>. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">Rules concerning its Reformation. <a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
-<p class="pt-ixsub" markdown="1">No man should take up an Office in it without a Call. <a href="{{ site.baseurl }}/petter/mark/11-27b/#p875">875</a></p>
+<p class="pt-ixsub" markdown="1">No man should take up an Office in it without a Call. <a href="{{ site.baseurl }}/petter/mark/11-27/#p875">875</a></p>
 
 <p class="pt-ixsub" markdown="1">God plants Churches. 895</p>
 
@@ -840,19 +840,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">All Attempts against it are vain. <a href="{{ site.baseurl }}/petter/mark/3-7/#p146">146</a>. 936</p>
 
-<p class="pt-ixsub" markdown="1">It is often tainted with Cōrruptions. <a href="{{ site.baseurl }}/petter/mark/9-12b/#p600">600</a></p>
+<p class="pt-ixsub" markdown="1">It is often tainted with Cōrruptions. <a href="{{ site.baseurl }}/petter/mark/9-12/#p600">600</a></p>
 
-<p class="pt-ixsub" markdown="1">Gods care of its Reformation. <a href="{{ site.baseurl }}/petter/mark/9-12b/#p601">601</a></p>
+<p class="pt-ixsub" markdown="1">Gods care of its Reformation. <a href="{{ site.baseurl }}/petter/mark/9-12/#p601">601</a></p>
 
 <p class="pt-ixsub" markdown="1">It may ordain outward Ceremonies. <a href="{{ site.baseurl }}/petter/mark/7-7/#p401">401</a></p>
 
-<p class="pt-ixsub" markdown="1">The proper Priviledges of it ought not to be common. <a href="{{ site.baseurl }}/petter/mark/7-27b/#p449">449</a></p>
+<p class="pt-ixsub" markdown="1">The proper Priviledges of it ought not to be common. <a href="{{ site.baseurl }}/petter/mark/7-27/#p449">449</a></p>
 
-<p class="pt-ixsub" markdown="1">It is a great misery to be shut out of the visible Church. <a href="{{ site.baseurl }}/petter/mark/7-27b/#p449">449</a></p>
+<p class="pt-ixsub" markdown="1">It is a great misery to be shut out of the visible Church. <a href="{{ site.baseurl }}/petter/mark/7-27/#p449">449</a></p>
 
 <p class="pt-ixsub" markdown="1">No Calling in it exempts from Errour or Ignorance. <a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a></p>
 
-<p class="pt-ixsub" markdown="1">It is never without Hypocrites. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a>. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">It is never without Hypocrites. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
 <p class="pt-ixsub" markdown="1">In it all things should be done decently. <a href="{{ site.baseurl }}/petter/mark/4-1/#p184">184</a></p>
 
@@ -872,11 +872,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Believers do not alwayes enjoy it. <a href="{{ site.baseurl }}/petter/mark/6-47/#p375">375</a></p>
 
-<p class="pt-ixterm" markdown="1">Coming of Christ. <a href="{{ site.baseurl }}/petter/mark/8-38e/#p557">557</a>. 1153</p>
+<p class="pt-ixterm" markdown="1">Coming of Christ. <a href="{{ site.baseurl }}/petter/mark/8-38/#p557">557</a>. 1153</p>
 
 <p class="pt-ixsub" markdown="1">It will be matter of terrour to the Wicked. 1411</p>
 
-<p class="pt-ixsub" markdown="1">The Glory of it. <a href="{{ site.baseurl }}/petter/mark/8-38f/#p559">559</a>. 1412</p>
+<p class="pt-ixsub" markdown="1">The Glory of it. <a href="{{ site.baseurl }}/petter/mark/8-38/#p559">559</a>. 1412</p>
 
 <p class="pt-ixsub" markdown="1">It will be visible. 1150. 1412</p>
 
@@ -930,7 +930,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Compassion. <a href="{{ site.baseurl }}/petter/mark/6-35/#p359">359</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p458">458</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p459">459</a>. <a href="{{ site.baseurl }}/petter/mark/8-1/#p466">466</a>.</p>
 
-<p class="pt-ixsub" markdown="1">We should compassionate others. <a href="{{ site.baseurl }}/petter/mark/1-40b/#p88">88</a></p>
+<p class="pt-ixsub" markdown="1">We should compassionate others. <a href="{{ site.baseurl }}/petter/mark/1-40/#p88">88</a></p>
 
 <p class="pt-ixterm" markdown="1">Conference. <a href="{{ site.baseurl }}/petter/mark/8-15/#p481">481</a></p>
 
@@ -944,9 +944,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We are naturally unwilling to confesse our Sins. <a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a></p>
 
-<p class="pt-ixsub" markdown="1">Confession of Faith. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>.</p>
+<p class="pt-ixsub" markdown="1">Confession of Faith. <a href="{{ site.baseurl }}/petter/mark/8-29/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>.</p>
 
-<p class="pt-ixsub" markdown="1">Rules concerning Confession of Faith. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a></p>
+<p class="pt-ixsub" markdown="1">Rules concerning Confession of Faith. <a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a></p>
 
 <p class="pt-ixsub" markdown="1">Confession of Sin. <a href="{{ site.baseurl }}/petter/mark/1-5/#p17">17</a>. <a href="{{ site.baseurl }}/petter/mark/1-8/#p26">26</a></p>
 
@@ -954,7 +954,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Confidence.</p>
 
-<p class="pt-ixsub" markdown="1">We are prone to be too confident. <a href="{{ site.baseurl }}/petter/mark/10-38c/#p789">789</a> 1296</p>
+<p class="pt-ixsub" markdown="1">We are prone to be too confident. <a href="{{ site.baseurl }}/petter/mark/10-38/#p789">789</a> 1296</p>
 
 <p class="pt-ixsub" markdown="1">The danger of being too confident. 1422</p>
 
@@ -964,9 +964,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Conscience.</p>
 
-<p class="pt-ixsub" markdown="1">The guilt of it terrible. <a href="{{ site.baseurl }}/petter/mark/6-14b/#p327">327</a></p>
+<p class="pt-ixsub" markdown="1">The guilt of it terrible. <a href="{{ site.baseurl }}/petter/mark/6-14/#p327">327</a></p>
 
-<p class="pt-ixsub" markdown="1">Terrours of it not a certain mark of Repentance. <a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">Terrours of it not a certain mark of Repentance. <a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
 <p class="pt-ixsub" markdown="1">Terrours of it are difficultly removed. <a href="{{ site.baseurl }}/petter/mark/6-15/#p331">331</a></p>
 
@@ -980,7 +980,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Contempt of the Gospel. <a href="{{ site.baseurl }}/petter/mark/5-18/#p263">263</a></p>
 
-<p class="pt-ixsub" markdown="1">Contempt of Ministers. <a href="{{ site.baseurl }}/petter/mark/6-1/#p296">296</a>. <a href="{{ site.baseurl }}/petter/mark/6-3/#p302">302</a>. <a href="{{ site.baseurl }}/petter/mark/6-4/#p303">303</a> <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11b/#p317">317</a></p>
+<p class="pt-ixsub" markdown="1">Contempt of Ministers. <a href="{{ site.baseurl }}/petter/mark/6-1/#p296">296</a>. <a href="{{ site.baseurl }}/petter/mark/6-3/#p302">302</a>. <a href="{{ site.baseurl }}/petter/mark/6-4/#p303">303</a> <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11/#p317">317</a></p>
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="8"></span>Contentment.</p>
 
@@ -1002,9 +1002,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Corruption of our Nature. <a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a></p>
 
-<p class="pt-ixsub" markdown="1">Corruption of our Nature should be renounced. <a href="{{ site.baseurl }}/petter/mark/8-34b/#p536">536</a></p>
+<p class="pt-ixsub" markdown="1">Corruption of our Nature should be renounced. <a href="{{ site.baseurl }}/petter/mark/8-34/#p536">536</a></p>
 
-<p class="pt-ixsub" markdown="1">Helps to renounce the Corruption of our Nature. <a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a></p>
+<p class="pt-ixsub" markdown="1">Helps to renounce the Corruption of our Nature. <a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a></p>
 
 <p class="pt-ixterm" markdown="1">Covenant.</p>
 
@@ -1014,11 +1014,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Covetousness. 923. 1217</p>
 
-<p class="pt-ixsub" markdown="1">Riches an occasion of it. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">Riches an occasion of it. <a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
-<p class="pt-ixsub" markdown="1">It is dangerous in the Church. <a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a>. 1365</p>
+<p class="pt-ixsub" markdown="1">It is dangerous in the Church. <a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a>. 1365</p>
 
-<p class="pt-ixsub" markdown="1">It is a great hindrance to a Christian. <a href="{{ site.baseurl }}/petter/mark/4-18/#p216">216</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">It is a great hindrance to a Christian. <a href="{{ site.baseurl }}/petter/mark/4-18/#p216">216</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
 <p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/4-19/#p217">217</a>. <a href="{{ site.baseurl }}/petter/mark/7-22/#p433">433</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a>. 1238</p>
 
@@ -1032,7 +1032,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Counsel.</p>
 
-<p class="pt-ixsub" markdown="1">Evill Counsel should be detested. <a href="{{ site.baseurl }}/petter/mark/8-33b/#p530">530</a></p>
+<p class="pt-ixsub" markdown="1">Evill Counsel should be detested. <a href="{{ site.baseurl }}/petter/mark/8-33/#p530">530</a></p>
 
 <p class="pt-ixterm" markdown="1">Country.</p>
 
@@ -1054,21 +1054,21 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Cross.</p>
 
-<p class="pt-ixsub" markdown="1">Christians must bear it. <a href="{{ site.baseurl }}/petter/mark/10-21e/#p748">748</a></p>
+<p class="pt-ixsub" markdown="1">Christians must bear it. <a href="{{ site.baseurl }}/petter/mark/10-21/#p748">748</a></p>
 
-<p class="pt-ixsub" markdown="1">Some things required in bearing it. <a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a></p>
+<p class="pt-ixsub" markdown="1">Some things required in bearing it. <a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a></p>
 
-<p class="pt-ixsub" markdown="1">Christians naturally fearfull. <a href="{{ site.baseurl }}/petter/mark/10-32b/#p777">777</a></p>
+<p class="pt-ixsub" markdown="1">Christians naturally fearfull. <a href="{{ site.baseurl }}/petter/mark/10-32/#p777">777</a></p>
 
-<p class="pt-ixsub" markdown="1">It is hard to bear it. <a href="{{ site.baseurl }}/petter/mark/10-38c/#p788">788</a></p>
+<p class="pt-ixsub" markdown="1">It is hard to bear it. <a href="{{ site.baseurl }}/petter/mark/10-38/#p788">788</a></p>
 
-<p class="pt-ixsub" markdown="1">We should be prepared for it. <a href="{{ site.baseurl }}/petter/mark/10-38c/#p789">789</a></p>
+<p class="pt-ixsub" markdown="1">We should be prepared for it. <a href="{{ site.baseurl }}/petter/mark/10-38/#p789">789</a></p>
 
 <p class="pt-ixterm" markdown="1">Cruelty.</p>
 
 <p class="pt-ixsub" markdown="1">The Cruelty of the Wicked. 1418</p>
 
-<p class="pt-ixterm" markdown="1">Cursing. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixterm" markdown="1">Cursing. <a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a great Sin. 1431</p>
 
@@ -1086,7 +1086,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Damnation.</p>
 
-<p class="pt-ixsub" markdown="1">IT is aggravated by the abuse of means <a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">IT is aggravated by the abuse of means <a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
 <p class="pt-ixterm" markdown="1">Dancing.</p>
 
@@ -1118,13 +1118,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">God sometimes suffers his to dy ignominious deaths. <a href="{{ site.baseurl }}/petter/mark/6-27/#p349">349</a></p>
 
-<p class="pt-ixsub" markdown="1">The Death of Saints is but partial. <a href="{{ site.baseurl }}/petter/mark/9-1b/#p565">565</a>. 980</p>
+<p class="pt-ixsub" markdown="1">The Death of Saints is but partial. <a href="{{ site.baseurl }}/petter/mark/9-1/#p565">565</a>. 980</p>
 
 <p class="pt-ixsub" markdown="1">It is a Sleep. <a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a></p>
 
-<p class="pt-ixsub" markdown="1">All are subject to it. <a href="{{ site.baseurl }}/petter/mark/9-1b/#p564">564</a></p>
+<p class="pt-ixsub" markdown="1">All are subject to it. <a href="{{ site.baseurl }}/petter/mark/9-1/#p564">564</a></p>
 
-<p class="pt-ixsub" markdown="1">How to prepare for it. <a href="{{ site.baseurl }}/petter/mark/9-1b/#p564">564</a>. 1165. 1303</p>
+<p class="pt-ixsub" markdown="1">How to prepare for it. <a href="{{ site.baseurl }}/petter/mark/9-1/#p564">564</a>. 1165. 1303</p>
 
 <p class="pt-ixsub" markdown="1">Comfort against it. 1159</p>
 
@@ -1142,9 +1142,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Decree.</p>
 
-<p class="pt-ixsub" markdown="1">God hath appointed the time when all things happen. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p46">46</a></p>
+<p class="pt-ixsub" markdown="1">God hath appointed the time when all things happen. <a href="{{ site.baseurl }}/petter/mark/1-14/#p46">46</a></p>
 
-<p class="pt-ixsub" markdown="1">His Decrees must be fulfilled. <a href="{{ site.baseurl }}/petter/mark/8-31c/#p517">517</a></p>
+<p class="pt-ixsub" markdown="1">His Decrees must be fulfilled. <a href="{{ site.baseurl }}/petter/mark/8-31/#p517">517</a></p>
 
 <p class="pt-ixsub" markdown="1">The Decrees of Election and Reprobation. 1123</p>
 
@@ -1156,17 +1156,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Deliverance.</p>
 
-<p class="pt-ixsub" markdown="1">We should never despaire of it. <a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">We should never despaire of it. <a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
-<p class="pt-ixsub" markdown="1">It is often wrought by degrees. <a href="{{ site.baseurl }}/petter/mark/8-23b/#p498">498</a></p>
+<p class="pt-ixsub" markdown="1">It is often wrought by degrees. <a href="{{ site.baseurl }}/petter/mark/8-23/#p498">498</a></p>
 
-<p class="pt-ixsub" markdown="1">God often affords it suddenly. <a href="{{ site.baseurl }}/petter/mark/9-14b/#p608">608</a></p>
+<p class="pt-ixsub" markdown="1">God often affords it suddenly. <a href="{{ site.baseurl }}/petter/mark/9-14/#p608">608</a></p>
 
 <p class="pt-ixsub" markdown="1">It is not alwayes speedily granted. <a href="{{ site.baseurl }}/petter/mark/9-20/#p623">623</a></p>
 
 <p class="pt-ixsub" markdown="1">It is sometimes deferred. <a href="{{ site.baseurl }}/petter/mark/9-21/#p624">624</a></p>
 
-<p class="pt-ixsub" markdown="1">It is often nearest in greatest extremity. <a href="{{ site.baseurl }}/petter/mark/9-25b/#p638">638</a></p>
+<p class="pt-ixsub" markdown="1">It is often nearest in greatest extremity. <a href="{{ site.baseurl }}/petter/mark/9-25/#p638">638</a></p>
 
 <p class="pt-ixterm" markdown="1">Denial.</p>
 
@@ -1186,7 +1186,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Devil.</p>
 
-<p class="pt-ixsub" markdown="1">He will assault Believers. <a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>. <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">He will assault Believers. <a href="{{ site.baseurl }}/petter/mark/1-12/#p35">35</a>. <a href="{{ site.baseurl }}/petter/mark/1-13/#p41">41</a>. <a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
 <p class="pt-ixsub" markdown="1">He cannot hinder the Gospel. <a href="{{ site.baseurl }}/petter/mark/4-1/#p183">183</a></p>
 
@@ -1198,7 +1198,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why he desires to enter into mens Bodies. <a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a></p>
 
-<p class="pt-ixsub" markdown="1">His Malice. <a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a>, <a href="{{ site.baseurl }}/petter/mark/1-23b/#p66">66</a>, <a href="{{ site.baseurl }}/petter/mark/5-6/#p255">255</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/4-40/#p249">249</a>, <a href="{{ site.baseurl }}/petter/mark/9-21/#p625">625</a>, <a href="{{ site.baseurl }}/petter/mark/9-29/#p640">640</a>, 1126</p>
+<p class="pt-ixsub" markdown="1">His Malice. <a href="{{ site.baseurl }}/petter/mark/1-22/#p63">63</a>, <a href="{{ site.baseurl }}/petter/mark/1-23/#p66">66</a>, <a href="{{ site.baseurl }}/petter/mark/5-6/#p255">255</a>, <a href="{{ site.baseurl }}/petter/mark/4-39/#p246">246</a>, <a href="{{ site.baseurl }}/petter/mark/4-40/#p249">249</a>, <a href="{{ site.baseurl }}/petter/mark/9-21/#p625">625</a>, <a href="{{ site.baseurl }}/petter/mark/9-29/#p640">640</a>, 1126</p>
 
 <p class="pt-ixsub" markdown="1">His Power. <a href="{{ site.baseurl }}/petter/mark/1-23/#p64">64</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p168">168</a>. <a href="{{ site.baseurl }}/petter/mark/5-9/#p257">257</a>. 1130</p>
 
@@ -1206,7 +1206,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">His Impurity. <a href="{{ site.baseurl }}/petter/mark/1-23/#p64">64</a>. <a href="{{ site.baseurl }}/petter/mark/5-9/#p258">258</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ rules him. <a href="{{ site.baseurl }}/petter/mark/1-23b/#p65">65</a>. <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p169">169</a>. <a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a>. <a href="{{ site.baseurl }}/petter/mark/9-25b/#p637">637</a></p>
+<p class="pt-ixsub" markdown="1">Christ rules him. <a href="{{ site.baseurl }}/petter/mark/1-23/#p65">65</a>. <a href="{{ site.baseurl }}/petter/mark/1-25/#p70">70</a>. <a href="{{ site.baseurl }}/petter/mark/3-24/#p169">169</a>. <a href="{{ site.baseurl }}/petter/mark/5-1/#p253">253</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p637">637</a></p>
 
 <p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="9"></span> The Devils have not yet their full Damnation. <a href="{{ site.baseurl }}/petter/mark/1-24/#p67">67</a></p>
 
@@ -1228,9 +1228,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">One Devill cannot be ejected by another. <a href="{{ site.baseurl }}/petter/mark/3-23/#p166">166</a></p>
 
-<p class="pt-ixsub" markdown="1">His Motion. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">His Motion. <a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
-<p class="pt-ixsub" markdown="1">He is active in tempting. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">He is active in tempting. <a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
 <p class="pt-ixsub" markdown="1">Why he forced the possessed Person to dwell among the Tombs. <a href="{{ site.baseurl }}/petter/mark/5-1/#p251">251</a></p>
 
@@ -1280,7 +1280,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is an Effect of Love. <a href="{{ site.baseurl }}/petter/mark/2-1/#p96">96</a></p>
 
-<p class="pt-ixsub" markdown="1">Motives to diligence in Duties. <a href="{{ site.baseurl }}/petter/mark/3-19b/#p160">160</a></p>
+<p class="pt-ixsub" markdown="1">Motives to diligence in Duties. <a href="{{ site.baseurl }}/petter/mark/3-19/#p160">160</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a means of spiritual profit. <a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a>, <a href="{{ site.baseurl }}/petter/mark/4-24/#p228">228</a></p>
 
@@ -1308,9 +1308,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Distrust.</p>
 
-<p class="pt-ixsub" markdown="1">The best are apt to distrust God. <a href="{{ site.baseurl }}/petter/mark/8-16c/#p487">487</a></p>
+<p class="pt-ixsub" markdown="1">The best are apt to distrust God. <a href="{{ site.baseurl }}/petter/mark/8-16/#p487">487</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/8-16c/#p487">487</a>, <a href="{{ site.baseurl }}/petter/mark/4-38b/#p244">244</a></p>
+<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/8-16/#p487">487</a>, <a href="{{ site.baseurl }}/petter/mark/4-38/#p244">244</a></p>
 
 <p class="pt-ixsub" markdown="1">We are prone to distrust God in Affliction. <a href="{{ site.baseurl }}/petter/mark/4-38/#p243">243</a></p>
 
@@ -1324,11 +1324,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We should propound them to others. <a href="{{ site.baseurl }}/petter/mark/9-28/#p639">639</a></p>
 
-<p class="pt-ixsub" markdown="1">Faith may stand with some kind of doubting. <a href="{{ site.baseurl }}/petter/mark/11-23b/#p860">860</a></p>
+<p class="pt-ixsub" markdown="1">Faith may stand with some kind of doubting. <a href="{{ site.baseurl }}/petter/mark/11-23/#p860">860</a></p>
 
 <p class="pt-ixterm" markdown="1">Duty. 947</p>
 
-<p class="pt-ixsub" markdown="1">The Devil is ready to obstruct us at it. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p204">204</a></p>
+<p class="pt-ixsub" markdown="1">The Devil is ready to obstruct us at it. <a href="{{ site.baseurl }}/petter/mark/4-15/#p204">204</a></p>
 
 <p class="pt-ixsub" markdown="1">God allows rest from it. <a href="{{ site.baseurl }}/petter/mark/6-30/#p353">353</a></p>
 
@@ -1382,7 +1382,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Angels must gather them. 1154, 1157, 1158, 1159</p>
 
-<p class="pt-ixsub" markdown="1">God doth not call them all at once. <a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">God doth not call them all at once. <a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixsub" markdown="1">There are many. <a href="{{ site.baseurl }}/petter/mark/10-45/#p800">800</a></p>
 
@@ -1398,9 +1398,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Envy. 1307</p>
 
-<p class="pt-ixsub" markdown="1">It is natural to men. <a href="{{ site.baseurl }}/petter/mark/9-38b/#p664">664</a></p>
+<p class="pt-ixsub" markdown="1">It is natural to men. <a href="{{ site.baseurl }}/petter/mark/9-38/#p664">664</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-23/#p436">436</a>, <a href="{{ site.baseurl }}/petter/mark/9-38b/#p664">664</a>, 1465</p>
+<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-23/#p436">436</a>, <a href="{{ site.baseurl }}/petter/mark/9-38/#p664">664</a>, 1465</p>
 
 <p class="pt-ixsub" markdown="1">Danger of it. 1465</p>
 
@@ -1408,21 +1408,21 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Errour.</p>
 
-<p class="pt-ixsub" markdown="1">No Calling in Church exempts from it. <a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a>, <a href="{{ site.baseurl }}/petter/mark/8-31e/#p521">521</a>, <a href="{{ site.baseurl }}/petter/mark/9-11/#p597">597</a>, <a href="{{ site.baseurl }}/petter/mark/9-12/#p598">598</a>, 980</p>
+<p class="pt-ixsub" markdown="1">No Calling in Church exempts from it. <a href="{{ site.baseurl }}/petter/mark/2-7/#p103">103</a>, <a href="{{ site.baseurl }}/petter/mark/8-31/#p521">521</a>, <a href="{{ site.baseurl }}/petter/mark/9-11/#p597">597</a>, <a href="{{ site.baseurl }}/petter/mark/9-12/#p598">598</a>, 980</p>
 
 <p class="pt-ixsub" markdown="1">Ministers must shun it. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
-<p class="pt-ixsub" markdown="1">Ministers should confute it. <a href="{{ site.baseurl }}/petter/mark/9-12e/#p604">604</a></p>
+<p class="pt-ixsub" markdown="1">Ministers should confute it. <a href="{{ site.baseurl }}/petter/mark/9-12/#p604">604</a></p>
 
 <p class="pt-ixsub" markdown="1">The best are often tainted with it. <a href="{{ site.baseurl }}/petter/mark/10-9/#p713">713</a>, <a href="{{ site.baseurl }}/petter/mark/10-13/#p718">718</a></p>
 
-<p class="pt-ixsub" markdown="1">Neglect of Scripture is a cause of it. <a href="{{ site.baseurl }}/petter/mark/6-14c/#p330">330</a>, 931, 964</p>
+<p class="pt-ixsub" markdown="1">Neglect of Scripture is a cause of it. <a href="{{ site.baseurl }}/petter/mark/6-14/#p330">330</a>, 931, 964</p>
 
 <p class="pt-ixsub" markdown="1">The Spirit of God will not yield to it. 1297</p>
 
-<p class="pt-ixsub" markdown="1">Ignorance in the Scriptures a Cause of it. <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>, <a href="{{ site.baseurl }}/petter/mark/8-27b/#p505">505</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
+<p class="pt-ixsub" markdown="1">Ignorance in the Scriptures a Cause of it. <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>, <a href="{{ site.baseurl }}/petter/mark/8-27/#p505">505</a>, <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
 
-<p class="pt-ixsub" markdown="1">It is manifold. <a href="{{ site.baseurl }}/petter/mark/6-14c/#p330">330</a></p>
+<p class="pt-ixsub" markdown="1">It is manifold. <a href="{{ site.baseurl }}/petter/mark/6-14/#p330">330</a></p>
 
 <p class="pt-ixsub" markdown="1">The teaching of it, is a Cause of sinful practices. <a href="{{ site.baseurl }}/petter/mark/7-7/#p400">400</a></p>
 
@@ -1436,9 +1436,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is infectious. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
-<p class="pt-ixsub" markdown="1">Christians should know it. <a href="{{ site.baseurl }}/petter/mark/8-27b/#p503">503</a></p>
+<p class="pt-ixsub" markdown="1">Christians should know it. <a href="{{ site.baseurl }}/petter/mark/8-27/#p503">503</a></p>
 
-<p class="pt-ixsub" markdown="1">It hath been in all Ages <a href="{{ site.baseurl }}/petter/mark/8-27b/#p504">504</a></p>
+<p class="pt-ixsub" markdown="1">It hath been in all Ages <a href="{{ site.baseurl }}/petter/mark/8-27/#p504">504</a></p>
 
 <p class="pt-ixsub" markdown="1">It should be opposed with Scripture. 1021</p>
 
@@ -1446,11 +1446,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Estate.</p>
 
-<p class="pt-ixsub" markdown="1">There are but two Estates after this life. <a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a></p>
+<p class="pt-ixsub" markdown="1">There are but two Estates after this life. <a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a></p>
 
 <p class="pt-ixterm" markdown="1">Eternity.</p>
 
-<p class="pt-ixsub" markdown="1">The Eternity of Heaven. <a href="{{ site.baseurl }}/petter/mark/9-43c/#p682">682</a></p>
+<p class="pt-ixsub" markdown="1">The Eternity of Heaven. <a href="{{ site.baseurl }}/petter/mark/9-43/#p682">682</a></p>
 
 <p class="pt-ixsub" markdown="1">Eternity of Christs Kingdom. 1027</p>
 
@@ -1480,33 +1480,33 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Knowledg, the ground of it. <a href="{{ site.baseurl }}/petter/mark/6-53/#p387">387</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p276">276</a></p>
 
-<p class="pt-ixsub" markdown="1">It is sometimes weak in the best. <a href="{{ site.baseurl }}/petter/mark/9-22/#p626">626</a>. <a href="{{ site.baseurl }}/petter/mark/5-27b/#p278">278</a>. 1588. 1616</p>
+<p class="pt-ixsub" markdown="1">It is sometimes weak in the best. <a href="{{ site.baseurl }}/petter/mark/9-22/#p626">626</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p278">278</a>. 1588. 1616</p>
 
-<p class="pt-ixsub" markdown="1">Confession of it. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29b/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. 1090</p>
+<p class="pt-ixsub" markdown="1">Confession of it. <a href="{{ site.baseurl }}/petter/mark/8-29/#p508">508</a>. <a href="{{ site.baseurl }}/petter/mark/8-29/#p509">509</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. 1090</p>
 
-<p class="pt-ixsub" markdown="1">Prayer, an effect of it. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24b/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
+<p class="pt-ixsub" markdown="1">Prayer, an effect of it. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
 
 <p class="pt-ixsub" markdown="1">Knowledge of the Law, a preparation to it. 1016</p>
 
 <p class="pt-ixsub" markdown="1">Teachableness a good step to it. 1015</p>
 
-<p class="pt-ixsub" markdown="1">What it is. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">What it is. <a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">Parts of it. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">Parts of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">Degrees of it. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p51">51</a></p>
+<p class="pt-ixsub" markdown="1">Degrees of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p51">51</a></p>
 
-<p class="pt-ixsub" markdown="1">Necessity of it. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. 1627</p>
+<p class="pt-ixsub" markdown="1">Necessity of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. 1627</p>
 
-<p class="pt-ixsub" markdown="1">Signs of it. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a>. 1017. 1628. 1629</p>
+<p class="pt-ixsub" markdown="1">Signs of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a>. 1017. 1628. 1629</p>
 
-<p class="pt-ixsub" markdown="1">Means to attain it. <a href="{{ site.baseurl }}/petter/mark/1-15c/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/5-34/#p286">286</a></p>
+<p class="pt-ixsub" markdown="1">Means to attain it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p52">52</a>. <a href="{{ site.baseurl }}/petter/mark/5-34/#p286">286</a></p>
 
-<p class="pt-ixsub" markdown="1">Means to increase it. <a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a></p>
+<p class="pt-ixsub" markdown="1">Means to increase it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a></p>
 
-<p class="pt-ixsub" markdown="1">Its hinderances. <a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a>. 1517.</p>
+<p class="pt-ixsub" markdown="1">Its hinderances. <a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a>. 1517.</p>
 
-<p class="pt-ixsub" markdown="1">Object of it. <a href="{{ site.baseurl }}/petter/mark/1-15d/#p53">53</a></p>
+<p class="pt-ixsub" markdown="1">Object of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p53">53</a></p>
 
 <p class="pt-ixsub" markdown="1">Without it no pardon of Sin. <a href="{{ site.baseurl }}/petter/mark/2-5/#p98">98</a></p>
 
@@ -1514,7 +1514,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It's power. <a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/5-27/#p277">277</a>. <a href="{{ site.baseurl }}/petter/mark/7-28/#p452">452</a>. <a href="{{ site.baseurl }}/petter/mark/9-23/#p629">629</a>. <a href="{{ site.baseurl }}/petter/mark/10-48/#p806">806</a></p>
 
-<p class="pt-ixsub" markdown="1">It is not propagated by natural Birth. <a href="{{ site.baseurl }}/petter/mark/3-19b/#p161">161</a>. <a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a></p>
+<p class="pt-ixsub" markdown="1">It is not propagated by natural Birth. <a href="{{ site.baseurl }}/petter/mark/3-19/#p161">161</a>. <a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a></p>
 
 <p class="pt-ixsub" markdown="1">It will be fruitful. <a href="{{ site.baseurl }}/petter/mark/5-27/#p277">277</a>. <a href="{{ site.baseurl }}/petter/mark/6-53/#p388">388</a></p>
 
@@ -1526,7 +1526,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why God suffers it to be assaulted. <a href="{{ site.baseurl }}/petter/mark/5-35/#p287">287</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ is ready to help its weakness. <a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a></p>
+<p class="pt-ixsub" markdown="1">Christ is ready to help its weakness. <a href="{{ site.baseurl }}/petter/mark/5-35/#p288">288</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a></p>
 
 <p class="pt-ixsub" markdown="1">When it is weak. <a href="{{ site.baseurl }}/petter/mark/6-35/#p359">359</a></p>
 
@@ -1534,7 +1534,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">God exercises it with many Tryals. <a href="{{ site.baseurl }}/petter/mark/7-27/#p447">447</a></p>
 
-<p class="pt-ixsub" markdown="1">It is accompanied with humility. <a href="{{ site.baseurl }}/petter/mark/7-27b/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">It is accompanied with humility. <a href="{{ site.baseurl }}/petter/mark/7-27/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixsub" markdown="1">Affliction increases it. <a href="{{ site.baseurl }}/petter/mark/7-28/#p453">453</a></p>
 
@@ -1544,9 +1544,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is joyned with sorrow for Sin. <a href="{{ site.baseurl }}/petter/mark/9-24/#p631">631</a>. <a href="{{ site.baseurl }}/petter/mark/9-24/#p632">632</a></p>
 
-<p class="pt-ixsub" markdown="1">It is not inconsistent with some degree of unbelief. <a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">It is not inconsistent with some degree of unbelief. <a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
-<p class="pt-ixsub" markdown="1">It is the property of a Christian. <a href="{{ site.baseurl }}/petter/mark/9-42b/#p675">675</a></p>
+<p class="pt-ixsub" markdown="1">It is the property of a Christian. <a href="{{ site.baseurl }}/petter/mark/9-42/#p675">675</a></p>
 
 <p class="pt-ixsub" markdown="1">It believes things invisible. <a href="{{ site.baseurl }}/petter/mark/10-37/#p785">785</a></p>
 
@@ -1570,7 +1570,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It enables us to perform what God calls us to. <a href="{{ site.baseurl }}/petter/mark/11-23/#p858">858</a></p>
 
-<p class="pt-ixsub" markdown="1">It stands with some kind of doubting. <a href="{{ site.baseurl }}/petter/mark/11-23b/#p860">860</a></p>
+<p class="pt-ixsub" markdown="1">It stands with some kind of doubting. <a href="{{ site.baseurl }}/petter/mark/11-23/#p860">860</a></p>
 
 <p class="pt-ixsub" markdown="1">It applies Christ. 1024</p>
 
@@ -1624,7 +1624,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Cautions concerning it. 1109</p>
 
-<p class="pt-ixsub" markdown="1">It is lawful in time of persecution. <a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p145">145</a></p>
+<p class="pt-ixsub" markdown="1">It is lawful in time of persecution. <a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-7/#p145">145</a></p>
 
 <p class="pt-ixterm" markdown="1">Foolishness.</p>
 
@@ -1654,7 +1654,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Frugality.</p>
 
-<p class="pt-ixsub" markdown="1">It is a Duty. <a href="{{ site.baseurl }}/petter/mark/6-41b/#p368">368</a></p>
+<p class="pt-ixsub" markdown="1">It is a Duty. <a href="{{ site.baseurl }}/petter/mark/6-41/#p368">368</a></p>
 
 <p class="pt-ixterm" markdown="1">Funeral.</p>
 
@@ -1664,7 +1664,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Gain.</p>
 
-<p class="pt-ixsub" markdown="1">IT is Theft, when it is unlawfully gotten. <a href="{{ site.baseurl }}/petter/mark/11-17d/#p845">845</a></p>
+<p class="pt-ixsub" markdown="1">IT is Theft, when it is unlawfully gotten. <a href="{{ site.baseurl }}/petter/mark/11-17/#p845">845</a></p>
 
 <p class="pt-ixterm" markdown="1">Generation.</p>
 
@@ -1676,7 +1676,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Christ came for their benefit also. <a href="{{ site.baseurl }}/petter/mark/7-25/#p441">441</a></p>
 
-<p class="pt-ixsub" markdown="1">It is God's will that they should be called. <a href="{{ site.baseurl }}/petter/mark/11-17b/#p843">843</a></p>
+<p class="pt-ixsub" markdown="1">It is God's will that they should be called. <a href="{{ site.baseurl }}/petter/mark/11-17/#p843">843</a></p>
 
 <p class="pt-ixsub" markdown="1">The calling of them. 1129</p>
 
@@ -1696,7 +1696,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Those that lest seek it, have oftentimes most. <a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">The glory of Christ. 1408. 1410. <a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>. <a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a>. <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a></p>
+<p class="pt-ixsub" markdown="1">The glory of Christ. 1408. 1410. <a href="{{ site.baseurl }}/petter/mark/9-1/#p562">562</a>. <a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a>. <a href="{{ site.baseurl }}/petter/mark/9-6/#p580">580</a></p>
 
 <p class="pt-ixsub" markdown="1">The glory of Christ*'s* second coming. 1412</p>
 
@@ -1724,9 +1724,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">How He reveals himself. <a href="{{ site.baseurl }}/petter/mark/9-7/#p583">583</a>. 976</p>
 
-<p class="pt-ixsub" markdown="1">His love to Man. <a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a>. 1229. 1242. 1280. 1550</p>
+<p class="pt-ixsub" markdown="1">His love to Man. <a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p661">661</a>. 1229. 1242. 1280. 1550</p>
 
-<p class="pt-ixsub" markdown="1">His love to Christ. <a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a></p>
+<p class="pt-ixsub" markdown="1">His love to Christ. <a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a></p>
 
 <p class="pt-ixsub" markdown="1">His patience. <a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a>. 907. 1076</p>
 
@@ -1752,9 +1752,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Good-works.</p>
 
-<p class="pt-ixsub" markdown="1">Eternal life will be given to the Doers of them. <a href="{{ site.baseurl }}/petter/mark/10-21c/#p746">746</a></p>
+<p class="pt-ixsub" markdown="1">Eternal life will be given to the Doers of them. <a href="{{ site.baseurl }}/petter/mark/10-21/#p746">746</a></p>
 
-<p class="pt-ixsub" markdown="1">In doing them, it is lawful to look at the Reward. <a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a></p>
+<p class="pt-ixsub" markdown="1">In doing them, it is lawful to look at the Reward. <a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a></p>
 
 <p class="pt-ixterm" markdown="1">Gospel. 1200. 1624</p>
 
@@ -1774,17 +1774,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">When we are fit to hear it. <a href="{{ site.baseurl }}/petter/mark/4-2/#p187">187</a></p>
 
-<p class="pt-ixsub" markdown="1">Its Doctrine is hidden. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p193">193</a>. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a> <a href="{{ site.baseurl }}/petter/mark/8-32/#p526">526</a></p>
+<p class="pt-ixsub" markdown="1">Its Doctrine is hidden. <a href="{{ site.baseurl }}/petter/mark/4-11/#p193">193</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a> <a href="{{ site.baseurl }}/petter/mark/8-32/#p526">526</a></p>
 
 <p class="pt-ixsub" markdown="1">The Devil is an Enemy to the hearing of it. <a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a></p>
 
 <p class="pt-ixsub" markdown="1">God punishes the contempt of it with the loss of it. <a href="{{ site.baseurl }}/petter/mark/5-18/#p263">263</a>. <a href="{{ site.baseurl }}/petter/mark/7-14/#p417">417</a></p>
 
-<p class="pt-ixsub" markdown="1">The truth of it. <a href="{{ site.baseurl }}/petter/mark/6-12b/#p323">323</a>. 1306</p>
+<p class="pt-ixsub" markdown="1">The truth of it. <a href="{{ site.baseurl }}/petter/mark/6-12/#p323">323</a>. 1306</p>
 
 <p class="pt-ixsub" markdown="1">It must be heard with Understanding. <a href="{{ site.baseurl }}/petter/mark/7-14/#p419">419</a></p>
 
-<p class="pt-ixsub" markdown="1">It should be esteemed. <a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">It should be esteemed. <a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixsub" markdown="1">The happiness of enjoying it. 1088</p>
 
@@ -1796,7 +1796,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Governours.</p>
 
-<p class="pt-ixsub" markdown="1">They should not suffer Sin. <a href="{{ site.baseurl }}/petter/mark/8-33b/#p529">529</a></p>
+<p class="pt-ixsub" markdown="1">They should not suffer Sin. <a href="{{ site.baseurl }}/petter/mark/8-33/#p529">529</a></p>
 
 <p class="pt-ixterm" markdown="1">Grace.</p>
 
@@ -1820,11 +1820,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Means to increase it. <a href="{{ site.baseurl }}/petter/mark/4-30/#p236">236</a></p>
 
-<p class="pt-ixsub" markdown="1">Abuse of the means of it, doth aggravate Damnation. <a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">Abuse of the means of it, doth aggravate Damnation. <a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
 <p class="pt-ixsub" markdown="1">The means of it are freely bestowed. <a href="{{ site.baseurl }}/petter/mark/6-53/#p387">387</a></p>
 
-<p class="pt-ixsub" markdown="1">It is not propagated by natural Birth. <a href="{{ site.baseurl }}/petter/mark/8-38c/#p556">556</a></p>
+<p class="pt-ixsub" markdown="1">It is not propagated by natural Birth. <a href="{{ site.baseurl }}/petter/mark/8-38/#p556">556</a></p>
 
 <p class="pt-ixterm" markdown="1">Great men.</p>
 
@@ -1858,13 +1858,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They should hear attentively. 983</p>
 
-<p class="pt-ixsub" markdown="1">The best are slothful. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p753">753</a></p>
+<p class="pt-ixsub" markdown="1">The best are slothful. <a href="{{ site.baseurl }}/petter/mark/10-22/#p753">753</a></p>
 
 <p class="pt-ixsub" markdown="1">How to hear with Understanding. <a href="{{ site.baseurl }}/petter/mark/7-14/#p419">419</a></p>
 
-<p class="pt-ixsub" markdown="1">Wicked Hearers. <a href="{{ site.baseurl }}/petter/mark/6-20b/#p340">340</a></p>
+<p class="pt-ixsub" markdown="1">Wicked Hearers. <a href="{{ site.baseurl }}/petter/mark/6-20/#p340">340</a></p>
 
-<p class="pt-ixsub" markdown="1">How to hear savingly. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a></p>
+<p class="pt-ixsub" markdown="1">How to hear savingly. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/4-24/#p227">227</a></p>
 
 <p class="pt-ixsub" markdown="1">Hearing a means of Repentance. <a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
@@ -1880,11 +1880,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Hard heart makes them unprofitable. <a href="{{ site.baseurl }}/petter/mark/4-15/#p202">202</a></p>
 
-<p class="pt-ixsub" markdown="1">How the Devil hinders them. <a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a>. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">How the Devil hinders them. <a href="{{ site.baseurl }}/petter/mark/4-15/#p203">203</a>. <a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
-<p class="pt-ixsub" markdown="1">Some like stony-ground. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p206">206</a></p>
+<p class="pt-ixsub" markdown="1">Some like stony-ground. <a href="{{ site.baseurl }}/petter/mark/4-15/#p206">206</a></p>
 
-<p class="pt-ixsub" markdown="1">Some temporary. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p206">206</a></p>
+<p class="pt-ixsub" markdown="1">Some temporary. <a href="{{ site.baseurl }}/petter/mark/4-15/#p206">206</a></p>
 
 <p class="pt-ixsub" markdown="1">Good Hearers. <a href="{{ site.baseurl }}/petter/mark/4-20/#p220">220</a>. <a href="{{ site.baseurl }}/petter/mark/4-20/#p221">221</a></p>
 
@@ -1900,17 +1900,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Sin hardens it. 1425</p>
 
-<p class="pt-ixsub" markdown="1">Hardnesse of it a Sin. <a href="{{ site.baseurl }}/petter/mark/3-5b/#p139">139</a></p>
+<p class="pt-ixsub" markdown="1">Hardnesse of it a Sin. <a href="{{ site.baseurl }}/petter/mark/3-5/#p139">139</a></p>
 
 <p class="pt-ixsub" markdown="1">Hardnesse of it a <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[Judgment]</span>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
-<p class="pt-ixsub" markdown="1">It is sometimes hard in the best. <a href="{{ site.baseurl }}/petter/mark/6-51/#p386">386</a>. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a></p>
+<p class="pt-ixsub" markdown="1">It is sometimes hard in the best. <a href="{{ site.baseurl }}/petter/mark/6-51/#p386">386</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a></p>
 
 <p class="pt-ixsub" markdown="1">The corruption of it. <a href="{{ site.baseurl }}/petter/mark/7-20/#p428">428</a></p>
 
 <p class="pt-ixsub" markdown="1">How to get it purged. <a href="{{ site.baseurl }}/petter/mark/7-21/#p429">429</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against its hardness. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p492">492</a></p>
+<p class="pt-ixsub" markdown="1">Remedies against its hardness. <a href="{{ site.baseurl }}/petter/mark/8-17/#p492">492</a></p>
 
 <p class="pt-ixsub" markdown="1">It is difficult to know it. 1299</p>
 
@@ -1926,9 +1926,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Heaven.</p>
 
-<p class="pt-ixsub" markdown="1">Such as seek it, shall not want in this life. <a href="{{ site.baseurl }}/petter/mark/6-41b/#p367">367</a></p>
+<p class="pt-ixsub" markdown="1">Such as seek it, shall not want in this life. <a href="{{ site.baseurl }}/petter/mark/6-41/#p367">367</a></p>
 
-<p class="pt-ixsub" markdown="1">Excellency of it. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a>. <a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a>. <a href="{{ site.baseurl }}/petter/mark/9-43c/#p681">681</a>.</p>
+<p class="pt-ixsub" markdown="1">Excellency of it. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a>. <a href="{{ site.baseurl }}/petter/mark/9-43/#p681">681</a>.</p>
 
 <p class="pt-ixsub" markdown="1">The Glory of it. <a href="{{ site.baseurl }}/petter/mark/9-5/#p576">576</a></p>
 
@@ -1936,11 +1936,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The Saints shall know one another there. <a href="{{ site.baseurl }}/petter/mark/9-5/#p578">578</a></p>
 
-<p class="pt-ixsub" markdown="1">How it should be sought. <a href="{{ site.baseurl }}/petter/mark/9-5b/#p579">579</a></p>
+<p class="pt-ixsub" markdown="1">How it should be sought. <a href="{{ site.baseurl }}/petter/mark/9-5/#p579">579</a></p>
 
-<p class="pt-ixsub" markdown="1">Eternity of it. <a href="{{ site.baseurl }}/petter/mark/9-43c/#p682">682</a></p>
+<p class="pt-ixsub" markdown="1">Eternity of it. <a href="{{ site.baseurl }}/petter/mark/9-43/#p682">682</a></p>
 
-<p class="pt-ixsub" markdown="1">Who come thither. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a></p>
+<p class="pt-ixsub" markdown="1">Who come thither. <a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a></p>
 
 <p class="pt-ixsub" markdown="1">Different degrees of the Glory of Heaven. <a href="{{ site.baseurl }}/petter/mark/10-40/#p791">791</a></p>
 
@@ -1956,9 +1956,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Hell.</p>
 
-<p class="pt-ixsub" markdown="1">Degrees of torment there. <a href="{{ site.baseurl }}/petter/mark/6-11c/#p318">318</a></p>
+<p class="pt-ixsub" markdown="1">Degrees of torment there. <a href="{{ site.baseurl }}/petter/mark/6-11/#p318">318</a></p>
 
-<p class="pt-ixsub" markdown="1">Its torments. <a href="{{ site.baseurl }}/petter/mark/9-42c/#p677">677</a>. <a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a>. <a href="{{ site.baseurl }}/petter/mark/9-43e/#p686">686</a>. 1264</p>
+<p class="pt-ixsub" markdown="1">Its torments. <a href="{{ site.baseurl }}/petter/mark/9-42/#p677">677</a>. <a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a>. <a href="{{ site.baseurl }}/petter/mark/9-43/#p686">686</a>. 1264</p>
 
 <p class="pt-ixsub" markdown="1">It is the fruit of Sin. 1043. 1044</p>
 
@@ -2012,13 +2012,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Humiliation of Christ. 1468. 1480</p>
 
-<p class="pt-ixterm" markdown="1">Humility. <a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a>. <a href="{{ site.baseurl }}/petter/mark/7-27b/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-35/#p655">655</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
+<p class="pt-ixterm" markdown="1">Humility. <a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a>. <a href="{{ site.baseurl }}/petter/mark/7-27/#p451">451</a>. <a href="{{ site.baseurl }}/petter/mark/9-35/#p655">655</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
 
 <p class="pt-ixsub" markdown="1">Christ comforts the humble. <a href="{{ site.baseurl }}/petter/mark/5-31/#p284">284</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p658">658</a></p>
 
 <p class="pt-ixsub" markdown="1">Humility of Christ. <a href="{{ site.baseurl }}/petter/mark/8-23/#p496">496</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p797">797</a>. <a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a>. 1389. 1417</p>
 
-<p class="pt-ixsub" markdown="1">It is joyned with Faith. <a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">It is joyned with Faith. <a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixsub" markdown="1">Means to attain it. <a href="{{ site.baseurl }}/petter/mark/7-28/#p452">452</a></p>
 
@@ -2026,17 +2026,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is the way to true honour. <a href="{{ site.baseurl }}/petter/mark/9-35/#p654">654</a></p>
 
-<p class="pt-ixsub" markdown="1">Properties of it. <a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>. <a href="{{ site.baseurl }}/petter/mark/9-42b/#p674">674</a></p>
+<p class="pt-ixsub" markdown="1">Properties of it. <a href="{{ site.baseurl }}/petter/mark/9-36/#p657">657</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p674">674</a></p>
 
 <p class="pt-ixterm" markdown="1">Hypocrites. 1368. 1401</p>
 
-<p class="pt-ixsub" markdown="1">They maske their Sin in fair pretences. <a href="{{ site.baseurl }}/petter/mark/11-17d/#p845">845</a>. 1216. 1517</p>
+<p class="pt-ixsub" markdown="1">They maske their Sin in fair pretences. <a href="{{ site.baseurl }}/petter/mark/11-17/#p845">845</a>. 1216. 1517</p>
 
-<p class="pt-ixsub" markdown="1">They go far in profession. 1016. <a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p394">394</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p337">337</a></p>
+<p class="pt-ixsub" markdown="1">They go far in profession. 1016. <a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p394">394</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p337">337</a></p>
 
 <p class="pt-ixsub" markdown="1">They make Religion a Cloak for Sin. 1042. 945</p>
 
-<p class="pt-ixsub" markdown="1">Misery of them. <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">Misery of them. <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixsub" markdown="1">They rest in outward conformity. <a href="{{ site.baseurl }}/petter/mark/10-19/#p735">735</a></p>
 
@@ -2056,13 +2056,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They serve God after the Precepts of men. <a href="{{ site.baseurl }}/petter/mark/7-7/#p400">400</a></p>
 
-<p class="pt-ixsub" markdown="1">Their shew it but for a time. <a href="{{ site.baseurl }}/petter/mark/4-17/#p209">209</a>. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p213">213</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p158">158</a></p>
+<p class="pt-ixsub" markdown="1">Their shew it but for a time. <a href="{{ site.baseurl }}/petter/mark/4-17/#p209">209</a>. <a href="{{ site.baseurl }}/petter/mark/4-17/#p213">213</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p158">158</a></p>
 
 <p class="pt-ixsub" markdown="1">They are censorious. <a href="{{ site.baseurl }}/petter/mark/2-23/#p126">126</a></p>
 
-<p class="pt-ixsub" markdown="1">The Church is never without them. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a> <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">The Church is never without them. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a> <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
-<p class="pt-ixsub" markdown="1">Affliction is a stumbling-blook to them. <a href="{{ site.baseurl }}/petter/mark/4-17b/#p212">212</a></p>
+<p class="pt-ixsub" markdown="1">Affliction is a stumbling-blook to them. <a href="{{ site.baseurl }}/petter/mark/4-17/#p212">212</a></p>
 
 <p class="pt-ixsub" markdown="1">They stand much for old Customs. 1460. 1461</p>
 
@@ -2088,19 +2088,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is a cause of Errour. <a href="{{ site.baseurl }}/petter/mark/2-25/#p128">128</a>. <a href="{{ site.baseurl }}/petter/mark/10-38/#p786">786</a></p>
 
-<p class="pt-ixsub" markdown="1">It is a Judgment of God. <a href="{{ site.baseurl }}/petter/mark/4-11c/#p195">195</a></p>
+<p class="pt-ixsub" markdown="1">It is a Judgment of God. <a href="{{ site.baseurl }}/petter/mark/4-11/#p195">195</a></p>
 
-<p class="pt-ixsub" markdown="1">It is not alwayes cured by the Word. <a href="{{ site.baseurl }}/petter/mark/4-11c/#p196">196</a></p>
+<p class="pt-ixsub" markdown="1">It is not alwayes cured by the Word. <a href="{{ site.baseurl }}/petter/mark/4-11/#p196">196</a></p>
 
 <p class="pt-ixsub" markdown="1">It scoffs at good things. <a href="{{ site.baseurl }}/petter/mark/4-11/#p192">192</a></p>
 
 <p class="pt-ixsub" markdown="1">It is natural to us. <a href="{{ site.baseurl }}/petter/mark/6-51/#p385">385</a>. <a href="{{ site.baseurl }}/petter/mark/8-16/#p485">485</a></p>
 
-<p class="pt-ixsub" markdown="1">We should not be ashamed to acknowledg it. <a href="{{ site.baseurl }}/petter/mark/7-15/#p420">420</a>. <a href="{{ site.baseurl }}/petter/mark/9-30b/#p645">645</a></p>
+<p class="pt-ixsub" markdown="1">We should not be ashamed to acknowledg it. <a href="{{ site.baseurl }}/petter/mark/7-15/#p420">420</a>. <a href="{{ site.baseurl }}/petter/mark/9-30/#p645">645</a></p>
 
-<p class="pt-ixsub" markdown="1">Wise men are ignorant in spiritual things. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a></p>
+<p class="pt-ixsub" markdown="1">Wise men are ignorant in spiritual things. <a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ is able to cure it. <a href="{{ site.baseurl }}/petter/mark/8-24/#p499">499</a>. <a href="{{ site.baseurl }}/petter/mark/10-51/#p809">809</a>. <a href="{{ site.baseurl }}/petter/mark/11-18d/#p850">850</a></p>
+<p class="pt-ixsub" markdown="1">Christ is able to cure it. <a href="{{ site.baseurl }}/petter/mark/8-24/#p499">499</a>. <a href="{{ site.baseurl }}/petter/mark/10-51/#p809">809</a>. <a href="{{ site.baseurl }}/petter/mark/11-18/#p850">850</a></p>
 
 <p class="pt-ixsub" markdown="1">We should not let others alone in it. <a href="{{ site.baseurl }}/petter/mark/10-18/#p730">730</a></p>
 
@@ -2116,11 +2116,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Joy.</p>
 
-<p class="pt-ixsub" markdown="1">When it is sincere. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixsub" markdown="1">When it is sincere. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixsub" markdown="1">Joy of Heaven. 1283. <a href="{{ site.baseurl }}/petter/mark/9-5/#p577">577</a></p>
 
-<p class="pt-ixsub" markdown="1">Joy at Ordinances. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixsub" markdown="1">Joy at Ordinances. <a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixterm" markdown="1">Incest. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>.</p>
 
@@ -2136,9 +2136,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Infants.</p>
 
-<p class="pt-ixsub" markdown="1">Infants in the Church belong to God*'s* Kingdom. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a></p>
+<p class="pt-ixsub" markdown="1">Infants in the Church belong to God*'s* Kingdom. <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a></p>
 
-<p class="pt-ixsub" markdown="1">They have a right to Baptism. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p722">722</a></p>
+<p class="pt-ixsub" markdown="1">They have a right to Baptism. <a href="{{ site.baseurl }}/petter/mark/10-14/#p722">722</a></p>
 
 <p class="pt-ixterm" markdown="1">Infidelity.</p>
 
@@ -2146,7 +2146,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The danger of it. 892</p>
 
-<p class="pt-ixterm" markdown="1">Infirmities. <a href="{{ site.baseurl }}/petter/mark/10-32b/#p777">777</a></p>
+<p class="pt-ixterm" markdown="1">Infirmities. <a href="{{ site.baseurl }}/petter/mark/10-32/#p777">777</a></p>
 
 <p class="pt-ixsub" markdown="1">Christ is privy to them. 1287</p>
 
@@ -2162,7 +2162,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Motives to forgive them. <a href="{{ site.baseurl }}/petter/mark/11-25/#p867">867</a></p>
 
-<p class="pt-ixsub" markdown="1">Forgiving of them, is the way to obtain pardon of God. <a href="{{ site.baseurl }}/petter/mark/11-25b/#p870">870</a>. <a href="{{ site.baseurl }}/petter/mark/11-25d/#p872">872</a></p>
+<p class="pt-ixsub" markdown="1">Forgiving of them, is the way to obtain pardon of God. <a href="{{ site.baseurl }}/petter/mark/11-25/#p870">870</a>. <a href="{{ site.baseurl }}/petter/mark/11-25/#p872">872</a></p>
 
 <p class="pt-ixsub" markdown="1">How they are offered to Christ. 1254</p>
 
@@ -2178,7 +2178,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Intentions.</p>
 
-<p class="pt-ixsub" markdown="1">Good intentions excuse not unlawful actions. <a href="{{ site.baseurl }}/petter/mark/8-33/#p528">528</a>. <a href="{{ site.baseurl }}/petter/mark/11-15b/#p837">837</a></p>
+<p class="pt-ixsub" markdown="1">Good intentions excuse not unlawful actions. <a href="{{ site.baseurl }}/petter/mark/8-33/#p528">528</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p837">837</a></p>
 
 <p class="pt-ixterm" markdown="1">Intercession.</p>
 
@@ -2208,7 +2208,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The last Judgment. 1371</p>
 
-<p class="pt-ixsub" markdown="1">A day appointed for it. <a href="{{ site.baseurl }}/petter/mark/6-11c/#p319">319</a></p>
+<p class="pt-ixsub" markdown="1">A day appointed for it. <a href="{{ site.baseurl }}/petter/mark/6-11/#p319">319</a></p>
 
 <p class="pt-ixsub" markdown="1">Judgment of God differs from the Judgment of Men. 1052</p>
 
@@ -2236,7 +2236,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Kingdom.</p>
 
-<p class="pt-ixsub" markdown="1">Kingdom of Christ. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a>. 1564</p>
+<p class="pt-ixsub" markdown="1">Kingdom of Christ. <a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/11-7/#p818">818</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p825">825</a>. 1564</p>
 
 <p class="pt-ixsub" markdown="1">Eternity of Christ*'s* Kingdom. 1027</p>
 
@@ -2256,7 +2256,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Believers sometimes sin against it. 1422</p>
 
-<p class="pt-ixsub" markdown="1">The Devil is an Enemy to the Knowledg of of Christ. <a href="{{ site.baseurl }}/petter/mark/6-14c/#p329">329</a></p>
+<p class="pt-ixsub" markdown="1">The Devil is an Enemy to the Knowledg of of Christ. <a href="{{ site.baseurl }}/petter/mark/6-14/#p329">329</a></p>
 
 <p class="pt-ixsub" markdown="1">Difference between the Godly and the Wicked in their sinning against it. 1422</p>
 
@@ -2314,7 +2314,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Liberality. 1559</p>
 
-<p class="pt-ixsub" markdown="1">It is a good Work. <a href="{{ site.baseurl }}/petter/mark/10-21d/#p747">747</a></p>
+<p class="pt-ixsub" markdown="1">It is a good Work. <a href="{{ site.baseurl }}/petter/mark/10-21/#p747">747</a></p>
 
 <p class="pt-ixsub" markdown="1">It is pleasing to God. 1219. 1220</p>
 
@@ -2326,13 +2326,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The uncertainty of it. 961. 1164</p>
 
-<p class="pt-ixsub" markdown="1">It is hard to lay it down for Christ. <a href="{{ site.baseurl }}/petter/mark/8-34e/#p542">542</a></p>
+<p class="pt-ixsub" markdown="1">It is hard to lay it down for Christ. <a href="{{ site.baseurl }}/petter/mark/8-34/#p542">542</a></p>
 
 <p class="pt-ixsub" markdown="1">The danger of preferring it before Christ. <a href="{{ site.baseurl }}/petter/mark/8-35/#p543">543</a></p>
 
 <p class="pt-ixsub" markdown="1">It is our Duty to be willing to part with it for Christ. <a href="{{ site.baseurl }}/petter/mark/8-35/#p544">544</a></p>
 
-<p class="pt-ixsub" markdown="1">The benefit of loosing it for Christ. <a href="{{ site.baseurl }}/petter/mark/8-35/#p545">545</a>. <a href="{{ site.baseurl }}/petter/mark/8-35b/#p546">546</a></p>
+<p class="pt-ixsub" markdown="1">The benefit of loosing it for Christ. <a href="{{ site.baseurl }}/petter/mark/8-35/#p545">545</a>. <a href="{{ site.baseurl }}/petter/mark/8-35/#p546">546</a></p>
 
 <p class="pt-ixsub" markdown="1">Christians should be careful of it. 1111</p>
 
@@ -2344,7 +2344,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Long-suffering of God. <a href="{{ site.baseurl }}/petter/mark/6-27/#p350">350</a></p>
 
-<p class="pt-ixsub" markdown="1">Long-suffering of Christ. <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">Long-suffering of Christ. <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixterm" markdown="1">Lord's-Supper.</p>
 
@@ -2386,11 +2386,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">A visit is an expression of it. <a href="{{ site.baseurl }}/petter/mark/3-29/#p176">176</a></p>
 
-<p class="pt-ixsub" markdown="1">The wicked sometimes love God*'s* Servants. <a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">The wicked sometimes love God*'s* Servants. <a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
-<p class="pt-ixsub" markdown="1">Love of Christ. <a href="{{ site.baseurl }}/petter/mark/8-33c/#p531">531</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a>. <a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a>. 1311. 1332. 1575. 1576. 1600</p>
+<p class="pt-ixsub" markdown="1">Love of Christ. <a href="{{ site.baseurl }}/petter/mark/8-33/#p531">531</a>. <a href="{{ site.baseurl }}/petter/mark/9-25/#p636">636</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p656">656</a>. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a>. <a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a>. 1311. 1332. 1575. 1576. 1600</p>
 
-<p class="pt-ixsub" markdown="1">Love of God. <a href="{{ site.baseurl }}/petter/mark/9-7b/#p585">585</a>. 1229. 1242. 1280</p>
+<p class="pt-ixsub" markdown="1">Love of God. <a href="{{ site.baseurl }}/petter/mark/9-7/#p585">585</a>. 1229. 1242. 1280</p>
 
 <p class="pt-ixsub" markdown="1">Love of Children. <a href="{{ site.baseurl }}/petter/mark/10-16/#p725">725</a>. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
@@ -2404,7 +2404,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Where it is truly, there will be diligence. <a href="{{ site.baseurl }}/petter/mark/2-1/#p96">96</a></p>
 
-<p class="pt-ixsub" markdown="1">Love of our Neighbour. <a href="{{ site.baseurl }}/petter/mark/10-21b/#p744">744</a></p>
+<p class="pt-ixsub" markdown="1">Love of our Neighbour. <a href="{{ site.baseurl }}/petter/mark/10-21/#p744">744</a></p>
 
 <p class="pt-ixsub" markdown="1">It is due to Christ. <a href="{{ site.baseurl }}/petter/mark/11-10/#p823">823</a></p>
 
@@ -2454,7 +2454,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Love to Christians. <a href="{{ site.baseurl }}/petter/mark/9-37/#p660">660</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p669">669</a></p>
 
-<p class="pt-ixsub" markdown="1">It shall be rewarded. <a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a>. <a href="{{ site.baseurl }}/petter/mark/9-41b/#p671">671</a></p>
+<p class="pt-ixsub" markdown="1">It shall be rewarded. <a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p671">671</a></p>
 
 <p class="pt-ixsub" markdown="1">Love to sin, blinds us. 1262</p>
 
@@ -2512,7 +2512,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">He is naturally a Slave. <a href="{{ site.baseurl }}/petter/mark/10-43/#p798">798</a></p>
 
-<p class="pt-ixsub" markdown="1">By nature he is miserable. <a href="{{ site.baseurl }}/petter/mark/9-7c/#p586">586</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a></p>
+<p class="pt-ixsub" markdown="1">By nature he is miserable. <a href="{{ site.baseurl }}/petter/mark/9-7/#p586">586</a>. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a></p>
 
 <p class="pt-ixsub" markdown="1">By nature he is sinful. <a href="{{ site.baseurl }}/petter/mark/9-30/#p643">643</a>. 1370</p>
 
@@ -2524,7 +2524,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Ends of it. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">The power of Parents concerning it. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p409">409</a>. <a href="{{ site.baseurl }}/petter/mark/10-6/#p709">709</a></p>
+<p class="pt-ixsub" markdown="1">The power of Parents concerning it. <a href="{{ site.baseurl }}/petter/mark/7-10/#p409">409</a>. <a href="{{ site.baseurl }}/petter/mark/10-6/#p709">709</a></p>
 
 <p class="pt-ixsub" markdown="1">Incestuous marriage is unlawful. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a></p>
 
@@ -2532,7 +2532,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Antiquity of it. <a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a></p>
 
-<p class="pt-ixsub" markdown="1">The Ordainer of it. <a href="{{ site.baseurl }}/petter/mark/10-5b/#p705">705</a>. <a href="{{ site.baseurl }}/petter/mark/10-8/#p711">711</a></p>
+<p class="pt-ixsub" markdown="1">The Ordainer of it. <a href="{{ site.baseurl }}/petter/mark/10-5/#p705">705</a>. <a href="{{ site.baseurl }}/petter/mark/10-8/#p711">711</a></p>
 
 <p class="pt-ixsub" markdown="1">How man and wife are one Flesh. <a href="{{ site.baseurl }}/petter/mark/10-7/#p710">710</a></p>
 
@@ -2578,7 +2578,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Prayer is a means to obtain it. <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a></p>
 
-<p class="pt-ixsub" markdown="1">We should be merciful. <a href="{{ site.baseurl }}/petter/mark/9-20/#p622">622</a>. <a href="{{ site.baseurl }}/petter/mark/9-36b/#p659">659</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p668">668</a></p>
+<p class="pt-ixsub" markdown="1">We should be merciful. <a href="{{ site.baseurl }}/petter/mark/9-20/#p622">622</a>. <a href="{{ site.baseurl }}/petter/mark/9-36/#p659">659</a>. <a href="{{ site.baseurl }}/petter/mark/9-41/#p668">668</a></p>
 
 <p class="pt-ixsub" markdown="1">We should acquaint others with it. <a href="{{ site.baseurl }}/petter/mark/5-18/#p265">265</a></p>
 
@@ -2588,9 +2588,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Mind.</p>
 
-<p class="pt-ixsub" markdown="1">An earthly mind is a hinderance to spiritual things. <a href="{{ site.baseurl }}/petter/mark/8-33d/#p533">533</a></p>
+<p class="pt-ixsub" markdown="1">An earthly mind is a hinderance to spiritual things. <a href="{{ site.baseurl }}/petter/mark/8-33/#p533">533</a></p>
 
-<p class="pt-ixterm" markdown="1">Ministers. <a href="{{ site.baseurl }}/petter/mark/10-1/#p695">695</a>. 1106. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p757">757</a>. 1621. 1622</p>
+<p class="pt-ixterm" markdown="1">Ministers. <a href="{{ site.baseurl }}/petter/mark/10-1/#p695">695</a>. 1106. <a href="{{ site.baseurl }}/petter/mark/10-23/#p757">757</a>. 1621. 1622</p>
 
 <p class="pt-ixsub" markdown="1">Whether they should now use Parables. <a href="{{ site.baseurl }}/petter/mark/4-2/#p186">186</a></p>
 
@@ -2602,7 +2602,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The malice of the wicked against them. <a href="{{ site.baseurl }}/petter/mark/11-28/#p876">876</a></p>
 
-<p class="pt-ixsub" markdown="1">They should be careful of the Church. 903 <a href="{{ site.baseurl }}/petter/mark/7-1/#p392">392</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p753">753</a>. 1051</p>
+<p class="pt-ixsub" markdown="1">They should be careful of the Church. 903 <a href="{{ site.baseurl }}/petter/mark/7-1/#p392">392</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/10-22/#p753">753</a>. 1051</p>
 
 <p class="pt-ixsub" markdown="1">They are God*'s* Servants. <a href="{{ site.baseurl }}/petter/mark/10-6/#p707">707</a></p>
 
@@ -2618,7 +2618,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Their Properties. 943</p>
 
-<p class="pt-ixsub" markdown="1">They should confute Errours. <a href="{{ site.baseurl }}/petter/mark/9-12e/#p604">604</a>. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
+<p class="pt-ixsub" markdown="1">They should confute Errours. <a href="{{ site.baseurl }}/petter/mark/9-12/#p604">604</a>. <a href="{{ site.baseurl }}/petter/mark/8-15/#p483">483</a></p>
 
 <p class="pt-ixsub" markdown="1">The People should love them. <a href="{{ site.baseurl }}/petter/mark/9-15/#p609">609</a>. <a href="{{ site.baseurl }}/petter/mark/9-37/#p660">660</a></p>
 
@@ -2632,11 +2632,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They must continue faithful. <a href="{{ site.baseurl }}/petter/mark/9-50/#p692">692</a></p>
 
-<p class="pt-ixsub" markdown="1">They must preserve peace. <a href="{{ site.baseurl }}/petter/mark/9-50b/#p693">693</a></p>
+<p class="pt-ixsub" markdown="1">They must preserve peace. <a href="{{ site.baseurl }}/petter/mark/9-50/#p693">693</a></p>
 
 <p class="pt-ixsub" markdown="1">The unthankfulnss of the People should not discourage them. <a href="{{ site.baseurl }}/petter/mark/8-22/#p493">493</a></p>
 
-<p class="pt-ixsub" markdown="1">They should teach plainly. <a href="{{ site.baseurl }}/petter/mark/7-19/#p426">426</a>. <a href="{{ site.baseurl }}/petter/mark/4-11c/#p195">195</a></p>
+<p class="pt-ixsub" markdown="1">They should teach plainly. <a href="{{ site.baseurl }}/petter/mark/7-19/#p426">426</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p195">195</a></p>
 
 <p class="pt-ixsub" markdown="1">Their Call. <a href="{{ site.baseurl }}/petter/mark/3-13/#p152">152</a>. <a href="{{ site.baseurl }}/petter/mark/1-2/#p5">5</a>.</p>
 
@@ -2670,9 +2670,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They should avoid lightness. <a href="{{ site.baseurl }}/petter/mark/6-8/#p313">313</a></p>
 
-<p class="pt-ixsub" markdown="1">Contempt of them is an odious Sin. <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11b/#p317">317</a></p>
+<p class="pt-ixsub" markdown="1">Contempt of them is an odious Sin. <a href="{{ site.baseurl }}/petter/mark/6-11/#p314">314</a>. <a href="{{ site.baseurl }}/petter/mark/6-11/#p317">317</a></p>
 
-<p class="pt-ixsub" markdown="1">They are often persecuted their for faithfulness. <a href="{{ site.baseurl }}/petter/mark/4-27/#p232">232</a>. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p43">43</a></p>
+<p class="pt-ixsub" markdown="1">They are often persecuted their for faithfulness. <a href="{{ site.baseurl }}/petter/mark/4-27/#p232">232</a>. <a href="{{ site.baseurl }}/petter/mark/1-13/#p43">43</a></p>
 
 <p class="pt-ixsub" markdown="1">The wicked sometimes affect them. <a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a></p>
 
@@ -2680,7 +2680,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Their sins are infectious. 1034</p>
 
-<p class="pt-ixsub" markdown="1">They should love their Flock. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">They should love their Flock. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
 <p class="pt-ixsub" markdown="1">They should not be ambitious. <a href="{{ site.baseurl }}/petter/mark/10-42/#p795">795</a>, <a href="{{ site.baseurl }}/petter/mark/10-43/#p796">796</a>. <a href="{{ site.baseurl }}/petter/mark/1-6/#p23">23</a>. <a href="{{ site.baseurl }}/petter/mark/1-41/#p90">90</a></p>
 
@@ -2698,9 +2698,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They must be humble. <a href="{{ site.baseurl }}/petter/mark/1-7/#p25">25</a></p>
 
-<p class="pt-ixsub" markdown="1">They should endeavour to win Souls. <a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p59">59</a>. <a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
+<p class="pt-ixsub" markdown="1">They should endeavour to win Souls. <a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p59">59</a>. <a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ fitteth them. <a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a></p>
+<p class="pt-ixsub" markdown="1">Christ fitteth them. <a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a></p>
 
 <p class="pt-ixsub" markdown="1">They must teach in a right manner. <a href="{{ site.baseurl }}/petter/mark/1-22/#p62">62</a></p>
 
@@ -2722,15 +2722,15 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We must attend upon it. <a href="{{ site.baseurl }}/petter/mark/1-5/#p18">18</a>. <a href="{{ site.baseurl }}/petter/mark/1-9/#p27">27</a>. <a href="{{ site.baseurl }}/petter/mark/1-44/#p93">93</a>. <a href="{{ site.baseurl }}/petter/mark/2-1/#p95">95</a></p>
 
-<p class="pt-ixsub" markdown="1">Its excellency. <a href="{{ site.baseurl }}/petter/mark/1-14/#p44">44</a>. <a href="{{ site.baseurl }}/petter/mark/1-16b/#p57">57</a>. <a href="{{ site.baseurl }}/petter/mark/6-11c/#p320">320</a>. 909</p>
+<p class="pt-ixsub" markdown="1">Its excellency. <a href="{{ site.baseurl }}/petter/mark/1-14/#p44">44</a>. <a href="{{ site.baseurl }}/petter/mark/1-16/#p57">57</a>. <a href="{{ site.baseurl }}/petter/mark/6-11/#p320">320</a>. 909</p>
 
 <p class="pt-ixsub" markdown="1">It cannot be vanquisht. <a href="{{ site.baseurl }}/petter/mark/6-14/#p325">325</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a great work. <a href="{{ site.baseurl }}/petter/mark/3-13/#p153">153</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ*'s* pains in it. <a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a>. <a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>. <a href="{{ site.baseurl }}/petter/mark/9-50b/#p694">694</a>. 1379</p>
+<p class="pt-ixsub" markdown="1">Christ*'s* pains in it. <a href="{{ site.baseurl }}/petter/mark/6-20/#p338">338</a>. <a href="{{ site.baseurl }}/petter/mark/8-27/#p501">501</a>. <a href="{{ site.baseurl }}/petter/mark/9-50/#p694">694</a>. 1379</p>
 
-<p class="pt-ixsub" markdown="1">It is an Ordinance of God. 1229. <a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>. <a href="{{ site.baseurl }}/petter/mark/11-31b/#p882">882</a>. 903</p>
+<p class="pt-ixsub" markdown="1">It is an Ordinance of God. 1229. <a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>. <a href="{{ site.baseurl }}/petter/mark/11-31/#p882">882</a>. 903</p>
 
 <p class="pt-ixsub" markdown="1">The excellency of the Ministry of *John Baptist.* <a href="{{ site.baseurl }}/petter/mark/11-30/#p879">879</a></p>
 
@@ -2744,7 +2744,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why Christ sometimes forbad the publishing of them. <a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
 
-<p class="pt-ixsub" markdown="1">The Apostles could not alwayes work them. <a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a></p>
+<p class="pt-ixsub" markdown="1">The Apostles could not alwayes work them. <a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a></p>
 
 <p class="pt-ixsub" markdown="1">The Apostles had the gift of them. <a href="{{ site.baseurl }}/petter/mark/11-23/#p857">857</a></p>
 
@@ -2764,9 +2764,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Mortification.</p>
 
-<p class="pt-ixsub" markdown="1">The difficulty of it. <a href="{{ site.baseurl }}/petter/mark/9-43b/#p680">680</a></p>
+<p class="pt-ixsub" markdown="1">The difficulty of it. <a href="{{ site.baseurl }}/petter/mark/9-43/#p680">680</a></p>
 
-<p class="pt-ixsub" markdown="1">What lusts must be mortified. <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a></p>
+<p class="pt-ixsub" markdown="1">What lusts must be mortified. <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a></p>
 
 <p class="pt-ixterm" markdown="1">Moses.</p>
 
@@ -2786,9 +2786,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Kinds of it. <a href="{{ site.baseurl }}/petter/mark/7-21/#p431">431</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
-<p class="pt-ixsub" markdown="1">It lies heavy on the conscience. <a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">It lies heavy on the conscience. <a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
 <p class="pt-ixsub" markdown="1">Malice tends to it. <a href="{{ site.baseurl }}/petter/mark/6-19/#p336">336</a></p>
 
@@ -2810,7 +2810,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">UNlawful Oaths. <a href="{{ site.baseurl }}/petter/mark/7-11/#p413">413</a>. <a href="{{ site.baseurl }}/petter/mark/7-11/#p415">415</a></p>
 
-<p class="pt-ixsub" markdown="1">It is sinful to swear unlawful things. <a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">It is sinful to swear unlawful things. <a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">It is sinful to perform unlawful Vows. <a href="{{ site.baseurl }}/petter/mark/6-26/#p348">348</a></p>
 
@@ -2824,17 +2824,17 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Obedience of Christ. 1382. 1662</p>
 
-<p class="pt-ixsub" markdown="1">It is due to Christ. 1248. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p589">589</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p814">814</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p58">58</a>. <a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a>. 594. <a href="{{ site.baseurl }}/petter/mark/6-37/#p363">363</a></p>
+<p class="pt-ixsub" markdown="1">It is due to Christ. 1248. <a href="{{ site.baseurl }}/petter/mark/9-7/#p589">589</a>. <a href="{{ site.baseurl }}/petter/mark/4-35/#p239">239</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p814">814</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/1-17/#p58">58</a>. <a href="{{ site.baseurl }}/petter/mark/1-44/#p92">92</a>. 594. <a href="{{ site.baseurl }}/petter/mark/6-37/#p363">363</a></p>
 
-<p class="pt-ixsub" markdown="1">Impediments of it. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p590">590</a></p>
+<p class="pt-ixsub" markdown="1">Impediments of it. <a href="{{ site.baseurl }}/petter/mark/9-7/#p590">590</a></p>
 
-<p class="pt-ixsub" markdown="1">Helps to it. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a></p>
+<p class="pt-ixsub" markdown="1">Helps to it. <a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a></p>
 
 <p class="pt-ixsub" markdown="1">It must be sound. <a href="{{ site.baseurl }}/petter/mark/4-19/#p218">218</a></p>
 
-<p class="pt-ixsub" markdown="1">Properties of it. <a href="{{ site.baseurl }}/petter/mark/4-20b/#p222">222</a></p>
+<p class="pt-ixsub" markdown="1">Properties of it. <a href="{{ site.baseurl }}/petter/mark/4-20/#p222">222</a></p>
 
-<p class="pt-ixsub" markdown="1">Motives to it. <a href="{{ site.baseurl }}/petter/mark/4-20b/#p223">223</a></p>
+<p class="pt-ixsub" markdown="1">Motives to it. <a href="{{ site.baseurl }}/petter/mark/4-20/#p223">223</a></p>
 
 <p class="pt-ixsub" markdown="1">It is two-fold. <a href="{{ site.baseurl }}/petter/mark/3-34/#p181">181</a></p>
 
@@ -2874,13 +2874,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is a wasting Sin. 1041</p>
 
-<p class="pt-ixterm" markdown="1">Ordinances. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a></p>
+<p class="pt-ixterm" markdown="1">Ordinances. <a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a></p>
 
 <p class="pt-ixsub" markdown="1">Hypocrites contemn them. <a href="{{ site.baseurl }}/petter/mark/8-11/#p472">472</a></p>
 
-<p class="pt-ixsub" markdown="1">They should not be tendred to the scornful. <a href="{{ site.baseurl }}/petter/mark/8-12c/#p478">478</a></p>
+<p class="pt-ixsub" markdown="1">They should not be tendred to the scornful. <a href="{{ site.baseurl }}/petter/mark/8-12/#p478">478</a></p>
 
-<p class="pt-ixsub" markdown="1">It is dangerous to be unfruitful under them. <a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a>. <a href="{{ site.baseurl }}/petter/mark/11-14b/#p833">833</a>. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. <a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
+<p class="pt-ixsub" markdown="1">It is dangerous to be unfruitful under them. <a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a>. <a href="{{ site.baseurl }}/petter/mark/11-14/#p833">833</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. <a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
 
 <p class="pt-ixsub" markdown="1">How we may become fruitful. <a href="{{ site.baseurl }}/petter/mark/11-14/#p832">832</a></p>
 
@@ -2908,7 +2908,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">PArable is several wayes understood. <a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a></p>
 
-<p class="pt-ixsub" markdown="1">Why did Christ use them. <a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a>. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p194">194</a></p>
+<p class="pt-ixsub" markdown="1">Why did Christ use them. <a href="{{ site.baseurl }}/petter/mark/4-1/#p185">185</a>. <a href="{{ site.baseurl }}/petter/mark/4-11/#p194">194</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a profitable way of teaching. <a href="{{ site.baseurl }}/petter/mark/4-2/#p186">186</a></p>
 
@@ -2918,13 +2918,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It should be desired. <a href="{{ site.baseurl }}/petter/mark/11-25/#p868">868</a></p>
 
-<p class="pt-ixsub" markdown="1">How it is to be obtained. <a href="{{ site.baseurl }}/petter/mark/11-25b/#p869">869</a></p>
+<p class="pt-ixsub" markdown="1">How it is to be obtained. <a href="{{ site.baseurl }}/petter/mark/11-25/#p869">869</a></p>
 
 <p class="pt-ixsub" markdown="1">No pardon without Faith. <a href="{{ site.baseurl }}/petter/mark/2-5/#p98">98</a></p>
 
 <p class="pt-ixsub" markdown="1">How Ministers are said to forgive sins. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">No pardon without Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a></p>
+<p class="pt-ixsub" markdown="1">No pardon without Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a></p>
 
 <p class="pt-ixsub" markdown="1">Christ had on Earth power to pardon. <a href="{{ site.baseurl }}/petter/mark/2-10/#p106">106</a></p>
 
@@ -2934,35 +2934,35 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They should bring their Children to Christ. <a href="{{ site.baseurl }}/petter/mark/10-13/#p717">717</a></p>
 
-<p class="pt-ixsub" markdown="1">They should be careful of their Children. <a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p611">611</a></p>
+<p class="pt-ixsub" markdown="1">They should be careful of their Children. <a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p611">611</a></p>
 
-<p class="pt-ixsub" markdown="1">Obedience to them a principle of Nature. <a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">Obedience to them a principle of Nature. <a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
-<p class="pt-ixsub" markdown="1">Wicked Parents give evil Counsel to their Children. <a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">Wicked Parents give evil Counsel to their Children. <a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">Obedience due to them. <a href="{{ site.baseurl }}/petter/mark/7-10/#p408">408</a></p>
 
-<p class="pt-ixsub" markdown="1">Their power in the marriage of their Children. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p409">409</a></p>
+<p class="pt-ixsub" markdown="1">Their power in the marriage of their Children. <a href="{{ site.baseurl }}/petter/mark/7-10/#p409">409</a></p>
 
 <p class="pt-ixsub" markdown="1">Reverence due to them. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
-<p class="pt-ixsub" markdown="1">Thanks due to them. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">Thanks due to them. <a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
 <p class="pt-ixterm" markdown="1">Passions.</p>
 
 <p class="pt-ixsub" markdown="1">Christ, when on Earth, was subject to them. <a href="{{ site.baseurl }}/petter/mark/4-38/#p241">241</a>. <a href="{{ site.baseurl }}/petter/mark/6-33/#p356">356</a>. <a href="{{ site.baseurl }}/petter/mark/8-12/#p474">474</a></p>
 
-<p class="pt-ixterm" markdown="1">Patience. <a href="{{ site.baseurl }}/petter/mark/1-13b/#p42">42</a></p>
+<p class="pt-ixterm" markdown="1">Patience. <a href="{{ site.baseurl }}/petter/mark/1-13/#p42">42</a></p>
 
 <p class="pt-ixsub" markdown="1">Patience of God. 907. 1076. <a href="{{ site.baseurl }}/petter/mark/10-5/#p704">704</a></p>
 
 <p class="pt-ixsub" markdown="1">Helps to patience. 1331</p>
 
-<p class="pt-ixsub" markdown="1">Patience of Christ. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. 1451. 1452</p>
+<p class="pt-ixsub" markdown="1">Patience of Christ. <a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. 1451. 1452</p>
 
 <p class="pt-ixterm" markdown="1">Peace.</p>
 
-<p class="pt-ixsub" markdown="1">It should be maintained by all. <a href="{{ site.baseurl }}/petter/mark/9-50b/#p693">693</a></p>
+<p class="pt-ixsub" markdown="1">It should be maintained by all. <a href="{{ site.baseurl }}/petter/mark/9-50/#p693">693</a></p>
 
 <p class="pt-ixsub" markdown="1">Rules to preserve it. *ibid.*</p>
 
@@ -3002,7 +3002,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Comfort against it. 1390</p>
 
-<p class="pt-ixsub" markdown="1">It is lawful for Christians to provide for their safety. <a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-6b/#p144">144</a></p>
+<p class="pt-ixsub" markdown="1">It is lawful for Christians to provide for their safety. <a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a>. <a href="{{ site.baseurl }}/petter/mark/3-6/#p144">144</a></p>
 
 <p class="pt-ixsub" markdown="1">The Church is not lessened by it. <a href="{{ site.baseurl }}/petter/mark/3-7/#p146">146</a></p>
 
@@ -3018,7 +3018,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Persons.</p>
 
-<p class="pt-ixsub" markdown="1">God respects not persons. 1210. <a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">God respects not persons. 1210. <a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixterm" markdown="1">Peter.</p>
 
@@ -3054,7 +3054,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">To be careful of them is a good work. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">God*'s* care of them. <a href="{{ site.baseurl }}/petter/mark/10-21b/#p745">745</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
+<p class="pt-ixsub" markdown="1">God*'s* care of them. <a href="{{ site.baseurl }}/petter/mark/10-21/#p745">745</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
 
 <p class="pt-ixsub" markdown="1">We ought to relieve them. <a href="{{ site.baseurl }}/petter/mark/6-33/#p357">357</a>. <a href="{{ site.baseurl }}/petter/mark/6-37/#p361">361</a></p>
 
@@ -3074,11 +3074,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Power.</p>
 
-<p class="pt-ixsub" markdown="1">The power of Christ. <a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>. <a href="{{ site.baseurl }}/petter/mark/8-23b/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p613">613</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1649</p>
+<p class="pt-ixsub" markdown="1">The power of Christ. <a href="{{ site.baseurl }}/petter/mark/1-21/#p60">60</a>. <a href="{{ site.baseurl }}/petter/mark/1-41/#p89">89</a>. <a href="{{ site.baseurl }}/petter/mark/6-41/#p366">366</a>. <a href="{{ site.baseurl }}/petter/mark/6-48/#p378">378</a>. <a href="{{ site.baseurl }}/petter/mark/8-23/#p497">497</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p663">663</a>. <a href="{{ site.baseurl }}/petter/mark/9-17/#p613">613</a>. <a href="{{ site.baseurl }}/petter/mark/11-4/#p815">815</a>. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1649</p>
 
 <p class="pt-ixsub" markdown="1">Power of God must not be limited to means. <a href="{{ site.baseurl }}/petter/mark/6-53/#p389">389</a></p>
 
-<p class="pt-ixsub" markdown="1">The power of God is a motive to prayer. <a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a></p>
+<p class="pt-ixsub" markdown="1">The power of God is a motive to prayer. <a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a></p>
 
 <p class="pt-ixsub" markdown="1">Power of God. 1326. 1433. 1434. 1485</p>
 
@@ -3094,7 +3094,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why in Prayer Christ look't upward. <a href="{{ site.baseurl }}/petter/mark/6-41/#p365">365</a></p>
 
-<p class="pt-ixsub" markdown="1">Faith shews it self by Prayer. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p494">494</a></p>
+<p class="pt-ixsub" markdown="1">Faith shews it self by Prayer. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/8-22/#p494">494</a></p>
 
 <p class="pt-ixsub" markdown="1">Faith makes us frequent in Prayer. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a></p>
 
@@ -3116,7 +3116,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Pray with humility. <a href="{{ site.baseurl }}/petter/mark/1-40/#p86">86</a></p>
 
-<p class="pt-ixsub" markdown="1">We must desire temporal Blessings conditionally. <a href="{{ site.baseurl }}/petter/mark/1-40b/#p87">87</a></p>
+<p class="pt-ixsub" markdown="1">We must desire temporal Blessings conditionally. <a href="{{ site.baseurl }}/petter/mark/1-40/#p87">87</a></p>
 
 <p class="pt-ixsub" markdown="1">We should be urgent in it. <a href="{{ site.baseurl }}/petter/mark/9-23/#p630">630</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p270">270</a></p>
 
@@ -3124,9 +3124,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Necessity of it. <a href="{{ site.baseurl }}/petter/mark/9-29/#p641">641</a>. 1305. 1182</p>
 
-<p class="pt-ixsub" markdown="1">It is the principal part of Worship. <a href="{{ site.baseurl }}/petter/mark/11-17b/#p842">842</a></p>
+<p class="pt-ixsub" markdown="1">It is the principal part of Worship. <a href="{{ site.baseurl }}/petter/mark/11-17/#p842">842</a></p>
 
-<p class="pt-ixsub" markdown="1">It cannot be done rightly without Faith. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24b/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p271">271</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
+<p class="pt-ixsub" markdown="1">It cannot be done rightly without Faith. <a href="{{ site.baseurl }}/petter/mark/11-24/#p861">861</a>. <a href="{{ site.baseurl }}/petter/mark/11-24/#p863">863</a>. <a href="{{ site.baseurl }}/petter/mark/5-23/#p271">271</a>. <a href="{{ site.baseurl }}/petter/mark/10-47/#p804">804</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a means of obtaining our desires. <a href="{{ site.baseurl }}/petter/mark/11-24/#p862">862</a> <a href="{{ site.baseurl }}/petter/mark/7-33/#p460">460</a></p>
 
@@ -3148,7 +3148,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We should be diligent in it. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">God*'s* Power is a motive to it. <a href="{{ site.baseurl }}/petter/mark/7-25b/#p444">444</a></p>
+<p class="pt-ixsub" markdown="1">God*'s* Power is a motive to it. <a href="{{ site.baseurl }}/petter/mark/7-25/#p444">444</a></p>
 
 <p class="pt-ixsub" markdown="1">God doth not alwayes give a speedy answer. <a href="{{ site.baseurl }}/petter/mark/7-27/#p446">446</a></p>
 
@@ -3160,7 +3160,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It should be made only to God. <a href="{{ site.baseurl }}/petter/mark/11-9b/#p824">824</a>. 1324</p>
 
-<p class="pt-ixsub" markdown="1">The benefit of it. <a href="{{ site.baseurl }}/petter/mark/9-2b/#p569">569</a></p>
+<p class="pt-ixsub" markdown="1">The benefit of it. <a href="{{ site.baseurl }}/petter/mark/9-2/#p569">569</a></p>
 
 <p class="pt-ixsub" markdown="1">How could Christ pray unto God. 1319</p>
 
@@ -3196,9 +3196,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We must stick close to it. 1387. 1388</p>
 
-<p class="pt-ixsub" markdown="1">Profession of Christ. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. <a href="{{ site.baseurl }}/petter/mark/8-38b/#p553">553</a></p>
+<p class="pt-ixsub" markdown="1">Profession of Christ. <a href="{{ site.baseurl }}/petter/mark/8-38/#p552">552</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p553">553</a></p>
 
-<p class="pt-ixsub" markdown="1">We should not be ashamed of it. <a href="{{ site.baseurl }}/petter/mark/8-38b/#p553">553</a>. <a href="{{ site.baseurl }}/petter/mark/8-38e/#p557">557</a></p>
+<p class="pt-ixsub" markdown="1">We should not be ashamed of it. <a href="{{ site.baseurl }}/petter/mark/8-38/#p553">553</a>. <a href="{{ site.baseurl }}/petter/mark/8-38/#p557">557</a></p>
 
 <p class="pt-ixsub" markdown="1">When it is sincere. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a></p>
 
@@ -3206,7 +3206,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It may be without Grace. <a href="{{ site.baseurl }}/petter/mark/11-12/#p831">831</a></p>
 
-<p class="pt-ixsub" markdown="1">Hypocrites go far in it. <a href="{{ site.baseurl }}/petter/mark/10-21f/#p749">749</a>. 1016</p>
+<p class="pt-ixsub" markdown="1">Hypocrites go far in it. <a href="{{ site.baseurl }}/petter/mark/10-21/#p749">749</a>. 1016</p>
 
 <p class="pt-ixsub" markdown="1">All prosessours do not persevere. <a href="{{ site.baseurl }}/petter/mark/10-31/#p774">774</a></p>
 
@@ -3226,11 +3226,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Profaness.</p>
 
-<p class="pt-ixsub" markdown="1">Profaning of holy things is a great sin. <a href="{{ site.baseurl }}/petter/mark/11-15c/#p838">838</a>. <a href="{{ site.baseurl }}/petter/mark/11-17c/#p844">844</a></p>
+<p class="pt-ixsub" markdown="1">Profaning of holy things is a great sin. <a href="{{ site.baseurl }}/petter/mark/11-15/#p838">838</a>. <a href="{{ site.baseurl }}/petter/mark/11-17/#p844">844</a></p>
 
 <p class="pt-ixterm" markdown="1">Prophesies.</p>
 
-<p class="pt-ixsub" markdown="1">The certainty of divine Prophesies. <a href="{{ site.baseurl }}/petter/mark/11-17b/#p843">843</a>. 1058. 1106</p>
+<p class="pt-ixsub" markdown="1">The certainty of divine Prophesies. <a href="{{ site.baseurl }}/petter/mark/11-17/#p843">843</a>. 1058. 1106</p>
 
 <p class="pt-ixsub" markdown="1">We should study the time of their accomplishment. 1061</p>
 
@@ -3258,13 +3258,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Before it, God sometimes convinces. 315</p>
 
-<p class="pt-ixterm" markdown="1">Purgatory. <a href="{{ site.baseurl }}/petter/mark/9-43d/#p684">684</a></p>
+<p class="pt-ixterm" markdown="1">Purgatory. <a href="{{ site.baseurl }}/petter/mark/9-43/#p684">684</a></p>
 
 #### Q.
 
 <p class="pt-ixterm" markdown="1">Questions.</p>
 
-<p class="pt-ixsub" markdown="1">VVHat Questions are most fit to be propounded. <a href="{{ site.baseurl }}/petter/mark/10-17b/#p729">729</a></p>
+<p class="pt-ixsub" markdown="1">VVHat Questions are most fit to be propounded. <a href="{{ site.baseurl }}/petter/mark/10-17/#p729">729</a></p>
 
 <p class="pt-ixsub" markdown="1">Questions in Religion. 982. 945. <a href="{{ site.baseurl }}/petter/mark/11-29/#p878">878</a>. 1337. 1404. <a href="{{ site.baseurl }}/petter/mark/10-2/#p697">697</a>. <a href="{{ site.baseurl }}/petter/mark/10-2/#p698">698</a>. <a href="{{ site.baseurl }}/petter/mark/10-2/#p699">699</a></p>
 
@@ -3272,7 +3272,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Redemption. 1385. 1542</p>
 
-<p class="pt-ixsub" markdown="1">EXcellency of it. <a href="{{ site.baseurl }}/petter/mark/8-31c/#p517">517</a></p>
+<p class="pt-ixsub" markdown="1">EXcellency of it. <a href="{{ site.baseurl }}/petter/mark/8-31/#p517">517</a></p>
 
 <p class="pt-ixsub" markdown="1">Satan is an Enemy to it. 1511</p>
 
@@ -3300,7 +3300,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Repentance. 1434. 1436. 1439</p>
 
-<p class="pt-ixsub" markdown="1">Why Baptism is called Baptism of Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p15">15</a></p>
+<p class="pt-ixsub" markdown="1">Why Baptism is called Baptism of Repentance. <a href="{{ site.baseurl }}/petter/mark/1-4/#p15">15</a></p>
 
 <p class="pt-ixsub" markdown="1">Sinners have need of it. <a href="{{ site.baseurl }}/petter/mark/2-17/#p117">117</a></p>
 
@@ -3308,13 +3308,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Hearing is a means of it. <a href="{{ site.baseurl }}/petter/mark/4-12/#p197">197</a></p>
 
-<p class="pt-ixsub" markdown="1">Terrour of Conscience is not a certain mark of it. <a href="{{ site.baseurl }}/petter/mark/6-14b/#p328">328</a></p>
+<p class="pt-ixsub" markdown="1">Terrour of Conscience is not a certain mark of it. <a href="{{ site.baseurl }}/petter/mark/6-14/#p328">328</a></p>
 
-<p class="pt-ixsub" markdown="1">The Doctrine of it is necessary. <a href="{{ site.baseurl }}/petter/mark/1-14b/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/6-12/#p321">321</a></p>
+<p class="pt-ixsub" markdown="1">The Doctrine of it is necessary. <a href="{{ site.baseurl }}/petter/mark/1-14/#p47">47</a>. <a href="{{ site.baseurl }}/petter/mark/6-12/#p321">321</a></p>
 
-<p class="pt-ixsub" markdown="1">Its Doctrine is part of the Gospel, not of the Law. <a href="{{ site.baseurl }}/petter/mark/6-12b/#p322">322</a></p>
+<p class="pt-ixsub" markdown="1">Its Doctrine is part of the Gospel, not of the Law. <a href="{{ site.baseurl }}/petter/mark/6-12/#p322">322</a></p>
 
-<p class="pt-ixsub" markdown="1">Without it no pardon. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a>. 1444</p>
+<p class="pt-ixsub" markdown="1">Without it no pardon. <a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a>. <a href="{{ site.baseurl }}/petter/mark/4-12/#p198">198</a>. 1444</p>
 
 <p class="pt-ixsub" markdown="1">It must be joyned with confession of Sin. <a href="{{ site.baseurl }}/petter/mark/1-5/#p20">20</a>. 1437. 1438</p>
 
@@ -3324,23 +3324,23 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is two-fold. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">The necessity of it. <a href="{{ site.baseurl }}/petter/mark/1-15b/#p49">49</a></p>
+<p class="pt-ixsub" markdown="1">The necessity of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p49">49</a></p>
 
 <p class="pt-ixsub" markdown="1">Signs of it. *ibid.*</p>
 
 <p class="pt-ixsub" markdown="1">Motives to it. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">Hinderances of it. <a href="{{ site.baseurl }}/petter/mark/1-15b/#p50">50</a>. 1429. 1434</p>
+<p class="pt-ixsub" markdown="1">Hinderances of it. <a href="{{ site.baseurl }}/petter/mark/1-15/#p50">50</a>. 1429. 1434</p>
 
 <p class="pt-ixterm" markdown="1">Reprobates.</p>
 
 <p class="pt-ixsub" markdown="1">The misery of them. 1260</p>
 
-<p class="pt-ixterm" markdown="1">Reproof. <a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a>. 939. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>. <a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>. 1218. 1252. 946. <a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a>. 964. 1335.</p>
+<p class="pt-ixterm" markdown="1">Reproof. <a href="{{ site.baseurl }}/petter/mark/5-37/#p291">291</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p333">333</a>. <a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a>. 939. <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>. <a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>. 1218. 1252. 946. <a href="{{ site.baseurl }}/petter/mark/9-33/#p647">647</a>. 964. 1335.</p>
 
 <p class="pt-ixsub" markdown="1">The benefit of it. <a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a></p>
 
-<p class="pt-ixsub" markdown="1">We are naturally unwilling to receive it. <a href="{{ site.baseurl }}/petter/mark/9-30b/#p645">645</a></p>
+<p class="pt-ixsub" markdown="1">We are naturally unwilling to receive it. <a href="{{ site.baseurl }}/petter/mark/9-30/#p645">645</a></p>
 
 <p class="pt-ixsub" markdown="1">It causes hatred. <a href="{{ site.baseurl }}/petter/mark/6-17/#p334">334</a></p>
 
@@ -3348,11 +3348,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The Wicked grow worse and worse by it. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">It is a Duty. <a href="{{ site.baseurl }}/petter/mark/8-12b/#p476">476</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p488">488</a>. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p491">491</a>. <a href="{{ site.baseurl }}/petter/mark/8-32/#p527">527</a>. 1335. 1353. 1354. <a href="{{ site.baseurl }}/petter/mark/4-39/#p247">247</a>. <a href="{{ site.baseurl }}/petter/mark/2-8/#p105">105</a></p>
+<p class="pt-ixsub" markdown="1">It is a Duty. <a href="{{ site.baseurl }}/petter/mark/8-12/#p476">476</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p488">488</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p491">491</a>. <a href="{{ site.baseurl }}/petter/mark/8-32/#p527">527</a>. 1335. 1353. 1354. <a href="{{ site.baseurl }}/petter/mark/4-39/#p247">247</a>. <a href="{{ site.baseurl }}/petter/mark/2-8/#p105">105</a></p>
 
-<p class="pt-ixsub" markdown="1">When are we called to it. <a href="{{ site.baseurl }}/petter/mark/8-12b/#p476">476</a></p>
+<p class="pt-ixsub" markdown="1">When are we called to it. <a href="{{ site.baseurl }}/petter/mark/8-12/#p476">476</a></p>
 
-<p class="pt-ixsub" markdown="1">Rules concerning it. <a href="{{ site.baseurl }}/petter/mark/4-39/#p248">248</a>. <a href="{{ site.baseurl }}/petter/mark/8-12b/#p477">477</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p489">489</a>. <a href="{{ site.baseurl }}/petter/mark/8-33b/#p529">529</a></p>
+<p class="pt-ixsub" markdown="1">Rules concerning it. <a href="{{ site.baseurl }}/petter/mark/4-39/#p248">248</a>. <a href="{{ site.baseurl }}/petter/mark/8-12/#p477">477</a>. <a href="{{ site.baseurl }}/petter/mark/8-17/#p489">489</a>. <a href="{{ site.baseurl }}/petter/mark/8-33/#p529">529</a></p>
 
 <p class="pt-ixsub" markdown="1">It should be grounded on God*'s* Word. <a href="{{ site.baseurl }}/petter/mark/7-3/#p396">396</a></p>
 
@@ -3370,7 +3370,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Resurrection. 969. <a href="{{ site.baseurl }}/petter/mark/9-9/#p593">593</a>. 955. 1156. 1607. 1608</p>
 
-<p class="pt-ixsub" markdown="1">Resurrection of Christ. <a href="{{ site.baseurl }}/petter/mark/8-31g/#p523">523</a></p>
+<p class="pt-ixsub" markdown="1">Resurrection of Christ. <a href="{{ site.baseurl }}/petter/mark/8-31/#p523">523</a></p>
 
 <p class="pt-ixsub" markdown="1">The grounds of it. 965</p>
 
@@ -3398,31 +3398,31 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is due to Parents. <a href="{{ site.baseurl }}/petter/mark/7-10/#p407">407</a></p>
 
-<p class="pt-ixterm" markdown="1">Reviling. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p411">411</a></p>
+<p class="pt-ixterm" markdown="1">Reviling. <a href="{{ site.baseurl }}/petter/mark/7-10/#p411">411</a></p>
 
 <p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-23/#p437">437</a></p>
 
 <p class="pt-ixterm" markdown="1">Reward.</p>
 
-<p class="pt-ixsub" markdown="1">It is lawful to look at it in doing good Works. <a href="{{ site.baseurl }}/petter/mark/9-41b/#p670">670</a></p>
+<p class="pt-ixsub" markdown="1">It is lawful to look at it in doing good Works. <a href="{{ site.baseurl }}/petter/mark/9-41/#p670">670</a></p>
 
 <p class="pt-ixterm" markdown="1">Riches.</p>
 
 <p class="pt-ixsub" markdown="1">They are deceitful. <a href="{{ site.baseurl }}/petter/mark/4-19/#p217">217</a></p>
 
-<p class="pt-ixsub" markdown="1">How far we may enjoy them. <a href="{{ site.baseurl }}/petter/mark/10-21b/#p743">743</a></p>
+<p class="pt-ixsub" markdown="1">How far we may enjoy them. <a href="{{ site.baseurl }}/petter/mark/10-21/#p743">743</a></p>
 
 <p class="pt-ixsub" markdown="1">The best use of them. *ibid.*</p>
 
-<p class="pt-ixsub" markdown="1">They are a great occasion of Covetousnesse. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">They are a great occasion of Covetousnesse. <a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
 <p class="pt-ixsub" markdown="1">It is hard for rich men to be saved. <a href="{{ site.baseurl }}/petter/mark/10-23/#p754">754</a></p>
 
 <p class="pt-ixsub" markdown="1">It is not impossible for rich men to be saved. <a href="{{ site.baseurl }}/petter/mark/10-23/#p755">755</a>. <a href="{{ site.baseurl }}/petter/mark/10-27/#p761">761</a></p>
 
-<p class="pt-ixsub" markdown="1">Rich men are apt to trust in them. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p756">756</a></p>
+<p class="pt-ixsub" markdown="1">Rich men are apt to trust in them. <a href="{{ site.baseurl }}/petter/mark/10-23/#p756">756</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against confidence in them. <a href="{{ site.baseurl }}/petter/mark/10-23b/#p757">757</a></p>
+<p class="pt-ixsub" markdown="1">Remedies against confidence in them. <a href="{{ site.baseurl }}/petter/mark/10-23/#p757">757</a></p>
 
 <p class="pt-ixsub" markdown="1">The Doctrine of their danger seems incredible. <a href="{{ site.baseurl }}/petter/mark/10-26/#p758">758</a></p>
 
@@ -3438,7 +3438,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is instituted for man's benefit. <a href="{{ site.baseurl }}/petter/mark/2-27/#p130">130</a></p>
 
-<p class="pt-ixsub" markdown="1">It should not be profaned. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p840">840</a></p>
+<p class="pt-ixsub" markdown="1">It should not be profaned. <a href="{{ site.baseurl }}/petter/mark/11-15/#p840">840</a></p>
 
 <p class="pt-ixsub" markdown="1">Why it is changed. 1577</p>
 
@@ -3460,7 +3460,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They can never lose Heaven. <a href="{{ site.baseurl }}/petter/mark/9-4/#p573">573</a></p>
 
-<p class="pt-ixsub" markdown="1">They shall in Heaven enjoy the conference of the Saints. <a href="{{ site.baseurl }}/petter/mark/9-4b/#p574">574</a></p>
+<p class="pt-ixsub" markdown="1">They shall in Heaven enjoy the conference of the Saints. <a href="{{ site.baseurl }}/petter/mark/9-4/#p574">574</a></p>
 
 <p class="pt-ixsub" markdown="1">They shall be like the Angels. 971</p>
 
@@ -3470,7 +3470,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Salvation.</p>
 
-<p class="pt-ixsub" markdown="1">The excellency of it. <a href="{{ site.baseurl }}/petter/mark/8-35b/#p547">547</a>. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a></p>
+<p class="pt-ixsub" markdown="1">The excellency of it. <a href="{{ site.baseurl }}/petter/mark/8-35/#p547">547</a>. <a href="{{ site.baseurl }}/petter/mark/9-3/#p570">570</a>. <a href="{{ site.baseurl }}/petter/mark/9-4/#p572">572</a></p>
 
 <p class="pt-ixsub" markdown="1">We should be careful of the Salvation of others. <a href="{{ site.baseurl }}/petter/mark/10-26/#p759">759</a></p>
 
@@ -3482,9 +3482,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1"><span class="pt-pb" data-facs="13"></span>Scandal.</p>
 
-<p class="pt-ixsub" markdown="1">It is a great sin. <a href="{{ site.baseurl }}/petter/mark/9-42/#p672">672</a>. <a href="{{ site.baseurl }}/petter/mark/9-42b/#p674">674</a></p>
+<p class="pt-ixsub" markdown="1">It is a great sin. <a href="{{ site.baseurl }}/petter/mark/9-42/#p672">672</a>. <a href="{{ site.baseurl }}/petter/mark/9-42/#p674">674</a></p>
 
-<p class="pt-ixsub" markdown="1">God will punish it. <a href="{{ site.baseurl }}/petter/mark/9-42c/#p676">676</a></p>
+<p class="pt-ixsub" markdown="1">God will punish it. <a href="{{ site.baseurl }}/petter/mark/9-42/#p676">676</a></p>
 
 <p class="pt-ixterm" markdown="1">Scoffing.</p>
 
@@ -3512,7 +3512,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Negligence of them a cause of errour. 931</p>
 
-<p class="pt-ixsub" markdown="1">Ignorance of them a cause of errour. 964. <a href="{{ site.baseurl }}/petter/mark/8-27b/#p505">505</a></p>
+<p class="pt-ixsub" markdown="1">Ignorance of them a cause of errour. 964. <a href="{{ site.baseurl }}/petter/mark/8-27/#p505">505</a></p>
 
 <p class="pt-ixsub" markdown="1">Motives to read them. 1107</p>
 
@@ -3524,7 +3524,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They are the best judge of Controversies. <a href="{{ site.baseurl }}/petter/mark/10-3/#p700">700</a></p>
 
-<p class="pt-ixsub" markdown="1">How they are plain. <a href="{{ site.baseurl }}/petter/mark/4-11b/#p193">193</a></p>
+<p class="pt-ixsub" markdown="1">How they are plain. <a href="{{ site.baseurl }}/petter/mark/4-11/#p193">193</a></p>
 
 <p class="pt-ixsub" markdown="1">Malice of the Devil against them. 1020</p>
 
@@ -3564,19 +3564,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Self-denial. <a href="{{ site.baseurl }}/petter/mark/10-27/#p761">761</a></p>
 
-<p class="pt-ixsub" markdown="1">It is a means to bear the Cross. <a href="{{ site.baseurl }}/petter/mark/8-34b/#p537">537</a>. 1331</p>
+<p class="pt-ixsub" markdown="1">It is a means to bear the Cross. <a href="{{ site.baseurl }}/petter/mark/8-34/#p537">537</a>. 1331</p>
 
 <p class="pt-ixterm" markdown="1">Sexes.</p>
 
-<p class="pt-ixsub" markdown="1">Both are good and necessary. <a href="{{ site.baseurl }}/petter/mark/10-5b/#p705">705</a></p>
+<p class="pt-ixsub" markdown="1">Both are good and necessary. <a href="{{ site.baseurl }}/petter/mark/10-5/#p705">705</a></p>
 
-<p class="pt-ixsub" markdown="1">Both ought to serve God. <a href="{{ site.baseurl }}/petter/mark/10-5b/#p706">706</a></p>
+<p class="pt-ixsub" markdown="1">Both ought to serve God. <a href="{{ site.baseurl }}/petter/mark/10-5/#p706">706</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a great sin to confound them. *ibid.*</p>
 
 <p class="pt-ixsub" markdown="1">Whether the distinction of them shall continue after the Resurrection. 969</p>
 
-<p class="pt-ixterm" markdown="1">Shame. <a href="{{ site.baseurl }}/petter/mark/10-33c/#p783">783</a></p>
+<p class="pt-ixterm" markdown="1">Shame. <a href="{{ site.baseurl }}/petter/mark/10-33/#p783">783</a></p>
 
 <p class="pt-ixsub" markdown="1">It is an effect of sin. <a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a></p>
 
@@ -3604,13 +3604,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Sin. 1296. 1434</p>
 
-<p class="pt-ixsub" markdown="1">Baptism seals remission of it. <a href="{{ site.baseurl }}/petter/mark/1-4b/#p16">16</a></p>
+<p class="pt-ixsub" markdown="1">Baptism seals remission of it. <a href="{{ site.baseurl }}/petter/mark/1-4/#p16">16</a></p>
 
 <p class="pt-ixsub" markdown="1">Sickness is an effect of it. <a href="{{ site.baseurl }}/petter/mark/1-32/#p78">78</a>. <a href="{{ site.baseurl }}/petter/mark/3-10/#p148">148</a></p>
 
 <p class="pt-ixsub" markdown="1">It should be detested. <a href="{{ site.baseurl }}/petter/mark/6-8/#p313">313</a>. <a href="{{ site.baseurl }}/petter/mark/3-1/#p136">136</a></p>
 
-<p class="pt-ixsub" markdown="1">Christ cures it. <a href="{{ site.baseurl }}/petter/mark/7-33b/#p463">463</a>. <a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
+<p class="pt-ixsub" markdown="1">Christ cures it. <a href="{{ site.baseurl }}/petter/mark/7-33/#p463">463</a>. <a href="{{ site.baseurl }}/petter/mark/5-30/#p281">281</a></p>
 
 <p class="pt-ixsub" markdown="1">It is lawful in some sort to scoff at sin. <a href="{{ site.baseurl }}/petter/mark/7-8/#p404">404</a></p>
 
@@ -3618,7 +3618,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The occasions of it should be avoided. <a href="{{ site.baseurl }}/petter/mark/9-43/#p679">679</a>. 1393. 1394</p>
 
-<p class="pt-ixsub" markdown="1">Anger against it. <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>. <a href="{{ site.baseurl }}/petter/mark/10-14b/#p721">721</a>. <a href="{{ site.baseurl }}/petter/mark/10-13/#p719">719</a>. 1413</p>
+<p class="pt-ixsub" markdown="1">Anger against it. <a href="{{ site.baseurl }}/petter/mark/10-14/#p720">720</a>. <a href="{{ site.baseurl }}/petter/mark/10-14/#p721">721</a>. <a href="{{ site.baseurl }}/petter/mark/10-13/#p719">719</a>. 1413</p>
 
 <p class="pt-ixsub" markdown="1">The Law discovers it. <a href="{{ site.baseurl }}/petter/mark/10-19/#p735">735</a></p>
 
@@ -3636,33 +3636,33 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">The Wicked are diligent in it. 1357</p>
 
-<p class="pt-ixsub" markdown="1">The best are not free from it. <a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a>. <a href="{{ site.baseurl }}/petter/mark/10-28b/#p766">766</a></p>
+<p class="pt-ixsub" markdown="1">The best are not free from it. <a href="{{ site.baseurl }}/petter/mark/10-28/#p765">765</a>. <a href="{{ site.baseurl }}/petter/mark/10-28/#p766">766</a></p>
 
 <p class="pt-ixsub" markdown="1">The guilt of it. <a href="{{ site.baseurl }}/petter/mark/10-33/#p781">781</a>. 1493</p>
 
-<p class="pt-ixsub" markdown="1">Shame is due to it. <a href="{{ site.baseurl }}/petter/mark/10-33c/#p782">782</a></p>
+<p class="pt-ixsub" markdown="1">Shame is due to it. <a href="{{ site.baseurl }}/petter/mark/10-33/#p782">782</a></p>
 
 <p class="pt-ixsub" markdown="1">We are naturally Slaves to it. <a href="{{ site.baseurl }}/petter/mark/10-45/#p799">799</a>. 1429. 1468</p>
 
-<p class="pt-ixsub" markdown="1">Christ*'s* patience is an aggration of it. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p620">620</a>. 1233</p>
+<p class="pt-ixsub" markdown="1">Christ*'s* patience is an aggration of it. <a href="{{ site.baseurl }}/petter/mark/9-19/#p620">620</a>. 1233</p>
 
-<p class="pt-ixsub" markdown="1">The pollution of it. <a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">The pollution of it. <a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
 <p class="pt-ixsub" markdown="1">Shame an effect of it. <a href="{{ site.baseurl }}/petter/mark/9-33/#p646">646</a>. <a href="{{ site.baseurl }}/petter/mark/3-19/#p157">157</a></p>
 
 <p class="pt-ixsub" markdown="1">Occasions of it. <a href="{{ site.baseurl }}/petter/mark/9-43/#p679">679</a></p>
 
-<p class="pt-ixsub" markdown="1">The benefit of being kept from it. <a href="{{ site.baseurl }}/petter/mark/9-43c/#p681">681</a></p>
+<p class="pt-ixsub" markdown="1">The benefit of being kept from it. <a href="{{ site.baseurl }}/petter/mark/9-43/#p681">681</a></p>
 
 <p class="pt-ixsub" markdown="1">Custom in it dangerous. <a href="{{ site.baseurl }}/petter/mark/10-2/#p697">697</a></p>
 
 <p class="pt-ixsub" markdown="1">God*'s* severity against it. 1119</p>
 
-<p class="pt-ixsub" markdown="1">The cursed fruit of it. 1168. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a>. <a href="{{ site.baseurl }}/petter/mark/6-21b/#p346">346</a></p>
+<p class="pt-ixsub" markdown="1">The cursed fruit of it. 1168. <a href="{{ site.baseurl }}/petter/mark/7-31/#p457">457</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p346">346</a></p>
 
 <p class="pt-ixsub" markdown="1">We should be watchful against it. 1178</p>
 
-<p class="pt-ixsub" markdown="1">God only can pardon it. <a href="{{ site.baseurl }}/petter/mark/11-25b/#p870">870</a></p>
+<p class="pt-ixsub" markdown="1">God only can pardon it. <a href="{{ site.baseurl }}/petter/mark/11-25/#p870">870</a></p>
 
 <p class="pt-ixsub" markdown="1">Degrees of it. 918. <a href="{{ site.baseurl }}/petter/mark/6-19/#p335">335</a></p>
 
@@ -3676,7 +3676,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Continuance in it aggravates it. <a href="{{ site.baseurl }}/petter/mark/8-17/#p490">490</a></p>
 
-<p class="pt-ixsub" markdown="1">It should not be favoured. <a href="{{ site.baseurl }}/petter/mark/8-38b/#p554">554</a></p>
+<p class="pt-ixsub" markdown="1">It should not be favoured. <a href="{{ site.baseurl }}/petter/mark/8-38/#p554">554</a></p>
 
 <p class="pt-ixsub" markdown="1">Sorrow for it. 1314</p>
 
@@ -3724,7 +3724,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Sincerity. <a href="{{ site.baseurl }}/petter/mark/10-22/#p751">751</a></p>
 
-<p class="pt-ixsub" markdown="1">When affections are sincere. <a href="{{ site.baseurl }}/petter/mark/4-16/#p208">208</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. 991. 1004</p>
+<p class="pt-ixsub" markdown="1">When affections are sincere. <a href="{{ site.baseurl }}/petter/mark/4-16/#p208">208</a>. <a href="{{ site.baseurl }}/petter/mark/6-17/#p332">332</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. 991. 1004</p>
 
 <p class="pt-ixterm" markdown="1">Singing. 1284. 1285</p>
 
@@ -3798,9 +3798,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Soul.</p>
 
-<p class="pt-ixsub" markdown="1">The greatness of the loss of it. <a href="{{ site.baseurl }}/petter/mark/8-36/#p548">548</a>. <a href="{{ site.baseurl }}/petter/mark/8-36b/#p549">549</a>. <a href="{{ site.baseurl }}/petter/mark/8-36c/#p550">550</a></p>
+<p class="pt-ixsub" markdown="1">The greatness of the loss of it. <a href="{{ site.baseurl }}/petter/mark/8-36/#p548">548</a>. <a href="{{ site.baseurl }}/petter/mark/8-36/#p549">549</a>. <a href="{{ site.baseurl }}/petter/mark/8-36/#p550">550</a></p>
 
-<p class="pt-ixsub" markdown="1">When it is once lost, it cannot be recovered. <a href="{{ site.baseurl }}/petter/mark/8-36c/#p551">551</a></p>
+<p class="pt-ixsub" markdown="1">When it is once lost, it cannot be recovered. <a href="{{ site.baseurl }}/petter/mark/8-36/#p551">551</a></p>
 
 <p class="pt-ixsub" markdown="1">The grievousness of its afflictions. 1532</p>
 
@@ -3818,7 +3818,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Spiritual things.</p>
 
-<p class="pt-ixsub" markdown="1">Spiritual things are difficulty discerned. <a href="{{ site.baseurl }}/petter/mark/9-5b/#p579">579</a></p>
+<p class="pt-ixsub" markdown="1">Spiritual things are difficulty discerned. <a href="{{ site.baseurl }}/petter/mark/9-5/#p579">579</a></p>
 
 <p class="pt-ixterm" markdown="1">States.</p>
 
@@ -3840,7 +3840,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Sufferings. 1487. 1488. 1512</p>
 
-<p class="pt-ixsub" markdown="1">Sufferings for Christ. <a href="{{ site.baseurl }}/petter/mark/10-29b/#p769">769</a></p>
+<p class="pt-ixsub" markdown="1">Sufferings for Christ. <a href="{{ site.baseurl }}/petter/mark/10-29/#p769">769</a></p>
 
 <p class="pt-ixsub" markdown="1">Sufferings for Christ shall be rewarded. <a href="{{ site.baseurl }}/petter/mark/10-30/#p770">770</a>. <a href="{{ site.baseurl }}/petter/mark/10-29c/#p771">771</a>. <a href="{{ site.baseurl }}/petter/mark/10-30b/#p772">772</a></p>
 
@@ -3872,9 +3872,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Corrupt Teachers must be shun'd. 1334. 1062. 1127</p>
 
-<p class="pt-ixsub" markdown="1">Christ is the chief Teacher. <a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a>. <a href="{{ site.baseurl }}/petter/mark/9-7f/#p591">591</a></p>
+<p class="pt-ixsub" markdown="1">Christ is the chief Teacher. <a href="{{ site.baseurl }}/petter/mark/8-29/#p507">507</a>. <a href="{{ site.baseurl }}/petter/mark/9-7/#p591">591</a></p>
 
-<p class="pt-ixsub" markdown="1">All ought to hear Christ*'s* teaching. <a href="{{ site.baseurl }}/petter/mark/9-7e/#p588">588</a></p>
+<p class="pt-ixsub" markdown="1">All ought to hear Christ*'s* teaching. <a href="{{ site.baseurl }}/petter/mark/9-7/#p588">588</a></p>
 
 <p class="pt-ixsub" markdown="1">False Teachers come without a Call. 1066</p>
 
@@ -3948,13 +3948,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Thanksgiving is to be used before and after meat. 1285</p>
 
-<p class="pt-ixsub" markdown="1">It is due to Parents. <a href="{{ site.baseurl }}/petter/mark/7-10b/#p410">410</a></p>
+<p class="pt-ixsub" markdown="1">It is due to Parents. <a href="{{ site.baseurl }}/petter/mark/7-10/#p410">410</a></p>
 
 <p class="pt-ixterm" markdown="1">Theft.</p>
 
-<p class="pt-ixsub" markdown="1">Kinds of it. <a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">Kinds of it. <a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
-<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-21b/#p432">432</a></p>
+<p class="pt-ixsub" markdown="1">Remedies against it. <a href="{{ site.baseurl }}/petter/mark/7-21/#p432">432</a></p>
 
 <p class="pt-ixterm" markdown="1">Thoughts.</p>
 
@@ -3992,7 +3992,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Why it shald be paid. 949</p>
 
-<p class="pt-ixterm" markdown="1">Trinity. <a href="{{ site.baseurl }}/petter/mark/1-10/#p32">32</a>. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>. 911. <a href="{{ site.baseurl }}/petter/mark/8-38g/#p560">560</a>. 1023. 1028. 1324. 1325</p>
+<p class="pt-ixterm" markdown="1">Trinity. <a href="{{ site.baseurl }}/petter/mark/1-10/#p32">32</a>. <a href="{{ site.baseurl }}/petter/mark/1-11/#p33">33</a>. 911. <a href="{{ site.baseurl }}/petter/mark/8-38/#p560">560</a>. 1023. 1028. 1324. 1325</p>
 
 <p class="pt-ixterm" markdown="1">Troubled.</p>
 
@@ -4032,7 +4032,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is to be professed in time and season. <a href="{{ site.baseurl }}/petter/mark/8-24/#p500">500</a></p>
 
-<p class="pt-ixsub" markdown="1">It may be confirmed by vehement asseverations. <a href="{{ site.baseurl }}/petter/mark/8-38g/#p561">561</a></p>
+<p class="pt-ixsub" markdown="1">It may be confirmed by vehement asseverations. <a href="{{ site.baseurl }}/petter/mark/8-38/#p561">561</a></p>
 
 <p class="pt-ixsub" markdown="1">Motives to professe it before men. 1406</p>
 
@@ -4042,7 +4042,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Vain-glory.</p>
 
-<p class="pt-ixsub" markdown="1">IT should not be sought. <a href="{{ site.baseurl }}/petter/mark/8-22b/#p495">495</a></p>
+<p class="pt-ixsub" markdown="1">IT should not be sought. <a href="{{ site.baseurl }}/petter/mark/8-22/#p495">495</a></p>
 
 <p class="pt-ixterm" markdown="1">Visit.</p>
 
@@ -4052,13 +4052,13 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">All are naturally Ʋnbelievers. <a href="{{ site.baseurl }}/petter/mark/1-3/#p10">10</a></p>
 
-<p class="pt-ixsub" markdown="1">The danger of it. <a href="{{ site.baseurl }}/petter/mark/9-18b/#p615">615</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a>. <a href="{{ site.baseurl }}/petter/mark/9-19b/#p619">619</a>. 1643. 1644</p>
+<p class="pt-ixsub" markdown="1">The danger of it. <a href="{{ site.baseurl }}/petter/mark/9-18/#p615">615</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p618">618</a>. <a href="{{ site.baseurl }}/petter/mark/9-19/#p619">619</a>. 1643. 1644</p>
 
 <p class="pt-ixsub" markdown="1">It robbs us of the benefits of Christ. <a href="{{ site.baseurl }}/petter/mark/6-4/#p305">305</a></p>
 
-<p class="pt-ixterm" markdown="1">Unction. <a href="{{ site.baseurl }}/petter/mark/6-12b/#p322">322</a></p>
+<p class="pt-ixterm" markdown="1">Unction. <a href="{{ site.baseurl }}/petter/mark/6-12/#p322">322</a></p>
 
-<p class="pt-ixsub" markdown="1">Whether it was alwayes successeful to the sick. <a href="{{ site.baseurl }}/petter/mark/6-12b/#p323">323</a></p>
+<p class="pt-ixsub" markdown="1">Whether it was alwayes successeful to the sick. <a href="{{ site.baseurl }}/petter/mark/6-12/#p323">323</a></p>
 
 <p class="pt-ixsub" markdown="1">The Unction of the Apostles differs from the Unction of the Papists. *ibid.*</p>
 
@@ -4072,7 +4072,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Want.</p>
 
-<p class="pt-ixsub" markdown="1">SƲch as seek Heaven, shall not want earthly things. <a href="{{ site.baseurl }}/petter/mark/6-41b/#p367">367</a></p>
+<p class="pt-ixsub" markdown="1">SƲch as seek Heaven, shall not want earthly things. <a href="{{ site.baseurl }}/petter/mark/6-41/#p367">367</a></p>
 
 <p class="pt-ixsub" markdown="1">The reason of it. <a href="{{ site.baseurl }}/petter/mark/9-23/#p628">628</a></p>
 
@@ -4118,7 +4118,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Believers may be in their Company. <a href="{{ site.baseurl }}/petter/mark/2-16/#p114">114</a></p>
 
-<p class="pt-ixsub" markdown="1">Their diligence in sin. <a href="{{ site.baseurl }}/petter/mark/6-21/#p344">344</a>. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p343">343</a>. <a href="{{ site.baseurl }}/petter/mark/7-1/#p391">391</a>. <a href="{{ site.baseurl }}/petter/mark/11-18b/#p848">848</a>. 921. 1239. 1240. 1574. 1357. 1364. 1404</p>
+<p class="pt-ixsub" markdown="1">Their diligence in sin. <a href="{{ site.baseurl }}/petter/mark/6-21/#p344">344</a>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. <a href="{{ site.baseurl }}/petter/mark/6-21/#p343">343</a>. <a href="{{ site.baseurl }}/petter/mark/7-1/#p391">391</a>. <a href="{{ site.baseurl }}/petter/mark/11-18/#p848">848</a>. 921. 1239. 1240. 1574. 1357. 1364. 1404</p>
 
 <p class="pt-ixsub" markdown="1">Their malice against Ministers. <a href="{{ site.baseurl }}/petter/mark/11-28/#p876">876</a>. 1429. 1430</p>
 
@@ -4138,9 +4138,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Unity amongst themselves in <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[committing]</span> sin. <a href="{{ site.baseurl }}/petter/mark/3-6/#p141">141</a>. 1359. 1456</p>
 
-<p class="pt-ixsub" markdown="1">The policy of the wicked. <a href="{{ site.baseurl }}/petter/mark/3-6/#p142">142</a>. <a href="{{ site.baseurl }}/petter/mark/9-14b/#p608">608</a>. 942. 1204. 1660. 1442</p>
+<p class="pt-ixsub" markdown="1">The policy of the wicked. <a href="{{ site.baseurl }}/petter/mark/3-6/#p142">142</a>. <a href="{{ site.baseurl }}/petter/mark/9-14/#p608">608</a>. 942. 1204. 1660. 1442</p>
 
-<p class="pt-ixsub" markdown="1">They are timerous in the practice of Sin. <a href="{{ site.baseurl }}/petter/mark/11-18b/#p848">848</a>. 1361</p>
+<p class="pt-ixsub" markdown="1">They are timerous in the practice of Sin. <a href="{{ site.baseurl }}/petter/mark/11-18/#p848">848</a>. 1361</p>
 
 <p class="pt-ixsub" markdown="1">The love of sin doth blind them 1362</p>
 
@@ -4150,7 +4150,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">God limits their rage. 939. 1379.</p>
 
-<p class="pt-ixsub" markdown="1">The society of them is <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[an occasion]</span> of sin. <a href="{{ site.baseurl }}/petter/mark/8-38c/#p555">555</a>. 1394.</p>
+<p class="pt-ixsub" markdown="1">The society of them is <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[an occasion]</span> of sin. <a href="{{ site.baseurl }}/petter/mark/8-38/#p555">555</a>. 1394.</p>
 
 <p class="pt-ixsub" markdown="1">It is dangerous to receive benefits from them. 1395</p>
 
@@ -4164,9 +4164,9 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Their Cruelty. 1418. 1471</p>
 
-<p class="pt-ixsub" markdown="1">They are more afraid of danger then sin. <a href="{{ site.baseurl }}/petter/mark/11-18c/#p849">849</a>. <a href="{{ site.baseurl }}/petter/mark/11-31/#p881">881</a>. 939. 944</p>
+<p class="pt-ixsub" markdown="1">They are more afraid of danger then sin. <a href="{{ site.baseurl }}/petter/mark/11-18/#p849">849</a>. <a href="{{ site.baseurl }}/petter/mark/11-31/#p881">881</a>. 939. 944</p>
 
-<p class="pt-ixsub" markdown="1">They sometimes fear the Saints. <a href="{{ site.baseurl }}/petter/mark/11-18c/#p849">849</a></p>
+<p class="pt-ixsub" markdown="1">They sometimes fear the Saints. <a href="{{ site.baseurl }}/petter/mark/11-18/#p849">849</a></p>
 
 <p class="pt-ixsub" markdown="1">They continue in sin. 917</p>
 
@@ -4196,23 +4196,23 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">They delight in sin. 1236. 1472</p>
 
-<p class="pt-ixsub" markdown="1">They are vile in God*'s* account. <a href="{{ site.baseurl }}/petter/mark/7-27b/#p450">450</a></p>
+<p class="pt-ixsub" markdown="1">They are vile in God*'s* account. <a href="{{ site.baseurl }}/petter/mark/7-27/#p450">450</a></p>
 
 <p class="pt-ixsub" markdown="1">In them are often many good qualities. <a href="{{ site.baseurl }}/petter/mark/10-20/#p740">740</a></p>
 
 <p class="pt-ixsub" markdown="1">We may bear a kind of love to them. <a href="{{ site.baseurl }}/petter/mark/10-21/#p741">741</a></p>
 
-<p class="pt-ixsub" markdown="1">They may in time be called. <a href="{{ site.baseurl }}/petter/mark/10-31b/#p775">775</a></p>
+<p class="pt-ixsub" markdown="1">They may in time be called. <a href="{{ site.baseurl }}/petter/mark/10-31/#p775">775</a></p>
 
 <p class="pt-ixsub" markdown="1">We should not expose our selves to them. <a href="{{ site.baseurl }}/petter/mark/11-10b/#p828">828</a></p>
 
-<p class="pt-ixsub" markdown="1">Their Children <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[imitate]</span> them. <a href="{{ site.baseurl }}/petter/mark/6-12b/#p324">324</a>. <a href="{{ site.baseurl }}/petter/mark/8-12b/#p477">477</a></p>
+<p class="pt-ixsub" markdown="1">Their Children <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[imitate]</span> them. <a href="{{ site.baseurl }}/petter/mark/6-12/#p324">324</a>. <a href="{{ site.baseurl }}/petter/mark/8-12/#p477">477</a></p>
 
 <p class="pt-ixsub" markdown="1">God sometimes permits them to their will against his Servants. <a href="{{ site.baseurl }}/petter/mark/9-13/#p605">605</a></p>
 
-<p class="pt-ixsub" markdown="1">We should be merciful to them, notwithstanding their Sin. <a href="{{ site.baseurl }}/petter/mark/9-19c/#p621">621</a></p>
+<p class="pt-ixsub" markdown="1">We should be merciful to them, notwithstanding their Sin. <a href="{{ site.baseurl }}/petter/mark/9-19/#p621">621</a></p>
 
-<p class="pt-ixsub" markdown="1">They resemble the Devil. <a href="{{ site.baseurl }}/petter/mark/9-24b/#p633">633</a></p>
+<p class="pt-ixsub" markdown="1">They resemble the Devil. <a href="{{ site.baseurl }}/petter/mark/9-24/#p633">633</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a great affliction to fall into their hands. <a href="{{ site.baseurl }}/petter/mark/9-30/#p644">644</a></p>
 
@@ -4226,15 +4226,15 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Their sins pollute the Earth. 315</p>
 
-<p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="15"></span> God can make the insensible Creatures witnesses against it. <a href="{{ site.baseurl }}/petter/mark/6-11b/#p316">316</a></p>
+<p class="pt-ixsub" markdown="1"><span class="pt-pb" data-facs="15"></span> God can make the insensible Creatures witnesses against it. <a href="{{ site.baseurl }}/petter/mark/6-11/#p316">316</a></p>
 
-<p class="pt-ixsub" markdown="1">They sometimes love God*'s* <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[Children]</span>. <a href="{{ site.baseurl }}/petter/mark/6-20b/#p339">339</a></p>
+<p class="pt-ixsub" markdown="1">They sometimes love God*'s* <span class="pt-conj" title="Editorial conjecture: illegible in the source; supplied from the stated evidence (编者推补；非原书原文)">[Children]</span>. <a href="{{ site.baseurl }}/petter/mark/6-20/#p339">339</a></p>
 
-<p class="pt-ixsub" markdown="1">They sometimes restrain others from sin. <a href="{{ site.baseurl }}/petter/mark/6-20b/#p340">340</a></p>
+<p class="pt-ixsub" markdown="1">They sometimes restrain others from sin. <a href="{{ site.baseurl }}/petter/mark/6-20/#p340">340</a></p>
 
-<p class="pt-ixsub" markdown="1">They are sometimes affected with joy at the Ministry. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p341">341</a></p>
+<p class="pt-ixsub" markdown="1">They are sometimes affected with joy at the Ministry. <a href="{{ site.baseurl }}/petter/mark/6-20/#p341">341</a></p>
 
-<p class="pt-ixsub" markdown="1">They sometimes obey the Word. <a href="{{ site.baseurl }}/petter/mark/6-20c/#p342">342</a>. 1562</p>
+<p class="pt-ixsub" markdown="1">They sometimes obey the Word. <a href="{{ site.baseurl }}/petter/mark/6-20/#p342">342</a>. 1562</p>
 
 <p class="pt-ixsub" markdown="1">They think sin a light matter. <a href="{{ site.baseurl }}/petter/mark/6-24/#p347">347</a></p>
 
@@ -4282,11 +4282,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixterm" markdown="1">Word of God.</p>
 
-<p class="pt-ixsub" markdown="1">Efficacy of it. <a href="{{ site.baseurl }}/petter/mark/4-38b/#p245">245</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p461">461</a>. <a href="{{ site.baseurl }}/petter/mark/11-20/#p851">851</a>.</p>
+<p class="pt-ixsub" markdown="1">Efficacy of it. <a href="{{ site.baseurl }}/petter/mark/4-38/#p245">245</a>. <a href="{{ site.baseurl }}/petter/mark/7-33/#p461">461</a>. <a href="{{ site.baseurl }}/petter/mark/11-20/#p851">851</a>.</p>
 
 <p class="pt-ixsub" markdown="1">It is a means to comfort in affliction. <a href="{{ site.baseurl }}/petter/mark/6-50/#p384">384</a></p>
 
-<p class="pt-ixsub" markdown="1">All do not profit by it, that are affected with it. <a href="{{ site.baseurl }}/petter/mark/11-18d/#p850">850</a></p>
+<p class="pt-ixsub" markdown="1">All do not profit by it, that are affected with it. <a href="{{ site.baseurl }}/petter/mark/11-18/#p850">850</a></p>
 
 <p class="pt-ixsub" markdown="1">It is a Judgment to have it obscurely preached. 894</p>
 
@@ -4298,11 +4298,11 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">It is like seed. <a href="{{ site.baseurl }}/petter/mark/4-14/#p199">199</a></p>
 
-<p class="pt-ixsub" markdown="1">It is dangerous to hear it without affection. <a href="{{ site.baseurl }}/petter/mark/4-15b/#p205">205</a></p>
+<p class="pt-ixsub" markdown="1">It is dangerous to hear it without affection. <a href="{{ site.baseurl }}/petter/mark/4-15/#p205">205</a></p>
 
 <p class="pt-ixsub" markdown="1">How it must be received into the heart. <a href="{{ site.baseurl }}/petter/mark/4-20/#p220">220</a>. <a href="{{ site.baseurl }}/petter/mark/4-20/#p221">221</a></p>
 
-<p class="pt-ixsub" markdown="1">It is not alike fruitful in all Hearers. <a href="{{ site.baseurl }}/petter/mark/4-20b/#p223">223</a></p>
+<p class="pt-ixsub" markdown="1">It is not alike fruitful in all Hearers. <a href="{{ site.baseurl }}/petter/mark/4-20/#p223">223</a></p>
 
 <p class="pt-ixsub" markdown="1">Necessity of the knowledg of it. <a href="{{ site.baseurl }}/petter/mark/4-21/#p225">225</a></p>
 
@@ -4336,7 +4336,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">We should reverence them. <a href="{{ site.baseurl }}/petter/mark/5-40/#p294">294</a></p>
 
-<p class="pt-ixsub" markdown="1">We should not forget them. <a href="{{ site.baseurl }}/petter/mark/8-17b/#p492">492</a></p>
+<p class="pt-ixsub" markdown="1">We should not forget them. <a href="{{ site.baseurl }}/petter/mark/8-17/#p492">492</a></p>
 
 <p class="pt-ixsub" markdown="1">We should lay them to heart. <a href="{{ site.baseurl }}/petter/mark/2-10/#p107">107</a></p>
 
@@ -4348,7 +4348,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">Vanity of worldly Goods. 1112. 1168. 1057</p>
 
-<p class="pt-ixsub" markdown="1">Seeking of it is dangerous to the Soul. <a href="{{ site.baseurl }}/petter/mark/8-36c/#p550">550</a></p>
+<p class="pt-ixsub" markdown="1">Seeking of it is dangerous to the Soul. <a href="{{ site.baseurl }}/petter/mark/8-36/#p550">550</a></p>
 
 <p class="pt-ixsub" markdown="1">Christians may hold a Temporal right and propriety. <a href="{{ site.baseurl }}/petter/mark/1-29/#p73">73</a></p>
 
@@ -4356,7 +4356,7 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 <p class="pt-ixsub" markdown="1">He is covetous. 1214</p>
 
-<p class="pt-ixsub" markdown="1">He is unwilling to part with his possessions. <a href="{{ site.baseurl }}/petter/mark/10-22b/#p752">752</a></p>
+<p class="pt-ixsub" markdown="1">He is unwilling to part with his possessions. <a href="{{ site.baseurl }}/petter/mark/10-22/#p752">752</a></p>
 
 <p class="pt-ixterm" markdown="1">Worship.</p>
 
@@ -4386,19 +4386,19 @@ zh_url: "/petter/mark/zh/alphabetical-table/"
 
 #### Z.
 
-<p class="pt-ixterm" markdown="1">Zeal. <a href="{{ site.baseurl }}/petter/mark/1-3/#p9">9</a>. <a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p839">839</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p801">801</a>. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a></p>
+<p class="pt-ixterm" markdown="1">Zeal. <a href="{{ site.baseurl }}/petter/mark/1-3/#p9">9</a>. <a href="{{ site.baseurl }}/petter/mark/3-16/#p156">156</a>. <a href="{{ site.baseurl }}/petter/mark/6-35/#p358">358</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p839">839</a>. <a href="{{ site.baseurl }}/petter/mark/10-46/#p801">801</a>. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a></p>
 
 <p class="pt-ixsub" markdown="1">IN the best it is not alwayes according to knowledg. 1376</p>
 
 <p class="pt-ixsub" markdown="1">How far it should prevail with us. 1054</p>
 
-<p class="pt-ixsub" markdown="1">Zeal for Christ*'s* Glory. <a href="{{ site.baseurl }}/petter/mark/3-11/#p150">150</a>. <a href="{{ site.baseurl }}/petter/mark/9-38b/#p665">665</a>. 1372</p>
+<p class="pt-ixsub" markdown="1">Zeal for Christ*'s* Glory. <a href="{{ site.baseurl }}/petter/mark/3-11/#p150">150</a>. <a href="{{ site.baseurl }}/petter/mark/9-38/#p665">665</a>. 1372</p>
 
-<p class="pt-ixsub" markdown="1">How we should shew it. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a>. <a href="{{ site.baseurl }}/petter/mark/11-15d/#p839">839</a></p>
+<p class="pt-ixsub" markdown="1">How we should shew it. <a href="{{ site.baseurl }}/petter/mark/11-8/#p819">819</a>. <a href="{{ site.baseurl }}/petter/mark/11-15/#p839">839</a></p>
 
-<p class="pt-ixsub" markdown="1">It is accounted folly by the World. <a href="{{ site.baseurl }}/petter/mark/3-19b/#p162">162</a></p>
+<p class="pt-ixsub" markdown="1">It is accounted folly by the World. <a href="{{ site.baseurl }}/petter/mark/3-19/#p162">162</a></p>
 
-<p class="pt-ixsub" markdown="1">It should accompany our performances. <a href="{{ site.baseurl }}/petter/mark/5-27b/#p479">479</a></p>
+<p class="pt-ixsub" markdown="1">It should accompany our performances. <a href="{{ site.baseurl }}/petter/mark/5-27/#p479">479</a></p>
 
 <p class="pt-ixsub" markdown="1">It commends a good Work. 1225</p>
 

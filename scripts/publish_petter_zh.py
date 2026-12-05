@@ -3,7 +3,9 @@
 
     python3 scripts/publish_petter_zh.py
 
-骨架照搬 publish_rollock_zh.py。英文版一讲一页，中文版同样：zh/<讲首节>.md、卷首 zh/<篇名>.md；
+骨架照搬 publish_rollock_zh.py。翻译按讲（zh_chapters/<讲>.md），发布页与英文版同：同一首节紧挨着的几讲并成一页
+（publish_petter_en.Petter.build_pages，页内每讲前一行 .pt-lecture 讲题），zh/<页 slug>.md、卷首 zh/<篇名>.md，
+被并掉的旧网址出跳转页；
 另出各章目录页 zh/<章>.md（已译的讲链中文，未译的链英文并标「英文」）。
 与英文版共用 petter-chapter / petter-book 两个 layout，靠 `zh: true` 切换（中文页才挂经文引用弹层）。
 
@@ -53,6 +55,31 @@ def preached(pg):
     if not m or m.group(1)[:3].lower() not in MONTH:
         return ''
     return f'{m.group(3)} 年 {MONTH[m.group(1)[:3].lower()]} 月 {m.group(2)} 日讲'
+
+
+def date_zh(d):
+    """'June 7. 1618.' → '1618 年 6 月 7 日'；残缺的给空。"""
+    m = re.search(r'([A-Za-z]+)\W+(\d{1,2})\W+(\d{4})', d or '')
+    if not m or m.group(1)[:3].lower() not in MONTH:
+        return ''
+    return f'{m.group(3)} 年 {MONTH[m.group(1)[:3].lower()]} 月 {m.group(2)} 日'
+
+
+def toc_note(pg):
+    """章目录卡片小字：单讲写讲道日期，合并页写「N 讲 · 首讲日期起」。"""
+    ls = pg.get('lects') or []
+    if len(ls) > 1:
+        d = date_zh(ls[0]['preached'])
+        return f'{len(ls)} 讲' + (f' · {d}起' if d else '')
+    return preached(pg)
+
+
+def lecture_head(x, single=False):
+    d = date_zh(x['preached'])
+    if single:
+        return f'<p class="pt-lecture" id="lecture-{x["nth"]}"><span class="pt-lecdate">{d}讲</span></p>' if d else ''
+    d = f' · <span class="pt-lecdate">{d}讲</span>' if d else ''
+    return f'<p class="pt-lecture" id="lecture-{x["nth"]}">第{cn(x["nth"])}讲{d}</p>'
 
 
 def short_zh(pg):
@@ -134,8 +161,20 @@ def existing_date(path: Path):
 
 def main():
     pages = P.BOOK.build_pages()
-    done = {p.stem for p in ZH_RAW.glob('*.md')} if ZH_RAW.exists() else set()
+    lect_done = {p.stem for p in ZH_RAW.glob('*.md')} if ZH_RAW.exists() else set()
+    # 合并页要本页各讲都译完才算已译
+    done = {pg['slug'] for pg in pages
+            if all(x['slug'] in lect_done for x in pg.get('lects', [pg]))}
     names = [pg for pg in pages if pg['slug'] in done]
+    mm = P.BOOK.merged_map(pages)
+
+    def relink(body):
+        """正文里指向被并掉的讲的链接（主题索引的页码链接等）改指合并页。"""
+        def one(m):
+            to, h = mm[m.group(2)]
+            return f'/petter/mark/{m.group(1) or ""}{to}/' + (m.group(3) or h)
+        return re.sub(r'/petter/mark/(zh/)?(\d+-\d+[a-z]?)/(#[\w-]+)?',
+                      lambda m: one(m) if m.group(2) in mm else m.group(0), body)
     if not names:
         sys.exit('zh_chapters 里没有任何已译的篇')
     meta = json.loads(META.read_text(encoding='utf-8')) if META.exists() else {}
@@ -144,7 +183,9 @@ def main():
     for k, pg in enumerate(names):
         slug = pg['slug']
         path = OUT / f'{slug}.md'
-        date = meta.get(slug) or existing_date(path) or now
+        ls = pg.get('lects') or [pg]
+        # 合并页：取本页最后译完的一讲
+        date = max((meta[x['slug']] for x in ls if x['slug'] in meta), default=None) or existing_date(path) or now
         fm = ['---', 'layout: petter-chapter', 'book_id: mark', f'book_name: "{BOOK_NAME_ZH}"',
               f'title: "{label(pg)}"', f'subtitle: "{subtitle(pg)}"', f'date: {date}']
         if 'ch' in pg:
@@ -156,8 +197,17 @@ def main():
             q = names[k + 1]
             fm += [f'next_url: "/petter/mark/zh/{q["slug"]}/"', f'next_label: "{label(q)}"']
         fm += [f'en_url: "/petter/mark/{slug}/"', 'zh: true', '---']
-        body = clean((ZH_RAW / f'{slug}.md').read_text(encoding='utf-8'))
-        body = sect_names.annotate(body, (EN / f'{slug}.md').read_text(encoding='utf-8'), 'pt-orig')
+        parts = []
+        for x in ls:
+            b = clean((ZH_RAW / f'{x["slug"]}.md').read_text(encoding='utf-8'))
+            src = P.EN_PAGES / f'{x["slug"]}.md'
+            b = sect_names.annotate(b, (src if src.exists() else EN / f'{x["slug"]}.md').read_text(encoding='utf-8'),
+                                    'pt-orig')
+            if 'nth' in x:
+                h = lecture_head(x, single=len(ls) == 1)
+                b = P.with_head(h, b) if h else b
+            parts.append(b)
+        body = relink('\n\n'.join(parts))
         path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
 
     # 各章目录页：至少有一讲已译的章才出
@@ -171,7 +221,7 @@ def main():
               'verse_from: 1', f'verse_to: {P.BOOK.NV[ch]}', f'en_url: "/petter/mark/{ch}/"', 'zh: true', '---']
         lst = []
         for pg in secs:
-            d = preached(pg)
+            d = toc_note(pg)
             sub = f'<small>{d}</small>' if d else ''
             if pg['slug'] in done:
                 lst.append(f'<li><a href="{{{{ site.baseurl }}}}/petter/mark/zh/{pg["slug"]}/">{short_zh(pg)}{sub}</a></li>')
@@ -179,6 +229,12 @@ def main():
                 lst.append(f'<li><a class="pt-other" href="{{{{ site.baseurl }}}}/petter/mark/{pg["slug"]}/">'
                            f'{short_zh(pg)}<small>英文</small></a></li>')
         path.write_text('\n'.join(fm) + '\n\n<ul class="pt-chtoc">\n' + '\n'.join(lst) + '\n</ul>\n', encoding='utf-8')
+
+    # 被并掉的讲：旧网址出跳转页，旧 .md 删掉
+    for lect, (to, h) in mm.items():
+        if to != lect:
+            (OUT / f'{lect}.md').unlink(missing_ok=True)
+            (OUT / f'{lect}.html').write_text(P.REDIRECT.format(url=f'/petter/mark/zh/{to}/', hash=h), encoding='utf-8')
 
     (EN / 'index.html').write_text(build_index(pages, done, chs), encoding='utf-8')
     r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'publish_petter_en.py'), '--apply'],
@@ -189,9 +245,10 @@ def main():
                        cwd=ROOT, capture_output=True, text=True)
     if r.returncode:
         print('⚠️ 历代解经数据重建失败：' + r.stderr[-300:], file=sys.stderr)
-    n = sum(1 for pg in names if pg['group'] == 'section')
-    nl = sum(1 for pg in pages if pg['group'] == 'section')
-    print(f'发布中文 {n}/{nl} 讲（另卷首 {len(names) - n} 篇）→ {OUT}')
+    n = sum(len(pg['lects']) for pg in names if pg['group'] == 'section')
+    nl = sum(len(pg['lects']) for pg in pages if pg['group'] == 'section')
+    npg = sum(1 for pg in names if pg['group'] == 'section')
+    print(f'发布中文 {n}/{nl} 讲，合成 {npg} 页（另卷首 {len(names) - npg} 篇）→ {OUT}')
 
 
 def build_index(pages, done, chs):
@@ -221,14 +278,6 @@ def build_index(pages, done, chs):
         else:
             cells.append(f'<li><span class="pt-none">第{cn(c)}章<small>原书藏本缺</small></span></li>')
     out.append('<ul class="pt-chgrid">' + ''.join(cells) + '</ul>')
-    n = sum(1 for pg in pages if pg['group'] == 'section' and pg['slug'] in done)
-    nl = sum(1 for pg in pages if pg['group'] == 'section')
-    out.append('<div class="pt-note">')
-    out.append(f'<p class="pt-note-zh">中译已上线 {n} / {nl} 讲；虚线框的章暂只有英文。原书第 12–16 章录入本所据藏本缺失，本站暂无。'
-               '原书录入本里读不出的字，中文里同样标红留在明面；英文版中由编者看原书影像推补的字，'
-               '中文里以无衬线字体加方括号标出，如 <span class="pt-conj">[如此]</span>。'
-               '底本、缺字判读与推补逐条说明见<a href="{{ site.baseurl }}/petter/mark/en/">英文版首页</a>。</p>')
-    out.append('</div>')
     return '\n'.join(out) + '\n'
 
 

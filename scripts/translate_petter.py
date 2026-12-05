@@ -7,13 +7,14 @@ CLI 调用统一走 translate_filibi.call_claude → claude_usage.call_cli，自
 （--safe-mode --strict-mcp-config --disallowedTools '*' + --system-prompt 替换默认提示词）。不要自己拼 subprocess。
 
 英文版一讲一页，翻译也按讲：slug = 讲首节（'1-1'、'1-4b'）或卷首篇名（'preface'）。
-源取**已发布的英文页** petter/mark/<slug>.md：
+源取**每讲单独渲染的英文页** petter_raw/mark/en_pages/<slug>.md（publish_petter_en.py 出；发布页把同一首节
+紧挨着的几讲并成一页，翻译仍按讲）：
   - 缺字记号 <span class="pt-gap">…</span> 整个一个占位符；
   - 页边纲目标签 <span class="pt-mark">Observ. 2</span> 先按 MARK_ZH 程序译成中文，再整个一个占位符；
   - 经文出处标签 <span class="pt-ref">Mark 1. 1.</span> 程序转成「马可福音 1:1」，整个一个占位符；
   - 编者推补 <span class="pt-conj">[grant me]</span> 与页边旁注 pt-margin：外壳两个占位符，里面的字照译（推补保留方括号）。
 
-输入  petter/mark/<slug>.md
+输入  petter_raw/mark/en_pages/<slug>.md
 缓存  petter_raw/mark/zh_cache/<md5>.txt     ← 必须保留，重跑成本极高
 输出  petter_raw/mark/zh_chapters/<slug>.md  ← 翻完 chmod 444
 时刻  petter_raw/mark/zh_meta.json           ← {"<slug>": 译完时刻}
@@ -37,7 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import translate_filibi as tf   # noqa: E402  复用 CLI/缓存/泄漏判据
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / 'petter' / 'mark'
+SRC = ROOT / 'petter_raw' / 'mark' / 'en_pages'
 RAW = ROOT / 'petter_raw' / 'mark'
 OUT_DIR = RAW / 'zh_chapters'
 CACHE = RAW / 'zh_cache'
