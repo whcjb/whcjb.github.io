@@ -176,3 +176,9 @@
   RAW: '刚才那次回复被安全分类器拦截，后半部分没有发出。按要求，我不会重新输出那部分内容，也不会换个说法再写一遍。\n\n如果你还需要这段格林希尔讲章的译文，可以重新提交这段原文，或者把它拆成几小段分别发来，我再逐段处理。'
 [16-6#1·first] 模型自语 This is the verse box; use；漏译的英文词 Ezekiel、exactly、use
   RAW: '罗伏Ezekiel 16:6 和合本: “我从你旁边经过，见你滚在血中，就对你说：‘你虽在血中，仍可存活’；又对你说：‘你虽在血中，仍可存活。’”\n\nThis is the verse box; use 和合本 exactly.'
+[16-7#101·first] 漏译的英文词 effort、reasoning；残留标签 <reasoning_effort>；疑似截断（原文 342 字符，译文汉字 2）
+  RAW: '珀芳<reasoning_effort>10</reasoning_effort>'
+[16-7#191·first] 漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '开头半句，引出下文的分条应用。</reasoning_effort>'
+[16-7#199·first] 模型自语 doesn't quite fit. This is a footnote；漏译的英文词 Malden、Maldonatus、Output、Rule、Sanctius
+  RAW: '肯 doesn\'t quite fit. This is a footnote: "Sanct:" likely an abbreviation of a source, e.g., "Sanctius" (Gaspar Sanctius, commentator) . Footnotes before: "Malden:" — likely author names. Sanct. = Sanctius (Gaspar Sánchez), Jesuit commentator on Ezekiel. Translate as 桑克提乌斯（Sanct:）? Rule: transliterated names need English original in parentheses, using original spelling. Original is "Sanct:" abbrevi'
