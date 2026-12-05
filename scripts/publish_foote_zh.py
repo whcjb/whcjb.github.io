@@ -78,6 +78,19 @@ def clean(body):
     return body.strip()
 
 
+def chapter_rows(lis):
+    """讲次格子按路加福音章排：一章一行，行首章号（用户 2026-12-04）。章号取 title 提示里第一个「章:节」。"""
+    rows = {}
+    for li in lis:
+        rows.setdefault(int(re.search(r'title="[^"]*?(\d+):\d', li).group(1)), []).append(li)
+    out = ['<div class="ft-bych">']
+    for ch, items in rows.items():
+        out += [f'<div class="ft-chrow" id="ch{ch}"><span class="ft-chno">第 {ch} 章</span>', '<ul class="ft-chap">']
+        out += items
+        out += ['</ul>', '</div>']
+    out.append('</div>')
+    return out
+
 def main():
     done = sorted(int(p.stem) for p in ZH_RAW.glob('*.md') if p.stem.isdigit())
     if not done:
@@ -103,20 +116,19 @@ def main():
            'author: "詹姆斯·福特（James Foote），阿伯丁自由教会东堂牧师"',
            'edition: "Lectures on the Gospel according to Luke · 第 2 版，三卷，爱丁堡"',
            'en_url: "/foote/luke/en/"', 'zh: true', '---', '']
-    for v, (a, b) in VOLS.items():
-        idx += [f'<h2 class="ft-group">卷{cn(v)} · 第{cn(a)}讲至第{cn(b)}讲</h2>', '<ul class="ft-toc ft-toc-sm">']
-        for n in range(a, b + 1):
-            _, ref = en_fm(n)
-            if n in done:
-                idx.append(f'  <li><a href="{{{{ site.baseurl }}}}/foote/luke/zh/lecture-{n}/">第{cn(n)}讲'
-                           f'<small>{ref_zh(ref)}</small></a></li>')
-            else:
-                idx.append(f'  <li><a class="ft-other" href="{{{{ site.baseurl }}}}/foote/luke/lecture-{n}/">Lecture {n}'
-                           f'<small>{ref}（英文）</small></a></li>')
-        idx.append('</ul>')
-    idx += ['', f'<p class="ft-note-zh">中译已上线 {len(done)} / 137 讲；未译的讲暂只有英文。'
-            '底本说明（所据版本、校勘经过、原书印刷错字一览）见'
-            '<a href="{{ site.baseurl }}/foote/luke/en/">英文版书首页</a>。</p>', '']
+    # 中文首页不分卷（卷只在英文首页保留），每行一章、行首写章号（用户 2026-12-04）
+    lis = []
+    for n in range(1, 138):
+        _, ref = en_fm(n)
+        if n in done:
+            # 紧凑卡片：大号讲次数字 + 经文范围（「第…讲」「路加福音」省掉，全称放 title 提示）（用户 2026-12-04）
+            lis.append(f'  <li><a href="{{{{ site.baseurl }}}}/foote/luke/zh/lecture-{n}/" title="第{cn(n)}讲 · {ref_zh(ref)}">'
+                       f'<b>{n}</b><small>{ref_zh(ref).replace("路加福音 ", "")}</small></a></li>')
+        else:
+            lis.append(f'  <li><a class="ft-other" href="{{{{ site.baseurl }}}}/foote/luke/lecture-{n}/" title="Lecture {n} · {ref}（英文）">'
+                       f'<b>{n}</b><small>英文</small></a></li>')
+    idx += chapter_rows(lis)
+    idx.append('')
     (EN / 'index.html').write_text('\n'.join(idx), encoding='utf-8')
     for cmd in (['publish_foote_en.py', '--apply'], ['build_commentaries_index.py']):
         r = subprocess.run([sys.executable, str(ROOT / 'scripts' / cmd[0]), *cmd[1:]], cwd=ROOT, capture_output=True, text=True)

@@ -323,6 +323,21 @@ def chapter_pages(pages, meta, stamp):
     return out
 
 
+def chapter_groups(lis):
+    """讲次格子按路加福音章分组（用户 2026-12-04：同章格子挨紧、换章拉开）：章号取 title 提示里第一个「章:节」。"""
+    out, cur = ['<div class="ft-lecs">'], None
+    for li in lis:
+        ch = re.search(r'title="[^"]*?(\d+):\d', li).group(1)
+        if ch != cur:
+            if cur is not None:
+                out.append('</ul>')
+            out.append(f'<ul class="ft-chap" data-ch="{ch}">')
+            cur = ch
+        out.append(li)
+    out += ['</ul>', '</div>']
+    return out
+
+
 def build_index(pages):
     out = ['---', 'layout: foote-book', f'book_id: {BOOK_ID}', f'book_name: "{BOOK_NAME}"',
            f'title: "{BOOK_NAME}"', f'author: "{AUTHOR}, A.M., Minister of the Free East Church, Aberdeen"',
@@ -333,15 +348,15 @@ def build_index(pages):
     out += ['---', '']
 
     def li(p):
-        return (f'  <li><a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/{p["slug"]}/">{p["title"]}'
-                f'<small>{vlabel(p["spec"])}</small></a></li>')
+        # 紧凑卡片：大号讲次数字 + 经文范围（「Lecture」「Luke」省掉，分组标题已写明；全称放 title 提示）（用户 2026-12-04）
+        ref = vlabel(p['spec'])
+        return (f'  <li><a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/{p["slug"]}/" title="{p["title"]} · {ref}">'
+                f'<b>{p["slug"].split("-")[1]}</b><small>{re.sub(r"^Luke ", "", ref)}</small></a></li>')
     for v, (a, b) in VOLS.items():
         out.append(f'<h2 class="ft-group">Volume {roman(v)} · Lectures {roman(a)}–{roman(b)}</h2>')
         out.append(f'<p class="ft-part-sub"><a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/title-{v}/">'
                    f'Title page of Volume {roman(v)}</a></p>')
-        out.append('<ul class="ft-toc ft-toc-sm">')
-        out += [li(p) for p in pages if p['vol'] == v and not p.get('front')]
-        out.append('</ul>')
+        out += chapter_groups([li(p) for p in pages if p['vol'] == v and not p.get('front')])
     out.append('<h2 class="ft-group">By Chapter</h2>')
     out.append('<ul class="ft-chgrid">')
     out += [f'  <li><a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/{c}/">Luke {c}</a></li>' for c in range(1, 25)]

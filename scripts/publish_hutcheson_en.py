@@ -403,6 +403,7 @@ def build_index(pages):
     out += index_nav([(url(p['slug']), p['title']) for p in pages if p['group'] == 'front'],
                      [(url(ch), ch) for ch in range(1, 22)],
                      [(url(p['slug']), p['title']) for p in pages if p['group'] == 'tail'], 'en')
+    out.append(about(pages, 'en'))   # 文本说明与缺字逐条表只上英文首页
     return '\n'.join(out) + '\n'
 
 
@@ -415,8 +416,9 @@ def index_nav(front, chs, tail, lang):
     out += ['</div>', f'<h2 class="hc-sec">{"逐章释义" if zh else "The Exposition"}</h2>', '<div class="hc-chtiles">']
     out += [f'  <a href="{u}"><span>CHAP.</span>{n}</a>' for u, n in chs]
     out.append('</div>')
-    if tail:
-        out += [f'<h2 class="hc-sec">{"书末" if zh else "Back Matter"}</h2>', '<div class="hc-ftiles">']
+    # 书末只上英文首页（2026-12-03 用户定：中文首页只留卷首与逐章目录）
+    if tail and not zh:
+        out += ['<h2 class="hc-sec">Back Matter</h2>', '<div class="hc-ftiles">']
         out += [f'  <a href="{u}">{t}</a>' for u, t in tail]
         out.append('</div>')
     return out

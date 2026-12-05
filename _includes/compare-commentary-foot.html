@@ -163,7 +163,9 @@
       // 作者页都有），外加马太亨利的 #mhenry-col（它没接组件）。
       // ⚠️ 原来写死 .calvin-en-content / #mhenry-col 两种，欧文(.owen-content)
       // 与贺智(.hodge-content) 一律落进「本章暂无」分支——新增作者别再往这里加类名。
-      var hasBody=d.querySelector('.cmp-calvin, #mhenry-col');
+      // 单篇专书（欧文论诗 130、曼顿 / 布里奇斯论诗 119）对比时打开书的目录页，再在框里点进各章；
+      // 这些页不挂组件，由目录页和章节页的 layout 在容器上标 [data-cmp-body]。
+      var hasBody=d.querySelector('.cmp-calvin, #mhenry-col, [data-cmp-body]');
       if(!hasBody){frame.style.display='none';msg.hidden=false;return;}
       frame.style.display='';msg.hidden=true;
       var s=d.createElement('style');

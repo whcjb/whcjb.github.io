@@ -9,6 +9,7 @@ title: "传道书释义 · 序言"
 hero: "序言"
 date: 2026-11-23 12:00
 section: preface
+body_font: kai
 en_url: "/bridges/ecclesiastes/preface/"
 next_url: /bridges/ecclesiastes/zh/1/
 next_label: "第 1 章"

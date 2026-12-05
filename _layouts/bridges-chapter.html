@@ -25,12 +25,13 @@ layout: default
           </span>
         </div>
 
+        {% if page.body_font == 'kai' %}<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">{% endif %}
         <header class="bridges-hero">
           <h1>{% if page.hero %}{{ page.hero }}{% elsif page.chapter %}箴言第 {{ page.chapter }} 章{% elsif page.section == 'preface' %}前言{% else %}总结{% endif %}</h1>
         </header>
 
         <div class="bridges-glass-page">
-          <div class="bridges-content" data-book="{{ page.book_id }}">
+          <div class="bridges-content{% if page.body_font == 'kai' %} bridges-content--kai{% endif %}" data-book="{{ page.book_id }}">
             {{ content }}
           </div>
         </div>
@@ -191,6 +192,8 @@ body:has(.bridges-stage) footer{display:none}
   margin:38px 0 18px; letter-spacing:.04em;
 }
 .bridges-content p{margin:0 0 16px; text-align:justify}
+/* 整页楷书（front matter body_font: kai，如传道书中文序言） */
+.bridges-content--kai{font-family:"LXGW WenKai","Kaiti SC",STKaiti,KaiTi,"FangSong",serif; font-size:17.5px}
 /* ── 解经单元：默认只显示经文，注释折叠；经文置顶（sticky）────────── */
 .bridges-unit{position:relative; margin:0 0 12px; scroll-margin-top:64px}
 .bridges-unit-head{
