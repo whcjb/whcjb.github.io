@@ -7,8 +7,8 @@ subtitle: "第 6–13 章 · 1649"
 date: 2026-12-05 10:18
 prev_url: "/greenhill/ezekiel/zh/prolegomena/"
 prev_label: "本书的年代、宗旨与段落（总论）"
-next_url: "/greenhill/ezekiel/zh/1-1/"
-next_label: "以西结书 1:1–3"
+next_url: "/greenhill/ezekiel/zh/vol3-dedication/"
+next_label: "第三卷 · 献辞"
 en_url: "/greenhill/ezekiel/vol2-dedication/"
 zh: true
 ---

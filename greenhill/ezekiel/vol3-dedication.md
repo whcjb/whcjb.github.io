@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol3-title/"
 prev_label: "Vol. III · Title Page"
 next_url: "/greenhill/ezekiel/vol4-title/"
 next_label: "Vol. IV · Title Page"
+zh_url: "/greenhill/ezekiel/zh/vol3-dedication/"
 ---
 
 ### <span class="gh-pb" data-facs="2"></span><span class="gh-pb" data-facs="2"></span>TO The Undertakers for, and Hearers of the Expository Lectures in the City of London, and all who desire understanding in the word of God.
