@@ -48,3 +48,7 @@
   RAW: '��<refusal>\n</refusal>'
 [5-14#19·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Actually、Context、Ezekiel、also、and
   RAW: '明：这是 Ezekiel 5:15 结尾的小标题。和合本 5:15 末："这是我耶和华说的。"(5:15 "...这是我耶和华说的。") Actually 5:15 ends "这是我耶和华说的" and 5:17 also "这是我耶和华说的"。 Context: rebukes of heat (5:15 "忿怒的责备"). So heading: 这是我耶和华说的。'
+[6-1#2·first] 占位符不符 ['1', '2'] → []
+  RAW: '体 \n\n（注：以上为模型自检残留，忽略）'
+[6-1#19·first] 占位符不符 ['1', '2', '3'] → []；漏译的英文词 Ezekiel；起稿残留（→）
+  RAW: '算 Ezekiel 6:2 和合本："人子啊，你要面向以色列的山……" 小标题短语 "Set thy face towards the Mountaines of Israel" → "你要面向以色列的山"。'
