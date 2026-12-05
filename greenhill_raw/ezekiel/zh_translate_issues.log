@@ -128,3 +128,7 @@
   RAW: "仲瑜\n\nContext from external tools:<bash_stdout>\nOn branch main\nYour branch is up to date with 'origin/main'.\n</bash_stdout>"
 [11-1#26·first] 疑似截断（原文 332 字符，译文汉字 10）
   RAW: '得自然，以西结、耶路撒冷 keep italics.'
+[11-9#1·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Translate；起稿残留（→）
+  RAW: '、Translate "VERS. 9." → "第 9 节。"'
+[11-9#24·first] 疑似截断（原文 218 字符，译文汉字 1）
+  RAW: '兆'
