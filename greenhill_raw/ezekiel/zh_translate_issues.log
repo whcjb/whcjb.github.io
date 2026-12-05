@@ -184,3 +184,7 @@
   RAW: '肯 doesn\'t quite fit. This is a footnote: "Sanct:" likely an abbreviation of a source, e.g., "Sanctius" (Gaspar Sanctius, commentator) . Footnotes before: "Malden:" — likely author names. Sanct. = Sanctius (Gaspar Sánchez), Jesuit commentator on Ezekiel. Translate as 桑克提乌斯（Sanct:）? Rule: transliterated names need English original in parentheses, using original spelling. Original is "Sanct:" abbrevi'
 [16-10#30·first] 占位符不符 ['1', '2'] → []；译文无汉字
   RAW: '。'
+[16-14#6·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ground、Perfection、effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '意：这里是页边纲目标签，Beautie 指某物之美（荣美）。上下文为 Ground、Perfection，可能是讲推罗之美（第27章“全然美丽”）。译作“荣美”或“美丽”。用“美丽”较稳妥。</reasoning_effort>'
+[16-14#45·first] 漏译的英文词 Ezekiel、context、verses；起稿残留（→）
+  RAW: '的 context: Ezekiel 16, verses 15 to 35 (whoredoms). "laid downe from the 15. to the 35." → 见第 15 节至第 35 节。'
