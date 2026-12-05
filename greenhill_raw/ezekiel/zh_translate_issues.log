@@ -56,3 +56,5 @@
   RAW: '嘞'
 [6-11#5·first] 漏译的英文词 Wait、Yes、fine、italic
   RAW: '作为第 3 章...ok Ezekiel 6:14 和合本: "我必伸手攻击他们，使他们的地从旷野到第伯拉他，一切住处尽都荒凉，他们就知道我是耶和华。" Wait: 和合本 6:14 "我必伸手攻击他们，使他们的地从旷野到第伯拉他，一切住处尽都荒凉，他们就知道我是耶和华。" Yes. Diblath italic — 第伯拉他 italic. But it\'s verse text in 经文框, 照抄和合本; keep italic on 第伯拉他. Also wildernesse... fine.'
+[7-5#17·first] 模型自语 The morning is come unto thee, O thou that dwellest in the l；占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、KJV、Use、heading、r
+  RAW: '成_heading: Ezekiel 7:7 和合本: "这地的居民哪，你的厄运临到你，时候到了，日子近了，是哭嚷的日子，不是在山上欢呼的日子。" KJV: "The morning is come unto thee, O thou that dwellest in the land". 和合本 "你的厄运临到你". Heading must follow 和合本: "你的厄运临到你". But the commentary discusses "morning" so... rule 5 says heading follows 和合本. Use "你的厄运临到你".'
