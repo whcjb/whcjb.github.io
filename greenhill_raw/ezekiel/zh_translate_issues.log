@@ -132,3 +132,9 @@
   RAW: '、Translate "VERS. 9." → "第 9 节。"'
 [11-9#24·first] 疑似截断（原文 218 字符，译文汉字 1）
   RAW: '兆'
+[11-14#17·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel
+  RAW: '刻 Ezekiel 11:15 和合本: "人子啊，耶路撒冷的居民对你的弟兄、你的本族、你的亲属、以色列全家，就是对一切的人说……" Heading phrase: "以色列全家".'
+[11-14#27·first] 模型自语 is heading text: Ezekiel；占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel
+  RAW: '机构 is heading text: Ezekiel 11:15 和合本: "人子啊，耶路撒冷的居民对你的弟兄，就是你的本族、你的亲属、以色列全家说：‘你们远离耶和华吧！这地是赐给我们为业的。’" So heading: 你们远离耶和华吧！ Keep placeholders.'
+[11-14#35·first] 异常字符 ⁠(U+2060)
+  RAW: '义 11:15: "人子啊，耶路撒冷的居民对你的弟兄、你的本家、你的亲属、以色列全家说：你们远离耶和华吧！这地是赐给我们为业的。" So "Thy Brethren, thy Brethren" → 和合本 "你的弟兄、你的本家" — hmm, KJV: "thy brethren, even thy brethren, the men of thy kindred". The quoted phrase "Thy Brethren, thy Brethren, are the men spoken against" is his paraphrase partly. Use "你的弟兄，你的弟兄" … perhaps render as his English since 和合本 doesn\'t repeat. I\'ll say “你的弟兄、你的弟兄，就是被他们议论的人”. Next v'
