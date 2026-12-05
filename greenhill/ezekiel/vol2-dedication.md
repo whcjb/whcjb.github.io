@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol2-title/"
 prev_label: "Vol. II · Title Page"
 next_url: "/greenhill/ezekiel/vol3-title/"
 next_label: "Vol. III · Title Page"
+zh_url: "/greenhill/ezekiel/zh/vol2-dedication/"
 ---
 
 ### <span class="gh-pb" data-facs="2"></span><span class="gh-pb" data-facs="2"></span>TO ALL LOVERS OF DIVINE TRUTHS; Especially the <span class="gh-up">Undertakers</span> for the Expositorie Lectures in the Citie of LONDON.
