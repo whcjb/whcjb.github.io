@@ -40,3 +40,7 @@
   RAW: '取出了 claude-opus-5-5'
 [3-17#5·first] 占位符不符 ['1', '2'] → []；译文无汉字
   RAW: '。'
+[4-8#32·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 1320 字符，译文汉字 40）
+  RAW: '抱歉，这段译文我这次无法提供。您可以换一段，或把这段拆成较短的部分再发给我，我会继续翻译。'
+[4-8#61·first] 模型自语 italic too. Rule: book name asterisks removed. Output；漏译的英文词 Hmm、Output、Probably、Rule、See；模型自语「Hmm」
+  RAW: '析：Whole line italic; book names\' asterisks removed. "See" italic too. Rule: book name asterisks removed. Output: ⟦1⟧ *见* 利未记 27:25；民数记 3:47。 Hmm, keep italics for "See"? The whole thing italic; removing book names leaves "See". Probably *参* … fine.'
