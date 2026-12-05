@@ -54,3 +54,5 @@
   RAW: '算 Ezekiel 6:2 和合本："人子啊，你要面向以色列的山……" 小标题短语 "Set thy face towards the Mountaines of Israel" → "你要面向以色列的山"。'
 [6-8#7·first] 占位符不符 ['1'] → []；疑似截断（原文 344 字符，译文汉字 1）
   RAW: '嘞'
+[6-11#5·first] 漏译的英文词 Wait、Yes、fine、italic
+  RAW: '作为第 3 章...ok Ezekiel 6:14 和合本: "我必伸手攻击他们，使他们的地从旷野到第伯拉他，一切住处尽都荒凉，他们就知道我是耶和华。" Wait: 和合本 6:14 "我必伸手攻击他们，使他们的地从旷野到第伯拉他，一切住处尽都荒凉，他们就知道我是耶和华。" Yes. Diblath italic — 第伯拉他 italic. But it\'s verse text in 经文框, 照抄和合本; keep italic on 第伯拉他. Also wildernesse... fine.'
