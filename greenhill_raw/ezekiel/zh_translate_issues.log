@@ -162,3 +162,7 @@
   RAW: '<译文>希伯来原文作⟦1⟧[בסוד]⟦2⟧。*蒙塔努斯*（Montanus）译作 in *Secreto*（在隐秘中），*瓦塔布鲁斯（Va⟦3⟧ablus）译作 in arcano*（在隐密之处）。七十士译本作⟦4⟧[ἐν παιδείᾳ]⟦5⟧（在教训中），意思是：在教训我百姓的事上，他们必不得再向百姓说预言、讲道；他们讲说的自由和权柄都要被夺去。法文译本作 Its *ne serout plus au conseil de mon peuple.*（他们必不再列于我百姓的议会中），就是说，他们必不再属于我百姓的议会。卡斯特利奥（Castalio）作 *ut in meorum concilio non sint（使他们不在我子民的会中）；优尼乌斯（Junius）作 In consilio populi mei*（在我百姓的议会中）。这两个词，一个用 C 拼，一个用 S 拼。用 C 的'
 [13-8#34·first] 占位符不符 ['1', '2'] → []；漏译的英文词 ndez；残留标签 <br>
   RAW: '胡ndez<br>'
+[13-17#15·first] 漏译的英文词 mode、thinking；残留标签 </thinking_mode>；模型自语「</thinking」
+  RAW: '<thinking_mode>auto</thinking_mode>\n\n<译文>有人认为，这里所说的“妇女”指的是男先知：他们软弱如妇人，既无勇气，也无恒心，又缺乏明智。但我们没有理由这样理解这些话。我们的先知前面已经讲过男先知，如今神指示他讲另一个不同的对象，就是女先知；她们被称为“本民中的女子”，这就不可能是指男人。*De falsis Prophetissis haec interpretari par est, non de effoeminatis viris.*（这话理当解释为指假女先知，而不是指那些女人气的男人。）</thinking_mode>'
+[13-17#62·first] 占位符不符 ['1', '2', '3'] → ['3', '1', '2']
+  RAW: '<译文>弥迦书 3:5：“*凡不供给他们吃的*（他指的是先知），*他们就预备攻击他*。”*犹大*出卖了基督……妇人为几把⟦3⟧大麦出卖自己的⟦1⟧[贞操]⟦2⟧，已属卑贱；这样对待人的灵魂，更是卑贱得多。彼得后书 2:3：“*要用捏造的言语在你们身上取利*。”</译文>'
