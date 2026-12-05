@@ -36,3 +36,7 @@
   RAW: '刻下没有开源可用的版本。\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget'
 [3-12#60·first] 占位符不符 ['1'] → []
   RAW: '培发.'
+[3-17#2·first] 占位符不符 ['1'] → []；漏译的英文词 claude-opus-
+  RAW: '取出了 claude-opus-5-5'
+[3-17#5·first] 占位符不符 ['1', '2'] → []；译文无汉字
+  RAW: '。'
