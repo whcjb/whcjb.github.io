@@ -76,3 +76,7 @@
   RAW: '兼 This is Ezekiel 8:6 verse box. Use 和合本: "他又对我说：“人子啊，你看见他们所做的吗？就是以色列家在这里所行大可憎的事，使我远离我的圣所。你还要看见另有大可憎的事。”"\n\n和合本以西结书8:6：他又对我说：“人子啊，你看见他们所做的吗？就是以色列家在这里所行大可憎的事，使我远离我的圣所，但你还要再看见另有大可憎的事。” I recall: "他又对我说：人子啊，你看见他们所做的吗？就是以色列家在这里所行大可憎的事，使我远离我的圣所。你还要看见另有大可憎的事。" I think the latter is correct.'
 [8-5#93·first] 占位符不符 ['1'] → []
   RAW: '抄脚注出处：Junius 犹尼乌斯，Polanus 波拉努斯。首次出现括注。'
+[8-13#14·first] 占位符不符 ['1', '2', '3', '4', '5'] → ['3', '1', '2', '4', '5']
+  RAW: '意: Translate. Placeholders ⟦1⟧[signifieth]⟦2⟧ → ⟦1⟧[意思是]⟦2⟧. ⟦3⟧ after "their" — maybe page number; place after 他们的. ⟦4⟧ in "call⟦4⟧d" missing letter; "phallephori⟦5⟧" — ⟦5⟧ probably footnote or italic closing? Keep after phallephori. phallephori is Latinized Greek term; keep, add gloss.\n\n"those were so they called Pammelia, from her was the first and principal Priestesse" — garbled: the sacred ri'
+[8-13#72·first] 漏译的英文词 San
+  RAW: '<译文>⟦1⟧ San⟦2⟧</译文>'
