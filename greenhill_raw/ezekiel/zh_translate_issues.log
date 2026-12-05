@@ -82,3 +82,15 @@
   RAW: '<译文>⟦1⟧ San⟦2⟧</译文>'
 [8-17#29·first] 译文无汉字
   RAW: '器Ezekiel says "gilluler"? Probably "Col." = column? Actually it\'s likely a marginal note: "Col." maybe "Collatio"? "gilluler" likely Hebrew transliteration gillulim (idols). Hmm "Col. gilluler" — perhaps French "gilluler"? Keep as is, it\'s Latin abbreviation... Maybe "Col." = Colossians? No. Likely a footnote: "Col." stands for column? I\'ll keep original: "Col. gilluler." Translate minimally: keep'
+[9-1#16·first] 占位符不符 ['1', '2'] → []；漏译的英文词 outline
+  RAW: '尼\n\nThis is chapter 9 outline. "Mention of the glory of God departing" — 提及神的荣耀离去。'
+[9-1#67·first] 占位符不符 ['1', '2'] → []
+  RAW: '耶 9:2 和合本："看哪，有六个人从朝北的上门而来"。小标题照抄和合本：“六个人”.'
+[9-1#75·first] 模型自语 This seems a heading phrase but with；漏译的英文词 Ezek、Keep、Translate、and、paraphrase
+  RAW: '伯来书? Ezek 9:2 和合本："手中拿着杀人的兵器". This seems a heading phrase but with "Every one appeared" — paraphrase. Ezek 9:2: "忽然有六个人从朝北的上门而来，各人手拿杀人的兵器". Translate: 各人手中都拿着杀人的兵器。\n\n. Keep ⟦1⟧ and ⟦2⟧.'
+[9-1#84·first] 漏译的英文词 ai-eof-marker-system-env
+  RAW: '明: .ai-eof-marker-system-env'
+[9-1#101·first] 疑似截断（原文 370 字符，译文汉字 0）；译文无汉字
+  RAW: '结构：Ezekiel 9:2 context — men stood beside the brazen altar.\n\n<译文>…</译文>'
+[9-1#116·first] 占位符不符 ['1'] → []
+  RAW: '纸:\n- Interactive chat\n- Respond in Simplified Chinese.'
