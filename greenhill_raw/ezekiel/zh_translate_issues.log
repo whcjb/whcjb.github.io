@@ -34,3 +34,5 @@
   RAW: '心'
 [3-4#9·first] 占位符不符 ['1'] → []；漏译的英文词 budget、burget、token；残留标签 <budget:token_budget>
   RAW: '刻下没有开源可用的版本。\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget>1 million tokens</budget:token_budget>\n\n<budget:token_budget'
+[3-12#60·first] 占位符不符 ['1'] → []
+  RAW: '培发.'
