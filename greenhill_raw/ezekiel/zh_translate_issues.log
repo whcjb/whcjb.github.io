@@ -156,3 +156,9 @@
   RAW: '之后："A a command" typo. Translate: 2. 一道命令，这命令有两层。'
 [13-1#50·first] 占位符不符 ['1', '2'] → []；漏译的英文词 ezekiel
   RAW: '文ezekiel 13:4 和合本："以色列啊，你的先知好像荒场中的狐狸。"'
+[13-8#17·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Use
+  RAW: '羽 13:8 "Because ye have spoken vanity" 和合本: "因你们说的是虚假，见的是谎诈". Heading phrase: "说的是虚假" or "说虚假". Use "说的是虚假".'
+[13-8#24·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'] → ['1', '2', '3', '4', '5', '6', '8', '9', '7', '10', '1
+  RAW: '<译文>希伯来原文作⟦1⟧[בסוד]⟦2⟧。*蒙塔努斯*（Montanus）译作 in *Secreto*（在隐秘中），*瓦塔布鲁斯（Va⟦3⟧ablus）译作 in arcano*（在隐密之处）。七十士译本作⟦4⟧[ἐν παιδείᾳ]⟦5⟧（在教训中），意思是：在教训我百姓的事上，他们必不得再向百姓说预言、讲道；他们讲说的自由和权柄都要被夺去。法文译本作 Its *ne serout plus au conseil de mon peuple.*（他们必不再列于我百姓的议会中），就是说，他们必不再属于我百姓的议会。卡斯特利奥（Castalio）作 *ut in meorum concilio non sint（使他们不在我子民的会中）；优尼乌斯（Junius）作 In consilio populi mei*（在我百姓的议会中）。这两个词，一个用 C 拼，一个用 S 拼。用 C 的'
+[13-8#34·first] 占位符不符 ['1', '2'] → []；漏译的英文词 ndez；残留标签 <br>
+  RAW: '胡ndez<br>'
