@@ -236,3 +236,7 @@
   RAW: '节自以西结书20:7：“……不可因埃及的偶像玷污自己。”和合本：“我对他们说：你们各人要抛弃所看为可憎的，不可因埃及的偶像玷污自己。”这是小标题。'
 [20-7#48·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel
   RAW: '明 Ezekiel 20:8 和合本: "...我就说要在埃及地向他们倾倒我的忿怒，在那里向他们成就我怒中所定的。" The phrase "在埃及地". Heading phrase: "在埃及地".'
+[20-9#19·first] 占位符不符 ['1'] → []；疑似截断（原文 349 字符，译文汉字 3）
+  RAW: '辅助线。'
+[20-9#35·first] 漏译的英文词 fragment-reserved；残留标签 <fragment-reserved>
+  RAW: '<fragment-reserved>在这两节经文里，你们可以看到：</fragment-reserved>'
