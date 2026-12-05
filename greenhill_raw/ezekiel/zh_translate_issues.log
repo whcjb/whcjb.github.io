@@ -182,3 +182,5 @@
   RAW: '开头半句，引出下文的分条应用。</reasoning_effort>'
 [16-7#199·first] 模型自语 doesn't quite fit. This is a footnote；漏译的英文词 Malden、Maldonatus、Output、Rule、Sanctius
   RAW: '肯 doesn\'t quite fit. This is a footnote: "Sanct:" likely an abbreviation of a source, e.g., "Sanctius" (Gaspar Sanctius, commentator) . Footnotes before: "Malden:" — likely author names. Sanct. = Sanctius (Gaspar Sánchez), Jesuit commentator on Ezekiel. Translate as 桑克提乌斯（Sanct:）? Rule: transliterated names need English original in parentheses, using original spelling. Original is "Sanct:" abbrevi'
+[16-10#30·first] 占位符不符 ['1', '2'] → []；译文无汉字
+  RAW: '。'
