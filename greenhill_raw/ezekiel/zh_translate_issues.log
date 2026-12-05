@@ -152,3 +152,7 @@
   RAW: '析：vers. 17 → 第 17 节.'
 [12-1#25·first] 异常字符 �(U+FFFD)；占位符不符 ['1', '2'] → []；漏译的英文词 auto、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」；疑似截断（原文 203 字符，译文汉字 
   RAW: '��<thinking_mode>auto</thinking_mode>'
+[13-1#20·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Translate、typo
+  RAW: '之后："A a command" typo. Translate: 2. 一道命令，这命令有两层。'
+[13-1#50·first] 占位符不符 ['1', '2'] → []；漏译的英文词 ezekiel
+  RAW: '文ezekiel 13:4 和合本："以色列啊，你的先知好像荒场中的狐狸。"'
