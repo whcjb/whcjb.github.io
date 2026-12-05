@@ -94,3 +94,11 @@
   RAW: '结构：Ezekiel 9:2 context — men stood beside the brazen altar.\n\n<译文>…</译文>'
 [9-1#116·first] 占位符不符 ['1'] → []
   RAW: '纸:\n- Interactive chat\n- Respond in Simplified Chinese.'
+[9-3#12·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7', '8', '9'] → []；疑似截断（原文 711 字符，译文汉字 37）
+  RAW: '我之前的回复被安全系统拦截，剩余的译文无法再给出。如有其他段落需要翻译，请发给我。'
+[9-3#47·first] 漏译的英文词 Phrase
+  RAW: '。"Upon their fore-heads" — 和合本以西结书9:4 "在...额上画记号". Phrase "在额上".'
+[9-3#63·first] 漏译的英文词 answer；疑似截断（原文 268 字符，译文汉字 1）
+  RAW: '的_answer:'
+[9-3#109·first] 漏译的英文词 ana
+  RAW: '<译文>⟦1⟧ *⟦2⟧ Gravius sonat. quam ח & ana ק graviorem notat gemitum quam ana ח.*（此字的发音比ח更重；ana ק所表示的叹息，也比ana ח更沉重。）</译文>'
