@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol4-title/"
 prev_label: "Vol. IV · Title Page"
 next_url: "/greenhill/ezekiel/vol5-title/"
 next_label: "Vol. V · Title Page"
+zh_url: "/greenhill/ezekiel/zh/vol4-dedication/"
 ---
 
 ### <span class="gh-pb" data-facs="2"></span><span class="gh-pb" data-facs="2"></span>TO Those in the famous City of <span class="gh-up">London,</span> who are the Undertakers, Promoters, and Maintainers of the Expository Lectures therein, and to all others who love Truth.

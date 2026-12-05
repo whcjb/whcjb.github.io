@@ -7,8 +7,8 @@ subtitle: "第 14–19 章 · 1651"
 date: 2026-12-05 19:59
 prev_url: "/greenhill/ezekiel/zh/vol2-dedication/"
 prev_label: "第二卷 · 献辞"
-next_url: "/greenhill/ezekiel/zh/1-1/"
-next_label: "以西结书 1:1–3"
+next_url: "/greenhill/ezekiel/zh/vol4-dedication/"
+next_label: "第四卷 · 献辞"
 en_url: "/greenhill/ezekiel/vol3-dedication/"
 zh: true
 ---
