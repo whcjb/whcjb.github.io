@@ -296,3 +296,7 @@
   RAW: '出处只给出没有经文，只译出处。Nasa is transliterated Hebrew in Latin letters — keep it as is with gloss. Italic: *Nasa, to take up,* — one italic span containing Nasa and "to take up". Keep as one span: *Nasa（举起），to take up*? Hmm, rule: keep original with Chinese gloss. Maybe *Nasa*，即“举起”... but must keep one span count. Render: *Nasa（举起）这个词，意为举起*... Simpler: 这个词 *Nasa（拿起、举起）*，意思是*举起沉重、累赘之物*. That keeps span cou'
 [27-1#37·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel；起稿残留（→）
   RAW: '融. Ezekiel 27:6 和合本: "用巴珊的橡树做你的桨，用象牙镶嵌基提海岛的黄杨木为你的坐板。" Subheading phrase "Have they made thine Oares" → "做你的桨".'
+[27-13#96·first] 模型自语 Latin keep. Name is abbreviation; transliterated name with E；漏译的英文词 Output、Translate
+  RAW: '料: Maldonatus commentary on this passage. "Maldon. in locum." Translate: 马尔多纳图斯（Maldon.），*in locum*（论此处）. Latin keep. Name is abbreviation; transliterated name with English original as in text: Maldon. Output: ⟦1⟧ 马尔多纳图斯（Maldon.），in locum（注此处）。 Original not italic, so no asterisks.'
+[27-13#97·first] 占位符不符 ['1'] → []；漏译的英文词 Chinese、Footnote
+  RAW: '疑:Bonfrerius — Jacques Bonfrère, Jesuit commentator. Chinese: 邦弗雷留斯 or 邦弗雷尔. Footnote; first occurrence — bracket English name.'
