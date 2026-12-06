@@ -268,3 +268,13 @@
   RAW: '米法 the context: list of how men treat the poor/fatherless: "To oppresse him, as here." "To slay him, Psal. 94.6." Psalm 94:6 和合本: "他们杀死寡妇和寄居的，又杀害孤儿。" Only cite, no quote needed. "To slay him" — slay italic → *杀害*.\n\nTranslation: ⟦1⟧*杀害*他，诗篇 94:6。⟦2⟧\n\nThe "him" probably the poor/fatherless. Fine.'
 [23-1#42·first] 占位符不符 ['1', '2'] → []；残留标签 <br>
   RAW: '盖译文<br>'
+[23-22#3·first] 模型自语 I believe this is correct. The；占位符不符 ['1', '2'] → []；漏译的英文词 Actual、Check、Ezek、Hmm、The；同一句出现两次（重复起稿）：我要将审判的事交给他们，他们必
+  RAW: '宣教 — 和合本 以西结书 23:24：“他们必带兵器、战车、辎重车，率领大众来攻击你，拿大小盾牌，顶盔摜甲，在你四围摆阵；我要将审判的事交给他们，他们必按着自己的条例审判你。”\n\nCheck: 和合本: "他们必带兵器、战车、辎重车，率领大众来攻击你，拿大小盾牌，顶盔摆阵，在你四围攻击你。我要将审判的事交给他们，他们必按着自己的条例审判你。" Hmm. Actual 和合本 Ezek 23:24: "他们必带兵器、战车、辎重车，率领大众来攻击你。他们要拿大小盾牌，顶盔摆阵，在你四围攻击你。我要将审判的事交给他们，他们必按着自己的条例审判你。" I believe this is correct. The "*24*" verse number italic — keep *24*.'
+[23-22#31·first] 占位符不符 ['1'] → []；漏译的英文词 auto、check、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」；疑似截断（原文 329 字符，译文汉字 0）；译文无汉字
+  RAW: '_check<thinking_mode>auto</thinking_mode>'
+[23-22#32·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Italic、keep
+  RAW: '，恐怕不对，看标题 "Pekod, Shoah, and Koa" 和合本以西结书23:23："就是巴比伦人和迦勒底的众人，比割人、书亚人、哥亚人，并亚述众人……" So heading: 比割、书亚、哥亚. Italic *23* — verse number italic; keep *23*.'
+[23-22#86·first] 漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>；起稿残留（→）
+  RAW: '出处：vers. 36 → 第 36 节。</reasoning_effort>'
+[23-22#114·first] 漏译的英文词 Output
+  RAW: '抄和合本以西结书23:40：“况且你们打发使者去请远方的人来，他们就来了，……” 和合本全文：“况且你们打发使者去请远方的人来，他们就来了。你为他们沐浴己身，粉饰眼目，佩戴美好的妆饰，” Only first part. Verse number italic *40*. Output: ⟦1⟧*40* 况且你们打发使者去请远方的人来，他们就来了。⟦2⟧\n\nMaybe end with "……" ? Original ends with period. Keep period.'
