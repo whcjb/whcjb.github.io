@@ -278,3 +278,5 @@
   RAW: '出处：vers. 36 → 第 36 节。</reasoning_effort>'
 [23-22#114·first] 漏译的英文词 Output
   RAW: '抄和合本以西结书23:40：“况且你们打发使者去请远方的人来，他们就来了，……” 和合本全文：“况且你们打发使者去请远方的人来，他们就来了。你为他们沐浴己身，粉饰眼目，佩戴美好的妆饰，” Only first part. Verse number italic *40*. Output: ⟦1⟧*40* 况且你们打发使者去请远方的人来，他们就来了。⟦2⟧\n\nMaybe end with "……" ? Original ends with period. Keep period.'
+[24-9#61·first] 占位符不符 ['1', '2'] → []
+  RAW: '得，我'
