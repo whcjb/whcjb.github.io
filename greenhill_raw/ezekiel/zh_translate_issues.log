@@ -280,3 +280,5 @@
   RAW: '抄和合本以西结书23:40：“况且你们打发使者去请远方的人来，他们就来了，……” 和合本全文：“况且你们打发使者去请远方的人来，他们就来了。你为他们沐浴己身，粉饰眼目，佩戴美好的妆饰，” Only first part. Verse number italic *40*. Output: ⟦1⟧*40* 况且你们打发使者去请远方的人来，他们就来了。⟦2⟧\n\nMaybe end with "……" ? Original ends with period. Keep period.'
 [24-9#61·first] 占位符不符 ['1', '2'] → []
   RAW: '得，我'
+[24-15#40·first] 模型自语 This is a subheading；占位符不符 ['1', '2'] → []；漏译的英文词 Original、phrase；起稿残留（→）
+  RAW: '心在以西结书24:17：“……脚上穿鞋……” 和合本：“不可出声叹息，不可办理丧事；头上仍勒裹头巾，脚上仍穿鞋，不可蒙着嘴唇，也不可吃吊丧的食物。” This is a subheading: “脚上仍穿鞋”. Original "And put on thy shooes upon thy feet" → 和合本 phrase "脚上仍穿鞋".'
