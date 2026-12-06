@@ -300,3 +300,7 @@
   RAW: '料: Maldonatus commentary on this passage. "Maldon. in locum." Translate: 马尔多纳图斯（Maldon.），*in locum*（论此处）. Latin keep. Name is abbreviation; transliterated name with English original as in text: Maldon. Output: ⟦1⟧ 马尔多纳图斯（Maldon.），in locum（注此处）。 Original not italic, so no asterisks.'
 [27-13#97·first] 占位符不符 ['1'] → []；漏译的英文词 Chinese、Footnote
   RAW: '疑:Bonfrerius — Jacques Bonfrère, Jesuit commentator. Chinese: 邦弗雷留斯 or 邦弗雷尔. Footnote; first occurrence — bracket English name.'
+[27-24#30·first] 占位符不符 ['1', '2'] → []
+  RAW: '管理'
+[27-24#43·first] 漏译的英文词 Translate；起稿残留（→）
+  RAW: '星号成对：*wholly Metaphoricall;* — 中文「*全是比喻*；」。*Rowers* → *荡桨的*（和合本以西结书27:26“荡桨的已经把你荡到大水之处”）。*Great men* → *大人物*/*权贵*。*Tyrus* → *推罗*。*rowers* → *荡桨的*。*great waters* → *大水*。\n\nTranslate.'
