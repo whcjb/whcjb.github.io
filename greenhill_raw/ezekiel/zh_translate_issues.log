@@ -258,3 +258,7 @@
   RAW: '观察: Ezekiel 22:15 和合本: "我必将你分散在列国，四散在列邦，除净你中间的污秽。" The verse box here only includes first part. Translate: "我必将你分散在列国，四散在列邦。" Keep *15* italic.'
 [22-8#58·first] 占位符不符 ['1', '2'] → []
   RAW: '理：以西结书22:16 "你必因自己（或作\'在列国眼前\'）被亵渎"。和合本："你必因自己在列国眼前被亵渎，你就知道我是耶和华。" 小标题照抄：“在列国眼前”。'
+[22-17#2·first] 占位符不符 ['1', '2'] → []
+  RAW: '别再说，我的消息到这里结束。'
+[22-17#10·first] 模型自语 gather you into the midst of Jerusalem；占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、Translate
+  RAW: '浩：Ezekiel 22:19-22 "gather you into the midst of Jerusalem". Translate: "1 他要把他们*聚集*起来。"'
