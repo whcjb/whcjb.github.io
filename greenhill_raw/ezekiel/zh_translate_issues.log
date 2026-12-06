@@ -284,3 +284,7 @@
   RAW: '心在以西结书24:17：“……脚上穿鞋……” 和合本：“不可出声叹息，不可办理丧事；头上仍勒裹头巾，脚上仍穿鞋，不可蒙着嘴唇，也不可吃吊丧的食物。” This is a subheading: “脚上仍穿鞋”. Original "And put on thy shooes upon thy feet" → 和合本 phrase "脚上仍穿鞋".'
 [25-1#35·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、Heading、thy、uses
   RAW: ', Ezekiel 25:4 和合本: "所以，我必将你们交给东方人为基业。他们必在你们中间安营，搭帐棚，吃你们的果子，喝你们的奶。" Heading: 吃你们的果子. "thy" — 和合本 uses 你们. Heading should copy 和合本.'
+[25-8#4·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel
+  RAW: '宁新 (Cen Ningxin) \n\nEzekiel 25:11 和合本: "我也必向摩押施行审判，他们就知道我是耶和华。"\n\nVerse number italic *11*.'
+[25-8#55·first] 模型自语 This is a heading phrase；异常字符 ս(U+057D)；漏译的英文词 Ezekiel、Format、The、Use、keep；起稿残留（→）
+  RAW: '使ս Ezekiel 25:13 和合本: "所以主耶和华如此说：我必伸手攻击以东，将人与牲畜从其中剪除，使以东从提幔起，成为荒凉；就是到底但，人必倒在刀下。" This is a heading phrase: "I will also stretch out my hand upon Edom" → "我必伸手攻击以东". The "also"? 和合本 doesn\'t have also. Use 和合本. *13* italic verse number: keep *13*.\n\nFormat: ⟦1⟧*13* 我必伸手攻击以东。⟦2⟧'
