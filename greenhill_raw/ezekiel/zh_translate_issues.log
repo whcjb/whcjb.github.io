@@ -250,3 +250,11 @@
   RAW: '<译文>第 11 章 1 节有“*民中的首领*”一语。那里的⟦1⟧原文是 *Sar*，我们英文里的 Sir 一词即由此而来，意思相当于*首领*或主上。这里说的是*以色列*的首领，原文是 נשיאי *Nesiee*（众首领），出自 *Nasa*（抬举、高举、置于高处）。</译文>'
 [21-14#78·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Check、Ezek、Heading、renders、which
   RAW: '过了一下: Heading phrase from Ezek 21:22. 和合本: "好开口喊杀". Full verse 21:22: "在他右边的是为耶路撒冷所占的签，使他安设撞城锤，张口叫杀，扬声呐喊，用撞城锤攻城门，筑垒造台。" Check: 和合本 Ezek 21:22 "在他右边的是为耶路撒冷所占的签，使他安设撞城锤，张口叫杀，扬声呐喊，用撞城锤攻城门，筑垒造台。" I believe "张口叫杀" is right. But Greenhill\'s English says "appoint Captains" which 和合本 renders 安设撞城锤. Heading: "张口叫杀".'
+[22-8#12·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Italic、only；起稿残留（→）
+  RAW: '心：经文框，以西结书 22:11 和合本："这人与邻舍的妻行可憎的事；那人贪淫玷污儿妇；还有人在你中间玷辱同父的姊妹。" Need to keep "(or every one)" — it\'s his alternate rendering. Italic "11" and "or every one" — italic parts: *11*, *or*. So: *11* 这人（*或作*各人）与邻舍的妻行可憎的事；那人贪淫玷污儿妇……. Italic "or" only → "*或作*".'
+[22-8#24·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel
+  RAW: '解: Ezekiel 22:15 和合本: "我必将你分散在列国，四散在列邦，除掉你中间的污秽。" Verse number italic: *15*.'
+[22-8#48·first] 模型自语 The verse box here only includes first part. Translate；占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、Keep、Translate、italic
+  RAW: '观察: Ezekiel 22:15 和合本: "我必将你分散在列国，四散在列邦，除净你中间的污秽。" The verse box here only includes first part. Translate: "我必将你分散在列国，四散在列邦。" Keep *15* italic.'
+[22-8#58·first] 占位符不符 ['1', '2'] → []
+  RAW: '理：以西结书22:16 "你必因自己（或作\'在列国眼前\'）被亵渎"。和合本："你必因自己在列国眼前被亵渎，你就知道我是耶和华。" 小标题照抄：“在列国眼前”。'
