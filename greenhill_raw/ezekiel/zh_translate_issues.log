@@ -288,3 +288,5 @@
   RAW: '宁新 (Cen Ningxin) \n\nEzekiel 25:11 和合本: "我也必向摩押施行审判，他们就知道我是耶和华。"\n\nVerse number italic *11*.'
 [25-8#55·first] 模型自语 This is a heading phrase；异常字符 ս(U+057D)；漏译的英文词 Ezekiel、Format、The、Use、keep；起稿残留（→）
   RAW: '使ս Ezekiel 25:13 和合本: "所以主耶和华如此说：我必伸手攻击以东，将人与牲畜从其中剪除，使以东从提幔起，成为荒凉；就是到底但，人必倒在刀下。" This is a heading phrase: "I will also stretch out my hand upon Edom" → "我必伸手攻击以东". The "also"? 和合本 doesn\'t have also. Use 和合本. *13* italic verse number: keep *13*.\n\nFormat: ⟦1⟧*13* 我必伸手攻击以东。⟦2⟧'
+[25-15#19·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Subheading
+  RAW: '巴斯，以西结书 25:16 和合本：“我必向非利士人伸手，剪除基利提人，毁灭沿海剩下的居民。” Subheading: 剪除基利提人。'
