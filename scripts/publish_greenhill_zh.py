@@ -88,6 +88,32 @@ def _unitalic_ref(m):
     return f'*{core}*{pre[len(core):]}{m.group(2)}'
 
 
+def orig_once(body: str) -> str:
+    """译文专名后的（原名）→ 灰色小字 [原名]，每页每个原名只在第一次出现处标，后面的删去（同一原名大小写、标点不计）。"""
+    seen = set()
+
+    def one(m):
+        k = re.sub(r"[^a-zà-ÿæœ]", '', m.group(1).lower())
+        if k in seen:
+            return ''
+        seen.add(k)
+        return f'<span class="gh-orig">[{m.group(1)}]</span>'
+    return ORIG_NAME.sub(one, body)
+
+
+def orig_dedupe(body: str) -> str:
+    """教派名补原名（sect_names.annotate 补在第一次出现处）之后再按页去一次重：同一原名只留最前面那个。"""
+    seen = set()
+
+    def one(m):
+        k = re.sub(r"[^a-zà-ÿæœ]", '', m.group(1).lower())
+        if k in seen:
+            return ''
+        seen.add(k)
+        return m.group(0)
+    return re.sub(r'<span class="gh-orig">\[([^\]]*)\]</span>', one, body)
+
+
 def clean(body: str) -> str:
     body = re.sub(r'(?<!\*)\*\*(?!\*)', '', body)
     body = re.sub(r'<<<[^>]*>>>', '', body)
@@ -99,7 +125,7 @@ def clean(body: str) -> str:
     # 段首经文框照抄和合本：英文 KJV 的斜体（人名、译者补字）搬进和合本只会乱排斜体
     body = re.sub(r'(<div class="gh-text" markdown="1">)(.*?)(</div>)',
                   lambda m: m.group(1) + re.sub(r'(?<![\\<])\*', '', m.group(2)) + m.group(3), body, flags=re.S)
-    body = ORIG_NAME.sub(r'<span class="gh-orig">[\1]</span>', body)
+    body = orig_once(body)
     # 花饰首字：中文首字装回空框（中间隔着分页标记等空标签也认）
     body = re.sub(r'<span class="gh-dropcap"></span>((?:<[^<>]+></[a-z]+>)*)(\*?)([^\s<*])',
                   r'\1\2<span class="gh-dropcap">\3</span>', body)
@@ -167,6 +193,7 @@ def main():
         check_blocks(slug, raw)
         body = clean(raw)
         body = sect_names.annotate(body, (EN / f'{slug}.md').read_text(encoding='utf-8'), 'gh-orig')
+        body = orig_dedupe(body)
         body = print_md(body, pg.get('ch', 0))
         path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
 
