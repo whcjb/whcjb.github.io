@@ -17,7 +17,16 @@ layout: default
   - 编者推补 → `.jb-conj`（方括号另色）；待定的缺字 → `.jb-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container burroughs-wrap{% if page.zh %} jb-zh{% endif %}" style="padding-top: 70px;">
+{%- comment -%}
+  讲次/段落页照原书印本排（.jb-print，2026-12-07）：条件 page.chapter + title 含「:」，中英都套（中文页另加 .jb-zh 只换汉字字体）；
+  章目录页、扉页、致读者等不套。按章号分卷 .jb-v1…v4（1–3 / 4–7 / 8–10 / 11–13）。
+  英文 md 是翻译底本（translate_burroughs.py SRC = burroughs/hosea），不动 md，全在 layout 里做。
+{%- endcomment -%}
+{%- assign jb_print = false -%}
+{%- if page.chapter and page.title contains ":" -%}{%- assign jb_print = true -%}{%- endif -%}
+{%- assign jb_ch = page.chapter | plus: 0 -%}
+{%- if jb_ch <= 3 %}{% assign jb_vol = 1 %}{% elsif jb_ch <= 7 %}{% assign jb_vol = 2 %}{% elsif jb_ch <= 10 %}{% assign jb_vol = 3 %}{% else %}{% assign jb_vol = 4 %}{% endif -%}
+<div class="container burroughs-wrap{% if page.zh %} jb-zh{% endif %}{% if jb_print %} jb-print jb-v{{ jb_vol }}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -350,3 +359,206 @@ layout: default
   .burroughs-wrap .jb-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+{% if jb_print %}
+<style>
+/* ── 英文讲次/段落页照原书印本（.jb-print，2026-12-07）──
+   看过的影像（只读一次）：第一卷初版 expositionofprop01burr n30（p.23，第二讲讲首）、
+   第二卷 expositionofprop02burr n31（p.4，正文 + 页边旁注/条目号）、第三卷 expositionofprop03burr n34（p.1，卷首书题 + CHAP. VIII.）。
+   共同：老体（IM Fell English），行距近 solid（屏幕放到 1.3），段间无空行、段首缩 1em、两端对齐；
+   卷首书题「AN / EXPOSITION / Of the PROPHESY of / HOSEA.」逐行定字号、上有花饰带、下一道线；CHAP. 加宽、下双线；
+   VERS. 小型大写居中；段前经文整段斜体、节号悬挂（第二卷起整框缩进）；逐句引出的经文与正文同号斜体居中；
+   第一卷讲题大号斜体居中、上有花饰带；首字木刻（第一卷花叶大字无框，第二卷起方框）；页边条目号挂在左边空里。
+   页边旁注仍作页底脚注（全站口径）；书眉、页码行不排，页码锚点照旧淡显。 */
+.burroughs-wrap.jb-print .jb-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: #1b1a17; hyphens: auto; -webkit-hyphens: auto;
+}
+.burroughs-wrap.jb-print .jb-content:where(:not(.cmp-calvin)) > p { margin: 0; text-indent: 1em; text-align: justify; position: relative; }
+.burroughs-wrap.jb-print .jb-content a { color: inherit; }
+.burroughs-wrap.jb-print .jb-pb[data-p]::before { font-family: Georgia, serif; border-color: #e4e1da; color: #aaa49a; }
+.burroughs-wrap.jb-print .jb-sc { font-variant: small-caps; }
+
+/* 卷首书题（JS 拆行）：花饰带 + AN / EXPOSITION / Of the PROPHESY of / HOSEA. + 细线 */
+.burroughs-wrap.jb-print .jb-content h2.jb-h-book { font-family: inherit; font-style: normal; font-weight: normal; text-align: center;
+  color: #1b1a17; line-height: 1; letter-spacing: 0; margin: .4em 0 .2em; padding-bottom: .3em; border-bottom: 1.5px solid #1b1a17; }
+.burroughs-wrap.jb-print .jb-tl { display: block; }
+.burroughs-wrap.jb-print .jb-tl-an { font-size: 1.9em; letter-spacing: .35em; margin: .2em -.35em .05em 0; }
+.burroughs-wrap.jb-print .jb-tl-big { font-size: min(6.1em, 14vw); letter-spacing: .01em; line-height: .95; }
+.burroughs-wrap.jb-print .jb-tl-of { font-size: min(1.95em, 6.5vw); margin: .15em 0 .1em; }
+.burroughs-wrap.jb-print .jb-tl-name { font-size: min(5.6em, 19vw); letter-spacing: .12em; margin-right: -.12em; line-height: .95; }
+.burroughs-wrap.jb-print .jb-h-book .jb-pb::before { content: none; }
+/* 花饰带：书题、第一卷讲题之上 */
+.burroughs-wrap.jb-print .jb-content h2.jb-h-book::before,
+.burroughs-wrap.jb-print .jb-content h3.jb-h-lect::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center; letter-spacing: .3em;
+  font-size: 18.5px; font-style: normal; line-height: 1; margin: 0 0 .5em; color: #2e2c28; }
+.burroughs-wrap.jb-print .jb-content h3.jb-h-lect::before { font-size: .55em; margin-bottom: .7em; }
+/* CHAP. VIII.：加宽字距，下双线（书题下已有一道线，不再加上线） */
+.burroughs-wrap.jb-print .jb-content h2.jb-h-c:not(.jb-h-book) { font-family: inherit; font-style: normal; font-weight: normal; color: #1b1a17;
+  font-size: 1.35em; letter-spacing: .28em; line-height: 1.2; margin: .45em 0 .6em; padding: 0 0 .35em; border-bottom: 3px double #1b1a17; }
+.burroughs-wrap.jb-print .jb-content h2.jb-h-c:not(.jb-h-book) .jb-up { font-style: normal; }
+/* VERS. 1. 小型大写居中（JS 把 VERS → V + 小写字母） */
+.burroughs-wrap.jb-print .jb-content .jb-h-vers { font-family: inherit; font-size: 1.2em; font-weight: normal; letter-spacing: .06em;
+  color: #1b1a17; text-align: center; line-height: 1.2; margin: .8em 0 .15em; }
+/* 第一卷讲题：大号斜体居中 */
+.burroughs-wrap.jb-print .jb-content h3.jb-h-lect { font-size: 1.85em; font-style: italic; font-weight: normal; text-align: center;
+  line-height: 1.15; margin: .8em 0 .6em; color: #1b1a17; }
+/* 其余小标题（逐句引出的经文、序言题）：与正文同号斜体居中，前后不空行 */
+.burroughs-wrap.jb-print .jb-content h3, .burroughs-wrap.jb-print .jb-content h4 { font-family: inherit; font-weight: normal; color: #1b1a17; line-height: 1.3; }
+.burroughs-wrap.jb-print .jb-content h3.jb-h-c:not(.jb-h-lect), .burroughs-wrap.jb-print .jb-content h4.jb-h-c,
+.burroughs-wrap.jb-print .jb-content .jb-quote { font-size: 1em; font-weight: normal; font-style: italic; text-align: center !important;
+  color: #1b1a17; border-left: 0; padding: 0; text-indent: 0; margin: .45em 0 .4em !important; }
+.burroughs-wrap.jb-print .jb-content .jb-quote em { font-style: normal; }
+.burroughs-wrap.jb-print .jb-content h3:not([class]), .burroughs-wrap.jb-print .jb-content h4:not([class]) { font-size: 1em; margin: .8em 0 .3em; }
+
+/* 段前经文：整段斜体，节号悬挂；第二卷起整框缩进约两字 */
+.burroughs-wrap.jb-print .jb-text { font-family: inherit; font-size: 1em; font-style: italic; color: #1b1a17;
+  background: none; border: 0; padding: 0 0 0 1.3em; margin: .3em 0 .9em; }
+.burroughs-wrap.jb-print.jb-v2 .jb-text, .burroughs-wrap.jb-print.jb-v3 .jb-text, .burroughs-wrap.jb-print.jb-v4 .jb-text { margin-left: 2em; }
+.burroughs-wrap.jb-print .jb-text p { text-indent: -1.3em; text-align: justify; margin: 0 !important; }
+.burroughs-wrap.jb-print .jb-text em { font-style: normal; }
+.burroughs-wrap.jb-print .jb-text p.jb-allit > em { font-style: italic; }
+/* 经文出处行：第一卷「HOSEA 1. the middle of …」正体，缩进；第二卷「VER. 1.」同 VERS. 居中小型大写 */
+.burroughs-wrap.jb-print .jb-text .jb-ref { font-variant: normal; font-style: normal; font-size: 1em; letter-spacing: 0; color: #1b1a17;
+  margin: 0 0 .5em; padding-left: 2.4em; }
+.burroughs-wrap.jb-print .jb-text .jb-ref em { font-style: normal; }
+.burroughs-wrap.jb-print .jb-text .jb-ref.jb-ref-vers { text-align: center; padding-left: 0; margin: 0 0 .15em -1.3em; font-size: 1.2em; letter-spacing: .06em; }
+.burroughs-wrap.jb-print.jb-v2 .jb-text .jb-ref.jb-ref-vers, .burroughs-wrap.jb-print.jb-v3 .jb-text .jb-ref.jb-ref-vers,
+.burroughs-wrap.jb-print.jb-v4 .jb-text .jb-ref.jb-ref-vers { margin-left: calc(-3.3em / 1.2); }
+.burroughs-wrap.jb-print .jb-text .jb-margin { font-family: inherit; border: 0; background: none; padding: 0; }
+
+/* 首字：第一卷花叶大字（无框），第二卷起木刻方框；约五行高 */
+.burroughs-wrap.jb-print .jb-dropcap { font-family: inherit; color: #1b1a17; float: left; }
+.burroughs-wrap.jb-print.jb-v1 .jb-dropcap { font-size: 5.4em; line-height: .78; margin: .05em .1em 0 0; font-style: normal; }
+.burroughs-wrap.jb-print:not(.jb-v1) .jb-dropcap { font-size: 3.3em; line-height: 1; margin: .08em .2em 0 0; padding: .42em .5em .38em;
+  border: 2px solid #1b1a17; outline: 1px solid #1b1a17; outline-offset: -6px;
+  background: repeating-linear-gradient(45deg, #fff 0 3px, #e9e5dc 3px 4px), #fff; }
+.burroughs-wrap.jb-print .jb-content > p:has(> .jb-dropcap) { text-indent: 0; }
+
+/* 页边条目号、纲目（1 / Obs. 2 / Quest. / Answ. / Use）：宽屏挂在左边空里，窄屏正体接排行首 */
+.burroughs-wrap.jb-print .jb-mark { display: inline; font-family: inherit; font-size: 1em; font-style: normal; color: inherit;
+  background: none; border: 0; padding: 0; margin: 0 .35em 0 0; vertical-align: baseline; text-indent: 0; }
+@media (min-width: 992px) {
+  .burroughs-wrap.jb-print .jb-content:not(.cmp-calvin) .jb-mark { position: absolute; left: -5.6em; width: 4.8em; margin: 0;
+    font-size: .8em; line-height: 1.6; text-align: right; white-space: normal; }
+}
+
+/* 分条：首行缩 1em、回行顶格；子条号挂出 */
+.burroughs-wrap.jb-print .jb-item { text-indent: 1em; padding-left: 0; margin: 0 !important; text-align: justify !important; }
+.burroughs-wrap.jb-print .jb-item.jb-lv2 { padding-left: 3.4em; text-indent: -1.3em; }
+.burroughs-wrap.jb-print .jb-item.jb-lv3 { padding-left: 5em; text-indent: -1.3em; }
+.burroughs-wrap.jb-print .jb-poem { font-family: inherit; }
+.burroughs-wrap.jb-print .jb-closer { color: #1b1a17; }
+.burroughs-wrap.jb-print .jb-content .footnotes { font-family: inherit; font-size: 15px; line-height: 1.4; color: #3a3833; }
+
+/* ── 中文页：严格照英文页（用户 2026-12-07 定）——字号、行距、缩进、标题、首字、经文悬挂全用上面同一套，只补汉字字体：
+   合成字族「GH Han」（css/greenhill-han.css，scripts/greenhill_han_font.py 生成，与格林希尔共用字体表）：
+   正体＝朱雀仿宋（聚珍仿宋铅字复刻），斜体＝文鼎 PL 中楷（印刷楷体）。英文哪里斜体，中文自动用楷体；
+   朱雀仿宋缺的字由霞鹜新致宋补，再回退系统宋体。font-synthesis-style: none——汉字不被浏览器推斜。 */
+.burroughs-wrap.jb-print.jb-zh .jb-content:not(.cmp-calvin),
+.burroughs-wrap.jb-print.jb-zh .jb-text,
+.burroughs-wrap.jb-print.jb-zh .jb-dropcap,
+.burroughs-wrap.jb-print.jb-zh .jb-content .footnotes {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.burroughs-wrap.jb-print.jb-zh .jb-tl-of { letter-spacing: .5em; margin-right: -.5em; }
+/* 首字、书题大字：英文 IM Fell 字面本身带铅字磨损，朱雀仿宋笔画干净——加 SVG 滤镜 #jb-worn（边缘微抖 + 零星缺墨）仿压印残损 */
+.burroughs-wrap.jb-print.jb-zh .jb-dc-g,
+.burroughs-wrap.jb-print.jb-zh .jb-h-book .jb-tl { filter: url(#jb-worn); }
+.burroughs-wrap.jb-print.jb-zh .jb-h-book .jb-tl-of { filter: url(#jb-worn-s); }
+
+@media (max-width: 767px) {
+  .burroughs-wrap.jb-print .jb-content:not(.cmp-calvin) { font-size: 16.5px; line-height: 1.36; }
+  .burroughs-wrap.jb-print .jb-content h2.jb-h-c:not(.jb-h-book) { font-size: 1.2em; letter-spacing: .16em; }
+  .burroughs-wrap.jb-print.jb-v2 .jb-text, .burroughs-wrap.jb-print.jb-v3 .jb-text, .burroughs-wrap.jb-print.jb-v4 .jb-text { margin-left: .8em; }
+  .burroughs-wrap.jb-print .jb-content h3.jb-h-lect { font-size: 1.55em; }
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+{% if page.zh %}<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- 中文首字/书题的铅字残损：先略加粗（仿宋笔画细，英文铅字墨重），低频噪声推边缘（毛边），高频噪声阈值后挖掉少量（缺墨点）。
+       -s 给中号字，幅度减半 -->
+  <filter id="jb-worn" x="-5%" y="-5%" width="110%" height="110%">
+    <feMorphology in="SourceGraphic" operator="dilate" radius="0.9" result="ink"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="4" result="warp"/>
+    <feDisplacementMap in="ink" in2="warp" scale="3" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.25" numOctaves="2" seed="9" result="speck"/>
+    <feColorMatrix in="speck" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  16 0 0 0 -11.6" result="holes"/>
+    <feComposite in="rough" in2="holes" operator="out"/>
+  </filter>
+  <filter id="jb-worn-s" x="-5%" y="-5%" width="110%" height="110%">
+    <feMorphology in="SourceGraphic" operator="dilate" radius="0.4" result="ink"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.16" numOctaves="2" seed="4" result="warp"/>
+    <feDisplacementMap in="ink" in2="warp" scale="1.5" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.45" numOctaves="1" seed="9" result="speck"/>
+    <feColorMatrix in="speck" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  16 0 0 0 -11.8" result="holes"/>
+    <feComposite in="rough" in2="holes" operator="out"/>
+  </filter>
+</svg>
+<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css">{% endif %}
+<script>
+// 印本版式的结构：书题拆行、讲题、VERS. 小型大写、整节斜体经文
+(function () {
+  var root = document.querySelector('.burroughs-wrap.jb-print');
+  if (!root) return;
+  var content = root.querySelector('.jb-content:not(.cmp-calvin)');
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  // 全大写词 → 首字母 + 小型大写（VERS → V<sc>ers</sc>；PROPHESY → P<sc>rophesy</sc>）
+  function smallcaps(s) {
+    return esc(s).replace(/\b([A-Z])([A-Z]{2,})\b/g, function (m, a, b) { return a + '<span class="jb-sc">' + b.toLowerCase() + '</span>'; });
+  }
+  // 卷首书题
+  content.querySelectorAll(':scope > h2.jb-h-c.jb-h-it').forEach(function (h) {
+    var t = h.textContent.replace(/\s+/g, ' ').trim();
+    var m = t.match(/^AN EXPOSITION\s+(.*?)\s+(\S+)$/i);
+    var zh = t.match(/^(何西阿书)(\S*讲解)$/);
+    if (!m && !zh) return;
+    var pb = h.querySelector('.jb-pb');
+    if (zh) {
+      // 中文：「何西阿书」照 HOSEA. 大字一行，「讲解 / 预言讲解」照 Of the PROPHESY of 中号加宽一行
+      h.innerHTML = '<span class="jb-tl jb-tl-name">' + zh[1] + '</span><span class="jb-tl jb-tl-of">' + zh[2] + '</span>';
+      if (pb) h.insertBefore(pb, h.firstChild);
+      h.classList.add('jb-h-book'); h.classList.remove('jb-h-it');
+      return;
+    }
+    var of = m[1].replace(/\bOF\b/, 'Of');
+    h.innerHTML = '<span class="jb-tl jb-tl-an">AN</span><span class="jb-tl jb-tl-big">EXPOSITION</span>' +
+      '<span class="jb-tl jb-tl-of">' + smallcaps(of) + '</span><span class="jb-tl jb-tl-name">' + esc(m[2].toUpperCase()) + '</span>';
+    if (pb) h.insertBefore(pb, h.firstChild);
+    h.classList.add('jb-h-book');
+    h.classList.remove('jb-h-it');
+  });
+  // 中文首字：字包一层 .jb-dc-g，残损滤镜只上字、不上木刻框
+  if (root.classList.contains('jb-zh')) content.querySelectorAll('.jb-dropcap').forEach(function (d) {
+    var g = document.createElement('span'); g.className = 'jb-dc-g';
+    while (d.firstChild) g.appendChild(d.firstChild);
+    d.appendChild(g);
+  });
+  // 第一卷讲题
+  content.querySelectorAll(':scope > h3.jb-h-c').forEach(function (h) {
+    if (/^The [A-Za-z-]+ Lecture\.?\s*\d*$/i.test(h.textContent.trim()) || /^第[一二三四五六七八九十百]+讲\s*\d*$/.test(h.textContent.trim())) h.classList.add('jb-h-lect');
+  });
+  // VERS. / VER. 小型大写；CHAP. 照录入本大写
+  content.querySelectorAll('.jb-h-vers').forEach(function (h) {
+    h.childNodes.forEach(function (n) {
+      if (n.nodeType === 3) { var s = document.createElement('span'); s.innerHTML = smallcaps(n.textContent); n.replaceWith(s); }
+    });
+  });
+  // 经文框：出处行是 VER. N. 的居中；整段包在 em 里的节作斜体
+  content.querySelectorAll('.jb-text .jb-ref').forEach(function (r) {
+    var t = r.textContent.trim();
+    if (/^VERS?\.?\s*\d/i.test(t)) { r.classList.add('jb-ref-vers'); r.innerHTML = smallcaps(t); }
+    else if (/^第\s*\d+\s*节/.test(t)) r.classList.add('jb-ref-vers');
+    else r.innerHTML = r.innerHTML.replace(/^(\s*)(Hosea|HOSEA)\b/, function (m, sp, w) { return sp + 'H<span class="jb-sc">osea</span>'; });
+  });
+  content.querySelectorAll('.jb-text p').forEach(function (p) {
+    var ems = p.querySelectorAll(':scope > em');
+    if (ems.length !== 1) return;
+    var rest = p.textContent.replace(ems[0].textContent, '').trim();
+    if (!rest || /^\d+\.?$/.test(rest)) p.classList.add('jb-allit');
+  });
+})();
+</script>
+{% endif %}
