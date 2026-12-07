@@ -197,23 +197,39 @@ def build_index(pages, done, chs):
            f'title: "{BOOK_NAME_ZH}"', f'author: "{AUTHOR_ZH}（Jeremiah Burroughs，1599–1646）"',
            'edition: "An Exposition of the Prophesie of Hosea · 伦敦，四卷，1650–1652"',
            'en_url: "/burroughs/hosea/en/"', 'zh: true', '---', '']
-    out += toc_group('卷首', [pg for pg in pages if pg['group'] == 'front'], done)
-    out.append('<h2 class="jb-group">各章</h2>')
-    cells = []
+    # 各章：照福特路加中文首页（用户 2026-12-07）——一章一行，行首章号（链章目录页），后排等宽小方块：
+    # 上大号序号、下经文出处（用户：按钮大小相同，上讲的序号、下经文序号）。序号各章自 1 起：
+    # 第 1–3 章即原书讲次（各章自起），第 4 章起原书不分讲，按本章篇次。未译的虚线框链英文页。
+    out.append('<div class="jb-bych">')
     for c in range(1, 15):
+        secs = [pg for pg in pages if pg['group'] == 'section' and pg.get('ch') == c]
         if c in chs:
-            cells.append(f'<li><a href="{{{{ site.baseurl }}}}/burroughs/hosea/zh/{c}/">第{cn(c)}章</a></li>')
-        elif c in P.BOOK.NV and c <= 13:
-            cells.append(f'<li><a class="jb-other" href="{{{{ site.baseurl }}}}/burroughs/hosea/{c}/">'
-                         f'第{cn(c)}章<small>英文</small></a></li>')
+            head = f'<a class="jb-chno" href="{{{{ site.baseurl }}}}/burroughs/hosea/zh/{c}/">第 {c} 章</a>'
+        elif secs:
+            head = f'<a class="jb-chno" href="{{{{ site.baseurl }}}}/burroughs/hosea/{c}/">第 {c} 章</a>'
         else:
-            cells.append(f'<li><span class="jb-none">第{cn(c)}章<small>巴罗夫未讲到</small></span></li>')
-    out.append('<ul class="jb-chgrid">' + ''.join(cells) + '</ul>')
+            head = f'<span class="jb-chno">第 {c} 章</span>'
+        out += [f'<div class="jb-chrow" id="ch{c}">{head}', '<ul class="jb-chap">']
+        if not secs:
+            out.append('  <li class="jb-chap-none">巴罗夫讲到 13:11 为止，本章未讲</li>')
+        for k, pg in enumerate(secs, 1):
+            rng = re.sub(r'^Lecture \d+ · ', '', pg['short'])
+            num = lecture(pg) or k
+            cell = f'<b>{num}</b><small>{rng}</small>'
+            if pg['slug'] in done:
+                out.append(f'  <li><a href="{{{{ site.baseurl }}}}/burroughs/hosea/zh/{pg["slug"]}/" '
+                           f'title="{label(pg)}">{cell}</a></li>')
+            else:
+                out.append(f'  <li><a class="jb-other" href="{{{{ site.baseurl }}}}/burroughs/hosea/{pg["slug"]}/" '
+                           f'title="{label(pg)}（暂只有英文）">{cell}</a></li>')
+        out += ['</ul>', '</div>']
+    out.append('</div>')
+    out += toc_group('卷首', [pg for pg in pages if pg['group'] == 'front'], done)
     out += toc_group('卷末', [pg for pg in pages if pg['group'] == 'back'], done)
     n = sum(1 for pg in pages if pg['group'] == 'section' and pg['slug'] in done)
     nl = sum(1 for pg in pages if pg['group'] == 'section')
     out.append('<div class="jb-note">')
-    out.append(f'<p class="jb-note-zh">中译已上线 {n} / {nl} 篇；虚线框的章暂只有英文。巴罗夫讲到 13:11 为止，第 14 章本站未收。'
+    out.append(f'<p class="jb-note-zh">中译已上线 {n} / {nl} 篇；虚线框的篇暂只有英文，点进去是英文页。巴罗夫讲到 13:11 为止，第 14 章本站未收。'
                '原书录入本里读不出的字，中文里同样标红留在明面；英文版中据 1643 年初版补出的字，'
                '中文里以另色方括号标出，如 <span class="jb-conj">[如此]</span>。'
                '底本、缺字判读与推补逐条说明见<a href="{{ site.baseurl }}/burroughs/hosea/en/">英文版首页</a>。</p>')
