@@ -26,7 +26,7 @@ layout: default
 {%- if page.chapter and page.title contains ":" -%}{%- assign jb_print = true -%}{%- endif -%}
 {%- assign jb_ch = page.chapter | plus: 0 -%}
 {%- if jb_ch <= 3 %}{% assign jb_vol = 1 %}{% elsif jb_ch <= 7 %}{% assign jb_vol = 2 %}{% elsif jb_ch <= 10 %}{% assign jb_vol = 3 %}{% else %}{% assign jb_vol = 4 %}{% endif -%}
-<div class="container burroughs-wrap{% if page.zh %} jb-zh{% endif %}{% if jb_print %} jb-print jb-v{{ jb_vol }}{% endif %}" style="padding-top: 70px;">
+<div class="container burroughs-wrap{% if page.zh %} jb-zh{% endif %}{% if jb_print %} jb-print jb-v{{ jb_vol }}{% endif %}"{% if jb_print and jb_vol == 1 %}{% assign jb_dc_key = page.name | remove: ".md" %} data-dc="{{ site.data.burroughs_dropcaps[jb_dc_key] }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -428,12 +428,27 @@ layout: default
 .burroughs-wrap.jb-print.jb-v4 .jb-text .jb-ref.jb-ref-vers { margin-left: calc(-3.3em / 1.2); }
 .burroughs-wrap.jb-print .jb-text .jb-margin { font-family: inherit; border: 0; background: none; padding: 0; }
 
-/* 首字：第一卷花叶大字（无框），第二卷起木刻方框；约五行高 */
+/* 首字：第一卷花叶大字（无框），第二卷起原书卷草木刻框 */
 .burroughs-wrap.jb-print .jb-dropcap { font-family: inherit; color: #1b1a17; float: left; }
-.burroughs-wrap.jb-print.jb-v1 .jb-dropcap { font-size: 5.4em; line-height: .78; margin: .05em .1em 0 0; font-style: normal; }
-.burroughs-wrap.jb-print:not(.jb-v1) .jb-dropcap { font-size: 3.3em; line-height: 1; margin: .08em .2em 0 0; padding: .42em .5em .38em;
-  border: 2px solid #1b1a17; outline: 1px solid #1b1a17; outline-offset: -6px;
-  background: repeating-linear-gradient(45deg, #fff 0 3px, #e9e5dc 3px 4px), #fff; }
+/* 第一卷照 1643 初版（扫描 01burr 逐处对过，_data/burroughs_dropcaps.json 记每篇各首字的种类，JS 按序套）：
+   T / I：花叶大字木刻（img/burroughs/v1-T.png、v1-I.png，1-2 与 2-3 处裁出），字本身隐去只留图；
+   f：花叶小框嵌字（v1-frame.png，2-14 的 H 框挖空中间方格），首字放进方格——中文页的首字一律用这个；
+   p：录入本标了首字、初版其实是普通段首（多是 VV＝W），改回同号正文。 */
+.burroughs-wrap.jb-print.jb-v1 .jb-dropcap { font-size: 1.5em; width: 5.05em; height: 5.05em; line-height: 1; font-style: normal;
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 0 0 .02em .02em;
+  margin: .1em .35em .1em 0; background: center / 100% 100% no-repeat; }
+.burroughs-wrap.jb-print.jb-v1 .jb-dropcap.jb-dc-f { background-image: url("{{ site.baseurl }}/img/burroughs/v1-frame.png"); }
+.burroughs-wrap.jb-print.jb-v1 .jb-dropcap.jb-dc-T { background-image: url("{{ site.baseurl }}/img/burroughs/v1-T.png"); color: transparent; }
+.burroughs-wrap.jb-print.jb-v1 .jb-dropcap.jb-dc-I { background-image: url("{{ site.baseurl }}/img/burroughs/v1-I.png"); color: transparent; }
+.burroughs-wrap.jb-print.jb-zh.jb-v1 .jb-dropcap { font-size: 1.7em; width: 4.45em; height: 4.45em; }
+/* 第二卷起：原书卷草花纹木刻框（第三卷 p.1 影像裁出，img/burroughs/initial-frame.png，中间印字的小方格已挖空），
+   首字放进正中方格；字号照原书小 T 恰好填满方格。框约六行高 */
+.burroughs-wrap.jb-print:not(.jb-v1) .jb-dropcap { font-size: 1.6em; width: 4.75em; height: 4.75em; line-height: 1;
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box; padding: 0 0 .04em .04em;
+  margin: .15em .35em .1em 0; border: 0; outline: 0;
+  background: url("{{ site.baseurl }}/img/burroughs/initial-frame.png") center / 100% 100% no-repeat; }
+/* 汉字满格，比拉丁大写字母显大：字号略小、框尺寸不变（1.6 × 4.75 = 1.42 × 5.35） */
+.burroughs-wrap.jb-print.jb-zh:not(.jb-v1) .jb-dropcap { font-size: 1.42em; width: 5.35em; height: 5.35em; }
 .burroughs-wrap.jb-print .jb-content > p:has(> .jb-dropcap) { text-indent: 0; }
 
 /* 页边条目号、纲目（1 / Obs. 2 / Quest. / Answ. / Use）：宽屏挂在左边空里，窄屏正体接排行首 */
@@ -529,6 +544,18 @@ layout: default
     if (pb) h.insertBefore(pb, h.firstChild);
     h.classList.add('jb-h-book');
     h.classList.remove('jb-h-it');
+  });
+  // 第一卷首字照 1643 初版：data-dc 每个字符对应本页一个首字（T/I 花叶大字、f 花框嵌字、p 普通段首）；中文页 T/I 也用花框
+  var dc = root.getAttribute('data-dc') || '';
+  if (dc) content.querySelectorAll('.jb-dropcap').forEach(function (d, i) {
+    var k = dc.charAt(i) || 'f';
+    if (k === 'p') {
+      var t = document.createTextNode(d.textContent.replace(/^\*?VV\*?$/, 'W'));
+      d.replaceWith(t);
+      return;
+    }
+    if (root.classList.contains('jb-zh') && (k === 'T' || k === 'I')) k = 'f';
+    d.classList.add('jb-dc-' + k);
   });
   // 中文首字：字包一层 .jb-dc-g，残损滤镜只上字、不上木刻框
   if (root.classList.contains('jb-zh')) content.querySelectorAll('.jb-dropcap').forEach(function (d) {
