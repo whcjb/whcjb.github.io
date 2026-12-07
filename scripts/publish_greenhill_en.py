@@ -12,6 +12,7 @@
 import argparse
 import collections
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -60,7 +61,7 @@ def about_en(f):
         'paged from 1. The commentary is divided here into passages of a few verses each, following the sections of the '
         'original where the transcription marks them; the fourth volume (chapters 20–29), which has no such divisions in '
         'the transcription, is divided at the verses it quotes. The marginal heads of the original (<i>Note 1</i>, '
-        '<i>Observ. 1</i> …) are shown as small tags. The errata lists, the tables of matters and of Scripture places, '
+        '<i>Observ. 1</i> …) are printed at the head of the paragraph, as in the original. The errata lists, the tables of matters and of Scripture places, '
         'and the booksellers’ advertisements are not included.</p>',
         f'<p><b>Illegible places.</b> The transcription is incomplete at {f["n"]} places: letters or words the keyers could not '
         'read from the film images, and the Greek and Hebrew, which they did not transcribe. They have been filled as follows.</p>',
@@ -142,11 +143,41 @@ BOOK = tcp_publish.Book(
                   '希腊文、希伯来文据 1649 年第二版胶片或重排本补出的，也列在表中，依据栏注明出处页。')
 
 
+# 照初版印本的版式落进 md（版式本身在 _layouts/greenhill-chapter.html 的 .gh-print）。
+# translate_greenhill.py 按段 md5 读缓存，md 一动该段就要重译：只动已译完的章，后面的章译完再放宽。
+PRINT_MD_UPTO = 27
+RE_GH_TEXT = re.compile(r'(<div class="gh-text" markdown="1">\n)(.*?)(\n</div>)', re.S)
+RE_VNO = re.compile(r'^((?:<span class="gh-pb"[^>]*></span>)?)\*(\d{1,2})\*(?= )', re.M)
+# 第四卷卷首书题（1658 p.1，v4 bim_0008 的 OCR 字高：AN／UPON THE 与正文大写同高，PROPHESY、EZEKIEL 约 3.7、3.5 倍）
+V4_TITLE = ('AN Exposition continued UPON THE PROPHESY OF EZEKIEL.\n{: .gh-h-c .gh-h-it}',
+            '<span class="gh-tl gh-tl-s">AN</span> <span class="gh-tl gh-tl-m">Exposition continued</span> '
+            '<span class="gh-tl gh-tl-s">UPON THE</span> <span class="gh-tl gh-tl-l">PROPHESY</span> '
+            '<span class="gh-tl gh-tl-s">OF</span> <span class="gh-tl gh-tl-xl">EZEKIEL.</span>\n{: .gh-h-c .gh-h-book}')
+
+
+def print_md(apply):
+    """第四卷段前经文的节号（`*2* Then came…`）→ `.gh-vno`（印本挂在左边空里）；第四卷卷首书题分行定字号。幂等。"""
+    n = 0
+    for f in sorted(tc.ROOT.joinpath('greenhill', 'ezekiel').glob('*-*.md')):
+        m = re.match(r'(\d+)-\d+$', f.stem)
+        if not m or int(m.group(1)) > PRINT_MD_UPTO:
+            continue
+        t0 = f.read_text(encoding='utf-8')
+        t = RE_GH_TEXT.sub(lambda g: g[1] + RE_VNO.sub(r'\1<span class="gh-vno">\2</span>', g[2]) + g[3], t0)
+        t = t.replace(*V4_TITLE)
+        if t != t0:
+            n += 1
+            if apply:
+                f.write_text(t, encoding='utf-8')
+    print(f'印本版式落 md：{n} 篇（第 1–{PRINT_MD_UPTO} 章）', file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
     BOOK.publish(a.apply)
+    print_md(a.apply)
 
 
 if __name__ == '__main__':
