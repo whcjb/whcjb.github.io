@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol2-dedication/"
 prev_label: "Vol. II · The Epistle Dedicatory"
 next_url: "/greenhill/ezekiel/vol3-dedication/"
 next_label: "Vol. III · The Epistle Dedicatory"
+zh_url: "/greenhill/ezekiel/zh/vol3-title/"
 ---
 
 <span class="gh-pb" data-facs="1"></span>

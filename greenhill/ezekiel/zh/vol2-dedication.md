@@ -7,8 +7,8 @@ subtitle: "第 6–13 章 · 1649"
 date: 2026-12-05 10:18
 prev_url: "/greenhill/ezekiel/zh/vol2-title/"
 prev_label: "第二卷 · 书名页"
-next_url: "/greenhill/ezekiel/zh/vol3-dedication/"
-next_label: "第三卷 · 献辞"
+next_url: "/greenhill/ezekiel/zh/vol3-title/"
+next_label: "第三卷 · 书名页"
 en_url: "/greenhill/ezekiel/vol2-dedication/"
 zh: true
 ---
