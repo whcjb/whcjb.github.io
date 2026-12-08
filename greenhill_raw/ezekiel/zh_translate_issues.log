@@ -324,3 +324,5 @@
   RAW: '珂: Ezekiel 30:13 和合本: "主耶和华如此说：我必毁灭偶像，使挪弗的神像不再有；……" So heading: 我必毁灭偶像。'
 [31-10#81·first] 模型自语 This is likely a subheading phrase. Full verse；漏译的英文词 Ezekiel、Output
   RAW: '氪 Ezekiel 31:18 和合本: "……法老和他的群众都是如此。这是主耶和华说的。" This is likely a subheading phrase. Full verse: "论荣耀和高大，伊甸的树木中有哪一棵能比你呢？然而你要与伊甸的树木一同被拉下，到阴府去，在未受割礼的人中，和被杀的人一同躺卧。法老和他的群众都是如此。这是主耶和华说的。"\n\nOutput: ⟦1⟧法老和他的群众都是如此。这是主耶和华说的。⟦2⟧'
+[32-1#30·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezek
+  RAW: '洗手The heading phrase from Ezekiel 32:2 in 和合本: "你如同海中的大鱼" — 和合本 Ezek 32:2: "你从前在列国中，如同少壮狮子；然而你像海中的大鱼，你冲出江河，用爪搅动诸水，使江河浑浊。" So "你像海中的大鱼".'
