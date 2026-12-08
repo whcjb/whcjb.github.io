@@ -406,3 +406,5 @@
   RAW: '塞'
 [47-1#27·first] 占位符不符 ['1'] → []；疑似截断（原文 1128 字符，译文汉字 1）
   RAW: '数: 2'
+[47-6#47·first] 漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '抄</reasoning_effort>'
