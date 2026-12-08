@@ -7,8 +7,8 @@ subtitle: "第 4–7 章 · 1650"
 date: 2026-12-08 15:09
 prev_url: "/burroughs/hosea/zh/vol2-title/"
 prev_label: "第二卷 · 书名页"
-next_url: "/burroughs/hosea/zh/1-1/"
-next_label: "何西阿书 1:1–2 · 第一讲"
+next_url: "/burroughs/hosea/zh/vol3-title/"
+next_label: "第三卷 · 书名页"
 en_url: "/burroughs/hosea/vol2-to-the-reader/"
 zh: true
 ---
