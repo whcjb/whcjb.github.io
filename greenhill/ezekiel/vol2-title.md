@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/prolegomena/"
 prev_label: "The Antiquity, Scope and Parts of this Prophecy"
 next_url: "/greenhill/ezekiel/vol2-dedication/"
 next_label: "Vol. II · The Epistle Dedicatory"
+zh_url: "/greenhill/ezekiel/zh/vol2-title/"
 ---
 
 <span class="gh-pb" data-facs="1"></span>

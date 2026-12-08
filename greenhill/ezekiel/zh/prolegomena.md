@@ -7,8 +7,8 @@ subtitle: "全书总论（第一卷，1645）"
 date: 2026-12-05 03:52
 prev_url: "/greenhill/ezekiel/zh/vol1-introduction/"
 prev_label: "第一卷 · 全书引言"
-next_url: "/greenhill/ezekiel/zh/vol2-dedication/"
-next_label: "第二卷 · 献辞"
+next_url: "/greenhill/ezekiel/zh/vol2-title/"
+next_label: "第二卷 · 书名页"
 en_url: "/greenhill/ezekiel/prolegomena/"
 zh: true
 ---
