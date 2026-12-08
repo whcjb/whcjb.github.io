@@ -472,9 +472,9 @@ layout: default
     if (f && f.tagName === 'EM' && p.firstChild === f && /^\d+$/.test(f.textContent.trim())) f.classList.add('gh-vno');
   });
   // 「First, Observe;」之外还有倒装「Observe, First.」、光秃「Observe,」「Again Observe,」（第五卷约 20 处）
-  var obsRe = /^(?:(?:[A-Z][a-z]+[,;]?|We may also here)\s+)?Observ[a-z.]*(?:[,;]?\s*(?:[A-Z][a-z]+|hence))?\s*[;:,.]?$|^(?:(?:第[一二三四五六七八九十]+|首先|其次|再次|再者|又|最后)[，,、]?\s*(?:请|要|可)?(?:注意|观察|看)|(?:注意|观察)(?:[，,、]\s*(?:第[一二三四五六七八九十]+|其[一二三四五六七八九十]+|首先|其次|再次|最后))?)[：:；;。，,]?$/;
+  var obsRe = /^(?:(?:[A-Z][a-z]+[,;]?|We may also here)\s+)?[Oo]bserv[a-z.]*(?:[,;]?\s*(?:[A-Z][a-z]+|hence))?\s*[;:,.]?$|^(?:(?:第[一二三四五六七八九十]+|首先|其次|再次|再者|又|最后)[，,、]?\s*(?:请|要|可)?(?:注意|观察|看)|(?:注意|观察)(?:[，,、]\s*(?:第[一二三四五六七八九十]+|其[一二三四五六七八九十]+|首先|其次|再次|最后))?)[：:；;。，,]?$/;
   root.querySelectorAll('.gh-content > p').forEach(function (p) {
-    if (obsRe.test(p.textContent.trim())) {
+    if (p.classList.contains('gh-obs') || obsRe.test(p.textContent.trim())) {   // 中文页由发布脚本按英文同位块挂好
       p.classList.add('gh-obs');
       var n = p.nextElementSibling;
       if (n && n.tagName === 'P' && n.children.length >= 1) {

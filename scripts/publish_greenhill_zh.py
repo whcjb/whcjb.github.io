@@ -165,6 +165,23 @@ def print_md(body, ch):
     return V4_TITLE[0].sub(V4_TITLE[1], body)
 
 
+# 第五卷「First, Observe;」小标题：中译措辞千变（第二，当观察：／第一，可以看出：），按英文同位块认，
+# 给中文块挂 .gh-obs（layout JS 据此再给下一段教义挂 .gh-doct）。英文判据与 layout 里 obsRe 的英文支一致。
+RE_OBS_EN = re.compile(r'^(?:(?:[A-Z][a-z]+[,;]?|We may also here)\s+)?[Oo]bserv[a-z.]*'
+                       r'(?:[,;]?\s*(?:[A-Z][a-z]+|hence))?\s*[;:,.]?$')
+
+
+def mark_obs(raw: str, slug: str) -> str:
+    import translate_greenhill as G
+    zh = [b for b in raw.split('\n\n') if b.strip()]
+    en = G.units_of(slug)
+    for i, (_, e) in enumerate(en):
+        t = re.sub(r'<[^>]+>|\*', '', e).strip()
+        if len(t) < 40 and RE_OBS_EN.match(t) and '{: .gh-obs}' not in zh[i]:
+            zh[i] = zh[i].rstrip() + '\n{: .gh-obs}'
+    return '\n\n'.join(zh)
+
+
 def main():
     pages = P.BOOK.build_pages()
     done = {p.stem for p in ZH_RAW.glob('*.md')} if ZH_RAW.exists() else set()
@@ -191,7 +208,7 @@ def main():
         fm += [f'en_url: "/greenhill/ezekiel/{slug}/"', 'zh: true', '---']
         raw = (ZH_RAW / f'{slug}.md').read_text(encoding='utf-8')
         check_blocks(slug, raw)
-        body = clean(raw)
+        body = clean(mark_obs(raw, slug))
         body = sect_names.annotate(body, (EN / f'{slug}.md').read_text(encoding='utf-8'), 'gh-orig')
         body = orig_dedupe(body)
         body = print_md(body, pg.get('ch', 0))
