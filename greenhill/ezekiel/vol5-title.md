@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol4-dedication/"
 prev_label: "Vol. IV · The Epistle Dedicatory"
 next_url: "/greenhill/ezekiel/vol5-to-the-reader/"
 next_label: "Vol. V · To the Christian Reader"
+zh_url: "/greenhill/ezekiel/zh/vol5-title/"
 ---
 
 <span class="gh-pb" data-facs="1"></span>
