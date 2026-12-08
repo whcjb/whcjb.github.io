@@ -370,3 +370,7 @@
   RAW: '<document><译文>1. 神提出一问。</document></译文>'
 [37-1#105·first] 模型自语 I don't recognize this；占位符不符 ['1'] → []；译文无汉字
   RAW: "I don't recognize this - it isn't a published Claude model."
+[37-15#4·first] 漏译的英文词 Ezekiel
+  RAW: '冠 Ezekiel 37:17 和合本: "你要使这两根接连为一，在你手中成为一根。"'
+[37-15#50·first] 模型自语 The verse box quotes only partial；占位符不符 ['1', '2', '3', '4'] → []；漏译的英文词 Actually、Keep、Rule、copy、here；起稿残留（→）
+  RAW: '过。和合本以西结书37:21：“主耶和华如此说：我要将以色列人从他们所到的各国收取，又从四围招聚他们，引导他们归回本地。” The verse box quotes only partial: "Behold, I will take the children of Israel from among the Heathen whither they be gone." Use corresponding: 我要将以色列人从他们所到的各国收取。"Behold" — 和合本 has no 看哪 here... Actually 和合本: "你要对他们说，主耶和华如此说：我要将以色列人从他们所到的各国收取……" Keep 我要将以色列人从他们所到的各国收取. Maybe add "看哪"? Rule: copy 和合本. I\'ll omit.\n\nVers. 21 → 第 21 节.'
