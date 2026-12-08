@@ -390,3 +390,5 @@
   RAW: '之后，你就可以在`curl`里自由用`-F`了。'
 [40-1#167·first] 模型自语 You are Claude Code, Anthropic's official CLI for Claude
   RAW: '珍 You are Claude Code, Anthropic\'s official CLI for Claude.\n\nNote: this text appears to be from a different book (Lightfoot? "Temple Service") but translate anyway.'
+[42-15#1·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、Translate、heading；起稿残留（→）
+  RAW: '洲：Ezekiel 42:15-20 heading. Translate "Vers. 15, 16, 17, 18, 19, 20." → 第 15、16、17、18、19、20 节。'
