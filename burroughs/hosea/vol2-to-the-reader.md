@@ -9,6 +9,7 @@ prev_url: "/burroughs/hosea/vol2-title/"
 prev_label: "Vol. II · Title Page"
 next_url: "/burroughs/hosea/vol3-title/"
 next_label: "Vol. III · Title Page"
+zh_url: "/burroughs/hosea/zh/vol2-to-the-reader/"
 ---
 
 ### <span class="jb-pb" data-facs="2"></span><span class="jb-pb" data-facs="2"></span>To the READER.
