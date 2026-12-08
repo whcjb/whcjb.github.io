@@ -26,7 +26,8 @@ layout: default
 {%- if page.chapter and page.title contains ":" -%}{%- assign gh_print = true -%}{%- endif -%}
 {%- assign gh_ch = page.chapter | plus: 0 -%}
 {%- if gh_ch <= 5 %}{% assign gh_vol = 1 %}{% elsif gh_ch <= 13 %}{% assign gh_vol = 2 %}{% elsif gh_ch <= 19 %}{% assign gh_vol = 3 %}{% elsif gh_ch <= 29 %}{% assign gh_vol = 4 %}{% else %}{% assign gh_vol = 5 %}{% endif -%}
-<div class="container greenhill-wrap{% if page.zh %} gh-zh{% endif %}{% if gh_print %} gh-print gh-v{{ gh_vol }}{% endif %}" style="padding-top: 70px;">
+{%- assign gh_dc_key = page.name | remove: ".md" -%}
+<div class="container greenhill-wrap{% if page.zh %} gh-zh{% endif %}{% if gh_print %} gh-print gh-v{{ gh_vol }}{% endif %}"{% if gh_print and site.data.greenhill_dropcaps[gh_dc_key] %} data-dc-img="{{ site.baseurl }}/img/greenhill/dc/{{ site.data.greenhill_dropcaps[gh_dc_key].img }}.png" data-dc-lines="{{ site.data.greenhill_dropcaps[gh_dc_key].lines }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -409,10 +410,17 @@ layout: default
 .greenhill-wrap.gh-print .gh-item.gh-lv3 { padding-left: 5.2em; text-indent: -1.3em; }
 .greenhill-wrap.gh-print .gh-item.gh-lv4 { padding-left: 6.8em; text-indent: -1.3em; }
 .greenhill-wrap.gh-print .gh-content > p.gh-num { text-indent: 1em; }
-/* 花饰首字：占四行，木刻框；其后字母大写已在录入本 */
-.greenhill-wrap.gh-print .gh-dropcap { font-family: inherit; font-size: 4.4em; line-height: .82; color: #1b1a17;
-  margin: .06em .14em 0 0; padding: .1em .12em .02em; border: 2px solid #1b1a17; outline: 1px solid #1b1a17; outline-offset: -5px;
-  background: repeating-linear-gradient(45deg, #fff 0 3px, #eeebe4 3px 4px); }
+/* 首字照原书（各卷证人扫描逐处对过，2026-12-08）：
+   普通段首：两行高的正体大写，无框无底纹（原书绝大多数如此）；
+   章首花叶木刻：_data/greenhill_dropcaps.json 记哪几篇、用哪块（img/greenhill/dc/<篇>.png，从证人扫描裁出）、原书占几行，JS 套 .gh-dc-w。
+   尺寸照原书「木刻高 ÷ 正文大写高」换算：原书行距约 1.65 个大写高，本页大写 .676em，故原书一行 ≈ 1.12em（--dcs＝行数）。
+   中文页：木刻正中垫一方白格嵌汉字（同期印本的嵌字木框做法），普通段首照英文两行高。 */
+.greenhill-wrap.gh-print .gh-dropcap { font-family: inherit; font-size: 2.65em; line-height: .78; color: #1b1a17; font-style: normal;
+  margin: .03em .06em 0 0; padding: 0; border: 0; outline: 0; background: none; }
+.greenhill-wrap.gh-print .gh-dropcap.gh-dc-w { box-sizing: border-box; font-size: calc(var(--dcs) * .52em); width: 2.155em; height: 2.155em;
+  display: flex; align-items: center; justify-content: center; float: left;
+  line-height: 1; color: transparent; margin: .12em .32em .08em 0; mix-blend-mode: multiply;
+  background: var(--dci) center / 100% 100% no-repeat; }
 .greenhill-wrap.gh-print .gh-content > p:has(> .gh-dropcap) { text-indent: 0; }
 /* 第五卷：「First, Observe;」另行缩进，其下教义整段斜体悬挂，前后各空一行 */
 .greenhill-wrap.gh-print.gh-v5 .gh-content:where(:not(.cmp-calvin)) > p:where(:not([class])) { text-indent: 2em; }
@@ -437,6 +445,12 @@ layout: default
 .greenhill-wrap.gh-print.gh-zh .gh-content .footnotes {
   font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
   font-synthesis-style: none; }
+/* 中文首字：普通段首两行高（汉字字面比拉丁大写高，字号小一些）；章首木刻正中垫白格、细墨线框，汉字约占木刻四成 */
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap { font-size: 2.05em; line-height: 1; margin: .03em .08em 0 0; }
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap.gh-dc-w { color: #1b1a17; font-size: calc(var(--dcs) * .47em); width: 2.383em; height: 2.383em;
+  margin: .1em .28em .07em 0; padding: 0 0 .04em;
+  background: linear-gradient(#fff, #fff) center / 52% 52% no-repeat, linear-gradient(#1b1a17, #1b1a17) center / 55% 55% no-repeat,
+    var(--dci) center / 100% 100% no-repeat; }
 </style>
 {% if gh_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
 {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
@@ -446,6 +460,13 @@ layout: default
 (function () {
   var root = document.querySelector('.greenhill-wrap.gh-print');
   if (!root) return;
+  // 章首花叶木刻（_data/greenhill_dropcaps.json）：只套本篇第一个首字
+  var dcImg = root.getAttribute('data-dc-img'), dc0 = root.querySelector('.gh-content .gh-dropcap');
+  if (dcImg && dc0) {
+    dc0.classList.add('gh-dc-w');
+    dc0.style.setProperty('--dci', 'url("' + dcImg + '")');
+    dc0.style.setProperty('--dcs', root.getAttribute('data-dc-lines') * 1.12);
+  }
   root.querySelectorAll('.gh-content .gh-text p').forEach(function (p) {
     var f = p.firstElementChild;
     if (f && f.tagName === 'EM' && p.firstChild === f && /^\d+$/.test(f.textContent.trim())) f.classList.add('gh-vno');
