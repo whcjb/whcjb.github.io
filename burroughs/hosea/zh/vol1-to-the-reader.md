@@ -7,8 +7,8 @@ subtitle: "第 1–3 章 · 1652"
 date: 2026-12-08 15:07
 prev_url: "/burroughs/hosea/zh/vol1-title/"
 prev_label: "第一卷 · 书名页"
-next_url: "/burroughs/hosea/zh/1-1/"
-next_label: "何西阿书 1:1–2 · 第一讲"
+next_url: "/burroughs/hosea/zh/vol2-title/"
+next_label: "第二卷 · 书名页"
 en_url: "/burroughs/hosea/vol1-to-the-reader/"
 zh: true
 ---
