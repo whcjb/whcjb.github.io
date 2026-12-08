@@ -364,3 +364,9 @@
   RAW: '凡: Ezek 36:33 context: "the cities shall be inhabited, and the wastes shall be builded."'
 [36-33#9·first] 占位符不符 ['1', '2', '3'] → []
   RAW: '的。'
+[37-1#7·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、reasoning；残留标签 <reasoning_effort>
+  RAW: '迪恩 Tom Dean\n\nThe chapter summary for Ezekiel 37.\n\n<reasoning_effort>10</reasoning_effort>'
+[37-1#34·first] 漏译的英文词 document；残留标签 </document>
+  RAW: '<document><译文>1. 神提出一问。</document></译文>'
+[37-1#105·first] 模型自语 I don't recognize this；占位符不符 ['1'] → []；译文无汉字
+  RAW: "I don't recognize this - it isn't a published Claude model."
