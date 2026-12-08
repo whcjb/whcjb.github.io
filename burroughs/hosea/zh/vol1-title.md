@@ -5,8 +5,8 @@ book_name: "巴罗夫《何西阿书讲解》"
 title: "第一卷 · 书名页"
 subtitle: "第 1–3 章 · 1652"
 date: 2026-12-08 15:06
-next_url: "/burroughs/hosea/zh/1-1/"
-next_label: "何西阿书 1:1–2 · 第一讲"
+next_url: "/burroughs/hosea/zh/vol1-to-the-reader/"
+next_label: "第一卷 · 致读者"
 en_url: "/burroughs/hosea/vol1-title/"
 zh: true
 ---
