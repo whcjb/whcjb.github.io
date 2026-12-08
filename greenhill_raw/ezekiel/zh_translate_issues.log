@@ -328,3 +328,11 @@
   RAW: '洗手The heading phrase from Ezekiel 32:2 in 和合本: "你如同海中的大鱼" — 和合本 Ezek 32:2: "你从前在列国中，如同少壮狮子；然而你像海中的大鱼，你冲出江河，用爪搅动诸水，使江河浑浊。" So "你像海中的大鱼".'
 [32-11#4·first] 漏译的英文词 Ezek
   RAW: '经文 Ezek 32:13 和合本：“我必从埃及多水旁除灭所有的走兽；人脚牲畜蹄必不再搅浑这水。”'
+[33-1#10·first] 模型自语 This is likely Ezekiel chapter；占位符不符 ['1', '2'] → []；漏译的英文词 fine、then、verses
+  RAW: '露pp翻页。This is likely Ezekiel chapter 33? Renewal of call (watchman) verses 1-9, then 10-20... "to the 21" fine.'
+[33-1#46·first] 疑似截断（原文 347 字符，译文汉字 1）
+  RAW: '凡'
+[33-1#47·first] 漏译的英文词 translation；残留标签 <translation>
+  RAW: '结束\n\n<translation>⟦1⟧第 7、8、9 节。\n⟦2⟧</translation>'
+[33-1#90·first] 占位符不符 ['1'] → []；疑似截断（原文 1701 字符，译文汉字 26）
+  RAW: '这段译文无法在此继续输出。如有其他段落需要翻译，请发给我。'
