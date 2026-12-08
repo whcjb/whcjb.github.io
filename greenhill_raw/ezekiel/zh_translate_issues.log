@@ -314,3 +314,7 @@
   RAW: '恩\n\nEzekiel 28:24 和合本: "对以色列家必不再有刺人的荆棘，伤人的蒺藜，就是四围恨恶他们的。" The heading phrase "Unto the house of Israel" → "对以色列家".'
 [29-8#34·first] 模型自语 This is a subheading. Heb；漏译的英文词 Heb、Output、The
   RAW: '言中，以西结书29:12：“我必使埃及地在荒凉的国中成为荒凉”. This is a subheading. Heb "in the midst of countries desolate" — 和合本 "在荒凉的国中". The *12* is verse number italic. Output: ⟦1⟧*12* 在荒凉的国中，⟦2⟧'
+[29-17#27·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、Heading
+  RAW: '决Ezekiel 29:19 和合本: "看哪，我要将埃及地赐给巴比伦王尼布甲尼撒，他必掳掠埃及群众，抢夺其中所有的，夺取其中所有的，这就可以作他军兵的工价。" Spoil her spoil = 抢夺其中所有的; take her prey = 夺取其中所有的. Heading: 夺取其中所有的。'
+[29-17#42·first] 占位符不符 ['1'] → []；疑似截断（原文 2417 字符，译文汉字 56）
+  RAW: '这段译文被中途截断，我无法再次输出或改写同一段内容。\n\n如果需要，你可以把这段拆成更短的几部分分别发来，或者换下一段继续翻译。'
