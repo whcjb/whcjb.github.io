@@ -9,6 +9,7 @@ prev_url: "/greenhill/ezekiel/vol5-title/"
 prev_label: "Vol. V · Title Page"
 next_url: "/greenhill/ezekiel/1-1/"
 next_label: "1:1–3"
+zh_url: "/greenhill/ezekiel/zh/vol5-to-the-reader/"
 ---
 
 ### <span class="gh-pb" data-facs="2"></span><span class="gh-pb" data-facs="2"></span>TO THE Christian Reader. AND Especially to those, who helped on and countenanced THE EXPOSITORIE-WOORK.

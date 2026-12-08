@@ -7,8 +7,8 @@ subtitle: "第 20–29 章 · 1658"
 date: 2026-12-06 06:07
 prev_url: "/greenhill/ezekiel/zh/vol3-dedication/"
 prev_label: "第三卷 · 献辞"
-next_url: "/greenhill/ezekiel/zh/1-1/"
-next_label: "以西结书 1:1–3"
+next_url: "/greenhill/ezekiel/zh/vol5-to-the-reader/"
+next_label: "第五卷 · 致基督徒读者"
 en_url: "/greenhill/ezekiel/vol4-dedication/"
 zh: true
 ---
