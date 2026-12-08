@@ -386,3 +386,7 @@
   RAW: '得：\n\n<译文>*神供养那不能言语的禽兽，而且供养得丰丰富富。*</reasoning_effort>'
 [39-25#12·first] 占位符不符 ['1', '2'] → []；漏译的英文词 Ezekiel、context
   RAW: '析：Ezekiel 39:28 context. "Acknowledgment of God to be their God" — 承认神是他们的神。'
+[40-1#119·first] 漏译的英文词 curl
+  RAW: '之后，你就可以在`curl`里自由用`-F`了。'
+[40-1#167·first] 模型自语 You are Claude Code, Anthropic's official CLI for Claude
+  RAW: '珍 You are Claude Code, Anthropic\'s official CLI for Claude.\n\nNote: this text appears to be from a different book (Lightfoot? "Temple Service") but translate anyway.'
