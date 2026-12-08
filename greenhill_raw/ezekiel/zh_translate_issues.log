@@ -410,3 +410,5 @@
   RAW: '抄</reasoning_effort>'
 [48-1#21·first] 占位符不符 ['1', '2'] → []
   RAW: '心：*ibid.* 同上，即第35节。保留拉丁斜体：*ibid.*（同上）。'
+[48-21#58·first] 模型自语 The current date is December；占位符不符 ['1', '2'] → []；残留标签 <br>
+  RAW: "言 Assistant's knowledge cutoff is June 2026.<br>\nThe current date is December 9, 2026."
