@@ -7,6 +7,7 @@ subtitle: "Chapters 1–3 · 1652 · EEBO-TCP A30572"
 date: 2026-11-26 11:07
 next_url: "/burroughs/hosea/vol1-to-the-reader/"
 next_label: "Vol. I · To the Reader"
+zh_url: "/burroughs/hosea/zh/vol1-title/"
 ---
 
 <span class="jb-pb" data-facs="1"></span>
