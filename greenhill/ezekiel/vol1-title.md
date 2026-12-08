@@ -7,6 +7,7 @@ subtitle: "Chapters 1–5 · 1645 · EEBO-TCP A85666"
 date: 2026-11-24 17:32
 next_url: "/greenhill/ezekiel/vol1-dedication/"
 next_label: "Vol. I · The Epistle Dedicatory"
+zh_url: "/greenhill/ezekiel/zh/vol1-title/"
 ---
 
 <span class="gh-pb" data-facs="1"></span>

@@ -5,6 +5,8 @@ book_name: "格林希尔《以西结书释义》"
 title: "第一卷 · 献辞"
 subtitle: "第 1–5 章 · 1645"
 date: 2026-12-05 03:35
+prev_url: "/greenhill/ezekiel/zh/vol1-title/"
+prev_label: "第一卷 · 书名页"
 next_url: "/greenhill/ezekiel/zh/vol1-well-willers/"
 next_label: "第一卷 · 致一切爱慕真理的人"
 en_url: "/greenhill/ezekiel/vol1-dedication/"
