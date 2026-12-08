@@ -312,3 +312,5 @@
   RAW: '一定会记得这个日期。'
 [28-20#43·first] 占位符不符 ['1', '2', '3'] → []；漏译的英文词 Ezekiel；起稿残留（→）
   RAW: '恩\n\nEzekiel 28:24 和合本: "对以色列家必不再有刺人的荆棘，伤人的蒺藜，就是四围恨恶他们的。" The heading phrase "Unto the house of Israel" → "对以色列家".'
+[29-8#34·first] 模型自语 This is a subheading. Heb；漏译的英文词 Heb、Output、The
+  RAW: '言中，以西结书29:12：“我必使埃及地在荒凉的国中成为荒凉”. This is a subheading. Heb "in the midst of countries desolate" — 和合本 "在荒凉的国中". The *12* is verse number italic. Output: ⟦1⟧*12* 在荒凉的国中，⟦2⟧'
