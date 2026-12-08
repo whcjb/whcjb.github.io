@@ -360,3 +360,7 @@
   RAW: '彩䗄 nothing. Ezekiel 36:25, 29, 33.'
 [36-21#199·first] 疑似截断（原文 853 字符，译文汉字 14）
   RAW: '<译文>抱歉，这一段我这次无法继续翻译。</译文>'
+[36-33#6·first] 模型自语 the cities shall be inhabited, and the wastes shall be build；占位符不符 ['1', '2'] → []；漏译的英文词 Ezek、context
+  RAW: '凡: Ezek 36:33 context: "the cities shall be inhabited, and the wastes shall be builded."'
+[36-33#9·first] 占位符不符 ['1', '2', '3'] → []
+  RAW: '的。'
