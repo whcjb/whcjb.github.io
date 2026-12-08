@@ -344,3 +344,7 @@
   RAW: '使用中文回答。'
 [34-7#58·first] 占位符不符 ['1', '2', '3', '4', '5', '6'] → ['4', '5']；起稿残留（→）
   RAW: '眼s 34:12 和合本："牧人在羊群四散的日子怎样寻找他的羊，我必照样寻找我的羊。我必从密云黑暗的日子散到各处救回他们来。"\nText given: "As a shepherd seeketh out his flock in the day that he is among his sheep that are scattered; so will I seek, &c." So: 牧人在羊群四散的日子怎样寻找他的羊，我必照样寻找⟦4⟧……⟦5⟧. &c. → …… placed between placeholders.\n\n"Vers. 12." → 第 12 节.'
+[34-17#32·first] 模型自语 The whole is italic；残留标签 <br>
+  RAW: '看<br>The whole is italic — one pair.\n\n<br>'
+[34-17#36·first] 疑似截断（原文 843 字符，译文汉字 51）
+  RAW: '抱歉，上一次的输出被中断，我无法在这里重新给出这段译文。如需继续，可以换一段文本，或把这段拆成更短的部分重新提交。'
