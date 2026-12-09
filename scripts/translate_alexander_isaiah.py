@@ -42,6 +42,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import translate_filibi as tf   # noqa: E402  复用 CLI/缓存
+import translate_alexander_matthew as A   # noqa: E402  只借判据：take_tagged / restore_greek / structural_diff
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'alexander' / 'isaiah'
@@ -73,7 +74,7 @@ SYSTEM = (
     "句子长、层次多、用词精确而克制。译文要沉稳、准确、读得懂，"
     "不可译成佶屈聱牙的欧化长句，也不可冲淡成白话通俗读物。\n"
     "严格规则：\n"
-    "1. 只输出译文，不加任何说明，不重复原文，不要前言、解释或译注\n"
+    "1. 把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃；译文里不加任何说明，不重复原文，不要前言、解释或译注\n"
     "2. **星号 `*` 是全书的命根子**：斜体标出的是亚历山大自己对希伯来原文的"
     "译文（原书不另设经文框，斜体就是经文）。必须逐一保留 `*` 标记，"
     "数量与位置都与原文对应——斜体开合各算一个。切不可多加或漏掉\n"
@@ -257,6 +258,65 @@ CHATTY_RE = re.compile(
     r'as an ai|i (?:cannot|can\'t|don\'t see)|please provide)', re.I)
 
 
+# 严重问题：推敲话、思考标签、草稿（→）、拒译、截断、怪字符、希腊词走样。2026-12-09 全书抽查，
+# 这几类 68 段都随旧闸上了线（9:9 只剩「这次翻译中途被中断」、51:23「Actually, Better, Chinese」）——
+# 旧闸只查斜体与漏译，且重试一次仍不合格也照收。判据借 alexander 系（共用一套、随它维护），
+# 不借其中两条：漏译（本书人名常写「亨德森〔Henderson〕」，会误报）、重复句（原文自己重复，55:9）；
+# 漏译只认常用英语词（Translate / Fine / Draft…），拆词认带音标字母（「Morgenröthe」不再切出 the）。
+# 回归：1,664 段缓存报出 68 段，逐段核过全是坏译文，0 误报。
+_SEVERE_SKIP = ('漏译的英文词', '同一句出现两次', '斜体')
+
+
+def _stray_common(zh: str):
+    out = []
+    for m in A.STRAY_EN.finditer(zh):
+        s, e = m.start(), m.end()
+        if zh.count('*', 0, s) % 2 == 1:
+            continue
+        if re.search(r'[A-Za-zÀ-ɏ]\s*$', zh[:s]) or re.match(r'\s*[A-Za-zÀ-ɏ]', zh[e:]):
+            continue
+        w = m.group(0)
+        if w.lower() in A.EN_COMMON or w.lower() in A.EN_FUNC:
+            out.append(w)
+    return sorted(set(out))
+
+
+# 整句英文推敲话（「Hmm, keep the Latin.」）：上面那条跳过「两边都是英文」的词（当英文引文放行），抓不到。
+# 连着 ≥2 个英文词、原文里没有这个词串、且含常用英语词才报；拉丁引文、英文书名照录在原文里，放行。
+RE_EN_RUN2 = re.compile(r"[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ'’]*(?:[ ,.;:!?-]+[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ'’]*)+")
+
+
+def _wseq(s: str) -> str:
+    """只比词序列（去标点、撇号、斜体星号）：原文 `'non morabimur in his, *quae…` 与译文「non morabimur in his, quae…」算同一串。"""
+    return ' ' + ' '.join(re.findall(r'[a-zà-ɏ0-9]+', s.lower())) + ' '
+
+
+def _english_runs(en: str, zh: str):
+    out = []
+    for m in RE_EN_RUN2.finditer(re.sub(r'\*', ' ', zh)):
+        run = m.group(0)
+        ws = re.findall(r"[A-Za-z']+", run.lower())
+        if any(w in A.EN_COMMON or w in A.EN_FUNC for w in ws) and _wseq(run) not in _wseq(en):
+            out.append(run.strip()[:40])
+    return out
+
+
+def severe_diff(en: str, zh: str) -> str:
+    """返回严重问题说明；空字符串表示没有。严重问题的译文不进缓存、不发布。"""
+    problems = [p for p in A.structural_diff(en, zh).split('；') if p and not p.startswith(_SEVERE_SKIP)]
+    w = _stray_common(zh)
+    if w:
+        problems.append('漏译的英语词 ' + '、'.join(w[:5]))
+    runs = _english_runs(en, zh)
+    if runs:
+        problems.append('夹着英文句子 ' + runs[0])
+    return '；'.join(problems)
+
+
+class SevereTranslation(Exception):
+    pass
+
+
 def structural_diff(en: str, zh: str) -> str:
     """返回结构性差异说明；空字符串表示通过。只查**可机验**的硬结构。"""
     problems = []
@@ -284,6 +344,7 @@ def structural_diff(en: str, zh: str) -> str:
         problems.append(short)
     if re.search(r'[A-Za-z]', en) and not re.search(r'[一-鿿]', zh) and len(en) > 40:
         problems.append('译文无汉字')
+    problems += [p for p in severe_diff(en, zh).split('；') if p and p not in problems]   # 截断、拒译两边都查，去重
     return '；'.join(problems)
 
 
@@ -312,48 +373,66 @@ def stray_english(zh: str):
     return out
 
 
+STRUCT_RETRIES = 3
+
+
 def translate_one(text: str, resume: bool, label: str = '') -> str:
     """带缓存 + 结构校验的单段翻译。key = 段落 md5。
 
-    校验不过就重译一次（把问题点明写进 prompt）。仍不过则保留译文但记账到
-    zh_translate_issues.log —— 不静默吞掉，也不因一段卡死整篇。
-    缓存命中的旧译文同样过校验，早先跑出来的坏译文会自动重译。
+    缓存：没有严重问题（severe_diff）就照用；只差斜体对数、人名未括注这类轻微问题的旧译不重译
+    （旧版遇轻微问题每次 --resume 都整段重译，人名误报多，白花钱还可能把好译文换掉）。
+    新译：译文装进 <译文> 标签只取标签内；不合格重译至多 STRUCT_RETRIES 次，取第一个全合格的，
+    否则取只剩轻微问题的那版并记账；**全是严重问题就不进缓存、抛 SevereTranslation 整批停**
+    （旧版重试一次不合格也照收，拒译、推敲话因此上线，2026-12-09）。
     """
     key = tf.md5key('ALEX_ISA::' + text)
     f = CACHE / f'{key}.txt'
     if resume and f.exists() and f.stat().st_size > 0:
         cached = f.read_text(encoding='utf-8')
-        if not structural_diff(text, cached):
+        sev = severe_diff(text, cached)
+        if not sev:
             return cached
-        print(f'    [cache-reject] {label}: {structural_diff(text, cached)[:90]}',
-              flush=True)
+        print(f'    [cache-reject] {label}: {sev[:90]}', flush=True)
 
     base = ("把下面这段亚历山大《以赛亚书注释》的英文译成简体中文。"
             "整段通读后再译，保证上下文连贯；逐一保留 `*` 斜体标记；"
-            "只输出译文。\n\n")
-    out = re.sub(r'<<<[^>]*>>>', '',
-                 tf.call_claude(base + text, timeout=600, label=label)).strip()
+            "把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
 
+    def call(prompt, lab):
+        raw = tf.call_claude(prompt + text, timeout=600, label=lab)
+        return A.restore_greek(re.sub(r'<<<[^>]*>>>', '', A.take_tagged(raw)).strip(), text), raw
+
+    out, raw = call(base, label)
     diff = structural_diff(text, out)
     if diff:
         print(f'    [retry-struct] {label}: {diff[:90]}', flush=True)
+        BAD_LOG.parent.mkdir(parents=True, exist_ok=True)
+        with BAD_LOG.open('a', encoding='utf-8') as fh:     # 第一遍原始输出备查
+            fh.write(A.scrub(f'[{label}·first] {diff[:120]}\n  RAW: {raw[:400]!r}\n', raw))
         fix = (f"上一版译文有结构问题：{diff}。\n"
                "重译下面这段。**必须逐一保留**原文中的 `*` 斜体标记"
                "（开合各一个，数量与位置都要对上）与 <!-- --> 注释；"
                "**不得把任何英文词原样留在中文句子里**——除非那个词正是"
                "作者在讨论的对象（此时用 *斜体* 标出并括注中文义）。"
-               "只输出译文。\n\n")
-        out2 = re.sub(r'<<<[^>]*>>>', '',
-                      tf.call_claude(fix + text, timeout=600,
-                                     label=label + '·retry')).strip()
-        if not structural_diff(text, out2):
-            out = out2
+               "把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
+        best = None if severe_diff(text, out) else out
+        for n in range(1, STRUCT_RETRIES + 1):
+            out2, _ = call(fix, f'{label}·retry{n}')
+            if not structural_diff(text, out2):
+                best = out2
+                break
+            if best is None and out2 and not severe_diff(text, out2):
+                best = out2
         else:
-            out = out2 or out
-            BAD_LOG.parent.mkdir(parents=True, exist_ok=True)
+            if best is None:
+                with BAD_LOG.open('a', encoding='utf-8') as fh:
+                    fh.write(A.scrub(f'[{label}] {severe_diff(text, out2)}\n'
+                                     f'  EN: {text[:160]!r}\n  ZH: {out2[:160]!r}\n', out2))
+                raise SevereTranslation(f'{label}: {severe_diff(text, out2)[:120]}')
             with BAD_LOG.open('a', encoding='utf-8') as fh:
-                fh.write(f'[{label}] {structural_diff(text, out)}\n'
-                         f'  EN: {text[:160]!r}\n  ZH: {out[:160]!r}\n')
+                fh.write(A.scrub(f'[{label}] {structural_diff(text, best)}\n'
+                                 f'  EN: {text[:160]!r}\n  ZH: {best[:160]!r}\n', best))
+        out = best
 
     CACHE.mkdir(parents=True, exist_ok=True)
     f.write_text(out, encoding='utf-8')
@@ -548,6 +627,10 @@ def main():
         try:
             run_section(name, a.resume, a.dry_run,
                         publish=not (a.no_publish or a.dry_run))
+        except SevereTranslation as e:
+            # 重试几次都是严重问题：不进缓存、不发布、整批停（zh-translate-ops 铁律：先停下查清再继续）
+            print(f'\n⛔ [{name}] 有段落重试后仍不合格，批次停止：{e}', flush=True)
+            sys.exit(45)
         except tf.SessionLimitError as e:
             # 额度用尽时重试毫无意义，还照样计费。逐段缓存已落盘，
             # 额度恢复后 --resume 从缓存续跑即可。退出码 42 = 整批中止信号。
