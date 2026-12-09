@@ -279,6 +279,9 @@ def structural_diff(en: str, zh: str) -> str:
     leak = tf.output_leak(zh)
     if leak:
         problems.append(leak)
+    short = tf.short_truncation(en, zh)   # 短段截断（格林希尔「制」「生成。」，2026-12-09）
+    if short:
+        problems.append(short)
     if re.search(r'[A-Za-z]', en) and not re.search(r'[一-鿿]', zh) and len(en) > 40:
         problems.append('译文无汉字')
     return '；'.join(problems)

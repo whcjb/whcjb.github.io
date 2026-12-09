@@ -1675,6 +1675,13 @@ LEAK_SELFTALK_RE = re.compile(
     r'output must be|wait[—\-]\s*output)', re.I)
 LEAK_PREAMBLE_RE = re.compile(
     r'\A\s*(好的[，,]|以下是(?:译文|翻译)|译文如下|翻译如下|这是我的翻译)')
+#   3. 拒译话术：API 安全过滤（stop_reason=refusal）中断一次之后，重试的那一遍偶尔整段只回一句
+#      「抱歉，我无法继续输出这段译文。如需其他段落……」（格林希尔 16-7#177、亚历山大以赛亚书 9/13/14/51 章），
+#      老判据都不认，照样进缓存上线。「占位符」是送译时的内部记号名，正文不会出现（格林希尔 47-6#56 只回「疑：无占位符。」）。
+#      2026-12-09 全站 77 个 zh_cache 命中的只有这几段坏译文，0 误报。
+LEAK_REFUSAL_RE = re.compile(
+    r'(?:抱歉|对不起)[，,。]?\s*我?(?:无法|不能)|无法继续(?:输出|提供|翻译|生成)|不能再生成|'
+    r'这段译文(?:无法|不能)|(?:输出|译文)被系统中断|占位符')
 
 
 def output_leak(text: str) -> str:
@@ -1688,7 +1695,37 @@ def output_leak(text: str) -> str:
     m = LEAK_SELFTALK_RE.search(text or '') or LEAK_PREAMBLE_RE.match(text or '')
     if m:
         bad.append(f'模型自语「{m.group(0).strip()}」')
+    m = LEAK_REFUSAL_RE.search(text or '')
+    if m:
+        bad.append(f'模型拒译「{m.group(0)}」')
     return '；'.join(bad)
+
+
+# 短段截断：各书「疑似截断」只管原文 >200 字符的段，十几到几十个词的短段首遍只吐一两个字
+# （「制」「言」「生成。」「衔的出」）就照样过闸进缓存（格林希尔 10 段、亚当斯 / 巴罗夫 / 坎德利什 / 佩特各 1、詹金 2）。
+# 按英文词数比：汉字 < 词数 ×0.3 才报（全站各书中位数约 1.8）。斜体里不含英语虚词的（拉丁文、书名，照抄不译）不计词数；
+# 斜体里的英文句子（格林希尔整段强调的观察句）要计。2026-12-09 回归 15 本 8.7 万段缓存：只抓出上述坏段，0 误报；
+# 阈值 0.4 起误报和合本短小标题（「炉中」「第七年。」）。注入（随机截留 15% / 换成短废话）1,434 次抓 1,413，
+# 漏的都是十来个词的极短段。
+_SHORT_FW = {'the', 'of', 'and', 'to', 'that', 'is', 'be', 'by', 'with', 'his', 'he', 'they', 'them', 'this', 'which',
+             'for', 'are', 'was', 'not', 'it', 'as', 'all', 'shall', 'will', 'were', 'their', 'from', 'have', 'hath',
+             'our', 'we', 'you', 'there', 'what', 'so', 'him', 'her', 'but', 'or', 'when', 'who', 'had', 'unto', 'thy',
+             'thou', 'me', 'my', 'do', 'doth', 'in', 'an', 'a', 'into', 'upon'}
+
+
+def short_truncation(en: str, zh: str) -> str:
+    """返回截断说明；空字符串表示通过。en 为送译文本（占位符 ⟦N⟧ 照留）。"""
+    t = re.sub(r'⟦\d+⟧|<[^>]+>|\[\^\d+\]:?|\{:[^}]*\}', ' ', en)
+    n = 0
+    for part in re.split(r'(\*[^*\n]+\*)', t):
+        ws = re.findall(r'[A-Za-zÀ-ɏ]{2,}', part)
+        if part.startswith('*') and sum(w.lower() in _SHORT_FW for w in ws) < 2:
+            continue
+        n += len(ws)
+    han = len(re.findall(r'[一-鿿]', zh))
+    if n >= 6 and han < n * 0.3:
+        return f'疑似截断（原文 {n} 个英文词，译文汉字 {han}）'
+    return ''
 
 
 def call_claude(prompt: str, timeout: int = 300, max_retries: int = 6,

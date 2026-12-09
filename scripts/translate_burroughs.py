@@ -404,6 +404,9 @@ def structural_diff(en: str, zh: str) -> str:
     en_tr = re.sub(r'\*[^*\n]+\*', '', en)
     if len(en) > 200 and len(re.findall(r'[一-鿿]', zh)) < len(en_tr) * 0.1 and len(zh) < len(en) * 0.5:
         problems.append(f'疑似截断（原文 {len(en)} 字符，译文汉字 {len(re.findall(r"[一-鿿]", zh))}）')
+    short = tf.short_truncation(en, zh)   # 短段截断（格林希尔「制」「生成。」，2026-12-09）
+    if short:
+        problems.append(short)
     if re.search(r'[A-Za-z]{4}', en) and not re.search(r'[一-鿿]', zh):
         problems.append('译文无汉字')
     return '；'.join(problems)
