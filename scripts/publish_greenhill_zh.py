@@ -269,7 +269,7 @@ def row(rid, head, lis):
 
 def build_index(pages, done, chs):
     """中文首页照福特路加中文首页（用户 2026-12-07）：不分卷，一章一行、行首章号，
-    格子上章号、下节号，一律等宽（全称在 title 提示里）；底本说明只留在英文首页。"""
+    格子上本章第几讲、下「章:节」（照巴罗夫何西阿书），一律等宽（全称在 title 提示里）；底本说明只留在英文首页。"""
     out = ['---', 'layout: greenhill-book', 'book_id: ezekiel', f'book_name: "{BOOK_NAME_ZH}"',
            f'title: "{BOOK_NAME_ZH}"', f'author: "{AUTHOR_ZH}（William Greenhill，1591–1671）"',
            'edition: "An Exposition of the Prophet Ezekiel · 伦敦，五卷，1645–1662"',
@@ -286,8 +286,10 @@ def build_index(pages, done, chs):
         for pg in pages:
             if pg.get('ch') != c:
                 continue
-            v = f'{pg["v1"]}' + (f'–{pg["v2"]}' if pg['v2'] != pg['v1'] else '')
-            lis.append(cell(pg, done, c, v, f'以西结书 {pg["short"]}'))
+            # 格子照巴罗夫何西阿书中文首页（用户 2026-12-09）：上本章第几讲、下「章:节」
+            n = len(lis) + 1
+            v = f'{c}:{pg["v1"]}' + (f'–{pg["v2"]}' if pg['v2'] != pg['v1'] else '')
+            lis.append(cell(pg, done, n, v, f'以西结书 {pg["short"]} · 第{cn(n)}讲'))
         out += row(f'ch{c}', f'第 {c} 章', lis)
     out.append('</div>')
     n = sum(1 for pg in pages if pg['group'] == 'section' and pg['slug'] in done)
