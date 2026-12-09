@@ -27,7 +27,7 @@ layout: default
 {%- assign gh_ch = page.chapter | plus: 0 -%}
 {%- if gh_ch <= 5 %}{% assign gh_vol = 1 %}{% elsif gh_ch <= 13 %}{% assign gh_vol = 2 %}{% elsif gh_ch <= 19 %}{% assign gh_vol = 3 %}{% elsif gh_ch <= 29 %}{% assign gh_vol = 4 %}{% else %}{% assign gh_vol = 5 %}{% endif -%}
 {%- assign gh_dc_key = page.name | remove: ".md" -%}
-<div class="container greenhill-wrap{% if page.zh %} gh-zh{% endif %}{% if gh_print %} gh-print gh-v{{ gh_vol }}{% endif %}"{% if gh_print and site.data.greenhill_dropcaps[gh_dc_key] %} data-dc-img="{{ site.baseurl }}/img/greenhill/dc/{{ site.data.greenhill_dropcaps[gh_dc_key].img }}.png" data-dc-lines="{{ site.data.greenhill_dropcaps[gh_dc_key].lines }}"{% endif %} style="padding-top: 70px;">
+<div class="container greenhill-wrap{% if page.zh %} gh-zh{% endif %}{% if gh_print %} gh-print gh-v{{ gh_vol }}{% endif %}"{% assign gh_items = site.data.greenhill_items[gh_dc_key] %}{% if page.zh and gh_items.zh != true %}{% assign gh_items = nil %}{% endif %}{% if gh_print and gh_items %} data-items="{{ gh_items | jsonify | escape }}"{% endif %}{% if gh_print and site.data.greenhill_dropcaps[gh_dc_key] %} data-dc-img="{{ site.baseurl }}/img/greenhill/dc/{% if page.zh %}zh/{% endif %}{{ site.data.greenhill_dropcaps[gh_dc_key].img }}.png" data-dc-lines="{{ site.data.greenhill_dropcaps[gh_dc_key].lines }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -361,6 +361,9 @@ layout: default
 .greenhill-wrap.gh-print .gh-content:where(:not(.cmp-calvin)) > p { margin: 0; text-indent: 1em; text-align: justify; }
 .greenhill-wrap.gh-print .gh-content a { color: inherit; }
 .greenhill-wrap.gh-print .gh-pb[data-p]::before { font-family: Georgia, serif; border-color: #e4e1da; color: #aaa49a; }
+/* 中文页不显示印本页码（锚点 #pN 保留，跳转照常）；英文页不动 */
+.greenhill-wrap.gh-zh .gh-pb[data-p]::before { content: none; }
+.greenhill-wrap.gh-zh .gh-pb { cursor: auto; }
 /* 章题：花饰带 + CHAP.（OCR 字高：第五卷约正文大写 1.45 倍、字距很宽；第四卷与正文大写几乎同高、无花饰） */
 .greenhill-wrap.gh-print .gh-content h2.gh-h-c { font-family: inherit; font-size: 1.45em; letter-spacing: .2em; line-height: 1.2;
   color: #1b1a17; margin: 1.2em 0 .5em; font-style: normal; }
@@ -414,16 +417,30 @@ layout: default
    普通段首：两行高的正体大写，无框无底纹（原书绝大多数如此）；
    章首花叶木刻：_data/greenhill_dropcaps.json 记哪几篇、用哪块（img/greenhill/dc/<篇>.png，从证人扫描裁出）、原书占几行，JS 套 .gh-dc-w。
    尺寸照原书「木刻高 ÷ 正文大写高」换算：原书行距约 1.65 个大写高，本页大写 .676em，故原书一行 ≈ 1.12em（--dcs＝行数）。
-   中文页：木刻正中垫一方白格嵌汉字（同期印本的嵌字木框做法），普通段首照英文两行高。 */
+   中文页：用抠掉字母、花纹补满的木刻（img/greenhill/dc/zh/，scripts/greenhill_dc_zh.py 生成），汉字白字墨边压在正中，
+   跟原书字母同一种刻法，不垫白格（用户 2026-12-08 定）；普通段首照英文两行高。 */
 .greenhill-wrap.gh-print .gh-dropcap { font-family: inherit; font-size: 2.65em; line-height: .78; color: #1b1a17; font-style: normal;
-  margin: .03em .06em 0 0; padding: 0; border: 0; outline: 0; background: none; }
+  text-indent: 0; margin: .03em .06em 0 0; padding: 0; border: 0; outline: 0; background: none; }
 .greenhill-wrap.gh-print .gh-dropcap.gh-dc-w { box-sizing: border-box; font-size: calc(var(--dcs) * .52em); width: 2.155em; height: 2.155em;
   display: flex; align-items: center; justify-content: center; float: left;
   line-height: 1; color: transparent; margin: .12em .32em .08em 0; mix-blend-mode: multiply;
   background: var(--dci) center / 100% 100% no-repeat; }
-.greenhill-wrap.gh-print .gh-content > p:has(> .gh-dropcap) { text-indent: 0; }
+.greenhill-wrap.gh-print .gh-content > p:has(.gh-dropcap) { text-indent: 0; }   /* 中文页首字常包在 <em> 里（「<em>以</em>西结」），不能只认直接子元素 */
+/* 两行首字只在本段内浮动：中文首段常比英文短（30:10「这几句话…」只一行），不收住会把下一段也挤到首字旁边；章首木刻照原书让后文绕排，不收 */
+.greenhill-wrap.gh-print .gh-content > p:has(.gh-dropcap:not(.gh-dc-w)) { display: flow-root; }
+/* 纲目分条逐段照原书（_data/greenhill_items.json，scripts/greenhill_item_layout.py 据扫描与 OCR 实测生成；中英同段号）：
+   h＝悬挂（条号缩约 2.8 字，正文与回行齐在 4.3 字，子条每级再进 1.5 字）；f＝普通分条（上面 .gh-item 原样式）；
+   o＝不带条号的「First, …」贴边悬挂（32-1：首行缩半字、回行 1.6 字）。 */
+.greenhill-wrap.gh-print .gh-content > p.gh-hi { padding-left: 4.3em; text-indent: -1.5em; }
+/* 紧跟章首木刻的分条（32-1）：整条排在木刻右边，否则负缩进把条号压到木刻底下 */
+.greenhill-wrap.gh-print .gh-content > p:is(.gh-hi, .gh-ho) { display: flow-root; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv2 { padding-left: 5.8em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv3 { padding-left: 7.3em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv4 { padding-left: 8.8em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-ho { padding-left: 1.6em; text-indent: -1.1em; }
 /* 第五卷：「First, Observe;」另行缩进，其下教义整段斜体悬挂，前后各空一行 */
 .greenhill-wrap.gh-print.gh-v5 .gh-content:where(:not(.cmp-calvin)) > p:where(:not([class])) { text-indent: 2em; }
+.greenhill-wrap.gh-print.gh-v5 .gh-content > p:has(.gh-dropcap) { text-indent: 0; }   /* 上条同权重写在后，首字段要再压回来，否则右侧正文被推 2em */
 .greenhill-wrap.gh-print .gh-content > p.gh-obs { text-indent: 3em; margin-top: 1.2em; }
 .greenhill-wrap.gh-print .gh-content > p.gh-doct { font-style: italic; padding-left: 1.8em; text-indent: -.8em; margin: .35em 0 1.2em; }
 .greenhill-wrap.gh-print .gh-content > p.gh-doct em { font-style: italic; }
@@ -445,12 +462,12 @@ layout: default
 .greenhill-wrap.gh-print.gh-zh .gh-content .footnotes {
   font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
   font-synthesis-style: none; }
-/* 中文首字：普通段首两行高（汉字字面比拉丁大写高，字号小一些）；章首木刻正中垫白格、细墨线框，汉字约占木刻四成 */
+/* 中文首字：普通段首两行高（汉字字面比拉丁大写高，字号小一些）；章首木刻上汉字约占六成，白字、墨边垫在字下（paint-order），
+   木刻总边长与英文页同为 --dcs × 1.12em */
 .greenhill-wrap.gh-print.gh-zh .gh-dropcap { font-size: 2.05em; line-height: 1; margin: .03em .08em 0 0; }
-.greenhill-wrap.gh-print.gh-zh .gh-dropcap.gh-dc-w { color: #1b1a17; font-size: calc(var(--dcs) * .47em); width: 2.383em; height: 2.383em;
-  margin: .1em .28em .07em 0; padding: 0 0 .04em;
-  background: linear-gradient(#fff, #fff) center / 52% 52% no-repeat, linear-gradient(#1b1a17, #1b1a17) center / 55% 55% no-repeat,
-    var(--dci) center / 100% 100% no-repeat; }
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap.gh-dc-w { color: #fff; font-size: calc(var(--dcs) * .672em); width: 1.667em; height: 1.667em;
+  margin: .07em .2em .05em 0; padding: 0 0 .03em; font-weight: 700;
+  -webkit-text-stroke: .1em #1b1a17; paint-order: stroke fill; }
 </style>
 {% if gh_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
 {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
@@ -466,6 +483,17 @@ layout: default
     dc0.classList.add('gh-dc-w');
     dc0.style.setProperty('--dci', 'url("' + dcImg + '")');
     dc0.style.setProperty('--dcs', root.getAttribute('data-dc-lines') * 1.12);
+  }
+  // 纲目分条（_data/greenhill_items.json）：按 .gh-content > p 段号挂样式
+  var items = root.getAttribute('data-items');
+  if (items) {
+    var box = [].filter.call(root.querySelectorAll('.gh-content'), function (d) { return !d.classList.contains('cmp-calvin'); })[0];
+    var ps = box ? [].filter.call(box.children, function (e) { return e.tagName === 'P'; }) : [];
+    items = JSON.parse(items);
+    var cls = { h: ['gh-item', 'gh-hi'], f: ['gh-item'], o: ['gh-ho'] };
+    Object.keys(cls).forEach(function (k) {
+      (items[k] || []).forEach(function (i) { if (ps[i]) cls[k].forEach(function (c) { ps[i].classList.add(c); }); });
+    });
   }
   root.querySelectorAll('.gh-content .gh-text p').forEach(function (p) {
     var f = p.firstElementChild;

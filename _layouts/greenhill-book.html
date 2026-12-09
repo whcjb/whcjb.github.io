@@ -12,7 +12,7 @@ layout: default
   底本 EEBO-TCP 五卷（A85666 A85667 A42015 A85668 A42016），见 scripts/extract_greenhill.py。
 {%- endcomment -%}
 
-<div class="container greenhill-book" style="padding-top: 70px;">
+<div class="container greenhill-book{% if page.zh %} gh-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -90,4 +90,58 @@ layout: default
   .greenhill-book .gh-toc { grid-template-columns: 1fr; }
   .greenhill-book .gh-conjtab { display: block; overflow-x: auto; }
 }
+/* 中文首页照福特路加中文首页（用户 2026-12-07）：现代无衬线、一章一行、行首章号、小方块格子（上节号、下小字）。
+   只作用于 .gh-zh，英文首页不动。 */
+.greenhill-book.gh-zh {
+  --gh-text: #262019; --gh-muted: #7a6f62; --gh-soft: #f7ecdc;
+  --gh-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --gh-shadow: 0 1px 2px rgba(30,20,8,.05), 0 1px 3px rgba(30,20,8,.04);
+  --gh-shadow-hi: 0 10px 24px -8px rgba(110,69,19,.24), 0 2px 6px rgba(30,20,8,.06);
+  font-family: var(--gh-sans); color: var(--gh-text); -webkit-font-smoothing: antialiased;
+}
+.greenhill-book.gh-zh .gh-booklang { margin: 0 0 18px; font-family: var(--gh-sans); }
+.greenhill-book.gh-zh .gh-booklang a { display: inline-flex; align-items: center; gap: 4px; color: var(--gh-ink-dark);
+  background: var(--gh-soft); border: 0; border-radius: 999px; padding: 6px 14px; font-weight: 500; transition: background .2s, color .2s; }
+.greenhill-book.gh-zh .gh-booklang a:hover { background: var(--gh-ink); color: #fff; }
+.greenhill-book.gh-zh .gh-hero { margin: 0 0 36px; padding: 0 0 26px; border-bottom: 1px solid var(--gh-rule); font-family: var(--gh-sans); }
+.greenhill-book.gh-zh .gh-hero h1 { font-family: var(--gh-sans); margin: 0 0 12px; font-weight: 700; line-height: 1.25;
+  letter-spacing: -.01em; color: var(--gh-text); }
+.greenhill-book.gh-zh .gh-hero-author { font-size: 16px; color: #4a4033; font-weight: 500; }
+.greenhill-book.gh-zh .gh-hero-meta { margin: 6px 0 0; font-size: 13.5px; color: var(--gh-muted); font-style: normal; line-height: 1.6; }
+.greenhill-book .gh-bych { display: flex; flex-direction: column; gap: 6px; }
+.greenhill-book .gh-chrow { display: flex; align-items: flex-start; gap: 10px; scroll-margin-top: 80px; }
+.greenhill-book .gh-chno { flex: none; width: 46px; padding-top: 10px; text-align: right; white-space: nowrap;
+  font-size: 12.5px; font-weight: 600; color: var(--gh-muted); line-height: 1.5; }
+.greenhill-book .gh-chrow#front { margin-bottom: 10px; }
+.greenhill-book .gh-chap { flex: 1; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.greenhill-book .gh-chap li { margin: 0; }
+.greenhill-book .gh-chap a { display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 60px; height: 40px; padding: 3px 2px; border: 1px solid var(--gh-rule); border-radius: 7px; background: #fff;
+  box-shadow: var(--gh-shadow); text-decoration: none; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums;
+  transition: box-shadow .2s, border-color .2s, background .2s; }
+.greenhill-book .gh-chap b { font-size: 14px; font-weight: 700; color: var(--gh-ink-dark); }
+.greenhill-book .gh-chap small { font-size: 10px; color: var(--gh-muted); letter-spacing: -.01em; }
+.greenhill-book .gh-chap a:hover { box-shadow: var(--gh-shadow-hi); border-color: var(--gh-ink); background: var(--gh-ink); }
+.greenhill-book .gh-chap a:hover b { color: #fff; }
+.greenhill-book .gh-chap a:hover small { color: rgba(255,255,255,.85); }
+.greenhill-book .gh-chap a.gh-other { border-style: dashed; box-shadow: none; }
+.greenhill-book .gh-chap a.gh-other b, .greenhill-book .gh-chap a.gh-other small { color: #b3a694; }
+.greenhill-book .gh-chap a.gh-other:hover b, .greenhill-book .gh-chap a.gh-other:hover small { color: #fff; }
+.greenhill-book.gh-zh .row > div > .gh-note-zh { margin: 36px 0 0; padding: 16px 20px; border-radius: 12px; background: var(--gh-paper);
+  box-shadow: inset 3px 0 0 var(--gh-ink); font-family: var(--gh-sans); font-size: 13.5px; color: #5a4f42; line-height: 1.85; }
+.greenhill-book.gh-zh .gh-note-zh a { color: var(--gh-ink-dark); text-decoration: none; border-bottom: 1px solid #e8cfa8; }
+.greenhill-book.gh-zh .gh-note-zh a:hover { border-color: var(--gh-ink); }
+@media (max-width: 767px) {
+  /* 手机上一章一行不换行，格子多的左右滑（用户 2026-12-07） */
+  .greenhill-book .gh-chap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    padding: 2px 2px 4px; margin: -2px -2px -4px; overscroll-behavior-x: contain; }
+  .greenhill-book .gh-chap::-webkit-scrollbar { display: none; }
+  .greenhill-book .gh-chap li { flex: none; }
+  .greenhill-book .gh-chrow { gap: 8px; }
+  .greenhill-book .gh-chno { width: 40px; padding-top: 6px; font-size: 12px; }
+  .greenhill-book .gh-chap { gap: 3px; }
+  .greenhill-book .gh-chap a { width: 54px; height: 38px; }
+  .greenhill-book .gh-chap b { font-size: 13.5px; }
+}
+@media (prefers-reduced-motion: reduce) { .greenhill-book .gh-chap a { transition: none; } }
 </style>

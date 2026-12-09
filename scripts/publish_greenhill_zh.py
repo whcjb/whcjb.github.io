@@ -248,46 +248,55 @@ def main():
     print(f'发布中文 {n}/{nl} 篇（另卷首 {len(names) - n} 篇）→ {OUT}')
 
 
-def toc_group(title, items, done):
-    out = [f'<h2 class="gh-group">{title}</h2>', '<ul class="gh-toc">']
-    for pg in items:
-        if pg['slug'] in done:
-            out.append(f'  <li><a href="{{{{ site.baseurl }}}}/greenhill/ezekiel/zh/{pg["slug"]}/">{label(pg)}'
-                       f'<small>{subtitle(pg)}</small></a></li>')
-        else:
-            out.append(f'  <li><a href="{{{{ site.baseurl }}}}/greenhill/ezekiel/{pg["slug"]}/">{label(pg)}'
-                       f'<small>英文</small></a></li>')
-    out.append('</ul>')
-    return out
+# 中文首页卷首格子：短名在上、卷次在下（书名页只有英文影像，中文首页不列）
+FRONT_SHORT = {'vol1-dedication': '献辞', 'vol1-well-willers': '致读者', 'vol1-introduction': '引言',
+               'prolegomena': '总论', 'vol2-dedication': '献辞', 'vol3-dedication': '献辞',
+               'vol4-dedication': '献辞', 'vol5-to-the-reader': '致读者'}
+
+
+def cell(pg, done, top, sub, tip):
+    """格子一律等宽：上大字、下小字（用户 2026-12-07）。未译的虚线框，链英文页。"""
+    if pg['slug'] in done:
+        return (f'  <li><a href="{{{{ site.baseurl }}}}/greenhill/ezekiel/zh/{pg["slug"]}/" title="{tip}">'
+                f'<b>{top}</b><small>{sub}</small></a></li>')
+    return (f'  <li><a class="gh-other" href="{{{{ site.baseurl }}}}/greenhill/ezekiel/{pg["slug"]}/" title="{tip}（英文）">'
+            f'<b>{top}</b><small>{sub}</small></a></li>')
+
+
+def row(rid, head, lis):
+    return [f'<div class="gh-chrow" id="{rid}"><span class="gh-chno">{head}</span>', '<ul class="gh-chap">', *lis, '</ul>', '</div>']
 
 
 def build_index(pages, done, chs):
+    """中文首页照福特路加中文首页（用户 2026-12-07）：不分卷，一章一行、行首章号，
+    格子上章号、下节号，一律等宽（全称在 title 提示里）；底本说明只留在英文首页。"""
     out = ['---', 'layout: greenhill-book', 'book_id: ezekiel', f'book_name: "{BOOK_NAME_ZH}"',
            f'title: "{BOOK_NAME_ZH}"', f'author: "{AUTHOR_ZH}（William Greenhill，1591–1671）"',
            'edition: "An Exposition of the Prophet Ezekiel · 伦敦，五卷，1645–1662"',
-           'en_url: "/greenhill/ezekiel/en/"', 'zh: true', '---', '']
-    out += toc_group('卷首', [pg for pg in pages if pg['group'] == 'front'], done)
-    out.append('<h2 class="gh-group">各章</h2>')
-    cells = []
+           'en_url: "/greenhill/ezekiel/en/"', 'zh: true', '---', '', '<div class="gh-bych">']
+    front = []
+    for pg in pages:
+        if pg['group'] == 'front' and pg['slug'] in FRONT_SHORT:
+            m = re.match(r'(vol\d)', pg['slug'])
+            vol = f'第{cn(int(m.group(1)[3:]))}卷' if m else '第一卷'
+            front.append(cell(pg, done, FRONT_SHORT[pg['slug']], vol, label(pg)))
+    out += row('front', '卷首', front)
     for c in sorted(P.BOOK.NV):
-        if c in chs:
-            cells.append(f'<li><a href="{{{{ site.baseurl }}}}/greenhill/ezekiel/zh/{c}/">第{cn(c)}章</a></li>')
-        else:
-            cells.append(f'<li><a class="gh-other" href="{{{{ site.baseurl }}}}/greenhill/ezekiel/{c}/">'
-                         f'第{cn(c)}章<small>英文</small></a></li>')
-    out.append('<ul class="gh-chgrid">' + ''.join(cells) + '</ul>')
+        lis = []
+        for pg in pages:
+            if pg.get('ch') != c:
+                continue
+            v = f'{pg["v1"]}' + (f'–{pg["v2"]}' if pg['v2'] != pg['v1'] else '')
+            lis.append(cell(pg, done, c, v, f'以西结书 {pg["short"]}'))
+        out += row(f'ch{c}', f'第 {c} 章', lis)
+    out.append('</div>')
     n = sum(1 for pg in pages if pg['group'] == 'section' and pg['slug'] in done)
     nl = sum(1 for pg in pages if pg['group'] == 'section')
-    out.append('<div class="gh-note">')
-    out.append(f'<p class="gh-note-zh">中译已上线 {n} / {nl} 段；虚线框的章暂只有英文。'
-               '原书录入本里读不出的字，中文里同样<span class="gh-gap">标红</span>留在明面；'
-               '编者推补的字以另色方括号标出，如 <span class="gh-conj">[如此]</span>。</p>')
-    nn, w, c = P.BOOK.stats()
-    left = sum(1 for r in P.tc._tsv('gap_review.tsv') if r[1] == '?')
-    fill = dict(n=f'{nn:,}', w=f'{w:,}', c=f'{c:,}', left=f'{left:,}')
-    out += [p.replace('逐条见文末表', '逐条见<a href="{{ site.baseurl }}/greenhill/ezekiel/en/">英文版首页</a>文末表')
-            for p in P.about_zh(fill)]
-    out.append('</div>')
+    out += ['', f'<p class="gh-note-zh">中译已上线 {n} / {nl} 段；虚线框的段暂只有英文。'
+            '原书录入本里读不出的字，中文里同样<span class="gh-gap">标红</span>；'
+            '编者推补的字以另色方括号标出，如 <span class="gh-conj">[如此]</span>。'
+            '底本说明（所据版本、残缺处怎样补、逐条依据）见'
+            '<a href="{{ site.baseurl }}/greenhill/ezekiel/en/">英文版首页</a>。</p>']
     return '\n'.join(out) + '\n'
 
 
