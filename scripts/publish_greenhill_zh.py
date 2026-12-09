@@ -159,6 +159,14 @@ V4_TITLE = (re.compile(r'(<span class="gh-pb" id="p1"[^>]*></span>)先知以西�
             r'<span class="gh-tl gh-tl-m">释义（续）</span>\n{: .gh-h-c .gh-h-book}')
 
 
+def tp_lines(body):
+    """书名页：块首页码标记后、每个 .gh-tp 子行 / 横线 / 编者注之前、末尾闭合 </div> 之前换行（同 manual_pages/*.html）。幂等。"""
+    body = re.sub(r'(<span class="gh-pb"[^>]*></span>)\s*(?=<div class="gh-tp">)', r'\1\n', body)
+    body = re.sub(r'(?<=>)\s*(?=<div class="gh-tp|<hr class="gh-tp|<p class="gh-tp-note")', '\n', body)
+    body = re.sub(r'\*([^*\n]+?)\*', r'<i>\1</i>', body)   # HTML 块里 markdown 星号不生效，英文页这里本来就是 <i>
+    return re.sub(r'(</div>|</p>)\s*</div>\s*$', r'\1\n</div>', body.rstrip()) + '\n'
+
+
 def print_md(body, ch):
     """第四卷（20–29 章）段前经文的节号挂出 → `.gh-vno`；第四卷卷首书题分行定字号。幂等。"""
     if 20 <= ch <= 29:
@@ -213,6 +221,8 @@ def main():
         body = sect_names.annotate(body, (EN / f'{slug}.md').read_text(encoding='utf-8'), 'gh-orig')
         body = orig_dedupe(body)
         body = print_md(body, pg.get('ch', 0))
+        if slug.endswith('-title'):               # 书名页整块是手排 HTML，翻译引擎把块内换行并掉了，kramdown 就当行内文字转义
+            body = tp_lines(body)                 # （2026-12-05 发布起五卷中文书名页都显示成源码）；照英文页一标签一行还原
         if slug in GF.SLUGS:                      # 卷首 8 篇标题、落款照原书分行（scripts/greenhill_front.py）
             body = GF.apply(slug, body, zh=True)
         path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
