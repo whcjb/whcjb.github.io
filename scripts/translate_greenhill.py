@@ -40,6 +40,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import translate_alexander_matthew as A   # noqa: E402
 import publish_greenhill_en as PE        # noqa: E402  只借 V4_TITLE（退印本版式）
+import greenhill_front as GF             # noqa: E402  卷首分行（退印本版式）
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'greenhill' / 'ezekiel'
@@ -186,6 +187,7 @@ RE_NUM_ESC = re.compile(r'^(\d+)\\\. ', re.M)
 def body_of(slug: str) -> str:
     t = (SRC / f'{slug}.md').read_text(encoding='utf-8')
     t = t.split('\n---\n', 1)[1].strip() if t.startswith('---\n') else t.strip()
+    t = GF.unprint(slug, t)                   # 卷首 8 篇的印本分行换回底本（scripts/greenhill_front.py）
     # 退掉 publish_greenhill_en.print_md 落进 md 的印本版式（节号 .gh-vno、第四卷书题分行），回到译时的底本，
     # 否则已译各段缓存键全变、--resume 重译（2026-12-08：20–27 章 44 段）；中文侧版式由 publish_greenhill_zh 另套
     t = re.sub(r'<span class="gh-vno">(\d{1,2})</span>', r'*\1*', t)

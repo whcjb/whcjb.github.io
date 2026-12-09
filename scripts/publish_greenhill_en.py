@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import greenhill_common as tc  # noqa: E402
+import greenhill_front as GF  # noqa: E402  卷首 8 篇照原书分行
 import tcp_publish  # noqa: E402
 from extract_greenhill import NV, VOLS  # noqa: E402
 
@@ -169,7 +170,16 @@ def print_md(apply):
             n += 1
             if apply:
                 f.write_text(t, encoding='utf-8')
-    print(f'印本版式落 md：{n} 篇（第 1–{PRINT_MD_UPTO} 章）', file=sys.stderr)
+    # 卷首 8 篇：标题、落款照原书分行（scripts/greenhill_front.py；翻译读底本时 unprint 换回）
+    for slug in GF.SLUGS:
+        f = tc.ROOT / 'greenhill' / 'ezekiel' / f'{slug}.md'
+        t0 = f.read_text(encoding='utf-8')
+        t = GF.apply(slug, t0)
+        if t != t0:
+            n += 1
+            if apply:
+                f.write_text(t, encoding='utf-8')
+    print(f'印本版式落 md：{n} 篇（第 1–{PRINT_MD_UPTO} 章 + 卷首）', file=sys.stderr)
 
 
 def main():

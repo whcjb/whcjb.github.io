@@ -108,5 +108,40 @@
   "img": "48-1",
   "lines": 5.24,
   "leaf": "v5/bim_0793"
+ },
+ "vol1-dedication": {
+  "img": "vol1-dedication",
+  "lines": 6,
+  "leaf": "v1/bim_0002"
+ },
+ "vol1-well-willers": {
+  "img": "vol1-well-willers",
+  "lines": 6,
+  "leaf": "v1/bim_0008"
+ },
+ "vol1-introduction": {
+  "img": "vol1-introduction",
+  "lines": 3,
+  "leaf": "v1/bim_0014"
+ },
+ "prolegomena": {
+  "img": "prolegomena",
+  "lines": 8,
+  "leaf": "v1/bim_0016"
+ },
+ "vol3-dedication": {
+  "img": "vol3-dedication",
+  "lines": 8,
+  "leaf": "v3/bim_0002"
+ },
+ "vol4-dedication": {
+  "img": "vol4-dedication",
+  "lines": 5,
+  "leaf": "v4/bim_0002"
+ },
+ "vol5-to-the-reader": {
+  "img": "vol5-to-the-reader",
+  "lines": 7,
+  "leaf": "v5/bim_0002"
  }
 }

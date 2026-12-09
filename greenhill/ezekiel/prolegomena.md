@@ -12,10 +12,10 @@ next_label: "Vol. II · Title Page"
 zh_url: "/greenhill/ezekiel/zh/prolegomena/"
 ---
 
-## <span class="gh-pb" id="p3" data-p="3" data-facs="11" title="Page 3 of the 1645 edition begins here (原书第 3 页起)"></span>The Antiquity, Scope and Occasion of Writing, Nature, Benefit and Parts of this Prophecie handled in the Title.
+## <span class="gh-pb" id="p3" data-p="3" data-facs="11" title="Page 3 of the 1645 edition begins here (原书第 3 页起)"></span><span class="gh-fl gh-fl-l">The Antiquity, Scope and Occasion</span> <span class="gh-fl gh-fl-m">of Writing, Nature, Benefit and Parts of</span> <span class="gh-fl gh-fl-n">this Prophecie handled in the Title.</span>
 {: .gh-h-c .gh-h-it}
 
-## The Book of the Prophet <span class="gh-up">Ezekiel.</span>
+## <span class="gh-fl gh-fl-lemma">The Book of the Prophet <span class="gh-up">Ezekiel.</span></span>
 {: .gh-h-c .gh-h-it}
 
 <span class="gh-dropcap">F</span>Ew of the other sacred Books have this Title in the originall prefixed. The word *Sephar,*[^1] a book, signifieth any writing; be it great or small, short or long, it hath this name in the Hebrew language. *Jer.* 3.8. a Bill of divorce is mentioned; the word in the originall is *Sephar,* a book of Divorce. It was the use of the *Jewes* to call any Writing, though it had but a few lines in it, *Sephar,* a book. And so a Catalogue that had not many names in it, is called a book, *Mat.* 1.1. The book (or, the catalogue) of the generation of Jesus Christ.

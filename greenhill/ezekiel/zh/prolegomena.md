@@ -13,10 +13,10 @@ en_url: "/greenhill/ezekiel/prolegomena/"
 zh: true
 ---
 
-## <span class="gh-pb" id="p3" data-p="3" data-facs="11" title="Page 3 of the 1645 edition begins here (原书第 3 页起)"></span>本篇在书名之下，论述这部预言的年代、写作宗旨与缘起、性质、益处及其各部分。
+## <span class="gh-pb" id="p3" data-p="3" data-facs="11" title="Page 3 of the 1645 edition begins here (原书第 3 页起)"></span><span class="gh-fl gh-fl-l">本篇在书名之下，论述这部预言的</span> <span class="gh-fl gh-fl-m">年代、写作宗旨与缘起、</span> <span class="gh-fl gh-fl-n">性质、益处及其各部分。</span>
 {: .gh-h-c .gh-h-it}
 
-## 先知<span class="gh-up">以西结书。</span>
+## <span class="gh-fl gh-fl-lemma">先知<span class="gh-up">以西结书。</span></span>
 {: .gh-h-c .gh-h-it}
 
 <span class="gh-dropcap">其</span>他圣书很少在原文中冠有这样的书名。*Sephar*[^1]（书）一词泛指任何文字；无论篇幅大小长短，在希伯来语中都称为这个名字。耶利米书 3:8 提到休书，原文这个词就是 *Sephar*，即“休书”。*犹太人*有个习惯：任何文字，哪怕只有寥寥几行，都称为 *Sephar*（书）。所以一份名字不多的名录，也称为书。马太福音 1:1：“耶稣基督的家谱”（原文作“书”，或作“名录”）。

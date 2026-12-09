@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 import sect_names  # noqa: E402  教派名补原名
 import publish_greenhill_en as P  # noqa: E402
+import greenhill_front as GF  # noqa: E402  卷首 8 篇照原书分行
 
 RAW = ROOT / 'greenhill_raw' / 'ezekiel'
 ZH_RAW = RAW / 'zh_chapters'
@@ -212,6 +213,8 @@ def main():
         body = sect_names.annotate(body, (EN / f'{slug}.md').read_text(encoding='utf-8'), 'gh-orig')
         body = orig_dedupe(body)
         body = print_md(body, pg.get('ch', 0))
+        if slug in GF.SLUGS:                      # 卷首 8 篇标题、落款照原书分行（scripts/greenhill_front.py）
+            body = GF.apply(slug, body, zh=True)
         path.write_text('\n'.join(fm) + '\n\n' + body + '\n', encoding='utf-8')
 
     # 各章目录页：至少有一篇已译的章才出
