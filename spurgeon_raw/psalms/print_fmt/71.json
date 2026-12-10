@@ -1,7 +1,7 @@
 {
 "n": "71",
-"base": "93e559f1a3bec134",
-"match": 0.975,
+"base": "1edc3b7204e1eed1",
+"match": 0.9735,
 "pre": null,
 "edits": {
 "0": [
@@ -84,6 +84,26 @@
 [
 0,
 29,
+"<b class=\"td-v\">1.</b> ",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+68,
+68,
+"\"",
+"q-close"
+]
+],
+"4": [
+[
+0,
+29,
 "<b class=\"td-v\">2.</b> ",
 "label"
 ],
@@ -112,7 +132,7 @@
 "q-close"
 ]
 ],
-"4": [
+"5": [
 [
 0,
 29,
@@ -132,7 +152,7 @@
 "q-close"
 ]
 ],
-"5": [
+"6": [
 [
 1276,
 1283,
@@ -176,7 +196,7 @@
 "q-move"
 ]
 ],
-"6": [
+"7": [
 [
 0,
 29,
@@ -208,7 +228,7 @@
 "q-close"
 ]
 ],
-"7": [
+"8": [
 [
 0,
 29,
@@ -246,7 +266,7 @@
 "q-close"
 ]
 ],
-"8": [
+"9": [
 [
 0,
 29,
@@ -290,7 +310,7 @@
 "q-close"
 ]
 ],
-"9": [
+"10": [
 [
 0,
 29,
@@ -310,7 +330,7 @@
 "q-close"
 ]
 ],
-"10": [
+"11": [
 [
 0,
 29,
@@ -330,7 +350,7 @@
 "q-close"
 ]
 ],
-"11": [
+"12": [
 [
 0,
 29,
@@ -362,7 +382,7 @@
 "q-close"
 ]
 ],
-"12": [
+"13": [
 [
 0,
 30,
@@ -394,7 +414,7 @@
 "q-close"
 ]
 ],
-"13": [
+"14": [
 [
 0,
 30,
@@ -438,7 +458,7 @@
 "q-close"
 ]
 ],
-"14": [
+"15": [
 [
 0,
 30,
@@ -458,7 +478,7 @@
 "q-close"
 ]
 ],
-"15": [
+"16": [
 [
 0,
 30,
@@ -490,7 +510,7 @@
 "q-close"
 ]
 ],
-"16": [
+"17": [
 [
 0,
 30,
@@ -534,7 +554,7 @@
 "q-move"
 ]
 ],
-"17": [
+"18": [
 [
 0,
 30,
@@ -578,7 +598,7 @@
 "q-move"
 ]
 ],
-"18": [
+"19": [
 [
 0,
 30,
@@ -622,7 +642,7 @@
 "q-close-lemma"
 ]
 ],
-"19": [
+"20": [
 [
 0,
 30,
@@ -654,7 +674,7 @@
 "q-close-lemma"
 ]
 ],
-"20": [
+"21": [
 [
 0,
 30,
@@ -698,7 +718,7 @@
 "q-close"
 ]
 ],
-"21": [
+"22": [
 [
 0,
 30,
@@ -730,7 +750,7 @@
 "q-close"
 ]
 ],
-"22": [
+"23": [
 [
 0,
 30,
@@ -762,7 +782,7 @@
 "q-close"
 ]
 ],
-"23": [
+"24": [
 [
 0,
 30,
@@ -794,7 +814,7 @@
 "q-close"
 ]
 ],
-"24": [
+"25": [
 [
 0,
 30,
@@ -826,7 +846,7 @@
 "q-close"
 ]
 ],
-"25": [
+"26": [
 [
 0,
 30,
@@ -858,7 +878,7 @@
 "q-close"
 ]
 ],
-"26": [
+"27": [
 [
 0,
 30,
@@ -878,7 +898,7 @@
 "q-close"
 ]
 ],
-"29": [
+"30": [
 [
 0,
 33,
@@ -910,7 +930,7 @@
 "dash-space"
 ]
 ],
-"30": [
+"31": [
 [
 0,
 33,
@@ -936,7 +956,7 @@
 "dash-space"
 ]
 ],
-"31": [
+"32": [
 [
 0,
 33,
@@ -956,7 +976,7 @@
 "ref"
 ]
 ],
-"33": [
+"34": [
 [
 631,
 641,
@@ -976,7 +996,7 @@
 "dash-space"
 ]
 ],
-"34": [
+"35": [
 [
 0,
 29,
@@ -1008,7 +1028,7 @@
 "dash-space"
 ]
 ],
-"35": [
+"36": [
 [
 0,
 29,
@@ -1040,7 +1060,7 @@
 "dash-space"
 ]
 ],
-"36": [
+"37": [
 [
 0,
 29,
@@ -1084,7 +1104,7 @@
 "dash-space"
 ]
 ],
-"37": [
+"38": [
 [
 0,
 29,
@@ -1116,7 +1136,7 @@
 "dash-space"
 ]
 ],
-"38": [
+"39": [
 [
 0,
 29,
@@ -1148,7 +1168,7 @@
 "dash-space"
 ]
 ],
-"39": [
+"40": [
 [
 0,
 29,
@@ -1180,7 +1200,7 @@
 "dash-space"
 ]
 ],
-"40": [
+"41": [
 [
 0,
 29,
@@ -1224,7 +1244,7 @@
 "q-close-lemma"
 ]
 ],
-"41": [
+"42": [
 [
 0,
 29,
@@ -1256,7 +1276,7 @@
 "dash-space"
 ]
 ],
-"42": [
+"43": [
 [
 0,
 29,
@@ -1306,7 +1326,7 @@
 "q-close-pair"
 ]
 ],
-"43": [
+"44": [
 [
 0,
 29,
@@ -1386,7 +1406,7 @@
 "dash-space"
 ]
 ],
-"44": [
+"45": [
 [
 0,
 29,
@@ -1442,7 +1462,7 @@
 "q-move"
 ]
 ],
-"45": [
+"46": [
 [
 0,
 29,
@@ -1474,7 +1494,7 @@
 "dash-space"
 ]
 ],
-"46": [
+"47": [
 [
 0,
 29,
@@ -1494,7 +1514,7 @@
 "dash-space"
 ]
 ],
-"47": [
+"48": [
 [
 0,
 29,
@@ -1538,7 +1558,67 @@
 "q-close-pair"
 ]
 ],
-"48": [
+"49": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+58,
+58,
+"\"",
+"q-close-lemma"
+]
+],
+"50": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open-lemma"
+],
+[
+60,
+60,
+"\"",
+"q-close-lemma"
+]
+],
+"51": [
+[
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 7.</b>—",
+"label"
+],
+[
+33,
+33,
+"\"",
+"q-open"
+],
+[
+42,
+42,
+"\"",
+"q-close"
+]
+],
+"52": [
 [
 0,
 29,
@@ -1576,7 +1656,7 @@
 "q-close-pair"
 ]
 ],
-"49": [
+"53": [
 [
 0,
 29,
@@ -1638,7 +1718,7 @@
 "dash-space"
 ]
 ],
-"50": [
+"54": [
 [
 0,
 29,
@@ -1658,7 +1738,7 @@
 "q-close"
 ]
 ],
-"53": [
+"57": [
 [
 242,
 242,
@@ -1672,7 +1752,7 @@
 "dash-space"
 ]
 ],
-"54": [
+"58": [
 [
 0,
 29,
@@ -1704,7 +1784,7 @@
 "dash-space"
 ]
 ],
-"55": [
+"59": [
 [
 0,
 29,
@@ -1736,7 +1816,7 @@
 "dash-space"
 ]
 ],
-"56": [
+"60": [
 [
 0,
 29,
@@ -1768,7 +1848,7 @@
 "dash-space"
 ]
 ],
-"57": [
+"61": [
 [
 0,
 29,
@@ -1788,7 +1868,7 @@
 "q-close-pair"
 ]
 ],
-"61": [
+"65": [
 [
 274,
 274,
@@ -1802,7 +1882,7 @@
 "dash-space"
 ]
 ],
-"62": [
+"66": [
 [
 0,
 30,
@@ -1834,7 +1914,7 @@
 "dash-space"
 ]
 ],
-"63": [
+"67": [
 [
 0,
 30,
@@ -1866,7 +1946,7 @@
 "dash-space"
 ]
 ],
-"64": [
+"68": [
 [
 0,
 30,
@@ -1898,7 +1978,7 @@
 "dash-space"
 ]
 ],
-"65": [
+"69": [
 [
 0,
 30,
@@ -1918,7 +1998,7 @@
 "dash-space"
 ]
 ],
-"66": [
+"70": [
 [
 0,
 30,
@@ -1950,7 +2030,7 @@
 "dash-space"
 ]
 ],
-"67": [
+"71": [
 [
 0,
 30,
@@ -1994,7 +2074,7 @@
 "dash-space"
 ]
 ],
-"68": [
+"72": [
 [
 0,
 30,
@@ -2026,7 +2106,7 @@
 "dash-space"
 ]
 ],
-"69": [
+"73": [
 [
 0,
 30,
@@ -2046,7 +2126,7 @@
 "dash-space"
 ]
 ],
-"70": [
+"74": [
 [
 0,
 30,
@@ -2066,7 +2146,7 @@
 "dash-space"
 ]
 ],
-"71": [
+"75": [
 [
 0,
 30,
@@ -2086,7 +2166,7 @@
 "dash-space"
 ]
 ],
-"72": [
+"76": [
 [
 0,
 30,
@@ -2118,7 +2198,7 @@
 "q-close-lemma"
 ]
 ],
-"73": [
+"77": [
 [
 0,
 30,
@@ -2150,7 +2230,7 @@
 "dash-space"
 ]
 ],
-"74": [
+"78": [
 [
 0,
 30,
@@ -2182,7 +2262,7 @@
 "q-close-lemma"
 ]
 ],
-"75": [
+"79": [
 [
 0,
 30,
@@ -2214,7 +2294,7 @@
 "dash-space"
 ]
 ],
-"76": [
+"80": [
 [
 0,
 30,
@@ -2246,7 +2326,7 @@
 "dash-space"
 ]
 ],
-"77": [
+"81": [
 [
 0,
 30,
@@ -2296,7 +2376,7 @@
 "q-close-lemma"
 ]
 ],
-"78": [
+"82": [
 [
 0,
 30,
@@ -2328,7 +2408,7 @@
 "dash-space"
 ]
 ],
-"79": [
+"83": [
 [
 0,
 30,
@@ -2372,7 +2452,7 @@
 "dash-space"
 ]
 ],
-"80": [
+"84": [
 [
 0,
 30,
@@ -2404,7 +2484,7 @@
 "dash-space"
 ]
 ],
-"81": [
+"85": [
 [
 0,
 30,
@@ -2436,7 +2516,7 @@
 "dash-space"
 ]
 ],
-"82": [
+"86": [
 [
 0,
 34,
@@ -2480,7 +2560,7 @@
 "dash-space"
 ]
 ],
-"83": [
+"87": [
 [
 0,
 30,
@@ -2536,7 +2616,7 @@
 "dash-space"
 ]
 ],
-"84": [
+"88": [
 [
 0,
 30,
@@ -2592,7 +2672,7 @@
 "dash-space"
 ]
 ],
-"85": [
+"89": [
 [
 0,
 30,
@@ -2624,7 +2704,7 @@
 "dash-space"
 ]
 ],
-"86": [
+"90": [
 [
 0,
 29,
@@ -2632,7 +2712,7 @@
 "label"
 ]
 ],
-"92": [
+"96": [
 [
 0,
 30,
@@ -2664,7 +2744,7 @@
 "q-close-lemma"
 ]
 ],
-"93": [
+"97": [
 [
 0,
 30,
@@ -2696,7 +2776,7 @@
 "q-close-pair"
 ]
 ],
-"94": [
+"98": [
 [
 0,
 30,
@@ -2740,7 +2820,7 @@
 "q-move"
 ]
 ],
-"95": [
+"99": [
 [
 0,
 30,
@@ -2772,7 +2852,7 @@
 "dash-space"
 ]
 ],
-"96": [
+"100": [
 [
 0,
 30,
@@ -2792,7 +2872,7 @@
 "dash-space"
 ]
 ],
-"97": [
+"101": [
 [
 0,
 30,
@@ -2824,7 +2904,7 @@
 "dash-space"
 ]
 ],
-"98": [
+"102": [
 [
 0,
 30,
@@ -2868,7 +2948,7 @@
 "dash-space"
 ]
 ],
-"99": [
+"103": [
 [
 0,
 30,
@@ -2906,7 +2986,7 @@
 "dash-space"
 ]
 ],
-"100": [
+"104": [
 [
 0,
 30,
@@ -2950,7 +3030,7 @@
 "dash-space"
 ]
 ],
-"101": [
+"105": [
 [
 0,
 30,
@@ -3000,7 +3080,7 @@
 "dash-space"
 ]
 ],
-"104": [
+"108": [
 [
 0,
 1,
@@ -3008,7 +3088,7 @@
 "enum"
 ]
 ],
-"105": [
+"109": [
 [
 0,
 1,
@@ -3028,7 +3108,7 @@
 "q-close"
 ]
 ],
-"106": [
+"110": [
 [
 0,
 1,
@@ -3048,7 +3128,7 @@
 "q-close-lemma"
 ]
 ],
-"107": [
+"111": [
 [
 0,
 1,
@@ -3068,7 +3148,7 @@
 "q-close-pair"
 ]
 ],
-"108": [
+"112": [
 [
 0,
 1,
@@ -3088,7 +3168,7 @@
 "q-close-lemma"
 ]
 ],
-"109": [
+"113": [
 [
 0,
 1,
@@ -3096,7 +3176,7 @@
 "enum"
 ]
 ],
-"110": [
+"114": [
 [
 0,
 1,
@@ -3116,7 +3196,7 @@
 "q-close"
 ]
 ],
-"111": [
+"115": [
 [
 0,
 1,
@@ -3136,7 +3216,7 @@
 "q-close"
 ]
 ],
-"112": [
+"116": [
 [
 0,
 1,
@@ -3156,7 +3236,7 @@
 "dash-space"
 ]
 ],
-"113": [
+"117": [
 [
 0,
 29,
@@ -3164,7 +3244,7 @@
 "label"
 ]
 ],
-"114": [
+"118": [
 [
 0,
 29,
@@ -3172,7 +3252,7 @@
 "label"
 ]
 ],
-"115": [
+"119": [
 [
 0,
 1,
@@ -3192,7 +3272,7 @@
 "q-close-pair"
 ]
 ],
-"116": [
+"120": [
 [
 0,
 1,
@@ -3212,7 +3292,7 @@
 "q-close-pair"
 ]
 ],
-"117": [
+"121": [
 [
 0,
 1,
@@ -3232,7 +3312,7 @@
 "q-close-pair"
 ]
 ],
-"118": [
+"122": [
 [
 0,
 1,
@@ -3252,7 +3332,7 @@
 "q-close-pair"
 ]
 ],
-"119": [
+"123": [
 [
 0,
 1,
@@ -3272,7 +3352,7 @@
 "q-close-pair"
 ]
 ],
-"120": [
+"124": [
 [
 0,
 29,
@@ -3280,59 +3360,27 @@
 "label"
 ]
 ],
-"121": [
-[
-0,
-29,
-"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
-"label"
-]
-],
-"122": [
-[
-0,
-29,
-"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
-"label"
-]
-],
-"123": [
-[
-0,
-28,
-"<b class=\"td-v\"><em>Verse</em> 4.</b>",
-"label"
-]
-],
-"124": [
-[
-0,
-1,
-"I",
-"enum"
-]
-],
 "125": [
 [
 0,
-1,
-"II",
-"enum"
+29,
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
+"label"
 ]
 ],
 "126": [
 [
 0,
 29,
-"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"<b class=\"td-v\"><em>Verse</em> 3.</b>—",
 "label"
 ]
 ],
 "127": [
 [
 0,
-54,
-"<b class=\"td-v\"><em>Verse</em> 7 <em>(first clause)</em>.</b>—",
+28,
+"<b class=\"td-v\"><em>Verse</em> 4.</b>",
 "label"
 ]
 ],
@@ -3354,6 +3402,38 @@
 ],
 "130": [
 [
+0,
+29,
+"<b class=\"td-v\"><em>Verse</em> 5.</b>—",
+"label"
+]
+],
+"131": [
+[
+0,
+54,
+"<b class=\"td-v\"><em>Verse</em> 7 <em>(first clause)</em>.</b>—",
+"label"
+]
+],
+"132": [
+[
+0,
+1,
+"I",
+"enum"
+]
+],
+"133": [
+[
+0,
+1,
+"II",
+"enum"
+]
+],
+"134": [
+[
 21,
 26,
 " ",
@@ -3366,7 +3446,7 @@
 "br-join"
 ]
 ],
-"131": [
+"135": [
 [
 0,
 1,
@@ -3374,7 +3454,7 @@
 "enum"
 ]
 ],
-"132": [
+"136": [
 [
 11,
 16,
@@ -3394,7 +3474,7 @@
 "br-join"
 ]
 ],
-"133": [
+"137": [
 [
 0,
 29,
@@ -3402,7 +3482,7 @@
 "label"
 ]
 ],
-"134": [
+"138": [
 [
 0,
 1,
@@ -3410,11 +3490,11 @@
 "enum"
 ]
 ],
-"135": [
+"139": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ],
 [
@@ -3430,7 +3510,7 @@
 "br-join"
 ]
 ],
-"136": [
+"140": [
 [
 0,
 1,
@@ -3438,11 +3518,11 @@
 "enum"
 ]
 ],
-"137": [
+"141": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ],
 [
@@ -3476,7 +3556,7 @@
 "br-join"
 ]
 ],
-"138": [
+"142": [
 [
 0,
 1,
@@ -3484,11 +3564,11 @@
 "enum"
 ]
 ],
-"139": [
+"143": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ],
 [
@@ -3516,7 +3596,7 @@
 "br-join"
 ]
 ],
-"140": [
+"144": [
 [
 0,
 28,
@@ -3524,7 +3604,7 @@
 "label"
 ]
 ],
-"141": [
+"145": [
 [
 0,
 1,
@@ -3544,7 +3624,7 @@
 "q-close-pair"
 ]
 ],
-"142": [
+"146": [
 [
 0,
 1,
@@ -3564,7 +3644,7 @@
 "q-close-pair"
 ]
 ],
-"143": [
+"147": [
 [
 0,
 3,
@@ -3572,15 +3652,15 @@
 "enum"
 ]
 ],
-"144": [
+"148": [
 [
 0,
 3,
-". 2.",
+" 2.",
 "enum"
 ]
 ],
-"145": [
+"149": [
 [
 0,
 29,
@@ -3588,7 +3668,7 @@
 "label"
 ]
 ],
-"146": [
+"150": [
 [
 81,
 90,
@@ -3602,7 +3682,7 @@
 "enum"
 ]
 ],
-"147": [
+"151": [
 [
 0,
 1,
@@ -3610,7 +3690,7 @@
 "enum"
 ]
 ],
-"148": [
+"152": [
 [
 0,
 1,
@@ -3618,7 +3698,7 @@
 "enum"
 ]
 ],
-"149": [
+"153": [
 [
 0,
 1,
@@ -3638,7 +3718,7 @@
 "dash-space"
 ]
 ],
-"150": [
+"154": [
 [
 0,
 29,
@@ -3646,7 +3726,7 @@
 "label"
 ]
 ],
-"151": [
+"155": [
 [
 0,
 1,
@@ -3654,11 +3734,11 @@
 "enum"
 ]
 ],
-"152": [
+"156": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ],
 [
@@ -3668,7 +3748,7 @@
 "br-join"
 ]
 ],
-"153": [
+"157": [
 [
 0,
 1,
@@ -3688,11 +3768,11 @@
 "q-move"
 ]
 ],
-"154": [
+"158": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ],
 [
@@ -3702,7 +3782,7 @@
 "br-join"
 ]
 ],
-"155": [
+"159": [
 [
 0,
 34,
@@ -3710,7 +3790,7 @@
 "label"
 ]
 ],
-"156": [
+"160": [
 [
 0,
 33,
@@ -3718,7 +3798,7 @@
 "label"
 ]
 ],
-"157": [
+"161": [
 [
 66,
 74,
@@ -3744,7 +3824,7 @@
 "q-close"
 ]
 ],
-"158": [
+"162": [
 [
 55,
 63,
@@ -3770,7 +3850,7 @@
 "q-close"
 ]
 ],
-"159": [
+"163": [
 [
 0,
 30,
@@ -3790,7 +3870,7 @@
 "q-move"
 ]
 ],
-"160": [
+"164": [
 [
 0,
 29,
@@ -3798,7 +3878,7 @@
 "label"
 ]
 ],
-"161": [
+"165": [
 [
 0,
 1,
@@ -3806,19 +3886,19 @@
 "enum"
 ]
 ],
-"162": [
+"166": [
 [
 0,
 3,
-". 1.",
+" 1.",
 "enum"
 ]
 ],
-"163": [
+"167": [
 [
 0,
 3,
-". 2.",
+" 2.",
 "enum"
 ],
 [
@@ -3834,11 +3914,11 @@
 "q-close"
 ]
 ],
-"164": [
+"168": [
 [
 0,
 3,
-". 3.",
+" 3.",
 "enum"
 ],
 [
@@ -3854,7 +3934,7 @@
 "q-close-pair"
 ]
 ],
-"165": [
+"169": [
 [
 0,
 1,
@@ -3874,7 +3954,7 @@
 "q-close"
 ]
 ],
-"166": [
+"170": [
 [
 0,
 29,
@@ -3882,7 +3962,7 @@
 "label"
 ]
 ],
-"167": [
+"171": [
 [
 0,
 1,
@@ -3902,7 +3982,7 @@
 "q-close-pair"
 ]
 ],
-"168": [
+"172": [
 [
 0,
 1,
@@ -3922,7 +4002,7 @@
 "q-close-pair"
 ]
 ],
-"169": [
+"173": [
 [
 0,
 30,
@@ -3954,7 +4034,7 @@
 "dash-space"
 ]
 ],
-"170": [
+"174": [
 [
 0,
 30,
@@ -3962,7 +4042,7 @@
 "label"
 ]
 ],
-"171": [
+"175": [
 [
 0,
 30,
@@ -3970,7 +4050,7 @@
 "label"
 ]
 ],
-"172": [
+"176": [
 [
 0,
 29,
@@ -3978,7 +4058,7 @@
 "label"
 ]
 ],
-"173": [
+"177": [
 [
 0,
 1,
@@ -3986,7 +4066,7 @@
 "enum"
 ]
 ],
-"174": [
+"178": [
 [
 0,
 1,
@@ -3994,7 +4074,7 @@
 "enum"
 ]
 ],
-"175": [
+"179": [
 [
 0,
 30,
@@ -4014,7 +4094,7 @@
 "q-move"
 ]
 ],
-"176": [
+"180": [
 [
 0,
 32,
@@ -4022,7 +4102,7 @@
 "label"
 ]
 ],
-"177": [
+"181": [
 [
 0,
 1,
@@ -4042,7 +4122,7 @@
 "q-move"
 ]
 ],
-"178": [
+"182": [
 [
 0,
 1,
@@ -4062,7 +4142,7 @@
 "q-close"
 ]
 ],
-"179": [
+"183": [
 [
 0,
 30,
@@ -4084,49 +4164,49 @@
 "<p class=\"td-vb\"><span class=\"td-vv td-vv1\"><span class=\"td-drop\">I</span><span class=\"td-first\">n</span> thee, O <span class=\"td-sc\">Lord</span>, do I put my trust: let me never be put to confusion.</span><span class=\"td-vv\"><span class=\"td-vn\">2</span> Deliver me in thy righteousness, and cause me to escape: incline thine ear unto me, and save me.</span><span class=\"td-vv\"><span class=\"td-vn\">3</span> Be thou my strong habitation, whereunto I may continually resort: thou hast given commandment to save me; for thou <em>art</em> my rock and my fortress.</span><span class=\"td-vv\"><span class=\"td-vn\">4</span> Deliver me, O my God, out of the hand of the wicked, out of the hand of the unrighteous and cruel man.</span></p>"
 ]
 ],
-"7": [
+"8": [
 [
 0,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">5</span> For thou <em>art</em> my hope, O Lord <span class=\"td-sc\">God</span>: <em>thou art</em> my trust from my youth.</span><span class=\"td-vv\"><span class=\"td-vn\">6</span> By thee have I been holden up from the womb: thou art he that took me out of my mother’s bowels: my praise <em>shall be</em> continually of thee.</span><span class=\"td-vv\"><span class=\"td-vn\">7</span> I am as a wonder unto many; but thou <em>art</em> my strong refuge.</span><span class=\"td-vv\"><span class=\"td-vn\">8</span> Let my mouth be filled <em>with</em> thy praise <em>and with</em> thy honour all the day.</span></p>"
 ]
 ],
-"11": [
+"12": [
 [
 0,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">9</span> Cast me not off in the time of old age; forsake me not when my strength faileth.</span><span class=\"td-vv\"><span class=\"td-vn\">10</span> For mine enemies speak against me; and they that lay wait for my soul take counsel together,</span><span class=\"td-vv\"><span class=\"td-vn\">11</span> Saying, God hath forsaken him: persecute and take him; for <em>there is</em> none to deliver <em>him</em>.</span><span class=\"td-vv\"><span class=\"td-vn\">12</span> O God, be not far from me: O my God, make haste for my help.</span><span class=\"td-vv\"><span class=\"td-vn\">13</span> Let them be confounded <em>and</em> consumed that are adversaries to my soul; let them be covered <em>with</em> reproach and dishonour that seek my hurt.</span></p>"
 ]
 ],
-"16": [
+"17": [
 [
 0,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">14</span> But I will hope continually, and will yet praise thee more and more.</span><span class=\"td-vv\"><span class=\"td-vn\">15</span> My mouth shall shew forth thy righteousness <em>and</em> thy salvation all the day; for I know not the numbers <em>thereof</em>.</span><span class=\"td-vv\"><span class=\"td-vn\">16</span> I will go in the strength of the Lord <span class=\"td-sc\">God</span>: I will make mention of thy righteousness, <em>even</em> of thine only.</span></p>"
 ]
 ],
-"19": [
+"20": [
 [
 0,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">17</span> O God, thou hast taught me from my youth: and hitherto have I declared thy wondrous works.</span><span class=\"td-vv\"><span class=\"td-vn\">18</span> Now also when I am old and grayheaded, O God, forsake me not; until I have shewed thy strength unto <em>this</em> generation, <em>and</em> thy power to every one <em>that</em> is to come.</span></p>"
 ]
 ],
-"21": [
+"22": [
 [
 0,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">19</span> Thy righteousness also, O God, <em>is</em> very high, who hast done great things: O God, who <em>is</em> like unto thee!</span><span class=\"td-vv\"><span class=\"td-vn\">20</span> <em>Thou</em>, which hast shewed me great and sore troubles, shalt quicken me again, and shalt bring me up again from the depths of the earth.</span><span class=\"td-vv\"><span class=\"td-vn\">21</span> Thou shalt increase my greatness, and comfort me on every side.</span></p>"
 ]
 ],
-"23": [
+"24": [
 [
 523,
 "<p class=\"td-vb\"><span class=\"td-vv\"><span class=\"td-vn\">22</span> I will also praise thee with the psaltery, <em>even</em> thy truth, O my God: unto thee will I sing with the harp, O thou Holy One of Israel.</span><span class=\"td-vv\"><span class=\"td-vn\">23</span> My lips shall greatly rejoice when I sing unto thee; and my soul, which thou hast redeemed.</span><span class=\"td-vv\"><span class=\"td-vn\">24</span> My tongue also shall talk of thy righteousness all the day long: for they are confounded, for they are brought unto shame, that seek my hurt.</span></p>"
 ]
 ],
-"34": [
+"35": [
 [
 856,
 ""
 ]
 ],
-"51": [
+"55": [
 [
 98,
 "",
@@ -4135,63 +4215,63 @@
 ]
 },
 "merge": [
-4,
-57,
-58,
-59,
-60,
-103,
-104,
-105,
-106,
+5,
+61,
+62,
+63,
+64,
 107,
 108,
 109,
 110,
 111,
+112,
+113,
 114,
 115,
-116,
-117,
-123,
-124,
+118,
+119,
+120,
+121,
 127,
 128,
-133,
+131,
+132,
 137,
-140,
 141,
-142,
-143,
+144,
 145,
 146,
 147,
+149,
 150,
-152,
+151,
+154,
 156,
-157,
 160,
 161,
-162,
-163,
 164,
+165,
 166,
 167,
-172,
-173,
+168,
+170,
+171,
 176,
-177
+177,
+180,
+181
 ],
 "attrs": {
-"27": " class=\"td-poem\"",
-"32": " class=\"td-poem\"",
-"51": " class=\"td-poem\"",
-"52": " class=\"td-poem\"",
-"87": " class=\"td-poem\"",
-"88": " class=\"td-poem\"",
-"89": " class=\"td-poem\"",
-"90": " class=\"td-poem\"",
-"91": " class=\"td-poem\""
+"28": " class=\"td-poem\"",
+"33": " class=\"td-poem\"",
+"55": " class=\"td-poem\"",
+"56": " class=\"td-poem\"",
+"91": " class=\"td-poem\"",
+"92": " class=\"td-poem\"",
+"93": " class=\"td-poem\"",
+"94": " class=\"td-poem\"",
+"95": " class=\"td-poem\""
 },
 "order": {},
 "notes": [
@@ -4348,6 +4428,31 @@
 "Ge 8:13",
 "Genesis viii. 13",
 "(Genesis viii. 13),"
+],
+[
+"出处未还原",
+"1Sa 10:11-12",
+"? \""
+],
+[
+"出处未还原",
+"1Pe 4:4",
+".\""
+],
+[
+"出处未还原",
+"John 1:14",
+"; \""
+],
+[
+"出处未还原",
+"John 19:5",
+".\""
+],
+[
+"出处未还原",
+"John 13:21",
+"1 \""
 ],
 [
 "出处",

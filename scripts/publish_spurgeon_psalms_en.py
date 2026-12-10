@@ -13,6 +13,7 @@ Phil Johnson 建，现由 Midwestern Baptist Theological Seminary 维护）的�
 QUAINT SAYINGS → HINTS TO THE VILLAGE PREACHER → WORKS UPON THE … PSALM，各块一个 <h2 class="td-sec">。
 已知缺陷：原书希伯来文在录入本里是按字体编码的拉丁字母（如 `(hwq)` = קוה），照录未改。
 manual_fixes.tsv：Spurgeon Archive 页面编码丢字（U+FFFD）的补字表，逐条注明依据；原样须在该页恰好出现一次。
+gap_fills.tsv：Archive 录入本整段缺文，据 BLB 同书录入本补、印本扫描件核对（同上格式）。
 各卷书名页与序（/preface/ = 第 1 卷，/vol2/…/vol7/，各排在该卷首篇之前）：src/frontmatter/。第 1 卷序言仍取 Archive；
 第 2–7 卷序言 = archive.org 扫描件（scans.txt，伦敦 Passmore & Alabaster 版，第 1–2 卷只有 Marshall Bros 版）的 tesseract
 底稿 ocr/base_vN.txt + 逐页读图核过的改正表 fixes.tsv（读图账 ledger.tsv）；书名页下半见 titles.tsv。原书七卷均无献词。
@@ -373,18 +374,43 @@ def build_pages():
         f = SRC / ('pref.html' if slug == 'preface' else f'ps{int(slug):03d}.html')
         title, blocks = page_body(f.read_text(encoding='utf-8', errors='replace'))
         pages.append(vol_page(1, render(blocks)) if slug == 'preface' else dict(slug=slug, title=title, html=render(blocks)))
-    for tsv in ('manual_fixes.tsv', 'scan_fixes.tsv'):     # 补字表在前；两证人比对改正表（spurgeon_scan_fix.py write）在后
+    def apply_tsv(tsv, keep):
         f = ROOT / 'spurgeon_raw' / 'psalms' / tsv
         fixes = [l.split('\t') for l in f.read_text(encoding='utf-8').splitlines()
                  if l and not l.startswith('#')] if f.exists() else []
         for r in fixes:
+            if not keep(r[0]):
+                continue
             old, new = (x.replace('\\n', '\n') for x in r[1:3])   # 跨段的条目用字面 \n 表示换行
             pg = next(p for p in pages if p['slug'] == r[0])
             if pg['html'].count(old) != 1:
                 raise SystemExit(f'{tsv}：第 {r[0]} 篇「{old}」命中 {pg["html"].count(old)} 次')
             pg['html'] = pg['html'].replace(old, new)
+
+    for tsv in ('manual_fixes.tsv', 'scan_fixes.tsv'):     # 补字表在前；两证人比对改正表（spurgeon_scan_fix.py write）在后
+        apply_tsv(tsv, lambda s: True)
+    # 缺文补入表最后：Archive 录入本整段缺、BLB 与印本都有的段（12-10 查出 43 篇 457 段），锚在前一段之后；
+    # 第 119 篇的条目按重排后的页面定位（印本分组、提纲集中在末组），所以放在 restructure_119 之后套
+    apply_tsv('gap_fills.tsv', lambda s: not s.startswith('119'))
     restructure_119(pages)
+    apply_tsv('gap_fills.tsv', lambda s: s.startswith('119'))
     return pages
+
+
+def print_fixes(pages):
+    """en_print_fixes.tsv：套完印本版式表后，版式表没对上印本的地方（经文块分组、经文块切进句中、诗行）手工照印本改。
+    <篇>\\t<原文>\\t<改作>\\t<依据>（\\n 表换行）；原文须恰出现一次，否则停（版式表重生成过，要重核）。"""
+    f = ROOT / 'spurgeon_raw' / 'psalms' / 'en_print_fixes.tsv'
+    if not f.exists():
+        return
+    for ln in f.read_text(encoding='utf-8').splitlines():
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        s, old, new = (x.replace('\\n', '\n') for x in ln.split('\t')[:3])
+        pg = next(p for p in pages if p['slug'] == s)
+        if pg['html'].count(old) != 1:
+            raise SystemExit(f'en_print_fixes.tsv：第 {s} 篇「{old[:40]}」命中 {pg["html"].count(old)} 次')
+        pg['html'] = pg['html'].replace(old, new)
 
 
 def main():
@@ -397,6 +423,7 @@ def main():
         if p['slug'].isdigit() or p['slug'].startswith('119'):
             p['print_title'] = f'PSALM {PF.roman(int(p["slug"][:3] if p["slug"].startswith("119") else p["slug"]))}.'
             p['html'] = PF.apply_saved(p['slug'], p['html'])
+    print_fixes(pages)
     for i, p in enumerate(pages):
         dst = OUT / f'{p["slug"]}.md'
         dst.parent.mkdir(parents=True, exist_ok=True)

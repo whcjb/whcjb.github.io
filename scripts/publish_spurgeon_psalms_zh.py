@@ -85,6 +85,57 @@ def sec_titles(slug: str, body: str) -> str:
     return '\n\n'.join(zh)
 
 
+def poem_attrib(slug: str, body: str) -> str:
+    """诗行块末的署名（印本另起一行，英文页 `…<br> <em>Henry Vaughan.</em>`）模型常接在末句后面。
+    中英诗行块按次序对应；英文末行是署名、中文恰少一个 <br> 的，在中文署名前补 <br>。
+    署名起点：英文署名里的拉丁人名（首个词）在中文末行出现处，往前退到它所在的 <em> 或「——」。"""
+    en = re.findall(r'<p class="td-poem">(.*?)</p>', (EN / f'{slug}.md').read_text(encoding='utf-8'), re.S)
+    zh = list(re.finditer(r'<p class="td-poem">(.*?)</p>', body, re.S))
+    if len(en) != len(zh):
+        return body
+    out, last = [], 0
+    for e, zm in zip(en, zh):
+        z = zm.group(1)
+        tail = re.split(r'<br>\s*', e)[-1]
+        name = re.search(r"[A-Z][\w'.]*", re.sub(r'<[^>]+>', '', tail))
+        if e.count('<br>') == z.count('<br>') + 1 and re.match(r'(?:<em>)?\s*[—-]*\s*(?:<em>)?[A-Z]', tail) \
+                and len(re.sub(r'<[^>]+>', '', tail)) < 90 and name:
+            zl = z.rfind('<br>') + 1
+            p = z.find(name.group(0).rstrip('.'), zl)
+            if p > 0:
+                q = z.rfind('<em>', zl, p)
+                if q < 0 or '</em>' in z[q:p]:             # 人名不在斜体里：退到「——」
+                    q = z.rfind('——', zl, p)
+                if q >= 0:
+                    if z[q - 2:q] == '——':                 # 「——<em>」一起挪
+                        q -= 2
+                    z = z[:q].rstrip() + '<br>' + z[q:]
+        out.append(body[last:zm.start(1)] + z)
+        last = zm.end(1)
+    return ''.join(out) + body[last:]
+
+
+FIXES = RAW / 'zh_print_fixes.tsv'
+
+
+def manual(slug: str, body: str) -> str:
+    """zh_print_fixes.tsv：<篇>\\t<原文>\\t<改作>\\t<依据>（\\n 表换行）。自动对不上印本的诗行、经文块位置等，手工照英文页改。
+    原文找不到即停：中文重译过，要重核这一条。"""
+    if not FIXES.exists():
+        return body
+    for ln in FIXES.read_text(encoding='utf-8').splitlines():
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        s, old, new = ln.split('\t')[:3]
+        if s != slug:
+            continue
+        old, new = old.replace('\\n', '\n'), new.replace('\\n', '\n')
+        if body.count(old) != 1:
+            raise SystemExit(f'中文 {slug}：zh_print_fixes 原文出现 {body.count(old)} 次（应为 1）：{old[:40]}')
+        body = body.replace(old, new)
+    return body
+
+
 def lord(t: str) -> str:
     """英文 L<small>ORD</small> 的小型大写被模型搬进中文，成了「耶<small>和华</small>」「*耶*<small>*和华*</small>」
     「耶和华<small></small>」，页面上「耶」大「和华」小。中文「耶和华」不用小字：拆掉只包着「耶和华」片段（或空）的
@@ -153,6 +204,13 @@ def main():
         body = sec_titles(s, body)
         if printed:
             body = PF.apply_zh(s, body)                # 照英文印本版式（经文块、分段、诗行、标签）
+            body = manual(s, poem_attrib(s, body))
+            en_po = re.findall(r'<p class="td-poem">(.*?)</p>', (EN / f'{s}.md').read_text(encoding='utf-8'), re.S)
+            zh_po = re.findall(r'<p class="td-poem">(.*?)</p>', body, re.S)
+            bad = [i for i, (a, b) in enumerate(zip(en_po, zh_po)) if a.count('<br>') != b.count('<br>')]
+            if len(en_po) != len(zh_po) or bad:          # 12-10 查出第 1 篇三行诗并成一行；只提示，不停批次
+                print(f'  ⚠ {s}: 诗行块与英文分行不符（第 {bad} 块，共 {len(en_po)}/{len(zh_po)} 块），查后补 zh_print_fixes.tsv',
+                      file=sys.stderr)
             en_vb = (EN / f'{s}.md').read_text(encoding='utf-8').count('class="td-vb"')
             zh_vb = body.count('class="td-vb"')
             if zh_vb != en_vb:                         # 版式没套上就别发：12-04 前 119 各组漏套，15 组上线才发现

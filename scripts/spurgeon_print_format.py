@@ -1137,6 +1137,15 @@ class Plan:
                 sgap = v[gs:s - 1]
                 pg = p.ptext[p.pp[j1 - 1][1]:p.pp[j1][0]] if j1 else None
                 lead = sgap.rstrip()
+                if k == 0 or p.sp[k - 1][0] != b:
+                    # 段首「(a)」：印本的前标点属上一块，不能放进本块（并段后成「. . 1.」）；上一块末尾没标点才补到那里
+                    pb = p.sp[k - 1][0] if k else None
+                    if pg is not None and pb is not None and p.blocks[pb]['tag'] == 'p':
+                        pgc = re.sub(r'[^.,;:!?—]', '', pg.translate(QCH))
+                        pv = p.vis[pb][0].rstrip()
+                        if pgc and len(pgc) <= 2 and pv and not re.search(r'[.,;:!?"\'—)\]]$', pv):
+                            self.edit(pb, len(p.blocks[pb]['inner']), len(p.blocks[pb]['inner']), pgc, 'enum-lead')
+                    pg = None
                 if pg is not None:
                     pgc = re.sub(r'[^.,;:!?"—]', '', pg.translate(QCH))
                     if pgc.count('"') == sgap.count('"') and len(pgc) <= 3:
@@ -1823,7 +1832,8 @@ def apply_zh(slug, zh_body):
                     new = new.replace('</b>', clause.replace('(', '（').replace(')', '）') + '</b>', 1)
                 edits.setdefault(b, []).append((0, m.end(), new, why))
             elif why == 'head-label' and s0 == 0:
-                m = re.match(r'<b>([^<]{1,16}?)[。．.:：]?\s*</b>\s*[。．.:：—]*\s*', z_in)
+                m = re.match(r'<b>([^<]{1,16}?)[。．.:：]?\s*</b>\s*[。．.:：—]*\s*', z_in) or \
+                    re.match(r'(题解|分段|主题|标题与主题|标题|题旨等)(?:[　\s]+|[。．.:：—]+\s*)', z_in)   # 模型没加粗：「题解　」「分段：」
                 if m:
                     edits.setdefault(b, []).append((0, m.end(), f'<span class="td-lbl">{m.group(1)}</span>——', why))
             elif why == 'enum':
