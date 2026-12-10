@@ -14,6 +14,7 @@ QUAINT SAYINGS → HINTS TO THE VILLAGE PREACHER → WORKS UPON THE … PSALM，
 已知缺陷：原书希伯来文在录入本里是按字体编码的拉丁字母（如 `(hwq)` = קוה），照录未改。
 manual_fixes.tsv：Spurgeon Archive 页面编码丢字（U+FFFD）的补字表，逐条注明依据；原样须在该页恰好出现一次。
 gap_fills.tsv：Archive 录入本整段缺文，据 BLB 同书录入本补、印本扫描件核对（同上格式）。
+scan_fixes_119.tsv：第 119 篇（底本 BLB）的两证人逐词改正，在重排与补缺之后套（同上格式）。
 各卷书名页与序（/preface/ = 第 1 卷，/vol2/…/vol7/，各排在该卷首篇之前）：src/frontmatter/。第 1 卷序言仍取 Archive；
 第 2–7 卷序言 = archive.org 扫描件（scans.txt，伦敦 Passmore & Alabaster 版，第 1–2 卷只有 Marshall Bros 版）的 tesseract
 底稿 ocr/base_vN.txt + 逐页读图核过的改正表 fixes.tsv（读图账 ledger.tsv）；书名页下半见 titles.tsv。原书七卷均无献词。
@@ -394,6 +395,8 @@ def build_pages():
     apply_tsv('gap_fills.tsv', lambda s: not s.startswith('119'))
     restructure_119(pages)
     apply_tsv('gap_fills.tsv', lambda s: s.startswith('119'))
+    # 第 119 篇的两证人逐词改正（scan_fixes.tsv 不含 119），按重排、补缺之后的页面定位
+    apply_tsv('scan_fixes_119.tsv', lambda s: s.startswith('119'))
     return pages
 
 

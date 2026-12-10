@@ -1,0 +1,354 @@
+# 第 119 篇两证人逐词比对改正表（scan_fixes.tsv 不含 119：spurgeon_scan_diff.py book 跳过该篇）。按 build_pages 里 restructure_119 + 119 篇 gap_fills 之后的页面定位，依次套用；原文须恰出现一次。
+# 篇	原文	改作	依据（#号为 2026-12-10 候选序号）。体例差异（拼法现代化、-eth 词尾、节标题、经文出处缩写、提纲编号、BLB 方括号注）不改
+119/1-8	praise is here, a long or	praise is never a long or	扫描件 v6:34（两证人一致）#0
+119/1-8	"<em>With up righteous of heart	"<em>With uprightness of heart	扫描件 v6:34（两证人一致）#1
+119/1-8	the other band, we meet	the other hand, we meet	扫描件 v6:35（两证人一致）#2
+119/1-8	keep thou has commanded	keep thou hast commanded	扫描件 v6:36（两证人一致）#3
+119/1-8	directed to kee thy statutes!	directed to keep thy statutes!	扫描件 v6:36（两证人一致）#4
+119/1-8	thankfulness, full purposed	thankfulness, fully purposed	扫描件 v6:36（两证人一致）#6
+119/1-8	And what greather joy can	And what greater joy can	扫描件 v6:36（两证人一致）#7
+119/1-8	being no greather misery than	being no greater misery than	扫描件 v6:37（两证人一致）#8
+119/1-8	garments be unsoilded? We cannot	garments be unsoiled? We cannot	扫描件 v6:37（两证人一致）#9
+119/1-8	commandments. If God hears prayer,	commandments. If God hear prayer,	扫描件 v6:44（两证人一致）#10
+119/1-8	law of God there take notice:	law of God here take notice:	扫描件 v6:46（两证人一致）#11
+119/1-8	of Israel wilt be ashamed	of Israel will be ashamed	扫描件 v6:46（两证人一致）#12
+119/9-16	rest quite as assured	rest quite assured	扫描件 v6:52（两证人一致）#13
+119/9-16	his daily progression and advances	his daily progressions and advances	扫描件 v6:54（两证人一致）#20
+119/9-16	pleasure. The rigour of his strength	pleasure. The vigour of his strength	扫描件 v6:56（两证人一致）#21
+119/9-16	syllables in his car, give his	syllables in his ear, give his	扫描件 v6:56（两证人一致）#22
+119/9-16	conscious acting is the young	conscious actings is the young	扫描件 v6:57（两证人一致）#23
+119/9-16	put to his healing hand, and	put to his helping hand, and	扫描件 v6:57（两证人一致）#24
+119/9-16	the same thinking, to taste	the same thinkings, to taste	扫描件 v6:62（两证人一致）#26
+119/17-24	person of the naughty Egyptian	person of the haughty Egyptian	扫描件 v6:68（两证人一致）#28
+119/17-24	of good under the	of good comfort under the	扫描件 v6:68（两证人一致）#29
+119/17-24	There is of sufficient	There is no sufficient	扫描件 v6:76（两证人一致）#34
+119/17-24	For the chastisement and punishments	For the chastisements and punishments	扫描件 v6:80（两证人一致）#36
+119/17-24	unto the act of propitiation.	unto the ark of propitiation.	扫描件 v6:83（两证人一致）#37
+119/17-24	prophets of Naioth.	prophets at Naioth.	扫描件 v6:83（两证人一致）#38
+119/25-32	our own layout, and so we	our own favour, and so we	扫描件 v6:88（两证人一致）#39
+119/25-32	also happen though the believer's	also happen through the believer's	扫描件 v6:89（两证人一致）#40
+119/25-32	nothing but a blond red disc remains!	nothing but a blood-red disc remains!	扫描件 v6:92（两证人一致）#41
+119/25-32	spirit, and uprooted from the	spirit, and unrooted from the	扫描件 v6:93（两证人一致）#42
+119/25-32	requirements of the word,—the promises	requirements of the word and the promises	扫描件 v6:94（两证人一致）#43
+119/25-32	heart of David—given as a fugitive	heart of David—driven as a fugitive	扫描件 v6:95（两证人一致）#45
+119/25-32	"thou hast beard my private	"thou hast heard my private	扫描件 v6:96（两证人一致）#48
+119/25-32	The way of they precepts	The way of thy precepts	扫描件 v6:98（两证人一致）#50
+119/25-32	less rapid. It is humility	less rapid. His humility	扫描件 v6:105（两证人一致）#55
+119/25-32	by that dissatisfaction we must	by that unsatisfiedness we must	扫描件 v6:105（两证人一致）#56
+119/33-40	that which good I find	that which is good I find	扫描件 v6:110（两证人一致）#57
+119/33-40	snares and madness of devils	snares and madnesses of devils	扫描件 v6:116（两证人一致）#59
+119/33-40	removeth sluggish will and the darkness	removeth the darkness	扫描件 v6:119（两证人一致）#60
+119/33-40	is not to that which	is not to waste that which	扫描件 v6:120（两证人一致）#61
+119/33-40	turn them of doors,	turn them out of doors,	扫描件 v6:120（两证人一致）#62
+119/33-40	consume, by that the	consume, by reason that the	扫描件 v6:120（两证人一致）#63
+119/33-40	therefore there is	therefore indeed there is	扫描件 v6:120（两证人一致）#64
+119/33-40	and turn and therefore	and turn wasters and therefore	扫描件 v6:120（两证人一致）#65
+119/33-40	God, and hurtful in	God, and most hurtful in	扫描件 v6:120（两证人一致）#66
+119/33-40	worldly man do it to	worldly man will do it to	扫描件 v6:120（两证人一致）#67
+119/33-40	show us covetousness	show us that covetousness	扫描件 v6:120（两证人一致）#68
+119/33-40	the bane all society:	the bane of all society:	扫描件 v6:120（两证人一致）#69
+119/33-40	covetous, rich but	covetous, none rich but	扫描件 v6:120（两证人一致）#70
+119/33-40	all poor, they would	all poor, because they would	扫描件 v6:120（两证人一致）#71
+119/33-40	they have which he	they have riches which he	扫描件 v6:120（两证人一致）#72
+119/33-40	robs God that confidence	robs God of that confidence	扫描件 v6:120（两证人一致）#73
+119/33-40	prophet prays God	prophet David prays God	扫描件 v6:120（两证人一致）#74
+119/33-40	serve God mammon,"	serve God and mammon,"	扫描件 v6:120（两证人一致）#75
+119/33-40	well, <em>Naturn vera confessione	well, <em>Natura vera confessione	扫描件 v6:121（两证人一致）#78
+119/33-40	non falsa defersione opus habet	non falsa defensione opus habet	扫描件 v6:121（两证人一致）#79
+119/33-40	utitur, intertori non injuste	utitur, interiori non injuste	扫描件 v6:122（两证人一致）#80
+119/33-40	." Notice that he does	." Notice this that he does	扫描件 v6:122（两证人一致）#81
+119/33-40	different the persons,	different persons,	扫描件 v6:122（两证人一致）#82
+119/33-40	which are the vanities.	which are vanities.	扫描件 v6:122（两证人一致）#83
+119/33-40	through eyes creeps	through the eyes creeps	扫描件 v6:122（两证人一致）#84
+119/33-40	without greatest	without the greatest	扫描件 v6:122（两证人一致）#85
+119/33-40	not, that we delight	not, that what we delight	扫描件 v6:122（两证人一致）#86
+119/33-40	vanity. For, vanity hath	vanity. For, indeed vanity hath	扫描件 v6:122（两证人一致）#87
+119/33-40	to make prayer in	to make our prayer in	扫描件 v6:122（两证人一致）#88
+119/33-40	prosperity adversity,	prosperity and adversity,	扫描件 v6:122（两证人一致）#89
+119/33-40	temptations of one who are quickly	temptations of one kind who are quickly	扫描件 v6:122（两证人一致）#90
+119/33-40	follows the general	follows this general	扫描件 v6:122（两证人一致）#91
+119/33-40	more the rigour of grace	more the vigour of grace	扫描件 v6:123（两证人一致）#92
+119/33-40	to pull himself out. Your	to pull him out. Your	扫描件 v6:124（两证人一致）#94
+119/33-40	thou me</em>." ordinance	thou me</em>." Another quickening ordinance	扫描件 v6:124（两证人一致）#95
+119/33-40	way</em>," of emphasis,	way</em>," by way of emphasis,	扫描件 v6:124（两证人一致）#96
+119/33-40	a wanton eve and a dead	a wanton eye and a dead	扫描件 v6:124（两证人一致）#97
+119/41-48	righteth and sayeth to them according	righteth and saveth them according	扫描件 v6:137（两证人一致）#100
+119/41-48	mark the consistency of this	mark the constancy of this	扫描件 v6:138（两证人一致）#102
+119/41-48	precepts</em>." who departs	precepts</em>." As he who departs	扫描件 v6:139（两证人一致）#103
+119/41-48	precepts</em>." Bible says	precepts</em>." When the Bible says	扫描件 v6:139（两证人一致）#104
+119/41-48	commandments</em>," with them,	commandments</em>," in conversing with them,	扫描件 v6:140（两证人一致）#106
+119/41-48	seems all once, as	seems all at once, as	扫描件 v6:140（两证人一致）#107
+119/41-48	of great and most	of great value and most	扫描件 v6:140（两证人一致）#108
+119/41-48	confession God's truth	confession of God's truth	扫描件 v6:140（两证人一致）#109
+119/41-48	." Before he came to	." Before David came to	扫描件 v6:140（两证人一致）#110
+119/49-56	overlooked, of trembling	overlooked, of penitence trembling	扫描件 v6:146（两证人一致）#113
+119/49-56	promise, of a desire longing	promise, of eager desire longing	扫描件 v6:146（两证人一致）#114
+119/49-56	gaiety, shouts, "this	gaiety, and shouts, "this	扫描件 v6:146（两证人一致）#115
+119/49-56	place. Some unable to	place. Some are unable to	扫描件 v6:146（两证人一致）#116
+119/49-56	believers, their Savour	believers, for their Savour	扫描件 v6:146（两证人一致）#117
+119/49-56	Savour	Saviour	扫描件 v6:146（两证人一致）#118
+119/49-56	comfort; the saints	comfort; but the saints	扫描件 v6:146（两证人一致）#119
+119/49-56	it may be to rise to	it may be better to rise to	扫描件 v6:146（两证人一致）#120
+119/49-56	life and rigour infused	life and vigour infused	扫描件 v6:152（两证人一致）#122
+119/49-56	derision and mocking of godliness	derision and mockage of godliness	扫描件 v6:153（两证人一致）#123
+119/49-56	threatenings this annexed	threatenings annexed	扫描件 v6:154（两证人一致）#124
+119/49-56	disturbance, are now flattering	disturbance, and are now flattering	扫描件 v6:154（两证人一致）#125
+119/49-56	subject of misery, what	subject of this misery, what	扫描件 v6:154（两证人一致）#126
+119/49-56	knew who was, what	knew who it was, what	扫描件 v6:154（两证人一致）#127
+119/49-56	have had a speculation knowledge	have had a speculative knowledge	扫描件 v6:155（两证人一致）#128
+119/49-56	pilgrimage</em>." Natablus expounds	pilgrimage</em>." Vatablus expounds	扫描件 v6:157（两证人一致）#129
+119/57-64	resources, Ire deliberately	resources, he deliberately	扫描件 v6:161（两证人一致）#131
+119/57-64	Many are zealots to obey	Many are zealous to obey	扫描件 v6:163（两证人一致）#132
+119/57-64	grow worse, aria become more	grow worse, and become more	扫描件 v6:163（两证人一致）#133
+119/57-64	seventh or Teth (Psa	seventh of Teth (Psa	扫描件 v6:165（两证人一致）#134
+119/57-64	promise and She race of	promise and the race of	扫描件 v6:165（两证人一致）#135
+119/57-64	For God is all inexhaustible	For God is an inexhaustible	扫描件 v6:168（两证人一致）#139
+119/57-64	be made curable. Let the	be made medicinable. Let the	扫描件 v6:170（两证人一致）#140
+119/57-64	hatred. We shiver in our spirits,	hatred. We feel shiverings in our spirits,	扫描件 v6:170（两证人一致）#141
+119/57-64	should the reviving of old sins	should the revivings of old sins	扫描件 v6:170（两证人一致）#142
+119/57-64	white as a cloud, and had	white as a clout, and had	扫描件 v6:173（两证人一致）#143
+119/57-64	natural refreshing. The word	natural refreshings. The word	扫描件 v6:174（两证人一致）#144
+119/57-64	evangelical pacification, confirm	evangelical pacifications, confirm	扫描件 v6:177（两证人一致）#146
+119/65-72	mistakes and ignorance we can yet	mistakes and ignorances we can yet	扫描件 v6:179（两证人一致）#149
+119/65-72	him in his straying. Why is it	him in his strayings. Why is it	扫描件 v6:179（两证人一致）#150
+119/65-72	mouth taste his meat</em>?"	mouth taste meat</em>?"	扫描件 v6:185（两证人一致）#152
+119/65-72	gives a rigour and breadth	gives a vigour and breadth	扫描件 v6:185（两证人一致）#153
+119/65-72	character titan adversity,	character than adversity,	扫描件 v6:187（两证人一致）#155
+119/65-72	with mental rigour, and certainly	with mental vigour, and certainly	扫描件 v6:191（两证人一致）#157
+119/65-72	and mental rigour. Body versus	and mental vigour. Body versus	扫描件 v6:191（两证人一致）#158
+119/65-72	warmth,—forgetting that might grow	warmth,—forgetting that they might grow	扫描件 v6:192（两证人一致）#159
+119/65-72	I might fear thy statutes	I might learn thy statutes	扫描件 v6:193（两证人一致）#160
+119/65-72	apex and title of Scripture.	apex and tittle of Scripture.	扫描件 v6:194（两证人一致）#161
+119/73-80	jots and titles and other	jots and tittles and other	扫描件 v6:197（两证人一致）#163
+119/73-80	Hebrew letter Jot, or i, the	Hebrew letter Jod, or i, the	扫描件 v6:202（两证人一致）#164
+119/73-80	likeness to God: and	likeness of God: and	扫描件 v6:202（两证人一致）#165
+119/73-80	its very name, have this	its very nature, have this	扫描件 v6:203（两证人一致）#166
+119/73-80	compassing our littleness about, as	compassing our littlenesses about, as	扫描件 v6:203（两证人一致）#167
+119/73-80	me: give we understanding,	me: give me understanding,	扫描件 v6:203（两证人一致）#168
+119/73-80	all thy decrees;" even that	all thy decree;" even that	扫描件 v6:204（两证人一致）#169
+119/73-80	judgments of directions, there are	judgments of direction, there are	扫描件 v6:206（两证人一致）#170
+119/73-80	are of two sort; yet not	are of two sorts; yet not	扫描件 v6:206（两证人一致）#171
+119/73-80	those <em>indicia oris</em>	those <em>judicia oris</em>	扫描件 v6:207（两证人一致）#172
+119/73-80	heaven, and shalt be sent	heaven, and shall be sent	扫描件 v6:212（两证人一致）#175
+119/73-80	greater pair, which is	greater part, which is	扫描件 v6:213（两证人一致）#177
+119/73-80	conscience, that warns of our duty,	conscience, that warneth us of our duty,	扫描件 v6:214（两证人一致）#178
+119/81-88	have felt dinghy, mean, and	have felt dingy, mean, and	扫描件 v6:218（两证人一致）#180
+119/81-88	me: how I have I been	me: how long have I been	扫描件 v6:222（两证人一致）#181
+119/81-88	that he have his	that he must have his	扫描件 v6:222（两证人一致）#182
+119/81-88	of him who him who setteth	of him who setteth	扫描件 v6:222（两证人一致）#183
+119/81-88	assures that mercy	assures him that mercy	扫描件 v6:222（两证人一致）#184
+119/81-88	receive. <em>Tardins dando qued	receive. <em>Tardius dando qued	扫描件 v6:223（两证人一致）#185
+119/81-88	qued 	quod 	扫描件 v6:223（两证人一致）#186
+119/81-88	which Bishop Peteeke was conducted	which Bishop Pococke was conducted	扫描件 v6:223（两证人一致）#188
+119/81-88	Aleppo to Standcroon was made	Aleppo to Scanderoon was made	扫描件 v6:223（两证人一致）#189
+119/81-88	the world or other animals.	the world for other animals.	扫描件 v6:226（两证人一致）#190
+119/89-96	all evil foreboding, the Lord	all evil forebodings, the Lord	扫描件 v6:233（两证人一致）#193
+119/89-96	endless shifting of temperature,	endless shiftings of temperature,	扫描件 v6:234（两证人一致）#195
+119/89-96	who never falsities the hope	who never falsifies the hope	扫描件 v6:235（两证人一致）#196
+119/89-96	magnificence of might, to that	magnificence of night, to that	扫描件 v6:236（两证人一致）#197
+119/89-96	may, turf wilt not grow	may, turf will not grow	扫描件 v6:237（两证人一致）#198
+119/89-96	Hope, and wilt not flourish	Hope, and will not flourish	扫描件 v6:237（两证人一致）#199
+119/89-96	choose but to rejoice	choose but rejoice	扫描件 v6:238（两证人一致）#200
+119/89-96	doth so for me continually,	doth so much for me continually,	扫描件 v6:238（两证人一致）#201
+119/89-96	—"<em>I have seem an end of	—"<em>I have seen an end of	扫描件 v6:242（两证人一致）#203
+119/89-96	which men dented so much	which men doated so much	扫描件 v6:243（两证人一致）#204
+119/97-104	thy words into my taste	thy words unto my taste	扫描件 v6:247（两证人一致）#205
+119/97-104	advanced unto and settled,	advanced and settled,	扫描件 v6:249（两证人一致）#206
+119/97-104	am) love they law! Both	am) love thy law! Both	扫描件 v6:249（两证人一致）#207
+119/97-104	persons that princes	persons than princes	扫描件 v6:249（两证人一致）#208
+119/97-104	possessed his heat, that there	possessed his heart, that there	扫描件 v6:249（两证人一致）#209
+119/97-104	the manner of measure	the manner or measure	扫描件 v6:249（两证人一致）#210
+119/97-104	below here, ill respect	below here, in respect	扫描件 v6:250（两证人一致）#211
+119/97-104	and strict band over my	and strict hand over my	扫描件 v6:254（两证人一致）#217
+119/97-104	treatment as reminders of an earthly	treatment as remembrancers of an earthly	扫描件 v6:256（两证人一致）#219
+119/105-112	habitually malt to receive,	habitually wait to receive,	扫描件 v6:263（两证人一致）#221
+119/105-112	because we call not discern	because we cannot discern	扫描件 v6:268（两证人一致）#224
+119/105-112	itself in its thinking on right	itself in its thinkings on right	扫描件 v6:272（两证人一致）#226
+119/113-120	steadfastly fixed m the holy	steadfastly fixed in the holy	扫描件 v6:274（两证人一致）#227
+119/113-120	from the son and offices	from the person and offices	扫描件 v6:278（两证人一致）#229
+119/113-120	of the wicked is of little worth</em>;"	of the wicked is little worth</em>;"	扫描件 v6:278（两证人一致）#230
+119/113-120	all the acceptances of it, it	all the acceptations of it, it	扫描件 v6:278（两证人一致）#232
+119/113-120	of the wicked is of little worth</em>,"	of the wicked is little worth</em>,"	扫描件 v6:278（两证人一致）#233
+119/113-120	Vetabo qui Cercris sacrum<br>	Vetabo qui Cereris sacrum<br>	扫描件 v6:281（两证人一致）#234
+119/113-120	state it is at held by an invisible	state it is upheld by an invisible	扫描件 v6:282（两证人一致）#237
+119/113-120	respect unto that statutes	respect unto thy statutes	扫描件 v6:283（两证人一致）#238
+119/113-120	an abject mid contemptible	an abject and contemptible	扫描件 v6:284（两证人一致）#240
+119/121-128	are by no the less	are by no means the less	扫描件 v6:288（两证人一致）#241
+119/121-128	and craves understanding.	and craves for understanding.	扫描件 v6:288（两证人一致）#242
+119/121-128	dependent, must beg	dependent, and must beg	扫描件 v6:288（两证人一致）#243
+119/121-128	those we all early have, to	those we already have, to	扫描件 v6:289（两证人一致）#244
+119/121-128	this holy mail, except to	this holy man, except to	扫描件 v6:290（两证人一致）#245
+119/121-128	me, <em>ut sire bonus et	me, <em>ut sim bonus et	扫描件 v6:292（两证人一致）#247
+119/121-128	the place; surety for	the place; Be surety for	扫描件 v6:292（两证人一致）#248
+119/121-128	He that joins, undertakes; though we	He that enjoineth, undertaketh; though we	扫描件 v6:292（两证人一致）#249
+119/121-128	precepts and without God's	precepts and promises without God's	扫描件 v6:292（两证人一致）#250
+119/121-128	a wrong to God's	a wrong cause to God's	扫描件 v6:292（两证人一致）#251
+119/121-128	punishment, to us serve	punishment, to make us serve	扫描件 v6:292（两证人一致）#252
+119/121-128	the prayer Hezekiah	the prayer of Hezekiah	扫描件 v6:292（两证人一致）#253
+119/121-128	"daysman" to between him	"daysman" to stand between him	扫描件 v6:292（两证人一致）#254
+119/121-128	church before Incarnation	church before the Incarnation	扫描件 v6:292（两证人一致）#255
+119/121-128	perpetual of our Great	perpetual intercession of our Great	扫描件 v6:292（两证人一致）#256
+119/121-128	meaning is, thou knowest	meaning is, Lord thou knowest	扫描件 v6:292（两证人一致）#257
+119/121-128	myself, answer thou	myself, Lord answer thou	扫描件 v6:292（两证人一致）#258
+119/121-128	keen eye of world may	keen eye of the world may	扫描件 v6:292（两证人一致）#259
+119/121-128	oppressors," I should	oppressors," until I should	扫描件 v6:292（两证人一致）#260
+119/121-128	voice heard heaven—"	voice heard in heaven—"	扫描件 v6:292（两证人一致）#261
+119/121-128	servant good</em>,"	servant in good</em>,"	扫描件 v6:292（两证人一致）#264
+119/121-128	pursuit and of that which	pursuit and practice of that which	扫描件 v6:292（两证人一致）#265
+119/121-128	Creator and destination. Neither	Creator and destinator. Neither	扫描件 v6:296（两证人一致）#266
+119/121-128	Doubtless out land is	Doubtless our land is	扫描件 v6:296（两证人一致）#267
+119/121-128	but drive St out of the	but drive it out of the	扫描件 v6:296（两证人一致）#268
+119/129-136	—"<em>Thy commands are wonderful	—"<em>Thy testimonies are wonderful	扫描件 v6:299（两证人一致）#269
+119/129-136	external car is of small	external ear is of small	扫描件 v6:299（两证人一致）#270
+119/129-136	overthrow these powers and	overthrow those powers and	扫描件 v6:301（两证人一致）#271
+119/129-136	think what Iris own lot	think what his own lot	扫描件 v6:305（两证人一致）#274
+119/129-136	reading in the eyes	reading it the eyes	扫描件 v6:305（两证人一致）#275
+119/129-136	the first operant of the door	the first opening of the door	扫描件 v6:305（两证人一致）#276
+119/129-136	ut daret allis spiritum;	ut daret aliis spiritum;	扫描件 v6:306（两证人一致）#279
+119/129-136	so now he seekers grace. There	so now he seeks grace. There	扫描件 v6:308（两证人一致）#280
+119/129-136	the second whosoever he flatter	the second howsoever he flatter	扫描件 v6:308（两证人一致）#281
+119/129-136	a giving speculative	a giving us a speculative	扫描件 v6:310（两证人一致）#283
+119/129-136	are done it, the midst	are done in the midst	扫描件 v6:311（两证人一致）#285
+119/129-136	is surely to force	is surely enough to force	扫描件 v6:312（两证人一致）#286
+119/129-136	concerned his honour.	concerned for his honour.	扫描件 v6:312（两证人一致）#287
+119/129-136	the Lord, a single	the Lord, from a single	扫描件 v6:312（两证人一致）#288
+119/129-136	the sight this hath	the sight of this hath	扫描件 v6:312（两证人一致）#289
+119/129-136	matchable in his time yet he weeps.	matchable in his times yet he weeps.	扫描件 v6:312（两证人一致）#290
+119/129-136	Rescue a lamb will the death	Rescue a lamb with the death	扫描件 v6:312（两证人一致）#291
+119/129-136	the whole of God? Did	the whole army of God? Did	扫描件 v6:312（两证人一致）#292
+119/129-136	of that virgin, religion;	of that holy virgin, religion;	扫描件 v6:312（两证人一致）#294
+119/129-136	keep thy My heart	keep thy statutes My heart	扫描件 v6:312（两证人一致）#295
+119/129-136	the end," the like.	the end," and the like.	扫描件 v6:312（两证人一致）#296
+119/129-136	was always affected	was always suitably affected	扫描件 v6:312（两证人一致）#297
+119/129-136	burden; I always that	burden; I wished always that	扫描件 v6:312（两证人一致）#298
+119/129-136	because I, or transgressors,	because I, or other transgressors,	扫描件 v6:312（两证人一致）#299
+119/137-144	"without were rightings and within	"without were fightings and within	扫描件 v6:315（两证人一致）#300
+119/137-144	The zeal thine house	The zeal of thine house	扫描件 v6:318（两证人一致）#301
+119/137-144	love to and his ways,	love to God and his ways,	扫描件 v6:318（两证人一致）#302
+119/137-144	that are and lively	that are fresh and lively	扫描件 v6:318（两证人一致）#303
+119/137-144	kindle from of coldness:	kindle from others coldness:	扫描件 v6:318（两证人一致）#304
+119/137-144	forgotten words</em>."	forgotten thy words</em>."	扫描件 v6:318（两证人一致）#305
+119/137-144	heaven; and zealots are	heaven; and true zealots are	扫描件 v6:318（两证人一致）#306
+119/137-144	of hatred contention;	of hatred and contention;	扫描件 v6:318（两证人一致）#307
+119/137-144	falseness of deserting	falseness of men deserting	扫描件 v6:318（两证人一致）#308
+119/137-144	the zeal burned in	the zeal that burned in	扫描件 v6:318（两证人一致）#309
+119/137-144	labour day night to	labour day and night to	扫描件 v6:318（两证人一致）#310
+119/137-144	zeal of word! And	zeal of the word! And	扫描件 v6:318（两证人一致）#311
+119/137-144	leaveth in us advantage	leaveth in us an advantage	扫描件 v6:318（两证人一致）#312
+119/137-144	and reject word and	and reject the word and	扫描件 v6:318（两证人一致）#313
+119/137-144	the dross vanity and	the dross of vanity and	扫描件 v6:318（两证人一致）#314
+119/137-144	with which into comes into	with which it comes into	扫描件 v6:319（两证人一致）#315
+119/145-152	shall keep the testimonies	shall keep thy testimonies	扫描件 v6:330（两证人一致）#318
+119/145-152	when fewest cars are open	when fewest ears are open	扫描件 v6:331（两证人一致）#319
+119/145-152	the saints rising up from their	the saints upstarting from their	扫描件 v6:332（两证人一致）#320
+119/145-152	dawn have round the poetry	dawn have found the poetry	扫描件 v6:332（两证人一致）#321
+119/145-152	enlightened, heaven cloying souls, and	enlightened, heaven-loving souls, and	扫描件 v6:332（两证人一致）#322
+119/145-152	Subsequently to establishment	Subsequently to the establishment	扫描件 v6:334（两证人一致）#323
+119/145-152	increased four which	increased to four which	扫描件 v6:334（两证人一致）#324
+119/145-152	four which was described	four which were described	扫描件 v6:334（两证人一致）#325
+119/145-152	order, as the case	order, as in the case	扫描件 v6:334（两证人一致）#326
+119/145-152	terminated at 9 p.m.,	terminated respectively at 9 p.m.,	扫描件 v6:334（两证人一致）#327
+119/145-152	Watchmen appear have patrolled	Watchmen appear to have patrolled	扫描件 v6:334（两证人一致）#328
+119/145-152	"Thou which has shewed me	"Thou which hast shewed me	扫描件 v6:334（两证人一致）#329
+119/153-160	them, to reclaim them, and	them, to proclaim them, and	扫描件 v6:340（两证人一致）#330
+119/153-160	at this lime were the	at this time were the	扫描件 v6:341（两证人一致）#331
+119/153-160	right of his and that	right of his cause and that	扫描件 v6:343（两证人一致）#332
+119/153-160	by wicked cause, men; therefore,	by wicked men; therefore,	扫描件 v6:343（两证人一致）#333
+119/153-160	according to the word</em>."	according to thy word</em>."	扫描件 v6:344（两证人一致）#334
+119/153-160	is sweet rigour to us in	is sweet vigour to us in	扫描件 v6:345（两证人一致）#335
+119/153-160	deceive me, not beguile	deceive me, nor beguile	扫描件 v6:348（两证人一致）#336
+119/153-160	covenant, thou meanest truth; and	covenant, thou meanedst truth; and	扫描件 v6:348（两证人一致）#337
+119/161-168	other. <em>Ignosee imperator	other. <em>Ignosce imperator	扫描件 v6:352（两证人一致）#340
+119/161-168	thoughts afar of (Psa 139:2),	thoughts afar off (Psa 139:2),	扫描件 v6:353（两证人一致）#341
+119/161-168	book to winch (as Luther	book to which (as Luther	扫描件 v6:353（两证人一致）#342
+119/161-168	him for Ins benefits;	him for his benefits;	扫描件 v6:355（两证人一致）#343
+119/161-168	earnest m praising	earnest in praising	扫描件 v6:355（两证人一致）#344
+119/161-168	body of physics, but he falls	body of physic, but he falls	扫描件 v6:358（两证人一致）#347
+119/161-168	practising physics: the life	practising physic: the life	扫描件 v6:358（两证人一致）#348
+119/161-168	hearing; hut did such	hearing; but did such	扫描件 v6:359（两证人一致）#349
+119/161-168	hangings, to their discourse	hangings, their discourse	扫描件 v6:359（两证人一致）#350
+119/169-176	beside. "<em>Give we understanding	beside. "<em>Give me understanding	扫描件 v6:360（两证人一致）#351
+119/169-176	hast taught we thy statutes	hast taught me thy statutes	扫描件 v6:361（两证人一致）#352
+119/169-176	reminds me of Peter	reminds us of Peter	扫描件 v6:362（两证人一致）#353
+119/169-176	—"<em>I have lounged for thy	—"<em>I have longed for thy	扫描件 v6:362（两证人一致）#354
+119/169-176	the word, for advantage	the word, nor advantage	扫描件 v6:364（两证人一致）#355
+119/169-176	According to the word</em>."	According to thy word</em>."	扫描件 v6:365（两证人一致）#356
+119/169-176	specially on common occasions?	specially on communion occasions?	扫描件 v6:366（两证人一致）#357
+119/169-176	Lot must [hurry] him out	Lot must hie him out	扫描件 v6:367（两证人一致）#358
+119/169-176	benefits to profit	benefits is to profit	扫描件 v6:368（两证人一致）#360
+119/169-176	decreed, judgments	decreed, and judgments	扫描件 v6:368（两证人一致）#361
+119/169-176	hounds; or dost thou lock	hounds; or lockest thou lock	扫描件 v6:369（两证人一致）#362
+119/169-176	Christian Striver</em> (1629-1693),	Christian Scriver</em> (1629-1693),	扫描件 v6:370（两证人一致）#363
+119/169-176	injuctions, and the enjoyments	injuctions, and in the enjoyments	扫描件 v6:375（两证人一致）#376
+119/169-176	yments of h	yment of h	扫描件 v6:375（两证人一致）#377
+119/169-176	flowing towards the sea while	flowing towards sea while	扫描件 v6:375（两证人一致）#378
+119/169-176	all when heart is	all when the heart is	扫描件 v6:376（两证人一致）#380
+119/169-176	by faith casting out	by faith and casting out	扫描件 v6:376（两证人一致）#381
+119/169-176	thy equal one that	thy equal or one that	扫描件 v6:376（两证人一致）#383
+119/169-176	interposed authority:	interposed his authority:	扫描件 v6:376（两证人一致）#384
+119/169-176	obedience, or thing commanded:	obedience, or the thing commanded:	扫描件 v6:376（两证人一致）#385
+119/169-176	ordained moral law,	ordained the moral law,	扫描件 v6:376（两证人一致）#386
+119/169-176	the manner keeping it.	the manner of keeping it.	扫描件 v6:376（两证人一致）#387
+119/169-176	treatment of his—whether they observe,	treatment of his law—whether they observe,	扫描件 v6:376（两证人一致）#388
+119/169-176	observed, discriminates	observed, God discriminates	扫描件 v6:376（两证人一致）#389
+119/169-176	partial, or diligent.	partial, careless or diligent.	扫描件 v6:376（两证人一致）#390
+119/169-176	satisfies requirement.	satisfies God's requirement.	扫描件 v6:376（两证人一致）#391
+119/169-176	will not be uniform,	will not be true uniform,	扫描件 v6:376（两证人一致）#392
+119/169-176	td-hint-1">4. Slovenly,	td-hint-1">4. Not Slovenly,	扫描件 v6:376（两证人一致）#393
+119/169-176	Sovereign forsaking. Sovereignty	Sovereign forsakings. Sovereignty	扫描件 v6:378（两证人一致）#396
+119/169-176	alacrity and rigour of spirit	alacrity and vigour of spirit	扫描件 v6:382（两证人一致）#405
+119/169-176	which came item eating from	which came from eating from	扫描件 v6:383（两证人一致）#406
+119/169-176	love the world for its	love the word for its	扫描件 v6:385（两证人一致）#409
+119/169-176	The word is the means	The word the means	扫描件 v6:386（两证人一致）#410
+119/169-176	Supplications enter the	Supplications to enter the	扫描件 v6:388（两证人一致）#414
+119/169-176	enjoyed, is salvation.	enjoyed, is sure salvation.	扫描件 v6:388（两证人一致）#415
+119/169-176	character; or, tallying	character; or, experience tallying	扫描件 v6:388（两证人一致）#416
+119/169-176	The word by experience.	The word confirmed by experience.	扫描件 v6:388（两证人一致）#417
+119/169-176	(a) Does the word:	(a) Does not the word:	扫描件 v6:388（两证人一致）#419
+119/169-176	useless, if an empty	useless, is an empty	扫描件 v6:391（两证人一致）#421
+119/169-176	it. "<em>Entrance	it. "<em>The Entrance	扫描件 v6:402（两证人一致）#439
+119/169-176	of God, shows its own	of God, to show its own	扫描件 v6:402（两证人一致）#440
+119/169-176	Christ, and righteousness	Christ, and the righteousness	扫描件 v6:402（两证人一致）#441
+119/169-176	holds good universal	holds good in universal	扫描件 v6:402（两证人一致）#442
+119/169-176	may seem, they would not	may seem, the word would not	扫描件 v6:402（两证人一致）#443
+119/169-176	acknowledgment is an objection,	acknowledgment is not an objection,	扫描件 v6:402（两证人一致）#444
+119/169-176	objection, but also a confirmation.	objection, but a confirmation.	扫描件 v6:402（两证人一致）#445
+119/169-176	and the shining of God's	and the shinings of God's	扫描件 v6:404（两证人一致）#448
+119/169-176	mournful song arid a joyful	mournful song and a joyful	扫描件 v6:405（两证人一致）#450
+119/169-176	The holy unsatisfaction of the believer:	The holy unsatisfiedness of the believer:	扫描件 v6:409（两证人一致）#458
+119/169-176	Spiritval Instrvctions, and Heavenly	Spiritval Instructions, and Heavenly	扫描件 v6:414（两证人一致）#463
+119/169-176	the New Jerusaleum: Deliuered,	the New Jerusalem: Deliuered,	扫描件 v6:414（两证人一致）#464
+119/169-176	out of the route first Octonaries	out of the foure first Octonaries	扫描件 v6:414（两证人一致）#465
+119/49-56	promise by making good."	promise by making it good."	印本两证人（F/L）一致，手核 v6:112
+119/121-128	make this note it,—"Where	make this note upon it,—"Where	印本两证人（F/L）一致，手核 #262
+119/121-128	There are <em>those</em> that render	There are that render	印本两证人（F/L）一致，手核 #263
+119/41-48	liberty</em>." 's mind takes	liberty</em>." The Psalmist's mind takes	印本两证人（F/L）一致，手核 #105
+119/137-144	<em>ut vere in te vivare</em>	<em>ut vere in te vivam</em>	印本两证人（F/L）一致，手核 #316
+119/169-176	Verse 129.</b>—The wonderfulness of God's testimonies. (Psa 119:129), instanced as light giving (Psa 119:130), pantingly longed (Psa 119:131). An appeal for divine ordering in the word (Psa 119:132-135) at its rejection	Verses 129-136.</b>—The wonderfulness of God's testimonies. Declared (Psa 119:129), instanced as light-giving (Psa 119:130), pantingly longed for (Psa 119:131). An appeal for divine ordering in the word (Psa 119:132-135). Grief at its rejection	印本两证人（F/L）一致，手核 Davis 提纲 #366-368
+119/169-176	The righteousness of God and his word. (Psa 119:137-138)	The righteousness of God and his word. Declared (Psa 119:137-138)	印本两证人（F/L）一致，手核 Davis 提纲 #369
+119/169-176	This righteousness of God and his testimonies	This righteousness of God and of his testimonies	印本两证人（F/L）一致，手核 Davis 提纲 #370
+119/169-176	The object of (Psa 119:161)	The object of awe (Psa 119:161)	印本两证人（F/L）一致，手核 Davis 提纲 #372
+119/169-176	the producer of peace (Psa 119:65)	the producer of peace (Psa 119:165)	印本两证人（F/L）一致，手核 Davis 提纲（出处 ver. 165）
+119/169-176	exceedingly loved (Psa 119:67), faithfully kept	exceedingly loved (Psa 119:167), and faithfully kept	印本两证人（F/L）一致，手核 Davis 提纲
+119/169-176	Bespeaking audience for his the Psalmist	Bespeaking audience for his cry, the Psalmist	印本两证人（F/L）一致，手核 Davis 提纲 #373
+119/169-176	raises to praise God (Psa 119:171)	promises to praise God (Psa 119:171)	印本两证人（F/L）一致，手核 Davis 提纲（印本 pro- mises）
+119/169-176	and cries for help (Psa 119:73)	and again cries for help (Psa 119:173)	印本两证人（F/L）一致，手核 Davis 提纲（F：again cries for help (ver. 173)）
+119/169-176	life (Psa 119:175), and (Psa 119:176)	life (Psa 119:175), and restoration (Psa 119:176)	印本两证人（F/L）一致，手核 Davis 提纲
+119/169-176	Faithfulness secured by divine in working	Faithfulness secured by divine inworking	印本两证人（F/L）一致，手核 Davis 提纲
+119/169-176	Verses 33-34.</b>—<em>Faithfulness	Verses 33-40.</b>—<em>Faithfulness	印本两证人（F/L）一致，手核 Davis 提纲（印本 33—40）
+119/169-176	reproacheth</em>" (Psa 119:42-43);</p>	reproacheth</em>" (Psa 119:42-43); as a means of faithfulness (Psa 119:44);</p>	印本两证人（F/L）一致，手核 Davis 提纲
+119/169-176	in affliction (Psa 119:92, 94)	in affliction (Psa 119:92-94)	印本两证人（F/L）一致，手核 Davis 提纲（印本 ver. 92—94）
+119/169-176	commanded (Psa 119:4), for	commanded (Psa 119:4), prayed for	印本两证人（F/L）一致，手核 Davis 提纲
+119/169-176	(b) Vicarious forsaking.	(b) Vicarious forsakings.	印本两证人（F/L）一致，手核 #397
+119/169-176	"<em>Teach me thy statute</em>,"	"<em>Teach me thy statutes</em>."	印本两证人（F/L）一致，手核 #398
+119/169-176	—<em>Frederick G. Marchant</em>, 1882.</p>\n\n<p><b class="td-v">Verse 18.	—<em>Frederick G. Marchant</em>, of Hitchin, 1882.</p>\n\n<p><b class="td-v">Verse 18.	印本两证人（F/L）一致，手核 #402
+119/169-176	he will pay me good</p>	he will pay me good wages.</p>	印本两证人（F/L）一致，手核 #418
+119/169-176	Verse 117.</b>—God's holding us up.	Verse 117.</b>—I. Upholding—God's holding us up.	印本两证人（F/L）一致，手核 #433
+119/169-176	The fear of God created in the heart. —<em>G. A. D.</em>	The fear of God created in the heart. —<em>C. A. D.</em>	印本两证人（F/L）一致，手核 #435
+119/169-176	(a) To the believer independent	1. It makes the believer independent	印本两证人（F/L）一致，手核 #446
+119/169-176	his faith is valid enough then.	his faith is valid enough without them.	印本两证人（F/L）一致，手核 #447
+119/169-176	A firm reminder.	A firm remembrancer.	印本两证人（F/L）一致，手核 #451
+119/169-176	They work no iniquity</p>	They work no iniquity with—</p>	印本两证人（F/L）一致，手核 #379
+119/81-88	<em>by John Gadby</em>	<em>by John Gadsby</em>	印本两证人（F/L）一致，手核 #187
+119/89-96	<em>Joseph Francis Thruput</em>	<em>Joseph Francis Thrupp</em>	印本两证人（F/L）一致，手核 #194
+119/33-40	<em>Tentations: their Danger	<em>Tentations: their Nature, Danger	印本两证人（F/L）一致，手核 #76
