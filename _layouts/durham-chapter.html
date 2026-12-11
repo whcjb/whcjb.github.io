@@ -22,10 +22,30 @@ layout: default
 {%- assign durham_ink_dark = '#16293f' -%}
 {%- assign durham_rule = '#cfd8e4' -%}
 
-<div class="container durham-wrap" style="padding-top: 70px;">
+{%- comment -%}
+  雅歌之钥照 1669 伦敦本印本排（.dp-print，2026-12-11）：songofsolomon 中英页都套（中文另加 .dp-zh，
+  参数全照英文页，只换汉字字体）。md 不动——translate_durham_song.py 直接读 durham/songofsolomon/<页>.md。
+  启示录注释照 1658 爱丁堡初版对开本排（.dp-rev，同日），中英都套；英文 md 同样是翻译底本，不动。
+  dp_page：chap（各章）/ key（总论）/ concl（结论）/ pref（书名页与序）。
+{%- endcomment -%}
+{%- assign dp_print = false -%}
+{%- if page.book_id == 'songofsolomon' or page.book_id == 'revelation' -%}
+  {%- assign dp_print = true -%}
+  {%- assign dp_slug = page.url | split: '/' | last -%}
+  {%- case dp_slug -%}
+    {%- when 'key' -%}{%- assign dp_page = 'key' -%}
+    {%- when 'conclusions' -%}{%- assign dp_page = 'concl' -%}
+    {%- when 'preface' -%}{%- assign dp_page = 'pref' -%}
+    {%- else -%}{%- assign dp_page = 'chap' -%}
+  {%- endcase -%}
+{%- endif -%}
+
+<div class="container durham-wrap{% if dp_print %} dp-print dp-{{ dp_page }}{% if page.book_id == 'revelation' %} dp-rev{% else %} dp-song{% endif %}{% if page.zh %} dp-zh{% endif %}{% if page.lecture_toc %} dp-toc{% endif %}{% endif %}"{% if dp_print %} data-ch="{{ page.chapter | default: dp_slug }}" data-img="{{ site.baseurl }}/img/durham/{% if page.book_id == 'revelation' %}rev{% else %}song{% endif %}/"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
+      {%- comment -%} 雅歌之钥英文印本版式页不要顶部的返回链接、中文版按钮和网站章题（用户 2026-12-11） {%- endcomment -%}
+      {%- unless dp_print -%}
       <div class="durham-chrome durham-bar cmp-nav" style="margin: 18px 0 22px;">
         <a href="{{ site.baseurl }}/durham/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
         {%- comment -%}
@@ -42,6 +62,7 @@ layout: default
       </div>
 
       <h1 class="durham-title">{{ page.title }}</h1>
+      {%- endunless -%}
 
       <div class="durham-nav cmp-nav">
         {% if page.prev_section %}<a href="{{ site.baseurl }}/durham/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
@@ -254,3 +275,369 @@ function closeDurhamVerseNav() {
   durham_ink 是两处同值，改主题色要一起改。
 {%- endcomment -%}
 {% include scripture-popup.html container_selector=".durham-content" accent="#674c8e" vnum="#7c5ca3" slide="down" %}
+
+{%- comment -%}
+  ── 雅歌之钥英文页照 1669 伦敦本印本版式（.dp-print）──
+  看过的原书影像（IA bim_…clavis-cantici-_durham-james_1669，叶号＝页码＋9）：叶 2/3（欧文序）、9（致读者末页）、
+  10（总论首页）、29（结论起处）、52/53（第一章首）、64（Ver. 2 节首）、112/159/253（说话人标题）、
+  123/159/202/253/342/380/423（各章章首首字），别再读。
+  要点：正文 IM Fell English 18.5px/1.3、段间无空行缩 1em；经文段大一号（1.42em）斜体、「Vers. N.」正体、悬挂缩进；
+  节段之间一道细线（网站自加的「Verse N (c:v)」小标题不印）；说话人标题居中、全大写词改小型大写；
+  章首花饰带 + CHAP. I.（阿拉伯数字改罗马）；首字：第一章、总论、欧文序是木刻（img/durham/song/dc-*.png，
+  从原书裁出），二至八章章首是 2–4 行普通大写，各节首段 2 行普通大写，首字后一字母大写（HAving 式）。
+  欧文序原书正文斜体（强调处正体）；初版致读者序原书字号约大六成。
+{%- endcomment -%}
+{% if dp_print %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+/* 顶部上一章/下一章改成隐形按钮，看不见、点了照常跳转（用户 2026-12-11） */
+/* 节号下拉不要；顶部导航改成左右各半的隐形点击区：点左半上一章、点右半下一章 */
+.durham-wrap.dp-print #verse-nav { display: none !important; }
+.durham-wrap.dp-print .durham-nav:not(.durham-nav-foot) { opacity: 0; margin: 0; gap: 0; }
+.durham-wrap.dp-print .durham-nav:not(.durham-nav-foot) > * { flex: 1 1 50%; display: block; height: 110px; cursor: default; }
+.durham-wrap.dp-print .durham-content:not(.cmp-henry) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: #1b1a17;
+}
+.durham-wrap.dp-print .durham-content > p { margin: 0; text-indent: 1em; text-align: justify;
+  -webkit-hyphens: auto; hyphens: auto; }
+.durham-wrap.dp-print .durham-content a { color: inherit; }
+.durham-wrap.dp-print .durham-content .enum-num { color: inherit; font-weight: normal; }
+/* 网站自加的节段小标题不印，只留原书节段间那道细线 */
+.durham-wrap.dp-print .durham-content > h2 { font-size: 0; line-height: 0; height: 0; color: transparent;
+  margin: .6em 0 .5em; border-top: 1px solid #1b1a17; overflow: visible; scroll-margin-top: 80px; }
+.durham-wrap.dp-print .durham-content > h2.dp-norule { border-top: 0; margin: 0; }
+/* 经文段：大一号斜体，节号正体，回行缩进 */
+.durham-wrap.dp-print .durham-content > blockquote { margin: 0 0 .3em; padding: 0; border: 0; background: none;
+  color: inherit; font-size: 1.42em; line-height: 1.15; font-style: italic; }
+.durham-wrap.dp-print .durham-content > blockquote p { margin: 0; padding-left: 1.1em; text-indent: -1.1em; text-align: left; }
+.durham-wrap.dp-print .durham-content > blockquote strong { font-style: normal; font-weight: normal; margin-right: .15em; }
+.durham-wrap.dp-print .durham-content > blockquote em { font-style: normal; }
+/* 章题 */
+.durham-wrap.dp-print .durham-content > h1 { font-family: inherit; font-weight: normal; text-align: center; color: inherit;
+  font-size: 2.1em; letter-spacing: .12em; line-height: 1.15; margin: .4em 0 .3em; }
+.durham-wrap.dp-print.dp-chap .durham-content > h1::before { content: ""; display: block; width: 100%;
+  aspect-ratio: 1396 / 106; margin: 0 0 .35em; background: url("{{ site.baseurl }}/img/durham/song/band-chap.png") center / 100% 100% no-repeat; }
+/* 说话人标题：居中，全大写词首字母大写、余下小型大写 */
+.durham-wrap.dp-print .durham-content > h3 { font-family: inherit; font-weight: normal; font-style: normal; text-align: center;
+  color: inherit; font-size: 1.42em; line-height: 1.2; letter-spacing: .04em; margin: .2em 0 .15em; }
+.durham-wrap.dp-print .durham-content > h3.dp-rule { border-top: 1px solid #1b1a17; padding-top: .4em; margin-top: .6em; }
+.durham-wrap.dp-print .dp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; letter-spacing: .08em; }
+/* 首字：普通大写 N 行；木刻图 N 行 */
+.durham-wrap.dp-print .dp-ini { float: left; font-style: normal; line-height: .78; margin: .06em .05em 0 0; text-indent: 0; }
+.durham-wrap.dp-print .dp-ini-2 { font-size: 2.6em; }
+.durham-wrap.dp-print .dp-ini-3 { font-size: 4.55em; }
+.durham-wrap.dp-print .dp-ini-4 { font-size: 6.4em; }
+.durham-wrap.dp-print .dp-wood { float: left; height: calc(var(--n) * 1.3em - .3em); width: auto; margin: .25em .35em 0 0; }
+.durham-wrap.dp-print .durham-content > p.dp-dc { text-indent: 0; }
+/* 普通大写首字段若只一行，下一段不挤到首字旁；木刻占七八行，原书下一段照样绕排 */
+.durham-wrap.dp-print .durham-content > p.dp-dc:has(.dp-ini) { display: flow-root; }
+/* 总论书题 */
+.durham-wrap.dp-print .dp-ktitle { text-align: center; margin: 0 0 .6em; line-height: 1.05; }
+.durham-wrap.dp-print .dp-ktitle img { display: block; width: 100%; margin: 0 0 .5em; }
+.durham-wrap.dp-print .dp-ktitle span { display: block; }
+.durham-wrap.dp-print .dp-k1 { font-size: min(2.6em, 11vw); }
+.durham-wrap.dp-print .dp-k2 { font-size: 1.3em; letter-spacing: .3em; margin: .1em 0; }
+.durham-wrap.dp-print .dp-k3 { font-size: min(4em, 16vw); letter-spacing: .03em; }
+.durham-wrap.dp-print .dp-k3 small { font-size: .35em; letter-spacing: 0; vertical-align: .35em; margin: 0 .2em; }
+.durham-wrap.dp-print .dp-k4 { font-size: min(1.85em, 7.4vw); margin: .1em 0 .1em; }
+/* 结论：起首一句斜体居中 */
+.durham-wrap.dp-print.dp-concl .durham-content > h2 { font-size: 1em; line-height: 1.3; height: auto; color: inherit;
+  font-family: inherit; font-weight: normal; font-style: italic; text-align: center; letter-spacing: 0;
+  border: 0; margin: .9em 14% .5em; }
+/* 书名页（初版文字，无原图）、两篇序 */
+.durham-wrap.dp-print .durham-titlepage { border: 0 !important; background: none !important; font-family: inherit; }
+.durham-wrap.dp-print .durham-titlepage p { text-align: center; text-indent: 0; }
+.durham-wrap.dp-print .durham-titlepage p[style*="italic"] { text-align: left; }
+.durham-wrap.dp-print .durham-titlepage hr { border-color: #1b1a17 !important; }
+.durham-wrap.dp-print .durham-titlepage > p:first-child { font-size: min(2.6em, 11vw) !important; letter-spacing: .02em !important; }
+.durham-wrap.dp-print.dp-pref .durham-content > h1 { font-size: 2.2em; letter-spacing: .1em; }
+.durham-wrap.dp-print .dp-pref-h::before { content: ""; display: block; width: 100%; margin: 0 0 .3em;
+  aspect-ratio: 1315 / 145; background: url("{{ site.baseurl }}/img/durham/song/band-owen.png") center / 100% 100% no-repeat; }
+.durham-wrap.dp-print .dp-pref-h2::before { content: ""; display: block; width: 100%; margin: 0 0 .35em;
+  aspect-ratio: 1396 / 106; background: url("{{ site.baseurl }}/img/durham/song/band-chap.png") center / 100% 100% no-repeat; }
+.durham-wrap.dp-print .durham-content h1 small { display: block; font-size: .5em; letter-spacing: .3em; color: inherit; }
+.durham-wrap.dp-print .durham-content > p.dp-note { font-family: Georgia, serif; font-size: 13px; line-height: 1.6; color: #8a8275;
+  text-indent: 0; text-align: center; margin: 0 6% .9em; }
+.durham-wrap.dp-print .durham-content > p.dp-owen { font-style: italic; }
+.durham-wrap.dp-print .durham-content > p.dp-owen em { font-style: normal; }
+.durham-wrap.dp-print .durham-content > p.dp-big { font-size: 1.6em; line-height: 1.22; }
+/* ── 中文页（.dp-zh，用户 2026-12-11「和英文一样」）：字号、行距、缩进、标题、经文悬挂、首字行数全用英文页同一套，
+   汉字字体照格林希尔中文页：合成字族「GH Han」（css/greenhill-han.css）正体朱雀仿宋、斜体文鼎楷体，缺字霞鹜新致宋补。
+   首字：普通大写换成首个汉字（汉字字面高，字号比拉丁大写小）；木刻用去掉字母的版本（scripts/durham_dc_zh.py 生成 dc-*-zh.png），
+   总论 T、欧文序 I 原是刻在留白小框里的小字母，汉字照样放进框里；第一章 B 占满整块，汉字白字墨边压在纹理上。 */
+.durham-wrap.dp-print.dp-zh .durham-content:not(.cmp-henry) {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.durham-wrap.dp-print.dp-zh .durham-content > h1 { letter-spacing: .3em; }
+.durham-wrap.dp-print.dp-zh .durham-content > h3 { letter-spacing: .2em; }
+.durham-wrap.dp-print.dp-zh .dp-ini { line-height: 1; margin: .02em .08em 0 0; }
+.durham-wrap.dp-print .dp-iq { font-size: .32em; vertical-align: top; margin-right: .05em; }
+.durham-wrap.dp-print.dp-zh .dp-ini-2 { font-size: 2.05em; }
+.durham-wrap.dp-print.dp-zh .dp-ini-3 { font-size: 3.4em; }
+.durham-wrap.dp-print.dp-zh .dp-ini-4 { font-size: 4.7em; }
+.durham-wrap.dp-print .dp-woodzh { float: left; position: relative; height: calc(var(--n) * 1.3em - .3em); aspect-ratio: var(--ar);
+  margin: .25em .4em 0 0; background: var(--img) center / 100% 100% no-repeat; text-indent: 0; font-style: normal; }
+.durham-wrap.dp-print .dp-woodzh > b { position: absolute; left: var(--cx); top: var(--cy); transform: translate(-50%, -50%);
+  font-weight: normal; line-height: 1; font-size: var(--fs); }
+.durham-wrap.dp-print .dp-woodzh.dp-wz-w > b { color: #fff; font-weight: 700; -webkit-text-stroke: .1em #1b1a17; paint-order: stroke fill; }
+.durham-wrap.dp-print.dp-zh .dp-ktitle .dp-k3 { font-size: min(3.2em, 12vw); letter-spacing: .12em; }
+.durham-wrap.dp-print.dp-zh .dp-ktitle .dp-k1 { letter-spacing: .1em; }
+.durham-wrap.dp-print.dp-zh .durham-content h1 small { letter-spacing: .5em; }
+/* ── 启示录注释（.dp-rev）照 1658 初版对开本：看过的影像（IA bim_…a-commentarie-upon-the-b_durham-james_1658）叶 8（第一章首页）、
+   13（离题论述题）、27（第二讲）、73（第二章首）及 22 章章首木刻的裁图，别再读。
+   讲题「LECTURE II.」居中大号宽字距，讲与讲之间一道细线；每章第一讲的讲题下才排「CHAP. II.」（md 里章题在讲题前，JS 挪后）；
+   离题论述「Concerning …」斜体居中、大一号；讲首、离题首段两行大写首字，章首木刻七行（img/durham/rev/dc-<章>.png，
+   22 块全裁自初版）；第一章首页另有花饰头饰与「AN EXPOSITION Of the BOOK of the REVELATION.」。
+   讲首经文、斜体、序言开头由 scripts/durham_rev_tcp.py 照 1658 初版 TCP 录入本补进英文 md。 */
+.durham-wrap.dp-print.dp-rev .durham-content > h2 { font-family: inherit; font-size: 2em; line-height: 1.2; height: auto; color: inherit;
+  font-weight: normal; letter-spacing: .15em; text-align: center; overflow: visible;
+  border-top: 1px solid #1b1a17; padding-top: .55em; margin: 1.1em 0 .25em; }
+.durham-wrap.dp-print.dp-rev .durham-content > h2.dp-norule { border-top: 0; padding-top: 0; margin-top: .3em; }
+.durham-wrap.dp-print.dp-rev .durham-content > h1 { font-size: 1.45em; letter-spacing: .2em; margin: 0 0 .5em; }
+/* 讲首经文（2026-12-11 照 TCP 补进 md）：与正文同号斜体，每节一段、首行缩进不悬挂，经文段后空半行 */
+.durham-wrap.dp-print.dp-rev .durham-content > blockquote { font-size: 1em; line-height: 1.3; margin: 0; }
+.durham-wrap.dp-print.dp-rev .durham-content > blockquote p { padding-left: 0; text-indent: 1em; text-align: justify; }
+.durham-wrap.dp-print.dp-rev .durham-content > blockquote:has(+ :not(blockquote)) { margin-bottom: .7em; }
+.durham-wrap.dp-print.dp-rev .durham-content > blockquote p.dp-dc { text-indent: 0; }
+/* 「Vers. 1.」排在首字左边、占两行高（原书第二行从首字右边起） */
+.durham-wrap.dp-print.dp-rev .durham-content > blockquote p.dp-dc > strong { float: left; height: 2.6em; margin-right: .3em; }
+.durham-wrap.dp-print.dp-rev .durham-content > h1::before { content: none; }
+.durham-wrap.dp-print.dp-rev .durham-content > h3 { font-style: italic; font-size: 1.55em; line-height: 1.15; letter-spacing: 0;
+  margin: .9em 6% .45em; }
+.durham-wrap.dp-print.dp-rev.dp-pref .durham-content > h3 { font-style: normal; font-size: 2.2em; letter-spacing: .1em; }
+.durham-wrap.dp-print.dp-rev.dp-pref .durham-content > h3.dp-rpref1 { font-size: 1.6em; letter-spacing: .04em; margin-top: 0; }
+.durham-wrap.dp-print.dp-rev .durham-content > h3 small { display: block; font-size: .5em; letter-spacing: .3em; }
+.durham-wrap.dp-print .dp-ltoc { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin: .6em 0 1.5em; }
+.durham-wrap.dp-print .dp-lcard { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px;
+  padding: 12px 10px; border: 1px solid #c9c2b2; background: #fff; color: #1b1a17 !important; text-decoration: none !important;
+  line-height: 1.25; transition: background .15s, color .15s; }
+.durham-wrap.dp-print .dp-lcard:hover { background: #1b1a17; color: #fbfaf7 !important; }
+.durham-wrap.dp-print .dp-lno { font-size: 1.15em; letter-spacing: .12em; }
+.durham-wrap.dp-print .dp-lv { font-size: .85em; opacity: .7; }
+.durham-wrap.dp-print .dp-ldig { font-size: .75em; font-style: italic; opacity: .75; }
+.durham-wrap.dp-print .dp-rtitle { text-align: center; line-height: 1.05; margin: 0 0 .2em; padding-bottom: .35em; border-bottom: 1px solid #1b1a17; }
+.durham-wrap.dp-print .dp-rtitle img { display: block; width: 100%; margin: 0 0 .5em; }
+.durham-wrap.dp-print .dp-rtitle span { display: block; }
+.durham-wrap.dp-print .dp-rt1 { font-size: 1.2em; letter-spacing: .3em; }
+.durham-wrap.dp-print .dp-rt2 { font-size: min(3.4em, 11vw); letter-spacing: .22em; margin-right: -.22em; }
+.durham-wrap.dp-print .dp-rt3 { font-size: 1.55em; margin: .1em 0; }
+.durham-wrap.dp-print .dp-rt4 { font-size: min(3em, 10vw); letter-spacing: .2em; margin-right: -.2em; }
+.durham-wrap.dp-print.dp-zh .dp-rt2 { letter-spacing: .3em; }
+@media (max-width: 768px) {
+  .durham-wrap.dp-print .durham-content:not(.cmp-henry) { font-size: 17px; }
+  .durham-wrap.dp-print .durham-content > p.dp-big { font-size: 1.3em; }
+}
+</style>
+<script>
+(function () {
+  var root = document.querySelector('.durham-wrap.dp-print');
+  if (!root) return;
+  var box = root.querySelector('.durham-content');
+  if (!box) return;
+  var IMG = root.getAttribute('data-img'), CH = root.getAttribute('data-ch');
+
+  // 顶部隐形点击区：去掉 href（悬停时浏览器左下角不露网址），点击照常跳转
+  root.querySelectorAll('.durham-nav:not(.durham-nav-foot) > a[href]').forEach(function (a) {
+    var go = a.getAttribute('href');
+    a.removeAttribute('href');
+    a.addEventListener('click', function () { location.href = go; });
+  });
+  var ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+  var ZH = root.classList.contains('dp-zh'), HAN = ['', '一', '二', '三', '四', '五', '六', '七', '八'];
+  // 中文木刻：去掉字母的图、宽高比、汉字中心与字号（占木刻高的比例）；白字墨边的是占满整块的那种
+  var WOOD_ZH = {
+    'dc-ch1.png': {img: 'dc-ch1-zh.png', ar: '307 / 330', cx: '57%', cy: '50%', fs: '.62', w: 1},
+    'dc-key.png': {img: 'dc-key-zh.png', ar: '377 / 403', cx: '52.5%', cy: '46%', fs: '.2'},
+    'dc-owen.png': {img: 'dc-owen-zh.png', ar: '359 / 379', cx: '51.5%', cy: '44.5%', fs: '.2'}
+  };
+
+  function prevEl(el) {           // 跳过零高锚点
+    var p = el.previousElementSibling;
+    while (p && p.classList.contains('commentary-anchor')) p = p.previousElementSibling;
+    return p;
+  }
+  function firstText(el) {           // 跳过经文段的节号 <strong>Vers. 1.</strong>
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) if (/\S/.test(n.nodeValue) && !(n.parentNode.closest && n.parentNode.closest('strong'))) return n;
+    return null;
+  }
+  // 普通大写首字（lines 行）或木刻（img）
+  function dropcap(p, lines, img) {
+    if (!p || p.classList.contains('dp-dc')) return;
+    var t = firstText(p); if (!t) return;
+    var s = t.nodeValue, i = s.search(ZH ? /[\u3400-\u9fff]/ : /[A-Za-z]/); if (i < 0) return;
+    var rest = s.slice(i + 1);
+    if (img && !ZH) rest = rest.replace(/^\s+/, '');      // 木刻里已有这个字母
+    if (!ZH) rest = rest.replace(/^[a-z]/, function (c) { return c.toUpperCase(); });   // HAving 式
+    var lead = document.createTextNode(s.slice(0, i)), tail = document.createTextNode(rest), cap;
+    if (img && ZH) {
+      var z = WOOD_ZH[img];
+      cap = document.createElement('span');
+      cap.className = 'dp-woodzh' + (z.w ? ' dp-wz-w' : '');
+      cap.style.cssText = '--n:' + lines + ';--ar:' + z.ar + ';--img:url("' + IMG + z.img + '");--cx:' + z.cx + ';--cy:' + z.cy +
+        ';--fs:calc((' + lines + ' * 1.3em - .3em) * ' + z.fs + ')';
+      var b = document.createElement('b'); b.textContent = s.charAt(i); cap.appendChild(b);
+    } else if (img) {
+      cap = document.createElement('img');
+      cap.className = 'dp-wood'; cap.src = IMG + img; cap.alt = s.charAt(i);
+      cap.style.setProperty('--n', lines);
+    } else {
+      cap = document.createElement('span');
+      cap.className = 'dp-ini dp-ini-' + lines; cap.textContent = s.charAt(i);
+    }
+    // 中文首字前若有开引号（和合本「“你要写信…」），引号挪进首字框、小号挂在左上，免得留在浮动首字后面
+    var q = ZH && !img && lead.nodeValue.match(/[“‘「]\s*$/);
+    if (q) {
+      lead.nodeValue = lead.nodeValue.slice(0, q.index);
+      var qs = document.createElement('span'); qs.className = 'dp-iq'; qs.textContent = q[0].trim();
+      cap.insertBefore(qs, cap.firstChild);
+    }
+    var par = t.parentNode;
+    par.insertBefore(lead, t); par.insertBefore(cap, t); par.insertBefore(tail, t); par.removeChild(t);
+    p.classList.add('dp-dc');
+  }
+  function smallCaps(h) {          // BRIDES → B + rides（小型大写）
+    h.innerHTML = h.textContent.replace(/\b([A-Z])([A-Z]+)\b/g, function (m, a, b) {
+      return a + '<span class="dp-sc">' + b.toLowerCase() + '</span>';
+    });
+  }
+
+  function roman(n) {             // 1658 本四作 IIII（CHAP. IIII、LECTURE IIII）
+    return 'X'.repeat(Math.floor(n / 10)) + ['', 'I', 'II', 'III', 'IIII', 'V', 'VI', 'VII', 'VIII', 'IX'][n % 10];
+  }
+  function han(n) {
+    var d = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
+    return n < 10 ? d[n] : (n >= 20 ? d[Math.floor(n / 10)] : '') + '十' + d[n % 10];
+  }
+
+  // ── 启示录注释（1658 初版）──
+  // 章目录页（按讲拆页后 /<章>/ 只剩各讲按钮）：经文索引等旧链接带 #revelation-<章>-<节>，跳到该节所在的讲
+  if (root.classList.contains('dp-toc') && location.hash) {
+    var want = location.hash.slice(1);
+    box.querySelectorAll('.dp-lcard').forEach(function (a) {
+      if ((' ' + a.getAttribute('data-anchors') + ' ').indexOf(' ' + want + ' ') >= 0) location.replace(a.href + location.hash);
+    });
+  }
+  if (root.classList.contains('dp-rev')) {
+    // 中文木刻：花框留白里一个小字母的，汉字墨色放框里；整块刻大 T / I 的，汉字白字墨边压在纹理上
+    var RBOX = {2: 1, 4: 1, 7: 1, 8: 1, 15: 1, 17: 1, 18: 1, 19: 1};
+    Object.keys(WOOD_ZH).forEach(function (k) { delete WOOD_ZH[k]; });
+    for (var c = 1; c <= 22; c++) WOOD_ZH['dc-' + c + '.png'] = RBOX[c]
+      ? {img: 'dc-' + c + '-zh.png', ar: '1 / 1', cx: '50.5%', cy: '50.5%', fs: '.2'}
+      : {img: 'dc-' + c + '-zh.png', ar: '1 / 1', cx: '50%', cy: '50%', fs: '.62', w: 1};
+    var rn = +CH;
+    // 录入本把长的离题题目拆成了两个 h3，并回一行
+    Array.prototype.slice.call(box.querySelectorAll(':scope > h3')).forEach(function (h) {
+      var nx = h.nextElementSibling;
+      var nt = nx && nx.tagName === 'H3' ? nx.textContent.trim() : '';   // md 已由 durham_rev_tcp.py 并好，这里兜底
+      if (h.parentNode && nt && /^[a-z]/.test(nt)) {
+        h.textContent = h.textContent.trim() + ' ' + nt; nx.remove();
+      }
+    });
+    var rh1 = box.querySelector(':scope > h1'), firstH2 = box.querySelector(':scope > h2');
+    box.querySelectorAll(':scope > h2').forEach(function (h) {
+      h.textContent = ZH ? h.textContent.replace(/[（(].*$/, '').trim()
+        : h.textContent.replace(/\s*\(.*$/, '').trim() + '.';
+    });
+    if (rh1 && rn) {
+      rh1.textContent = ZH ? '第' + han(rn) + '章' : 'CHAP. ' + roman(rn) + '.';
+      if (firstH2) firstH2.parentNode.insertBefore(rh1, firstH2.nextSibling);   // 原书「LECTURE I.」在上、「CHAP. N.」在下
+      if (rn === 1) {
+        var tt = document.createElement('div'); tt.className = 'dp-rtitle';
+        tt.innerHTML = '<img src="' + IMG + 'head-1.png" alt="">' + (ZH
+          ? '<span class="dp-rt2">启示录</span><span class="dp-rt3">讲解</span>'
+          : '<span class="dp-rt1">AN</span><span class="dp-rt2">EXPOSITION</span><span class="dp-rt3">Of the BOOK of the</span><span class="dp-rt4">REVELATION.</span>');
+        box.insertBefore(tt, box.firstChild);
+      }
+    }
+    var firstP = true;
+    Array.prototype.slice.call(box.children).forEach(function (el) {
+      var pv = prevEl(el);
+      if (el.tagName === 'H2' && el === firstH2 && (!pv || pv.className === 'dp-rtitle')) el.classList.add('dp-norule');
+      if (el.tagName === 'H3' && root.classList.contains('dp-pref') && /READER|读者/.test(el.textContent)) {
+        if (/Judicious|明智|智慧/.test(el.textContent)) {   // Carstairs 序题，比 Baillie 的「READER,」小一号
+          el.classList.add('dp-rpref1');
+          el.innerHTML = ZH ? '<small>致</small>明智的基督徒读者' : '<small>To the</small>Judicious and Christian READER.';
+        } else el.innerHTML = ZH ? '<small>致</small>读者' : '<small>TO THE</small>READER.';
+      }
+      // 每章第一讲的经文首字两行大写（原书「Vers. 1. THE Revelation」的 T）
+      if (el.tagName === 'BLOCKQUOTE' && rn && firstP && pv && pv.tagName === 'H1') dropcap(el.querySelector('p'), 2);
+      if (el.tagName === 'P' && pv && /^(H[123]|BLOCKQUOTE)$/.test(pv.tagName)) {
+        // 章首木刻只在本章第一讲那页（有章题 h1 的页）
+        if (firstP && rn && rh1 && pv.tagName !== 'H3') dropcap(el, 7, 'dc-' + rn + '.png'); else dropcap(el, 2);
+        firstP = false;
+      }
+    });
+    if (firstH2 && !prevEl(firstH2)) firstH2.classList.add('dp-norule');
+    return;
+  }
+
+  // 章首首字：第一章木刻七行；其余照原书普通大写行数
+  var chFirst = null, chLines = 2, chImg = null;
+  if (root.classList.contains('dp-chap')) {
+    var n = +CH, h1 = box.querySelector(':scope > h1');
+    if (h1) h1.textContent = ZH ? '第' + (HAN[n] || n) + '章'
+      : h1.textContent.replace(/CHAP\.\s*(\d+)/, function (m, d) { return 'CHAP. ' + (ROMAN[+d] || d) + '.'; });
+    chFirst = box.querySelector(':scope > blockquote');
+    while (chFirst && chFirst.tagName !== 'P') chFirst = chFirst.nextElementSibling;
+    chLines = {1: 7, 2: 2, 3: 2, 4: 2, 5: 3, 6: 3, 7: 4, 8: 3}[n] || 2;
+    if (n === 1) chImg = 'dc-ch1.png';
+  }
+
+  var kids = Array.prototype.slice.call(box.children);
+  kids.forEach(function (el) {
+    var tag = el.tagName, pv = prevEl(el);
+    if (tag === 'H2' && (!pv || /^H[13]$/.test(pv.tagName))) el.classList.add('dp-norule');
+    if (tag === 'H3') { smallCaps(el); if (pv && pv.tagName !== 'H1') el.classList.add('dp-rule'); }
+    if (tag === 'P' && pv && pv.tagName === 'BLOCKQUOTE') {
+      if (el === chFirst) dropcap(el, chLines, chImg); else dropcap(el, 2);
+    }
+  });
+
+  if (root.classList.contains('dp-key')) {
+    var kh = box.querySelector(':scope > h1');
+    if (kh) {
+      var d = document.createElement('div');
+      d.className = 'dp-ktitle'; d.id = kh.id;
+      d.innerHTML = '<img src="' + IMG + 'head-key.png" alt="">' + (ZH
+        ? '<span class="dp-k1">雅歌之钥：</span><span class="dp-k3">开启此歌的钥匙</span><span class="dp-k4"></span>'
+        : '<span class="dp-k1">Clavis Cantici:</span><span class="dp-k2">OR, A</span>' +
+          '<span class="dp-k3">KEY<small>of the</small>SONG,</span><span class="dp-k4"></span>');
+      kh.parentNode.replaceChild(d, kh);
+    }
+    var kp = box.querySelector(':scope > p');
+    // 录入本的副题「*Useful for opening up thereof.*」已并进书题第四行，原段不再显示
+    if (kp && (/^Use?full? for opening/i.test(kp.textContent.trim()) ||
+               (ZH && kp.children.length === 1 && kp.firstElementChild.tagName === 'EM' && kp.textContent.trim() === kp.firstElementChild.textContent.trim()))) {
+      var k4 = box.querySelector('.dp-k4'); if (k4) k4.textContent = kp.textContent.trim();
+      kp.style.display = 'none'; kp = kp.nextElementSibling;
+    }
+    while (kp && kp.tagName !== 'P') kp = kp.nextElementSibling;
+    dropcap(kp, 8, 'dc-key.png');
+  }
+
+  if (root.classList.contains('dp-pref')) {
+    var sec = null, first = true;
+    kids.forEach(function (el) {
+      if (el.tagName === 'H1') {
+        sec = /owen|欧文/i.test(el.id + el.textContent) ? 'owen' : 'reader'; first = true;
+        el.classList.add(sec === 'owen' ? 'dp-pref-h' : 'dp-pref-h2');
+        el.innerHTML = ZH ? '<small>致</small>基督徒读者' : '<small>TO THE</small>CHRISTIAN READER.';
+        return;
+      }
+      if (!sec || el.tagName !== 'P') return;
+      if (el.children.length === 1 && el.firstElementChild.tagName === 'EM' && el.textContent.trim() === el.firstElementChild.textContent.trim()) {
+        el.classList.add('dp-note'); return;   // 网站加的出处说明
+      }
+      if (el.getAttribute('style')) return;      // 欧文落款
+      if (sec === 'owen') { el.classList.add('dp-owen'); if (first) dropcap(el, 7, 'dc-owen.png'); }
+      else { el.classList.add('dp-big'); if (first) dropcap(el, 2); }
+      first = false;
+    });
+  }
+})();
+</script>
+{% endif %}

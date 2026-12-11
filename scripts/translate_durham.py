@@ -132,7 +132,9 @@ _NUM_RAW = re.compile(r'^((?:<!-- PAGE \d+ --> )?\d+)\. ')
 
 
 def translate_section(sec: str, resume: bool, publish: bool):
-    src = ROOT / 'durham' / BOOK / f'{sec}.md'
+    # 翻译底本：durham_raw/revelation/en_pages/<sec>.md（2026-12-11 起）。网站英文页随后照 1658 初版 TCP 补了
+    # 讲首经文、斜体、序言开头（scripts/durham_rev_tcp.py），md5 缓存键因此全变；底本留在补之前的样子，缓存照旧命中。
+    src = ROOT / 'durham_raw' / BOOK / 'en_pages' / f'{sec}.md'
     if not src.exists():
         print(f'  {src} 不存在，跳过', flush=True)
         return
@@ -224,6 +226,8 @@ def translate_section(sec: str, resume: bool, publish: bool):
         zh_dir.mkdir(parents=True, exist_ok=True)
         zh_out.write_text(page, encoding='utf-8')
         print(f'✓ 中文页 → {zh_out}', flush=True)
+        # 网站中英页另由 durham_rev_tcp.py 补讲首经文与序言开头；这里直写会冲掉，重跑一遍补回
+        print('  ⚠ 记得再跑 python3 scripts/durham_rev_tcp.py（补讲首经文、斜体、序言开头）', flush=True)
 
 
 def main():
