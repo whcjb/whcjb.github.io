@@ -38,7 +38,7 @@ layout: default
                 {% if hit %}<a href="{{ site.baseurl }}{{ hit.url }}" class="bridges-pill">{% if page.pill_cols %}<span class="bp-k">Chapter</span>{% endif %}{{ i }}</a>{% endif %}
               {% endfor %}
               {% for extra in chs %}{% if extra.section == 'summary' %}
-              <a href="{{ site.baseurl }}{{ extra.url }}" class="bridges-pill bridges-pill--wide">总结</a>
+              <a href="{{ site.baseurl }}{{ extra.url }}" class="bridges-pill bridges-pill--wide">{% if page.pill_cols %}<span class="bp-k">Conclusion</span>{% endif %}总结</a>
               {% endif %}{% endfor %}
             </div>
 
@@ -58,7 +58,7 @@ layout: default
 </div>
 
 <style>
-/* 可选：题词（传道书 12:13）与整齐的章节网格（pill_cols 列，序言独占一行）。箴言不写这两个字段，照旧。 */
+/* 可选：题词（传道书 12:13）与整齐的章节网格（pill_cols 列，序言、总结各占一行）。传道书写了题词和 6 列，箴言 8 列。 */
 .bridges-epigraph{
   text-align:center; margin:2px 0 16px; padding-bottom:14px;
   border-bottom:1px solid rgba(107,78,46,.18);
@@ -93,7 +93,7 @@ layout: default
   .bridges-pills.bridges-pills--grid{grid-template-columns:repeat(4,1fr); gap:8px}
   .bridges-pills.bridges-pills--grid .bridges-pill{height:58px; font-size:18px}
 }
-/* 中文目录右上角的英文版入口（传道书；箴言无英文版，不写 en_url 就不显示） */
+/* 中文目录右上角的英文版入口（传道书、箴言；不写 en_url 就不显示） */
 .bridges-booklang{text-align:right; margin:-30px 0 16px; font-size:13px}
 .bridges-booklang a{color:rgba(255,255,255,.92) !important; text-shadow:0 1px 10px rgba(30,20,10,.6);
   border:1px solid rgba(255,255,255,.45); border-radius:6px; padding:4px 10px; text-decoration:none !important}

@@ -101,6 +101,7 @@ author: "{AUTHOR}"
 chapters: {TOTAL}
 header-img: bridges-bg-01.jpg
 title: "{BOOK_NAME}"
+en_url: /bridges/proverbs/en/
 source_note: |
   英文原著 <em>An Exposition of the Book of Proverbs</em>, by Charles Bridges,
   Robert Carter &amp; Brothers, New York, 1850。<br>
@@ -148,12 +149,15 @@ def main():
         body = body.replace('****', '')
         body = re.sub(r'<<<[^>]*?>>>', '', body)
         out_p = OUT / f'{key}.md'
+        if out_p.exists() and '\ntranslation: site\n' in out_p.read_text(encoding='utf-8')[:800]:
+            print(f'  跳过 {out_p.relative_to(ROOT)}：已换成本站新译（publish_bridges_proverbs_zh.py），不再覆盖回 RTF 译本')
+            continue
         out_p.write_text(front_matter(key, existing_date(key) or stamp) + body,
                          encoding='utf-8')
         print(f'✓ {out_p.relative_to(ROOT)} ({out_p.stat().st_size} bytes)')
 
-    if not args.chapter:
-        idx = OUT / 'index.html'
+    if not args.chapter and not (ROOT / 'bridges_raw' / 'proverbs' / 'zh_meta.json').exists():
+        idx = OUT / 'index.html'                     # 本站新译开始后，首页说明由 publish_bridges_proverbs_zh.py 维护
         idx.write_text(INDEX_INTRO, encoding='utf-8')
         print(f'✓ {idx.relative_to(ROOT)}')
 

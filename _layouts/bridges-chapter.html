@@ -12,7 +12,12 @@ layout: default
 <div class="bridges-bg" style="background-image:url('{{ site.baseurl }}/img/{{ bg }}')"></div>
 <div class="bridges-bg-veil"></div>
 
-<div class="bridges-stage">
+{%- comment -%}传道书中文页照英文页的 1860 印本版式（.ec-print，2026-12-11）：只改字体、字号、缩进、标题；背景图、毛玻璃、折叠交互不动。
+   箴言只本站新译各章（translation: site）套，再加 .ec-pv 照英文页的 Carter 1850 版差异；改革宗翻译社译本各章照旧。{%- endcomment -%}
+{%- assign ec_print = false -%}{%- assign ec_pv = false -%}
+{%- if page.book_id == 'ecclesiastes' -%}{%- assign ec_print = true -%}{%- endif -%}
+{%- if page.book_id == 'proverbs' and page.translation == 'site' -%}{%- assign ec_print = true -%}{%- assign ec_pv = true -%}{%- endif -%}
+<div class="bridges-stage{% if ec_print %} ec-print{% endif %}{% if ec_pv %} ec-pv{% endif %}">
   <div class="container">
     <div class="row">
       <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
@@ -32,6 +37,14 @@ layout: default
 
         <div class="bridges-glass-page">
           <div class="bridges-content{% if page.body_font == 'kai' %} bridges-content--kai{% endif %}" data-book="{{ page.book_id }}">
+            {%- if ec_print %}
+            {%- assign ec_cn = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二,二十三,二十四,二十五,二十六,二十七,二十八,二十九,三十,三十一" | split: "," %}
+            {%- if page.chapter == 1 and ec_pv %}<div class="ec-pv-head"><h2 class="ec-book">箴言释义</h2><div class="ec-wavy"></div></div>
+            {%- elsif page.chapter == 1 %}<h2 class="ec-book">传道书释义</h2><hr class="ec-rule">{% endif %}
+            {%- assign ec_i = page.chapter | minus: 1 %}
+            {%- if page.chapter %}<h2 class="ec-chap">第{{ ec_cn[ec_i] }}章</h2>
+            {%- elsif page.section == 'preface' %}<h2 class="ec-chap ec-pref">序言</h2><hr class="ec-rule ec-rule-s">{% endif %}
+            {%- endif %}
             {{ content }}
           </div>
         </div>
@@ -271,12 +284,81 @@ body:has(.bridges-stage) footer{display:none}
 .bridges-content .ec-in2{padding-left:4.5em}
 .bridges-content .ec-src{display:block; text-align:right; font-size:.9em; color:#6B5A44; margin-top:2px}
 .bridges-content p.bg-center{text-align:right; color:#6B5A44}
+/* 箴言本站新译：原书脚注——角标小号上标，注文排在全部单元之后（细线隔开、小一号） */
+.bridges-content sup.bg-fn{font-size:.62em; line-height:0; margin-left:1px}
+.bridges-content sup.bg-fn a{color:#8A6A3B; text-decoration:none; padding:0 1px}
+.bridges-content .bg-notes{margin:34px 0 0; padding-top:12px; border-top:1px solid rgba(107,78,46,.28); font-size:.84em; line-height:1.75}
+.bridges-content .bg-notes p{margin:0 0 6px; text-align:justify}
+.bridges-content .bg-notes .bg-back{color:#8A6A3B; text-decoration:none; font-size:.85em; margin-right:6px}
+.bridges-content .bg-notes img.bg-glyph{height:1.3em; vertical-align:-.3em}
 .bridges-content a{color:#8A6A3B}
 .bridges-content a:hover{color:#6B4E2E}
 .bridges-chrome{font-size:13px}
 .bridges-chrome a{color:#8A6A3B; text-decoration:none}
 .bridges-chrome a:hover{color:#6B4E2E; text-decoration:underline}
 .bridges-nav{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px}
+/* ── 传道书中文页（.ec-print）：照英文页（bridges-psalm119-chapter 的 .ec-print，1860 Carter 初版）同一套参数 ──
+   字号 19px、行距 1.32、段首缩一字、段间无空行；章首段（原首字下沉）与引诗/单行引句后的续段不缩进；
+   经文同英文斜体 → 楷体，节号正体加句点，多行悬挂 1.5em、正好两行末行居中；引诗、单行引句小一号居中、正体。
+   标题移进正文卡：第一章「传道书释义」+ 短线 +「第一章」，其余各章只「第N章」，序言「序言」宽字距 + 短线；图上的 hero 不再显示。
+   汉字字族「GH Han」（css/greenhill-han.css，与格林希尔、巴罗夫共用）：正体朱雀仿宋、斜体文鼎楷体；西文、数字用 Old Standard TT。
+   背景图、毛玻璃底色与透明度、经文折叠/注释按钮一概不动。 */
+.ec-print .bridges-hero{display:none}
+.ec-print .bridges-content,
+.ec-print .bridges-content.bridges-content--kai{
+  font-family:"Old Standard TT","GH Han","LXGW Neo ZhiSong","Songti SC",STSong,"Noto Serif CJK SC",serif;
+  font-synthesis-style:none; font-size:19px; line-height:1.32; color:#1b1a18;
+}
+.ec-print .bridges-content p{margin:0; text-indent:1em; text-align:justify}
+/* bridges-lead 每个解经单元都有（原是逐单元首字下沉）；原书只有章首段不缩进 */
+.ec-print .bridges-content > .bridges-unit:first-of-type p.bridges-lead,
+.ec-print .bridges-content p.ec-p1{text-indent:0}
+.ec-print .bridges-content p.bridges-lead::first-letter{float:none; font-size:inherit; line-height:inherit; font-weight:inherit; margin:0; color:inherit}
+.ec-print .bridges-body{padding-top:.5em; padding-bottom:.5em}
+.ec-print .bridges-content h2.ec-book{font-family:inherit; font-weight:normal; color:inherit; text-align:center;
+  font-size:2.05em; letter-spacing:.3em; padding-left:.3em; line-height:1.1; margin:.2em 0 0}
+.ec-print .bridges-content .ec-rule{width:6em; margin:1.2em auto 1.6em; border:0; border-top:1.5px solid #1b1a18}
+.ec-print .bridges-content .ec-rule-s{width:3.2em; margin:.8em auto 1.4em; border-top-width:1px}
+.ec-print .bridges-content h2.ec-chap{font-family:inherit; font-weight:normal; color:inherit; text-align:center;
+  font-size:1.22em; letter-spacing:.15em; padding-left:.15em; line-height:1.2; margin:.4em 0 1em}
+.ec-print .bridges-content h2.ec-pref{letter-spacing:1em; padding-left:1em; font-size:1.12em; margin:.4em 0 0}
+.ec-print .bridges-scripture{font-family:inherit; font-style:italic; color:#1b1a18; max-height:3.05em}
+.ec-print .bridges-scripture p{line-height:1.32; text-align:justify; text-indent:-1.5em; padding-left:1.5em; margin:0}
+.ec-print .bridges-scripture p.ec-v2{text-indent:0; padding-left:0; text-align-last:center}
+.ec-print .bridges-scripture .ec-vn{font-style:normal; margin-right:.25em}
+.ec-print .bridges-content p.ec-poem{font-family:inherit; font-style:normal; text-indent:0; text-align:left;
+  font-size:.82em; line-height:1.4; margin:.55em auto .7em}
+.ec-print .bridges-content .ec-in{padding-left:1.5em}
+.ec-print .bridges-content .ec-src{font-size:1em; color:inherit}
+.ec-print .bridges-content p.ec-quote{text-indent:0; text-align:center; font-size:.82em; margin:.55em 0 .7em}
+.ec-print .bridges-content p.bg-center{text-indent:0; color:inherit}
+/* 印本脚注（箴言新译）：角标同色、注文排在章末，小一号、无框线，上面一条短线 */
+.ec-print .bridges-content sup.bg-fn{font-size:.6em; margin-left:0}
+.ec-print .bridges-content sup.bg-fn a{color:inherit}
+.ec-print .bridges-content .bg-notes{border-top:0; margin-top:2em; padding-top:0; font-size:.76em; line-height:1.45}
+.ec-print .bridges-content .bg-notes::before{content:""; display:block; width:6em; border-top:1px solid #1b1a18; margin:0 0 .8em}
+.ec-print .bridges-content .bg-notes p{margin:0 0 .25em; text-indent:1em; text-align:justify}
+.ec-print .bridges-content .bg-notes .bg-back{color:inherit; font-size:.8em; vertical-align:super; line-height:0; margin-right:.25em}
+/* ── 箴言新译中文页（.ec-pv）：照英文页 .ec-pv（纽约 Carter 1850 年版）与传道书的差异——
+   经文段小一号楷体、首行缩一字、续行顶格、两端对齐（不悬挂、两行也不居中）；
+   第一章书首「箴言释义」窄长大字 + 波浪线花边，再「第一章」；其余各章只「第N章」。 */
+.ec-pv .bridges-scripture{font-size:.84em}
+.ec-pv .bridges-scripture p,
+.ec-pv .bridges-scripture p.ec-v2{line-height:1.3; text-indent:1.2em; padding-left:0; text-align:justify; text-align-last:auto}
+.ec-pv .bridges-content .ec-pv-head{text-align:center; margin:.3em 0 0}
+.ec-pv .bridges-content .ec-pv-head h2.ec-book{font-size:2.3em; letter-spacing:.25em; padding-left:.25em; margin:0; transform:scale(.88,1.1)}
+.ec-pv .bridges-content .ec-wavy{width:18em; max-width:100%; height:.5em; margin:1.1em auto 1.6em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L8 3 Q10 1 12 3 T16 3 T20 3 T24 3 T28 3 T32 3 T36 3 T40 3 T44 3 T48 3 T52 3 T56 3 T60 3 T64 3 T68 3 T72 3 T76 3 T80 3 T84 3 T88 3 T92 3 T96 3 T100 3 T104 3 T108 3 T112 3 T116 3 T120 3 T124 3 T128 3 T132 3 T136 3 T140 3 T144 3 T148 3 L160 3' fill='none' stroke='%231b1a18' stroke-width='.9'/%3E%3C/svg%3E") center / 100% 100% no-repeat}
+.ec-pv .bridges-content h2.ec-chap{font-size:1.3em; letter-spacing:.1em; padding-left:.1em; margin:.4em 0 1em}
+.ec-pv .bridges-content .ec-pv-head + h2.ec-chap{margin-top:0}
+@media(max-width:600px){
+  .ec-pv .bridges-content .ec-pv-head h2.ec-book{font-size:1.8em}
+  .ec-pv .bridges-content .ec-wavy{width:12em}
+}
+@media(max-width:600px){
+  .ec-print .bridges-content{font-size:17px; line-height:1.36}
+  .ec-print .bridges-content h2.ec-book{font-size:1.7em}
+}
 @media(max-width:600px){
   .bridges-stage{padding:74px 0 44px}
   .bridges-hero h1{font-size:23px}
@@ -289,6 +371,51 @@ body:has(.bridges-stage) footer{display:none}
 }
 </style>
 
+{% if ec_print %}
+<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<script>
+// 传道书中文页印本版式：节号包正体加句点；单行引句居中小号；引句/引诗后续段不缩进；两行经文末行居中
+(function () {
+  var c = document.querySelector('.ec-print .bridges-content');
+  if (!c) return;
+  c.querySelectorAll('.bridges-scripture p').forEach(function (p) {
+    var t = p.firstChild;
+    if (!t || t.nodeType !== 3) return;
+    var m = t.nodeValue.match(/^(\s*)(\d+)\s+/);
+    if (!m) return;
+    var rest = t.splitText(m[0].length);
+    var sp = document.createElement('span');
+    sp.className = 'ec-vn';
+    sp.textContent = m[2] + '.';
+    p.replaceChild(sp, t);
+    sp.after(document.createTextNode('\u2002'));
+  });
+  c.querySelectorAll('.bridges-body > p, .bridges-content > p').forEach(function (p) {
+    var t = p.textContent.trim();
+    if (!p.className && t.length < 60 && /^[‘“]/.test(t) && /[’”][。！？]?$/.test(t) && !/[’”]/.test(t.slice(1, -1))) p.classList.add('ec-quote');
+  });
+  c.querySelectorAll('p').forEach(function (p) {
+    var prev = p.previousElementSibling;
+    if (!p.className && prev && /\b(ec-poem|ec-quote)\b/.test(prev.className)) p.classList.add('ec-p1');
+  });
+  function fit() {
+    if (c.closest('.ec-pv')) return;   // 箴言印本经文段不悬挂、不居中
+    c.querySelectorAll('.bridges-scripture p').forEach(function (v) {
+      v.classList.remove('ec-v2');
+      var lh = parseFloat(getComputedStyle(v).lineHeight);
+      if (Math.round(v.getBoundingClientRect().height / lh) !== 2) return;
+      v.classList.add('ec-v2');
+      if (Math.round(v.getBoundingClientRect().height / lh) < 2) v.classList.remove('ec-v2');
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(fit, 150); });
+})();
+</script>
+{% endif %}
 <script>
 // 入场动画结束后清掉 clip-path/transform：它们会成为后代 sticky/fixed 的
 // 包含块，留着经文就没法置顶了。
@@ -372,6 +499,26 @@ body:has(.bridges-stage) footer{display:none}
   var done = function(){ stage.classList.add('bridges-drop-done'); };
   card.addEventListener('animationend', done, {once:true});
   setTimeout(done, 2300);          // 兜底(>动画 2s)：动画被跳过/不支持时也要还原
+})();
+
+// 脚注回链（#fnref-N）指向折叠中的注释：先展开所在单元再滚过去
+(function initBridgesFootnoteJump(){
+  function openFor(hash){
+    if (!/^#fnref-\d+$/.test(hash || '')) return;
+    var el = document.getElementById(hash.slice(1));
+    var unit = el && el.closest('.bridges-unit');
+    if (!unit) return;
+    unit.classList.add('bridges-open', 'bridges-verse-open');
+    var tag = unit.querySelector('.bridges-toggle');
+    if (tag) { tag.textContent = '收起'; tag.title = '收起注释'; }
+    setTimeout(function(){ el.scrollIntoView({block: 'center'}); }, 30);
+  }
+  window.addEventListener('hashchange', function(){ openFor(location.hash); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a.bg-back');
+    if (a) setTimeout(function(){ openFor(a.getAttribute('href')); }, 0);
+  });
+  window.addEventListener('load', function(){ openFor(location.hash); });
 })();
 
 // 两个互不干扰的开关：
