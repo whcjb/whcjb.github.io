@@ -4,10 +4,12 @@ layout: default
 {%- comment -%}
   布里奇斯《诗篇 119 篇讲解》书卷首页。配色与章节页同源（布里奇斯棕 #5B3A29 / #96613F）。
   目录：序言 + 二十二个部分（Aleph … Tau，每部分 8 节）。
-  《传道书释义》英文版书首页也用这个 layout（目录：序言 + 12 章）。
+  《传道书释义》英文版书首页也用这个 layout（目录：序言 + 12 章）；《箴言释义》英文首页同（序言 + 31 章 + 结语，书名页照 Carter 1850）。
 {%- endcomment -%}
 
-<div class="container bridgesps-wrap bridgesps-book" data-cmp-body style="padding-top: 70px;">
+{%- assign ec_print = false -%}
+{%- if page.zh != true and page.book_id == 'ecclesiastes' or page.zh != true and page.book_id == 'proverbs' -%}{%- assign ec_print = true -%}{%- endif -%}
+<div class="container bridgesps-wrap bridgesps-book{% if ec_print %} ec-print{% endif %}" data-cmp-body style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -15,11 +17,46 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {% if ec_print and page.book_id == 'proverbs' %}
+      {%- comment -%}照纽约 Carter 1850 年版书名页（IA expositionofbook1850brid n6）逐行排{%- endcomment -%}
+      <div class="ec-tp ec-tp-pv">
+        <p class="tp-s tp0">AN</p>
+        <p class="tp1">EXPOSITION</p>
+        <p class="tp-s tp2">OF THE</p>
+        <h1 class="tp3"><span>BOOK OF PROVERBS.</span></h1>
+        <p class="tp-s tp4">BY</p>
+        <p class="tp5">THE REV. CHARLES BRIDGES, M.A.,</p>
+        <p class="tp-s tp6">VICAR OF OLD NEWTON, SUFFOLK;</p>
+        <p class="tp7">AUTHOR OF AN “EXPOSITION OF THE CXIXTH PSALM,” “CHRISTIAN MINISTRY,” ETC.</p>
+        <div class="tp-wavy"></div>
+        <p class="tp8">NEW YORK:</p>
+        <p class="tp9">ROBERT CARTER &amp; BROTHERS,</p>
+        <p class="tp-s tp10">No. 285 BROADWAY.</p>
+        <hr class="tp-rule">
+        <p class="tp11">1850.</p>
+      </div>
+      {% elsif ec_print %}
+      {%- comment -%}照 1860 年初版书名页（IA expositionofbook00bridrich n6）逐行排；馆藏印章不排{%- endcomment -%}
+      <div class="ec-tp">
+        <p class="tp1">AN EXPOSITION</p>
+        <p class="tp-s tp2">OF THE</p>
+        <h1 class="tp3"><span>BOOK OF ECCLESIASTES.</span></h1>
+        <p class="tp-s tp4">BY THE</p>
+        <p class="tp5">REV. CHARLES BRIDGES, M.A.,</p>
+        <p class="tp-s tp6">RECTOR OF HINTON MARTELL, DORSET.</p>
+        <p class="tp7">AUTHOR OF AN “EXPOSITION OF PSALM CXIX;” “COMMENTARY ON PROVERBS;”<br>“CHRISTIAN MINISTRY;” “MEMOIR OF MARY JANE GRAHAM,” ETC.</p>
+        <p class="tp8">NEW YORK:</p>
+        <p class="tp9">ROBERT CARTER &amp; BROTHERS,</p>
+        <p class="tp-s tp10">No. 530 BROADWAY.</p>
+        <p class="tp11">1860.</p>
+      </div>
+      {% else %}
       <div class="bg-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="bg-hero-author">{{ page.author }}</p>
         <p class="bg-hero-meta">{{ page.edition }}</p>
       </div>
+      {% endif %}
 
       {{ content }}
 
@@ -92,9 +129,63 @@ layout: default
 .bridgesps-book .bg-toc a.bg-other { color: #a09895; }
 .bridgesps-book .bg-toc a.bg-other small { display: block; font-size: 11px; color: #b9b1ae; }
 .bridgesps-book .bg-he { unicode-bidi: isolate; font-family: "SBL Hebrew", "Times New Roman", serif; }
+/* 《传道书释义》英文首页（.ec-print）：书名页照 1860 年初版——字号比例按 n6 量（书名窄长大写最大，
+   AN EXPOSITION 次之，OF THE / BY THE 等小号大写字距宽，出版人一行字距宽）；目录同正文页 Old Standard TT，
+   一行一章、点线引到经节（原书无目录页，按书中章题「CHAPTER I.」写法排）。 */
+.bridgesps-book.ec-print .ec-tp { font-family: "Old Standard TT", Georgia, "Times New Roman", serif; color: #1b1a18;
+  text-align: center; max-width: 30em; margin: 10px auto 0; padding: 2.2em 0 2.4em; font-size: 17px;
+  border-bottom: 1px solid #1b1a18; }
+.bridgesps-book.ec-print .ec-tp p { margin: 0; line-height: 1.15; }
+.bridgesps-book.ec-print .ec-tp .tp1 { font-size: 2.1em; letter-spacing: .09em; }
+.bridgesps-book.ec-print .ec-tp .tp-s { font-size: .72em; letter-spacing: .14em; }
+.bridgesps-book.ec-print .ec-tp .tp2 { margin-top: 2.6em; }
+.bridgesps-book.ec-print .ec-tp h1.tp3 { font-family: inherit; font-weight: normal; color: inherit; margin: 1.1em 0 0;
+  font-size: 3.5em; line-height: 1; white-space: nowrap; display: flex; justify-content: center; }   /* flex 居中：缩放前的宽盒子溢出时左右对称 */
+.bridgesps-book.ec-print .ec-tp h1.tp3 span { flex: none; transform: scale(.7, 1.12); letter-spacing: .02em; }
+.bridgesps-book.ec-print .ec-tp .tp4 { margin-top: 4.2em; font-weight: bold; }
+.bridgesps-book.ec-print .ec-tp .tp5 { margin-top: 1.6em; font-size: 1.55em; letter-spacing: .02em; }
+.bridgesps-book.ec-print .ec-tp .tp6 { margin-top: .9em; }
+.bridgesps-book.ec-print .ec-tp .tp7 { margin-top: 1.2em; font-size: .56em; letter-spacing: .06em; line-height: 1.6; }
+.bridgesps-book.ec-print .ec-tp .tp8 { margin-top: 5.4em; font-size: 1.3em; letter-spacing: .12em; }
+.bridgesps-book.ec-print .ec-tp .tp9 { margin-top: .45em; font-size: 1.12em; letter-spacing: .2em; }
+.bridgesps-book.ec-print .ec-tp .tp10 { margin-top: .5em; font-size: .78em; letter-spacing: .22em; }
+.bridgesps-book.ec-print .ec-tp .tp11 { margin-top: .45em; font-size: 1.12em; letter-spacing: .06em; }
+.bridgesps-book.ec-print .bg-toc { display: block; max-width: 24em; margin: 2.2em auto 0; font-size: 17px; }
+.bridgesps-book.ec-print .bg-toc a { display: flex; align-items: baseline; padding: .18em 0; border: 0; border-radius: 0;
+  background: none; font-family: "Old Standard TT", Georgia, serif; font-size: 1em; color: #1b1a18; line-height: 1.35; }
+.bridgesps-book.ec-print .bg-toc a::before { content: ""; order: -1; flex: 1; margin: 0 .4em; border-bottom: 1px dotted #6b645e;
+  transform: translateY(-.25em); }
+.bridgesps-book.ec-print .bg-toc a:hover { color: var(--bg-ink); background: none; }
+.bridgesps-book.ec-print .bg-toc .bg-no { order: -2; display: inline; font-size: 1em; color: inherit; letter-spacing: .05em;
+  text-transform: uppercase; margin: 0; }
+.bridgesps-book.ec-print .bg-toc .bg-no::after { content: "."; }
+.bridgesps-book.ec-print .bg-toc a:not(:has(.bg-no)) { letter-spacing: .12em; text-transform: uppercase; justify-content: center; }
+.bridgesps-book.ec-print .bg-toc a:not(:has(.bg-no))::before { display: none; }
+.bridgesps-book.ec-print .bg-toc a:not(:has(.bg-no))::after { content: "."; }   /* 序言、结语：居中、大写、句点 */
+.bridgesps-book.ec-print .bg-toc li:first-child { margin-bottom: .4em; }
+.bridgesps-book.ec-print .bg-toc li:last-child:has(a:not(:has(.bg-no))) { margin-top: .4em; }
+/* 箴言英文首页（.ec-tp-pv）：Carter 1850 书名页——AN 小号粗体；EXPOSITION 大字宽字距；OF THE 小号；BOOK OF PROVERBS. 最大号窄长；
+   作者名、职衔、著作行；波浪线花边；出版地与出版人（宽字距）、门牌（宽字距小号）；短直线；年份。传道书书名页没有 AN、用直线。 */
+.bridgesps-book.ec-print .ec-tp-pv .tp0 { font-weight: bold; font-size: .8em; letter-spacing: .08em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp1 { font-size: 2.3em; letter-spacing: .3em; padding-left: .3em; margin-top: 1.6em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp2 { margin-top: 2.2em; font-weight: bold; }
+.bridgesps-book.ec-print .ec-tp-pv h1.tp3 { margin-top: 1.4em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp4 { margin-top: 4.6em; font-weight: bold; }
+.bridgesps-book.ec-print .ec-tp-pv .tp5 { margin-top: 1.2em; font-size: 1.4em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp7 { margin-top: .9em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp-wavy { width: 9em; height: .5em; margin: 6.5em auto 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L8 3 Q10 1 12 3 T16 3 T20 3 T24 3 T28 3 T32 3 T36 3 T40 3 T44 3 T48 3 T52 3 T56 3 T60 3 T64 3 T68 3 T72 3 T76 3 T80 3 T84 3 T88 3 T92 3 T96 3 T100 3 T104 3 T108 3 T112 3 T116 3 T120 3 T124 3 T128 3 T132 3 T136 3 T140 3 T144 3 T148 3 L160 3' fill='none' stroke='%231b1a18' stroke-width='1'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.bridgesps-book.ec-print .ec-tp-pv .tp8 { margin-top: 4em; }
+.bridgesps-book.ec-print .ec-tp-pv .tp-rule { width: 3.5em; margin: .5em auto .2em; border: 0; border-top: 1px solid #1b1a18; }
+.bridgesps-book.ec-print .ec-tp-pv .tp11 { margin-top: 0; }
+@media (max-width: 767px) {
+  .bridgesps-book.ec-print .ec-tp { font-size: 11px; }
+  .bridgesps-book.ec-print .bg-toc { font-size: 16px; }
+}
 @media (max-width: 767px) {
   .bridgesps-book .bg-hero h1 { font-size: 22px; }
   .bridgesps-book .bg-toc { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
   .bridgesps-book .bg-toc.bg-wide { grid-template-columns: 1fr; }
 }
 </style>
+{% if ec_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">{% endif %}

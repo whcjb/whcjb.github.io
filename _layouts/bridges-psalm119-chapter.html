@@ -9,12 +9,14 @@ layout: default
   录入本找不到注号的脚注 `.bg-orphan`。目前只有英文版，没有接经文引用弹层。
 {%- endcomment -%}
 
-<div class="container bridgesps-wrap{% if page.zh %} bg-zh{% endif %}" data-cmp-body style="padding-top: 70px;">
+{%- assign ec_print = false -%}
+{%- if page.zh != true and page.book_id == 'ecclesiastes' or page.zh != true and page.book_id == 'proverbs' -%}{%- assign ec_print = true -%}{%- endif -%}
+<div class="container bridgesps-wrap{% if page.zh %} bg-zh{% endif %}{% if ec_print %} ec-print{% if page.book_id == 'proverbs' %} ec-pv{% endif %}{% endif %}" data-cmp-body style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="bg-chrome">
-        <a href="{{ site.baseurl }}/bridges/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
+        <a href="{{ site.baseurl }}{% if page.book_url %}{{ page.book_url }}{% else %}/bridges/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}{% endif %}">&larr; {{ page.book_name }}</a>
         {% unless page.zh %}{% if page.zh_url %}<a class="bg-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endunless %}
       </div>
 
@@ -29,6 +31,12 @@ layout: default
       </div>
 
       <div class="bg-content">
+        {%- if ec_print %}
+        {%- if page.chapter == 1 and page.book_id == 'proverbs' %}<div class="ec-pv-head"><p class="h1">EXPOSITION</p><p class="h2">OF</p><h2 class="ec-book"><span>THE BOOK OF PROVERBS.</span></h2><div class="ec-wavy"></div></div>
+        {%- elsif page.chapter == 1 %}<h2 class="ec-book"><span>EXPOSITION OF ECCLESIASTES.</span></h2><hr class="ec-rule">{% endif %}
+        {%- if page.chapter %}<h2 class="ec-chap">{{ page.title | upcase }}.</h2>
+        {%- else %}<h2 class="ec-chap ec-pref">{{ page.title | upcase }}.</h2><hr class="ec-rule ec-rule-s">{% endif %}
+        {%- endif %}
         {{ content }}
       </div>
 
@@ -139,4 +147,112 @@ layout: default
   .bridgesps-wrap .bg-title { font-size: 24px; }
   .bridgesps-wrap .bg-content { font-size: 16px; }
 }
+/* ── 《传道书释义》英文页（.ec-print）：照 1860 年纽约 Robert Carter & Brothers 初版排
+   （IA expositionofbook00bridrich；看过的图：n6 书名页、n8 序言首页、n24 第一章首页、n25 p.20、n32 p.27、n35 p.30、n53 p.48）。
+   正文 modern 体（用 Old Standard TT），每行约 52 字 → 版心 27em；段首缩进约 1em、段间无空行、两端对齐；
+   章首段（首词小型大写）不缩进，引诗/单行引句之后的续段也不缩进。
+   经文：斜体、节号正体带句点、几节连排；三行以上续行悬挂缩进 1.5em，正好两行的末行居中（p.20 “in Jerusalem.”、p.27），由 JS 量行数。
+   引诗、单行引句小一号（约 .82em）居中；第一章章首「EXPOSITION OF ECCLESIASTES.」窄长大写 + 短线，再「CHAPTER I.」；
+   其后各章只排「CHAPTER II.」（章与章接排，不另起页）；序言「PREFACE.」字距放宽 + 短线。书眉页码、脚注（录入本未收）不排。
+   原书正文里的斜体（经文用词）录入本没有保留，md 是翻译底本不改，故缺。 */
+.bridgesps-wrap.ec-print .bg-title, .bridgesps-wrap.ec-print .bg-subtitle { display: none; }
+.bridgesps-wrap.ec-print .bg-content {
+  font-family: "Old Standard TT", Georgia, "Times New Roman", serif;
+  font-size: 19px; line-height: 1.32; color: #1b1a18; max-width: 27em; margin: 0 auto;
+}
+.bridgesps-wrap.ec-print .bg-content p { margin: 0; text-indent: 1.05em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.bridgesps-wrap.ec-print .bg-content p.ec-p1 { text-indent: 0; }
+.bridgesps-wrap.ec-print .ec-sc { letter-spacing: .02em; }
+.bridgesps-wrap.ec-print .bg-content h2.ec-book { text-align: center; font-family: inherit; font-weight: normal; color: inherit;
+  margin: .4em 0 0; line-height: 1; font-size: 2.05em; white-space: nowrap; display: flex; justify-content: center; }
+.bridgesps-wrap.ec-print .ec-book span { flex: none; transform: scale(.74, 1.12); transform-origin: center; letter-spacing: -.01em; }
+.bridgesps-wrap.ec-print .ec-rule { width: 6em; margin: 1.5em auto 2.2em; border: 0; border-top: 1.5px solid #1b1a18; }
+.bridgesps-wrap.ec-print .ec-rule-s { width: 3.2em; margin: .9em auto 1.6em; border-top-width: 1px; }
+.bridgesps-wrap.ec-print .bg-content h2.ec-chap { text-align: center; font-family: inherit; font-weight: normal; color: inherit;
+  font-size: 1.22em; letter-spacing: .05em; line-height: 1.2; margin: 1.2em 0 1.15em; }
+.bridgesps-wrap.ec-print .bg-content h2.ec-pref { letter-spacing: .22em; padding-left: .22em; font-size: 1.12em; margin: 1.2em 0 0; }
+.bridgesps-wrap.ec-print .bg-content p.ec-verse { font-style: italic; text-align: justify; text-indent: -1.5em; padding-left: 1.5em;
+  margin: .95em 0 .7em; line-height: 1.28; }
+.bridgesps-wrap.ec-print .bg-content p.ec-verse.ec-v2 { text-indent: 0; padding-left: 0; text-align-last: center; }
+.bridgesps-wrap.ec-print .bg-content h2 + p.ec-verse { margin-top: 0; }
+.bridgesps-wrap.ec-print .ec-vn { margin-right: .1em; }
+.bridgesps-wrap.ec-print .bg-content p.ec-poem { text-indent: 0; text-align: left; font-size: .82em; line-height: 1.3; margin: .55em auto .7em; }
+.bridgesps-wrap.ec-print .ec-in { padding-left: 1.5em; }
+.bridgesps-wrap.ec-print .bg-content p.ec-quote { text-indent: 0; text-align: center; font-size: .82em; margin: .55em 0 .7em; }
+.bridgesps-wrap.ec-print .bg-content p.bg-center { text-indent: 0; }
+.bridgesps-wrap.ec-print .bg-stamp { max-width: 513px; margin-left: auto; margin-right: auto; }
+/* 《箴言释义》英文页也套 .ec-print（同一作者、同期印本的排法）；它保留了原书脚注：角标小号上标，注文排在章末，小一号、无框线 */
+.bridgesps-wrap.ec-print sup.bg-fn { font-size: .6em; margin-left: 0; }
+.bridgesps-wrap.ec-print sup.bg-fn a { color: inherit; padding: 0 1px; }
+.bridgesps-wrap.ec-print .bg-content p.ec-verse em { font-style: normal; }   /* 钦定本补字：斜体经文里转正体 */
+.bridgesps-wrap.ec-print .bg-notes { border-top: 0; margin-top: 2em; padding-top: 0; font-size: .76em; line-height: 1.3; color: inherit; }
+.bridgesps-wrap.ec-print .bg-notes::before { content: ""; display: block; width: 6em; border-top: 1px solid #1b1a18; margin: 0 0 .8em; }
+.bridgesps-wrap.ec-print .bg-notes p { margin: 0 0 .25em; text-indent: 1em; text-align: justify; }
+.bridgesps-wrap.ec-print img.bg-glyph { height: 1.25em; width: auto; vertical-align: -.3em; }   /* 录入本的希腊文、希伯来文图片原是青底，已转成透明底（img/bridges/proverbs/） */   /* 录入本里做成图片的希腊文、希伯来文 */
+.bridgesps-wrap.ec-print .bg-notes .bg-back { color: inherit; font-size: .8em; vertical-align: super; line-height: 0; margin-right: .25em; }
+/* ── 《箴言释义》英文页（.ec-pv）：照纽约 Robert Carter 1850 年版（IA expositionofbook1850brid；看过的图：n6 书名页、n8 前言首页、
+   n10 前言 p. v 引诗、n18 第一章首页 p. 1、n19 p. 2、n29 第二章首页 p. 12、n30 p. 13。图片编号 = OCR 页序 − 1）。
+   与传道书（1860 年同出版人）不同处：版心每行约 60 字母 → 30em；经文段小一号斜体、首行缩进一字、续行顶格、两端对齐（不悬挂、两行也不居中）；
+   第一章书首三行——宽字距「EXPOSITION」、小号「OF」、窄长大写「THE BOOK OF PROVERBS.」——下接波浪线花边，再「CHAPTER I.」；
+   其后各章另起一页只有「CHAPTER II.」；序言「PREFACE.」宽字距加短直线。章首段首词小型大写、不缩进；无首字下沉、无其他花饰。 */
+.bridgesps-wrap.ec-pv .bg-content { max-width: 30em; }
+.bridgesps-wrap.ec-pv .bg-content p.ec-verse,
+.bridgesps-wrap.ec-pv .bg-content p.ec-verse.ec-v2 { font-size: .84em; line-height: 1.3; text-indent: 1.2em; padding-left: 0;
+  text-align: justify; text-align-last: auto; margin: .8em 0 .7em; }
+.bridgesps-wrap.ec-pv .ec-pv-head { text-align: center; margin: .3em 0 0; }
+.bridgesps-wrap.ec-pv .ec-pv-head p { margin: 0; text-indent: 0; text-align: center; line-height: 1; }
+.bridgesps-wrap.ec-pv .ec-pv-head .h1 { font-size: 1.9em; letter-spacing: .32em; padding-left: .32em; }
+.bridgesps-wrap.ec-pv .ec-pv-head .h2 { font-size: .6em; letter-spacing: .12em; margin: 1.7em 0 1.2em; }
+.bridgesps-wrap.ec-pv .bg-content h2.ec-book { font-size: 2.6em; margin: 0; }
+.bridgesps-wrap.ec-pv .ec-book span { transform: scale(.78, 1.12); letter-spacing: .04em; }
+.bridgesps-wrap.ec-pv .ec-wavy { width: 18em; height: .5em; margin: 1.1em auto 1.6em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L8 3 Q10 1 12 3 T16 3 T20 3 T24 3 T28 3 T32 3 T36 3 T40 3 T44 3 T48 3 T52 3 T56 3 T60 3 T64 3 T68 3 T72 3 T76 3 T80 3 T84 3 T88 3 T92 3 T96 3 T100 3 T104 3 T108 3 T112 3 T116 3 T120 3 T124 3 T128 3 T132 3 T136 3 T140 3 T144 3 T148 3 L160 3' fill='none' stroke='%231b1a18' stroke-width='.9'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.bridgesps-wrap.ec-pv .bg-content h2.ec-chap { font-size: 1.3em; letter-spacing: .1em; padding-left: .1em; margin: 1.4em 0 1em; }
+.bridgesps-wrap.ec-pv .bg-content .ec-pv-head + h2.ec-chap { margin-top: 0; }
+.bridgesps-wrap.ec-pv .bg-content h2.ec-pref { letter-spacing: .3em; padding-left: .3em; font-size: 1.25em; }
+@media (max-width: 767px) {
+  .bridgesps-wrap.ec-pv .bg-content h2.ec-book { font-size: 1.85em; }
+  .bridgesps-wrap.ec-pv .ec-pv-head .h1 { font-size: 1.5em; }
+  .bridgesps-wrap.ec-pv .ec-wavy { width: 12em; }
+}
+@media (max-width: 767px) {
+  .bridgesps-wrap.ec-print .bg-content { font-size: 17px; line-height: 1.36; }
+  .bridgesps-wrap.ec-print .bg-content h2.ec-book { font-size: 1.6em; }
+}
 </style>
+{% if ec_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<script>
+// 《传道书释义》《箴言释义》印本：章首段/引句后续段不缩进；单行引句居中小号；两行经文末行居中
+(function () {
+  var c = document.querySelector('.ec-print .bg-content');
+  if (!c) return;
+  var ps = c.querySelectorAll(':scope > p');
+  ps.forEach(function (p) {
+    var cls = p.className, t = p.textContent.trim();
+    if (!cls && t.length < 110 && /^[‘“]/.test(t) && /[’”][.!?]?$/.test(t) && !/[’”]\s+\S/.test(t.slice(1, -1).replace(/[’”](s|ll|t|d)\b/g, ''))) {
+      p.classList.add('ec-quote');
+    }
+  });
+  ps.forEach(function (p, i) {
+    if (p.className) return;
+    var f = p.firstChild;
+    if (f && f.nodeType === 1 && f.classList.contains('ec-sc')) { p.classList.add('ec-p1'); return; }
+    var prev = p.previousElementSibling;
+    if (prev && /\b(ec-poem|ec-quote)\b/.test(prev.className)) p.classList.add('ec-p1');
+  });
+  function fit() {
+    if (c.closest('.ec-pv')) return;   // 箴言印本经文段不悬挂、不居中
+    c.querySelectorAll('p.ec-verse').forEach(function (v) {
+      v.classList.remove('ec-v2');
+      var lh = parseFloat(getComputedStyle(v).lineHeight);
+      if (Math.round(v.getBoundingClientRect().height / lh) !== 2) return;
+      v.classList.add('ec-v2');   // 去掉悬挂后版心宽了 1.5em，若缩成一行就退回
+      if (Math.round(v.getBoundingClientRect().height / lh) < 2) v.classList.remove('ec-v2');
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(fit, 150); });
+})();
+</script>
+{% endif %}

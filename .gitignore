@@ -147,3 +147,6 @@ caryl_raw/job_ocr/*/img/
 caryl_raw/job_ocr/*/alto/
 # 巴罗夫何西阿书：IA 证人 djvu.xml、页码表、页图（可由 scripts/burroughs_witness.py fetch 重建）
 burroughs_raw/hosea/witness/
+
+# 毕列志箴言英文底本：sg-audiotreasures 抓下的 580 个网页（66MB），可重抓；入库的是生成的英文页与 en_fixes/en_marg
+bridges_raw/proverbs/en_src/
