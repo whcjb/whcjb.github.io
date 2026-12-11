@@ -48,7 +48,7 @@ layout: default
 </div>
 
 {% if page.zh %}
-<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
 {% include scripture-popup.html container_selector=".bg-content" accent="#96613F" vnum="#5B3A29" slide="down" %}
 {% endif %}
 

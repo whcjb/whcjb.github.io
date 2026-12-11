@@ -25,7 +25,7 @@ layout: default
           </span>
         </div>
 
-        {% if page.body_font == 'kai' %}<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">{% endif %}
+        {% if page.body_font == 'kai' %}<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">{% endif %}
         <header class="bridges-hero">
           <h1>{% if page.hero %}{{ page.hero }}{% elsif page.chapter %}箴言第 {{ page.chapter }} 章{% elsif page.section == 'preface' %}前言{% else %}总结{% endif %}</h1>
         </header>

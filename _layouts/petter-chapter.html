@@ -410,7 +410,7 @@ layout: default
   .petter-wrap.pt-print.pt-zh .pt-content:not(.cmp-calvin) { font-size: 16.5px; line-height: 1.7; }
 }
 </style>
-{% if pt_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+{% if pt_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
 <script>
 // 1661 印本：讲题出处与经文接排一行；讲首正文第一字作大写首字（录入本已有 pt-dropcap 的不再加）；旁注改页底脚注
 (function () {

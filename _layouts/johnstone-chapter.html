@@ -70,7 +70,7 @@ layout: default
   参数不接受变量），取本书的钴蓝两端。
 {%- endcomment -%}
 {% if page.zh %}
-<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
 {% include scripture-popup.html container_selector=".jh-content" accent="#106ab2" vnum="#0d5690" slide="down" %}
 {% endif %}
 

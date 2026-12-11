@@ -77,7 +77,7 @@ layout: default
 </div>
 
 {% if page.zh %}
-<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
 {% include scripture-popup.html container_selector=".bn-content" accent="#d2776f" vnum="#a95c56" slide="down" %}
 {% endif %}
 
@@ -216,5 +216,5 @@ layout: default
 }
 </style>
 {% if page.print %}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap" media="print" onload="this.media='all'">
 {% endif %}

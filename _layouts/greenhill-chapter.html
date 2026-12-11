@@ -564,9 +564,9 @@ layout: default
 .greenhill-wrap.gh-print.gh-tpage.gh-f-vol5-title .gh-tp-motto p { padding-left: 1.5em; }
 .greenhill-wrap.gh-print.gh-tpage .gh-tp-note { font-family: Georgia, serif; font-size: 12px; }
 </style>
-{% if gh_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+{% if gh_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
 {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css">{% endif %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
 <script>
 // 印本版式的几处结构：第四卷经文框节号挂出；第五卷「First, Observe;」与其下教义段；第四卷分条（「1 The …」）
 (function () {

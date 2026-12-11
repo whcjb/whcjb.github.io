@@ -187,7 +187,7 @@ layout: default
   .ow-print .owen-content .bt-big{font-size:1.3em}
 }
 </style>
-{% if page.print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">{% endif %}
+{% if page.print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap" media="print" onload="this.media='all'">{% endif %}
 <script>
 // 纯破折号段(———) → 雅致花饰分隔符(中文页；英文页照印本，换成短线)
 (function(){

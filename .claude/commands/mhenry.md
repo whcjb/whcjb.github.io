@@ -181,8 +181,8 @@ header-img: mhenry-land-37.jpg
 date: 2026-05-20 17:14
 ---
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Ma+Shan+Zheng&display=swap" media="print" onload="this.media='all'">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Ma+Shan+Zheng&display=swap');
 
 /* ── <book_id> 水晶透明风 ──────────────────────────── */
 #mhenry-col { background: linear-gradient(160deg, ...) !important; ... }

@@ -293,7 +293,7 @@ layout: default
   .foote-wrap.ft-print .ft-booktitle .bt3 { font-size: 1.1em; }
 }
 </style>
-{% if ft_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+{% if ft_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
 <script>
 // 印本：讲首正文首段不缩进、首词小型大写；短注居中
 (function () {

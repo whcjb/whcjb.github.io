@@ -490,7 +490,7 @@ layout: default
   .burroughs-wrap.jb-print .jb-content h3.jb-h-lect { font-size: 1.55em; }
 }
 </style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
 {% if page.zh %}<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <!-- 中文首字/书题的铅字残损：先略加粗（仿宋笔画细，英文铅字墨重），低频噪声推边缘（毛边），高频噪声阈值后挖掉少量（缺墨点）。
        -s 给中号字，幅度减半 -->
@@ -512,7 +512,7 @@ layout: default
   </filter>
 </svg>
 <link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css">{% endif %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
 <script>
 // 印本版式的结构：书题拆行、讲题、VERS. 小型大写、整节斜体经文
 (function () {

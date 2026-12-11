@@ -51,11 +51,11 @@ layout: default
 </div>
 
 {% if page.zh %}
-<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
 {% include scripture-popup.html container_selector=".td-content" accent="#4a3b22" vnum="#3a3018" slide="down" %}
 {% endif %}
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&family=UnifrakturMaguntia&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&family=UnifrakturMaguntia&display=swap" media="print" onload="this.media='all'">
 <style>
 .spurgeonps-wrap {
   --td-ink: #4a3b22;

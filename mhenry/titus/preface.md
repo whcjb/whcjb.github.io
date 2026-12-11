@@ -6,8 +6,8 @@ header-img: nt-hero-titus-preface.jpg
 date: 2026-05-20 10:38
 ---
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Ma+Shan+Zheng&display=swap" media="print" onload="this.media='all'">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Ma+Shan+Zheng&display=swap');
 
 /* ── titus 水晶透明风 ──────────────────────────── */
 
