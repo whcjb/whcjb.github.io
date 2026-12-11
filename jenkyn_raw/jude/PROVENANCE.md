@@ -21,7 +21,7 @@ London: Tho. Maxey for Samuel Gellibrand：
 | 授权 | EEBO-TCP Phase 2（2011-12），CC0 1.0（转录文本） |
 | 原书影像 | `bim52` = archive.org `bim_early-english-books-1641-1700_an-exposition-of-the-epi_jenkyn-william_1652`（第一部分，**与 TCP 同版**的缩微胶片灰度扫描） |
 | | `bim56` = archive.org `bim_early-english-books-1641-1700_an-exposition-of-the-epi_jenkyn-william_1656`（IA 题作 First part，实为 **1656 年第二版**全书：前约 300 叶第一部分、其后第二部分；第二部分 1654 初版网上无扫描，只能拿这一版作旁证） |
-| 重印本证人 | `r1865` = archive.org `expositionuponep00jenk`（Edinburgh: J. Nichol 1865，现代拼法；**删去了全部页边旁注**） |
+| 重印本证人 | `r1865` = archive.org `expositionuponep00jenk`（Edinburgh: J. Nichol 1865，现代拼法；双栏，旁注**没有删**，是嵌在栏内的小字切注，IA OCR 把它们丢了——2026-12-11 看叶 25（第 2 页）更正；1839 Holdsworth 本同一套版式，也有） |
 
 查过未用：1839 Holdsworth 本（`anexpositionupo01shergoog`，与 1865 同一 Sherman 系统）。
 
@@ -56,7 +56,7 @@ TCP 标出缺字元素 1,641 个（外文 861、字母 685、标点 76、整词 
 ### 判读流程（2026-10-27）
 
 1. **定位**（`jenkyn_witness.py match/relocate`）：TCP 上下文三词组投票，在 r1865 与对应胶片的 IA hOCR 词流里定位。
-   正文几乎全部定位到；旁注因 1865 本删了、上下文又短，另走 `notes`/`renotes`：按 TCP 影像号推叶号，在前后几叶里按字符模糊对齐。
+   正文几乎全部定位到；旁注因 1865 本 OCR 丢了嵌排小字、上下文又短，另走 `notes`/`renotes`：按 TCP 影像号推叶号，在前后几叶里按字符模糊对齐。
 2. **预填**（`judge`）：同 adams 三道闸（真词闸、邻词闸、残字闸）。A/B 档 169 条；每 7 条抽 1 看图（25 条），
    24 条相合，1 条（#30 `it'`/its）判不了改 `?`，其余整档采信。认不清的标点不预填（1865 标点已现代化），一律看胶片。
 3. **逐条看图**：正文英文 C 档、正文希腊/希伯来文全部看图（1865 现代铅字 + 胶片对照）；旁注只看胶片。

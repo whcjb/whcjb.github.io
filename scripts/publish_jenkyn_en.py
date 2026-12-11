@@ -399,7 +399,7 @@ def build_index(pages):
     out.append(f'<p><b>Illegible places.</b> The keyers marked {nsite:,} places they could not read, most of them '
                f'Greek and Hebrew words, which TCP does not transcribe. English words were supplied from the same '
                f'place in the 1865 Edinburgh reprint (Nichol), keeping the original spelling, and checked against '
-               f'page images; Greek, Hebrew and the marginal notes (dropped from the 1865 reprint) were read from '
+               f'page images; Greek, Hebrew and the marginal notes (set as small cut-in notes in the 1865 reprint and lost in its OCR) were read from '
                f'the 1652 microfilm for Part I and the 1656 second edition for Part II. '
                + (f'Editorial conjectures are shown <span class="jk-conj">[in brackets]</span> ({conj:,}); ' if conj else '')
                + f'places still undecided remain marked in red ({left:,}).</p>')
@@ -409,7 +409,7 @@ def build_index(pages):
                f'这是印刷字形，不是拼法，与长 ſ 作 s 同理；原书页码保留为页内锚点（两部分各自从 1 起）；'
                f'Thomason 藏本扉页上的手写日期不录。录入本标出 {nsite:,} 处读不出的字，大半是录入本照例不录的希腊文、希伯来文：'
                f'英文词按 1865 年爱丁堡重印本（Nichol）同一位置读出、看图核对，拼法照原书；希腊文、希伯来文与页边旁注'
-               f'（1865 本把旁注删了）对照原书胶片判读——第一部分用 1652 同版胶片，第二部分用 1656 年第二版胶片（1654 初版网上无扫描）。'
+               f'（1865 本旁注是栏内小字切注，OCR 没认出）对照原书胶片判读——第一部分用 1652 同版胶片，第二部分用 1656 年第二版胶片（1654 初版网上无扫描）。'
                + (f'推补以 <span class="jk-conj">[方括号]</span> 另色标出（{conj:,} 处）；' if conj else '')
                + f'仍未定的标红留在明面（{left:,} 处）。'
                f'逐条依据见 <code>jenkyn_raw/jude/PROVENANCE.md</code>。</p>')

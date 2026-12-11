@@ -14,6 +14,20 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {%- comment -%}
+        首页照原书（2026-12-11，中英同一套）：页头换成 1652 第一部分书名页（复用 title1 / zh/title1 页照原图手排的 HTML），
+        下面的按钮格子由 JS 改排成印本式点线目录——The First Part.／第一部分 居中，各节「Ver. N.／第 N 节 ……… 原书页码」，
+        卷首卷末各篇居中。页码取各页第一个页码锚点（data-p），由 Liquid 列成 data-pages。
+      {%- endcomment -%}
+      {%- if page.book_id == 'jude' -%}
+      {%- if page.zh -%}{%- assign jk_tp = site.pages | where: "url", "/jenkyn/jude/zh/title1/" | first -%}
+      {%- else -%}{%- assign jk_tp = site.pages | where: "url", "/jenkyn/jude/title1/" | first -%}{%- endif -%}
+      <div class="jenkyn-wrap jk-ebook-tp{% if page.zh %} jk-zh{% endif %}">{{ jk_tp.content }}</div>
+      {%- capture jk_pmap -%}{%- for pg in site.pages -%}{%- if pg.layout == 'jenkyn-chapter' and pg.book_id == 'jude' and pg.zh == page.zh and pg.chapter -%}{%- assign jk_s = pg.url | split: '/' | last -%}{%- assign jk_p = pg.content | split: 'data-p="' -%}{%- if jk_p.size > 1 -%}{%- assign jk_n = jk_p[1] | split: '"' | first -%}{{ jk_s }}:{{ jk_n }};{%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+      <div class="jk-etoc-src{% if page.zh %} jk-etoc-zh{% endif %}" data-pages="{{ jk_pmap }}">
+      {{ content }}
+      </div>
+      {%- else -%}
       <div class="jk-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="jk-hero-author">{{ page.author }}</p>
@@ -21,11 +35,92 @@ layout: default
       </div>
 
       {{ content }}
+      {%- endif %}
 
     </div>
   </div>
 </div>
 
+{% if page.book_id == 'jude' %}
+{% include jenkyn-tp-style.html %}
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+<style>
+.jenkyn-book .jk-ebook-tp .jk-tp { font-family: "IM Fell English", Georgia, serif; margin-top: 0; }
+.jenkyn-book .jk-ebook-tp .jk-tp-note { font-family: "Songti SC", STSong, serif; }
+/* 点线目录（JS 生成后才藏起原来的格子） */
+.jenkyn-book .jk-etoc-src.jk-done > h2.jk-group, .jenkyn-book .jk-etoc-src.jk-done > ul.jk-toc { display: none; }
+.jenkyn-book .jk-etoc { list-style: none; max-width: 26em; margin: 1.6em auto 34px; padding: 0;
+  font-family: "IM Fell English", Georgia, serif; font-size: 18px; line-height: 1.35; color: #1b1a17; }
+.jenkyn-book .jk-etoc li { margin: 0; }
+.jenkyn-book .jk-etoc a { display: flex; align-items: baseline; padding: .12em 0; color: #1b1a17; text-decoration: none; }
+.jenkyn-book .jk-etoc a:hover { color: var(--jk-ink-dark); }
+.jenkyn-book .jk-etoc a::before { content: ""; order: 1; flex: 1; margin: 0 .4em; border-bottom: 1px dotted #6b645e; transform: translateY(-.25em); }
+.jenkyn-book .jk-etoc .jk-etoc-no { order: 0; padding-left: 1.2em; }
+.jenkyn-book .jk-etoc .jk-etoc-p { order: 2; min-width: 1.8em; text-align: right; }
+.jenkyn-book .jk-etoc-h { text-align: center; margin: 1em 0 .3em !important; padding-bottom: .25em;
+  border-bottom: 1px solid #1b1a17; letter-spacing: .06em; }
+.jenkyn-book .jk-etoc-h:first-child { margin-top: 0 !important; }
+.jenkyn-book .jk-etoc-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.jenkyn-book .jk-etoc-c a { justify-content: center; }
+.jenkyn-book .jk-etoc-c a::before { display: none; }
+@media (max-width: 767px) { .jenkyn-book .jk-etoc { font-size: 16.5px; } }
+/* 中文首页：参数同英文，只换汉字字体（同章节页 .jk-zh） */
+.jenkyn-book .jk-ebook-tp.jk-zh .jk-tp,
+.jenkyn-book .jk-etoc-zh .jk-etoc {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.jenkyn-book .jk-ebook-tp.jk-zh .jk-orig { font-size: .82em; color: #8b8fa3; margin: 0 1px; white-space: nowrap; }
+.jenkyn-book .jk-etoc-zh .jk-etoc-h { letter-spacing: .3em; }
+</style>
+<script>
+(function () {
+  var src = document.querySelector('.jenkyn-book .jk-etoc-src');
+  if (!src) return;
+  var pages = {};
+  (src.dataset.pages || '').split(';').forEach(function (kv) { var a = kv.split(':'); if (a[1]) pages[a[0]] = a[1]; });
+  function sc(t) {   // 首字母大写 + 小型大写（同章节页）
+    return t.replace(/\b([A-Z])([a-z]+)\b/g, '$1<span class="jk-etoc-sc">$2</span>');
+  }
+  var zh = src.classList.contains('jk-etoc-zh');
+  var ol = document.createElement('ul'); ol.className = 'jk-etoc';
+  var part = 0;
+  src.querySelectorAll(':scope > h2.jk-group').forEach(function (h) {
+    var t = h.textContent, m = zh ? /^第(一|二)部分/.exec(t) : /^The (First|Second) Part/.exec(t);
+    var n = m && (m[1] === 'First' || m[1] === '一' ? 1 : 2);
+    if (m && n !== part) {
+      part = n;
+      var li = document.createElement('li'); li.className = 'jk-etoc-h';
+      li.innerHTML = zh ? '第' + m[1] + '部分'
+        : 'T<span class="jk-etoc-sc">he</span> ' + sc(m[1]) + ' P<span class="jk-etoc-sc">art</span>.';
+      ol.appendChild(li);
+    }
+    var ul = h.nextElementSibling;
+    if (!ul || !ul.matches('ul.jk-toc')) return;
+    ul.querySelectorAll('a').forEach(function (a) {
+      var href = a.getAttribute('href'), slug = href.replace(/\/$/, '').split('/').pop();
+      if (slug === 'title1') return;                 // 书名页就在上面
+      var li = document.createElement('li'), x = document.createElement('a'); x.href = href;
+      var v = (zh ? /^犹大书 (\d+)(?:[–-](\d+))? 节/ : /^Jude (\d+)(?:–(\d+))?/).exec(a.textContent);
+      if (v) {
+        var lab = 'Ver. ' + v[1] + (v[2] ? ', ' + v[2] : '') + '.';
+        if (+v[2] - +v[1] > 1) lab = 'Ver. ' + v[1] + '—' + v[2] + '.';
+        if (zh) lab = '第 ' + v[1] + (v[2] ? (+v[2] - +v[1] > 1 ? '–' : '、') + v[2] : '') + ' 节';
+        x.innerHTML = '<span class="jk-etoc-no">' + lab + '</span><span class="jk-etoc-p">' + (pages[slug] || '') + '</span>';
+      } else {
+        li.className = 'jk-etoc-c';
+        x.textContent = zh ? a.textContent.replace(/（第[一二]部分）$/, '')
+                           : a.textContent.replace(/ \(Part I+\)$/, '') + '.';
+      }
+      li.appendChild(x); ol.appendChild(li);
+    });
+  });
+  src.insertBefore(ol, src.firstChild);
+  src.classList.add('jk-done');
+})();
+</script>
+{% endif %}
 <style>
 .jenkyn-book { --jk-ink: #cd5f37; --jk-ink-dark: #9a4425; --jk-rule: #efe2dc; --jk-paper: #fcf9f7; }
 .jenkyn-book .jk-booklang { text-align: right; margin: 0 0 10px; font-size: 13px; font-family: Georgia, serif; }

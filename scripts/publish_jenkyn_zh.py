@@ -240,17 +240,8 @@ def build_index(names, pages):
     group('第二部分（1654）卷首', lambda p: p['group'] == 'front2')
     group('第二部分：第 8–25 节', lambda p: p.get('part') == 2 and not p.get('cont'))
     group('勘误', lambda p: p['group'] == 'tail')
-    out.append(f'<p class="jk-note-zh">中译已上线 {len(names)} / {len(pages)} 篇，逐篇推进；未译的篇见'
-               '<a href="{{ site.baseurl }}/jenkyn/jude/en/">英文版</a>。</p>')
-    out.append(TEXT_NOTE)
+    # 页底说明（上线篇数、底本改字说明）用户 2026-12-11 要删
     return '\n'.join(out) + '\n'
-
-
-# 底本文字上的改动（英文版首页「About this text」有全文，这里只列读者会撞见的一条）
-TEXT_NOTE = ('<p class="jk-note-zh"><b>底本改字说明。</b>原书缺大号 W 字模，以两个 V 拼成「VV」顶替'
-             '（全书 19 处，多在段首大字与斜体词），本站一律作 W，如 <i>VVE have finished</i> 作 '
-             '<i>WE have finished</i>、<i>VVhat</i> 作 <i>What</i>。这是印刷字形，不是拼法，与长 ſ 作 s 同理；'
-             '其余拼法、斜体照原书。详见<a href="{{ site.baseurl }}/jenkyn/jude/en/">英文版首页</a>文本说明。</p>')
 
 
 if __name__ == '__main__':

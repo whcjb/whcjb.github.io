@@ -17,11 +17,18 @@ layout: default
   - 编者推补 → `.jk-conj`（方括号另色）；待定的缺字 → `.jk-gap`（标红）。
 {%- endcomment -%}
 
+{%- comment -%}
+  照原书印本排（.jk-print，2026-12-11）：jude 中英页都套（中文另有 .jk-zh，参数照英文页，只换汉字字体）；md 不动——translate_jenkyn.py 直接读 jenkyn/jude/<slug>.md。
+  jk_kind：sec（讲解页）/ front（卷首卷末）。样式与脚本在本文件末尾 {% raw %}{% if jk_print %}{% endraw %} 块。
+{%- endcomment -%}
+{%- assign jk_print = false -%}
+{%- if page.book_id == 'jude' -%}{%- assign jk_print = true -%}{%- endif -%}
+{%- assign jk_slug = page.url | split: '/' | last -%}
 {%- assign lt_ch = page.chapter | append: "" -%}
 {%- if page.zh -%}{%- assign lt_nav = site.data.jenkyn_jude_zh[lt_ch] -%}
 {%- else -%}{%- assign lt_nav = site.data.jenkyn_jude[lt_ch] -%}{%- endif -%}
 
-<div class="container jenkyn-wrap{% if page.zh %} jk-zh{% endif %}" style="padding-top: 70px;">
+<div class="container jenkyn-wrap{% if page.zh %} jk-zh{% endif %}{% if jk_print %} jk-print{% if page.chapter %} jk-sec{% else %} jk-front{% endif %}{% endif %}"{% if jk_print %} data-slug="{{ jk_slug }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -51,6 +58,9 @@ layout: default
       {% include compare-commentary-head.html self=cc_self content_class="jk-content" self_label="詹金" %}
       {% endif %}
       <div class="jk-content">
+        {%- if jk_print and page.chapter -%}
+        <div class="jk-rh" aria-hidden="true"><span class="jk-rh-v">{% if page.zh %}第 {{ page.verse_from }}{% if page.verse_to and page.verse_to != page.verse_from %}–{{ page.verse_to }}{% endif %} 节{% else %}Ver. {{ page.verse_from }}{% if page.verse_to and page.verse_to != page.verse_from %}, {{ page.verse_to }}{% endif %}.{% endif %}</span><span class="jk-rh-t"></span><span class="jk-rh-p"></span></div>
+        {%- endif %}
         {{ content }}
       </div>
       {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
@@ -391,45 +401,231 @@ function closeJenkynVerseNav() {
 }
 /* 编者推补（原书此处缺损，据上下文补出）：方括号 + 另色，与原文区分 */
 .jenkyn-wrap .jk-conj, .jenkyn-book .jk-conj { color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; cursor: help; font-style: normal; }
-/* 扉页（title1 / title2）：照原书版式手排——双线框、逐行居中、字号大小悬殊、小型大写、斜体、
-   段间横线、印刷商徽记。字形用站内衬线体，不仿古字。 */
-.jenkyn-wrap .jk-tp { max-width: 520px; margin: 10px auto 30px; padding: 26px 30px 22px;
-  border: 1px solid #3a3a40; outline: 1px solid #3a3a40; outline-offset: 5px;
-  text-align: center; font-family: Georgia, "Times New Roman", serif; color: #1f1f24; line-height: 1.15; }
-.jenkyn-wrap .jk-tp-l { margin: 0 0 6px; text-align: center; }
-.jenkyn-wrap .jk-tp .s0 { font-size: 46px; letter-spacing: .02em; }
-.jenkyn-wrap .jk-tp .s1 { font-size: 30px; }
-.jenkyn-wrap .jk-tp .s2b { font-size: 30px; letter-spacing: .03em; }
-.jenkyn-wrap .jk-tp .s2 { font-size: 22px; letter-spacing: .03em; }
-.jenkyn-wrap .jk-tp .s3 { font-size: 20px; }
-.jenkyn-wrap .jk-tp .s4 { font-size: 16px; }
-.jenkyn-wrap .jk-tp .s5 { font-size: 14px; line-height: 1.45; margin: 4px 6px 6px; }
-.jenkyn-wrap .jk-tp .it { font-style: italic; }
-.jenkyn-wrap .jk-tp .ls { letter-spacing: .18em; }
-.jenkyn-wrap .jk-tp .ls2, .jenkyn-wrap .jk-tp .ls2 .sc { letter-spacing: .22em; }
-.jenkyn-wrap .jk-tp .sc { font-variant: small-caps; text-transform: lowercase; letter-spacing: .06em; }
-.jenkyn-wrap .jk-tp sup { font-size: .5em; vertical-align: .9em; }
-.jenkyn-wrap .jk-tp-rule { border: 0; border-top: 1.5px solid #3a3a40; margin: 12px 0; }
-.jenkyn-wrap .jk-tp-dev { margin: 6px 0; }
-.jenkyn-wrap .jk-tp-dev img { width: 46%; max-width: 230px; height: auto; display: inline-block; }
-/* 第一部分扉页：1652 原书的花饰框（从同版胶片裁出，img/jenkyn/tp1-frame.jpg 只取四边） */
-.jenkyn-wrap .jk-tp1 { border: 26px solid transparent; outline: none;
-  border-image: url("{{ site.baseurl }}/img/jenkyn/tp1-frame.jpg") 36 round; padding: 22px 26px 18px; }
-.jenkyn-wrap .jk-tp2 { outline: none; }
-.jenkyn-wrap .jk-tp .s00 { font-size: 64px; letter-spacing: .14em; line-height: 1.05; }
-.jenkyn-wrap .jk-tp-motto { text-align: left; font-size: 13px; line-height: 1.45; margin: 4px 2px; }
-.jenkyn-wrap .jk-tp-motto p { margin: 0 0 3px; text-align: left; text-indent: -1.2em; padding-left: 1.2em; }
-.jenkyn-wrap .jk-tp-note { font-size: 12px; color: #8a8a99; margin: 14px 0 0; text-align: center !important;
-  font-family: "Songti SC", STSong, serif; }
-@media (max-width: 600px) {
-  .jenkyn-wrap .jk-tp .s00 { font-size: 40px; }
-  .jenkyn-wrap .jk-tp1 { border-width: 16px; padding: 14px 10px; }
-  .jenkyn-wrap .jk-tp { padding: 18px 12px 16px; }
-  .jenkyn-wrap .jk-tp .s0 { font-size: 30px; }
-  .jenkyn-wrap .jk-tp .s1, .jenkyn-wrap .jk-tp .s2b { font-size: 22px; }
-  .jenkyn-wrap .jk-tp .s2 { font-size: 17px; }
-  .jenkyn-wrap .jk-tp .s3 { font-size: 16px; }
-  .jenkyn-wrap .jk-tp .s4 { font-size: 13px; }
-  .jenkyn-wrap .jk-tp .s5 { font-size: 12px; }
+</style>
+{% include jenkyn-tp-style.html %}
+
+{%- comment -%}
+  ── 英文页照原书印本版式（.jk-print，2026-12-11）──
+  原书：1652 第一部分四开本（bim52 胶片，与 TCP A87554 同版）；第二部分 1654 初版无影像，照第一部分同套。
+  看过的影像（bim52 叶号，别再读）：叶 8（第 1 页卷首：花饰带、书题、三行首字 I、VER. 1–2）、叶 200 上半（第 179 页节首：
+  经文悬挂、两行首字 VV）、叶 476（第 447 页正文：书眉、EXPLICATION、旁注栏）。
+  要点：版心外一道框，右侧旁注栏用竖线隔开；框顶书眉「Ver. N.｜栏题｜页码」下一道横线；
+  正文 IM Fell English 18.5px/1.3、段间无空行缩 .8em；经文段「VER. N.」小型大写 + 斜体经文、悬挂缩进；
+  EXPLICATION / OBSERVATIONS 居中小型大写；旁注小一号挂右栏（手机改成段内小字）；
+  卷首（第 1 页、第二部分第 1 页）花饰带 img/jenkyn/head-band.png（裁自叶 8）+ 书题 + 下线 + 三行首字；各节首段两行首字。
+  网站自加的章题、「In this section」目录、两层小标题（clause_heads.tsv）原书没有，不印（DOM 保留，锚点照用）。
+{%- endcomment -%}
+{% if jk_print %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+/* 栏宽照原书量：框内正文栏 : 旁注栏 = 79.8 : 20.2（叶 476 第 447 页框线 x=293 / 2640 / 3235；叶 384 为 79.2 : 20.8），
+   两侧空白各 1.2%。用容器单位 cqw（= 框的整宽 1%）：讲解页容器是对照抽屉的 .cmp-calvin 外壳，卷首卷末页是 #cmpCol。 */
+.jenkyn-wrap.jk-print { --jk-ink-p: #1b1a17; --jk-col: 79.8cqw; --jk-gap: 1.2cqw; }
+.jenkyn-wrap.jk-print .jk-content.cmp-calvin,
+.jenkyn-wrap.jk-print.jk-front #cmpCol { container-type: inline-size; }
+/* 网站自加的章题、返回链接、中文版按钮不印；顶部上一页/下一页改成左右各半的隐形点击区（同达拉谟） */
+.jenkyn-wrap.jk-print .jk-chrome,
+.jenkyn-wrap.jk-print .jk-title,
+.jenkyn-wrap.jk-print .jk-subtitle,
+.jenkyn-wrap.jk-print .jk-ctoc,
+.jenkyn-wrap.jk-print .jk-content h3.jk-part,
+.jenkyn-wrap.jk-print .jk-content h4.jk-clause { display: none !important; }
+.jenkyn-wrap.jk-print .jk-nav:not(.jk-nav-foot) { opacity: 0; margin: 0; gap: 0; }
+.jenkyn-wrap.jk-print .jk-nav:not(.jk-nav-foot) > * { flex: 1 1 50%; display: block; height: 110px; cursor: default; }
+
+/* 版心：外框 + 右侧旁注栏竖线 */
+.jenkyn-wrap.jk-print .jk-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: var(--jk-ink-p);
+  display: flow-root; position: relative;
+  border: 1.5px solid var(--jk-ink-p);
+  padding: 0 calc(100cqw - var(--jk-col) + var(--jk-gap)) .9em var(--jk-gap);
+  background: linear-gradient(var(--jk-ink-p), var(--jk-ink-p)) no-repeat
+              left calc(var(--jk-col) - 2.25px) top / 1.5px 100%;
+}
+.jenkyn-wrap.jk-print .jk-content:not(.cmp-calvin):has(.jk-tp) { border: 0; padding: 0; background: none; }
+.jenkyn-wrap.jk-print .jk-content p { margin: 0; text-indent: .8em; text-align: justify;
+  -webkit-hyphens: auto; hyphens: auto; }
+.jenkyn-wrap.jk-print .jk-content a { color: inherit; }
+.jenkyn-wrap.jk-print .jk-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+
+/* 书眉：Ver. N. ｜ 栏题 ｜ 页码，下一道横线，横跨旁注栏 */
+.jenkyn-wrap.jk-print .jk-rh { display: flex; justify-content: space-between; align-items: baseline;
+  margin: 0 calc(var(--jk-col) - 100cqw - var(--jk-gap)) .55em calc(-1 * var(--jk-gap));
+  padding: .2em var(--jk-gap) .1em; border-bottom: 1.5px solid var(--jk-ink-p);
+  background: var(--jk-paper-p, #fff); position: relative; z-index: 1; font-size: 1.08em; }
+.jenkyn-wrap.jk-print .jk-rh > span { flex: 1 1 0; }
+.jenkyn-wrap.jk-print .jk-rh-t { text-align: center; font-style: italic; flex-grow: 2 !important; }
+.jenkyn-wrap.jk-print .jk-rh-p { text-align: right; }
+
+/* 原书页码锚点：保留，退成极淡的小字 */
+.jenkyn-wrap.jk-print .jk-pb::before { border: 0; padding: 0; margin: 0 2px; font-size: 10px; color: #c4bfb6;
+  font-family: Georgia, serif; vertical-align: 2px; }
+
+/* 经文段：VER. N. 小型大写正体，经文斜体，回行对齐经文起首 */
+.jenkyn-wrap.jk-print .jk-text { display: grid; grid-template-columns: auto 1fr; column-gap: .45em;
+  background: none; border: 0; padding: 0; margin: .15em 0 .9em 1.3em; color: inherit; cursor: auto; }
+.jenkyn-wrap.jk-print .jk-text + .jk-text { margin-top: -.75em; }
+.jenkyn-wrap.jk-print .jk-text p { text-indent: 0; }
+.jenkyn-wrap.jk-print .jk-text p + p { margin-top: 0; }
+.jenkyn-wrap.jk-print .jk-text .jk-vlabel { grid-column: 1; font-size: 1em; letter-spacing: .02em; color: inherit;
+  font-style: normal; margin: 0; white-space: nowrap; }
+.jenkyn-wrap.jk-print .jk-text .jk-v { grid-column: 2; font-style: italic; text-align: justify; }
+.jenkyn-wrap.jk-print .jk-text .jk-v em { font-style: italic; }
+
+/* EXPLICATION / OBSERVATIONS：居中小型大写 */
+.jenkyn-wrap.jk-print .jk-content h5 { font-family: inherit; font-size: 1.05em; letter-spacing: .05em; color: inherit;
+  text-align: center; margin: .7em 0 .15em; line-height: 1.3; }
+
+/* 卷首书题（第 1 页、第二部分第 1 页）：花饰带 + 两行书题 + 下线 */
+.jenkyn-wrap.jk-print .jk-content h2 { font-family: inherit; font-weight: normal; color: inherit;
+  font-size: 1.3em; line-height: 1.25; margin: .5em 0 .6em; text-align: center; }
+.jenkyn-wrap.jk-print .jk-content h2.jk-h-book { font-size: 1.62em; line-height: 1.22; margin: .5em 0 .55em;
+  padding-bottom: .45em; border-bottom: 1.5px solid var(--jk-ink-p); }
+.jenkyn-wrap.jk-print .jk-content h2.jk-h-book::before { content: ""; display: block; width: 100%;
+  aspect-ratio: 1211 / 292; margin: .2em 0 1.1em;
+  background: url("{{ site.baseurl }}/img/jenkyn/head-band.png") center / 100% 100% no-repeat; }
+.jenkyn-wrap.jk-print .jk-content h2.jk-h-book .jk-sc { letter-spacing: .14em; }
+.jenkyn-wrap.jk-print .jk-content h2.jk-h-book .jk-caps { letter-spacing: .12em; font-size: 1.12em; }
+.jenkyn-wrap.jk-print .jk-content h2.jk-h-book + h2 { font-size: 1.15em; letter-spacing: .1em; margin-top: -.2em; }
+
+/* 首字：卷首三行、节首两行，普通大写 */
+.jenkyn-wrap.jk-print .jk-dropcap { float: left; font-family: inherit; color: inherit; line-height: .78;
+  font-size: 3.05em; margin: .07em .06em 0 0; text-indent: 0; }
+.jenkyn-wrap.jk-print .jk-dropcap.jk-dc3 { font-size: 4.6em; }
+.jenkyn-wrap.jk-print .jk-content p.jk-dcp { text-indent: 0; display: flow-root; }
+
+/* 列项：原书只缩首行，回行顶格 */
+.jenkyn-wrap.jk-print .jk-list { margin: 0; padding: 0; border: 0; font-size: 1em; line-height: inherit; color: inherit; }
+.jenkyn-wrap.jk-print .jk-list p { padding-left: 0; text-indent: 1.4em; text-align: justify; }
+
+/* 旁注：右栏小字。原书正文每行约 52 字符、旁注约 15 字符，折算旁注字号 ≈ 正文 0.82 */
+.jenkyn-wrap.jk-print .jk-margin { float: right; clear: right; width: calc(100cqw - var(--jk-col) - 2 * var(--jk-gap) - 1.5px);
+  margin: .15em calc(var(--jk-col) - 100cqw) .3em var(--jk-gap);
+  padding: 0; border: 0; text-indent: 0; text-align: left; font-style: normal; font-weight: normal;
+  font-size: .82em; line-height: 1.2; color: inherit; letter-spacing: 0;
+  -webkit-hyphens: auto; hyphens: auto; overflow-wrap: anywhere; }
+.jenkyn-wrap.jk-print .jk-margin b { color: inherit; }
+
+/* 卷首卷末零件 */
+.jenkyn-wrap.jk-print .jk-salute { font-style: italic; color: inherit; margin: 0 0 .2em !important; text-indent: 0; }
+.jenkyn-wrap.jk-print .jk-closer { color: inherit; margin-top: .6em !important; }
+.jenkyn-wrap.jk-print .jk-center { color: inherit; font-size: 1em; }
+.jenkyn-wrap.jk-print .jk-errata th, .jenkyn-wrap.jk-print .jk-errata td { border-color: #d8d3ca; }
+.jenkyn-wrap.jk-print .jk-tp { font-family: "IM Fell English", Georgia, serif; }
+.jenkyn-wrap.jk-print .jk-tp-note { font-family: "Songti SC", STSong, serif; }
+.jenkyn-wrap.jk-print .jk-gap { font-family: Georgia, serif; }
+
+/* ── 中文页（.jk-zh）：字号、行距、缩进、栏宽、标题、经文悬挂、首字行数全用英文页同一套；
+   汉字字体照格林希尔中文页：合成字族「GH Han」正体朱雀仿宋、斜体文鼎楷体，缺字霞鹜新致宋补；拉丁字母仍用 IM Fell。 */
+.jenkyn-wrap.jk-print.jk-zh .jk-content:not(.cmp-calvin),
+.jenkyn-wrap.jk-print.jk-zh .jk-text,
+.jenkyn-wrap.jk-print.jk-zh .jk-tp {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.jenkyn-wrap.jk-print.jk-zh .jk-content h5 { letter-spacing: .25em; }
+.jenkyn-wrap.jk-print.jk-zh .jk-content h2.jk-h-book .jk-caps { letter-spacing: .08em; }
+.jenkyn-wrap.jk-print.jk-zh .jk-orig { font-family: inherit; }
+
+@media (max-width: 767px) {
+  .jenkyn-wrap.jk-print .jk-content:not(.cmp-calvin) {
+    font-size: 17px; padding: 0 .6em .7em; background: none; }
+  .jenkyn-wrap.jk-print .jk-rh { margin: 0 -.6em .5em; padding: .2em .6em .1em; }
+  .jenkyn-wrap.jk-print .jk-margin { float: none; display: block; width: auto; margin: .15em 0 .25em 1.4em;
+    font-size: 12.5px; color: #5d5850; }
+  .jenkyn-wrap.jk-print .jk-text { margin-left: .4em; }
 }
 </style>
+<script>
+// 印本版式：全大写词改「首字母大写 + 余下小型大写」；书题认出卷首；首字；书眉的栏题与页码。
+(function () {
+  var wrap = document.querySelector('.jenkyn-wrap.jk-print');
+  if (!wrap) return;
+  var box = wrap.querySelector('.jk-content:not(.cmp-calvin)');
+  if (!box) return;
+  // 把元素里全大写的词（≥2 个字母）拆成首字母 + 小型大写；keep 里的词整词保留大写
+  function smallCaps(el, keep) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+    var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (t) {
+      if (t.parentElement.closest('.jk-margin, .jk-gap, .jk-sc')) return;
+      var s = t.nodeValue; if (!/[A-Z]{2}/.test(s)) return;
+      var frag = document.createDocumentFragment(), last = 0;
+      s.replace(/\b([A-Z])([A-Z]+)\b/g, function (m, a, b, i) {
+        frag.appendChild(document.createTextNode(s.slice(last, i)));
+        if ((keep && keep.test(m)) || /^[IVXLC]+$/.test(m)) {
+          var k = document.createElement('span'); k.className = 'jk-caps'; k.textContent = m; frag.appendChild(k);
+        } else {
+          frag.appendChild(document.createTextNode(a));
+          var sc = document.createElement('span'); sc.className = 'jk-sc'; sc.textContent = b.toLowerCase();
+          frag.appendChild(sc);
+        }
+        last = i + m.length; return m;
+      });
+      frag.appendChild(document.createTextNode(s.slice(last)));
+      t.parentNode.replaceChild(frag, t);
+    });
+  }
+  box.querySelectorAll('h5, .jk-vlabel').forEach(function (h) { smallCaps(h); });
+  var bookH = null;
+  box.querySelectorAll(':scope > h2').forEach(function (h) {
+    if (h.querySelector('.jk-pb[data-p="1"]')) {
+      h.classList.add('jk-h-book'); bookH = bookH || h;
+      if (wrap.classList.contains('jk-zh')) {
+        // 中文书题：「一部讲解，／阐释犹大书」，书名大一号（同英文 JUDE）
+        h.innerHTML = h.innerHTML.replace(/，/, '，<br>').replace(/犹大书/, '<span class="jk-caps">犹大书</span>');
+        return;
+      }
+      // 原书分两行：…upon the ／ Epistle of JUDE.
+      var w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) {
+        var k = n.nodeValue.search(/\bE(pistle|PISTLE)\b/);
+        if (k > 0 || (k === 0 && n.previousSibling)) {
+          var rest = n.splitText(k); n.nodeValue = n.nodeValue.replace(/\s+$/, '');
+          rest.parentNode.insertBefore(document.createElement('br'), rest); break;
+        }
+        if (k === 0) { n.parentNode.parentNode.insertBefore(document.createElement('br'), n.parentNode); break; }
+      }
+      smallCaps(h, /^JUDE$/);
+    }
+    else smallCaps(h);
+  });
+  // 首字：卷首（书题后、或卷首序言里原有的 .jk-dropcap）三行；各节首页第一段两行
+  var slug = wrap.dataset.slug || '';
+  var dc = box.querySelector('.jk-dropcap');
+  if (dc) {
+    dc.classList.add('jk-dc3');
+    if (dc.parentElement.tagName === 'P') dc.parentElement.classList.add('jk-dcp');
+  } else if (/^1-\d+$/.test(slug)) {
+    var p = bookH ? box.querySelector(':scope > h2.jk-h-book ~ p')
+                  : box.querySelector(':scope > .commentary-anchor ~ p');
+    if (p) {
+      var tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null), t;
+      while ((t = tw.nextNode()) && !/\S/.test(t.nodeValue)) {}
+      if (t) {
+        var m = t.nodeValue.match(/^(\s*)([A-Za-z\u3400-\u9fff])/);
+        if (m) {
+          var big = document.createElement('span'); big.className = 'jk-dropcap' + (bookH ? ' jk-dc3' : '');
+          big.textContent = m[2];
+          t.nodeValue = t.nodeValue.slice(m[0].length).replace(/^\s+/, '');
+          t.parentNode.insertBefore(big, t);
+          p.classList.add('jk-dcp');
+        }
+      }
+    }
+  }
+  // 书眉：卷首页只留页码；栏题取本页第一个经文短语（原书栏题即所讲短语，如 Beloved.），太长不放
+  var rh = box.querySelector('.jk-rh');
+  if (rh) {
+    var pb = box.querySelector('.jk-pb[data-p]');
+    rh.querySelector('.jk-rh-p').textContent = pb ? pb.dataset.p : '';
+    if (bookH) { rh.querySelector('.jk-rh-v').textContent = ''; return; }
+    var cl = box.querySelector('h4.jk-clause');
+    var txt = cl ? cl.textContent.replace(/[*\s]+$/, '').trim() : '';
+    if (txt && txt.length <= (wrap.classList.contains('jk-zh') ? 10 : 26)) rh.querySelector('.jk-rh-t').textContent = wrap.classList.contains('jk-zh') ? txt : txt.charAt(0).toUpperCase() + txt.slice(1) + '.';
+  }
+})();
+</script>
+{% endif %}
