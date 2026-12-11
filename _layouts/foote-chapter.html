@@ -12,11 +12,12 @@ layout: default
   版式（底本 IA 扫描本 ABBYY，见 foote_raw/luke/PROVENANCE.md）：
   - 一讲一页（lecture-N）。经文出处 → `.ft-head`；整段钦定本经文 → `.ft-text`，其后 commentary-anchor。
   - 页脚脚注排在讲末 `.ft-notes`，标号 `.ft-fn`。
-  - 英文讲次页（page.lecture 且非 zh）照第 2 版印本排（.ft-print，见文末样式注释）：讲题、出处由本模板按
+  - 讲次页（page.lecture）照第 2 版印本排（.ft-print，见文末样式注释）：讲题、出处由本模板按
     title / subtitle 生成，md 正文不动（translate_foote.py 读的就是英文讲次页，改正文会动翻译缓存键）。
+    中文讲次页（2026-12-11 起）同套参数，只换汉字字体（.ft-print.ft-zh）。
 {%- endcomment -%}
 {%- assign ft_print = false -%}
-{%- if page.lecture and page.zh != true -%}{%- assign ft_print = true -%}{%- endif -%}
+{%- if page.lecture -%}{%- assign ft_print = true -%}{%- endif -%}
 
 <div class="container foote-wrap{% if page.zh %} ft-zh{% endif %}{% if ft_print %} ft-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
@@ -49,13 +50,27 @@ layout: default
         {%- if ft_print -%}
         {%- comment -%} 讲题：每卷首讲（I、XLI、XCI）上方印书题；出处「Luke 15:11–32」→「LUKE XV. 11-32.」 {%- endcomment -%}
         {%- assign ft_ro = "I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV" | split: "," -%}
+        {%- if page.zh -%}
+        {%- assign ft_cn = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二,二十三,二十四" | split: "," -%}
+        {%- assign ft_ref = page.subtitle | split: "路加福音 " | last | split: ":" -%}
+        {%- else -%}
         {%- assign ft_ref = page.subtitle | split: "Luke " | last | split: ":" -%}
+        {%- endif -%}
         {%- assign ft_ci = ft_ref[0] | minus: 1 -%}
         {%- if page.lecture == 1 or page.lecture == 41 or page.lecture == 91 -%}
+        {%- if page.zh -%}
+        <div class="ft-booktitle"><p class="bt1">讲义</p><p class="bt2">论</p><p class="bt3">路加福音</p><p class="bt-orn" aria-hidden="true"></p></div>
+        {%- else -%}
         <div class="ft-booktitle"><p class="bt1">LECTURES</p><p class="bt2">ON</p><p class="bt3">THE GOSPEL ACCORDING TO LUKE.</p><p class="bt-orn" aria-hidden="true"></p></div>
+        {%- endif -%}
         {%- endif %}
+        {% if page.zh -%}
+        <h2 class="ft-lect">{{ page.title }}</h2>
+        <p class="ft-ref">路加福音第{{ ft_cn[ft_ci] }}章 {{ ft_ref[1] }} 节</p>
+        {%- else -%}
         <h2 class="ft-lect">{{ page.title | upcase }}.</h2>
         <p class="ft-ref">LUKE {{ ft_ro[ft_ci] }}. {{ ft_ref[1] | replace: "–", "-" }}.</p>
+        {%- endif %}
         {% endif %}
         {{ content }}
       </div>
@@ -288,12 +303,26 @@ layout: default
 .foote-wrap.ft-print .ft-notes p { margin: 0; text-indent: 1em; text-align: justify; }
 .foote-wrap.ft-print .ft-notes p.ft-short { text-align: center; text-indent: 0; }
 .foote-wrap.ft-print .ft-stamp { max-width: 541px; margin-left: auto; margin-right: auto; }
+/* 中文讲次页：字号、行距、版心、缩进、经文悬挂、讲题全照英文页；汉字用格林希尔中文页那套 GH Han
+   （正体朱雀仿宋、斜体文鼎楷体）+ 霞鹜新致宋补字，拉丁字母仍是 Old Standard TT。首段不缩进（无小型大写）。 */
+.foote-wrap.ft-print.ft-zh .ft-content:not(.cmp-calvin) {
+  font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.foote-wrap.ft-print.ft-zh .ft-text { font-family: inherit; }
+.foote-wrap.ft-print.ft-zh .ft-content h2.ft-lect { letter-spacing: .3em; padding-left: .3em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt1 { letter-spacing: .6em; padding-left: .6em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt2 { font-size: .8em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt3 { letter-spacing: .3em; padding-left: .3em; }
+.foote-wrap.ft-print.ft-zh .ft-orig { font-family: inherit; }
+.foote-wrap.ft-print.ft-zh .ft-text sup.ft-vn::after { content: "\00a0"; }
 @media (max-width: 767px) {
   .foote-wrap.ft-print .ft-content { font-size: 17px; line-height: 1.3; }
   .foote-wrap.ft-print .ft-booktitle .bt3 { font-size: 1.1em; }
 }
 </style>
 {% if ft_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
 <script>
 // 印本：讲首正文首段不缩进、首词小型大写；短注居中
 (function () {
@@ -305,6 +334,9 @@ layout: default
   });
   if (p) {
     p.classList.add('ft-p1');
+    if (document.querySelector('.foote-wrap.ft-zh')) p = null;   // 中文页：首段不缩进即可，不做小型大写
+  }
+  if (p) {
     var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t;
     while ((t = w.nextNode()) && !/[A-Za-z]/.test(t.nodeValue)) {}
     var m = t && t.nodeValue.match(/^([^A-Za-z]*)([A-Za-z][A-Za-z'’]*)/);

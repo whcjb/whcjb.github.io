@@ -14,6 +14,31 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {%- if page.zh -%}
+      {%- comment -%}
+        中文首页照原书（2026-12-11）：原书三卷都没有目录页，卷首只有书名页——页顶排第一卷书名页（照 title-1 逐行译排，
+        字号层级同英文书名页），下面按卷把讲次格子由 JS 改排成点线目录「第一讲　路加福音 1:1–4 ……… 原书页码」。
+        页码取 _data/foote_luke_pages.json（由 foote_raw/luke/work/lectures.json 的 start_page 生成，即印刷页码）。
+      {%- endcomment -%}
+      <div class="ft-tp ft-tp-zh">
+        <div class="ft-tp-l s1 ls">讲义</div>
+        <div class="ft-tp-l s5">论</div>
+        <div class="ft-tp-l s0 ls1">路加福音</div>
+        <div class="ft-tp-l s5 gap">著者</div>
+        <div class="ft-tp-l s2">文学硕士　詹姆斯·福特<span class="ft-orig">[James Foote]</span>牧师</div>
+        <div class="ft-tp-l s5">阿伯丁自由教会东堂牧师</div>
+        <div class="ft-tp-l s3 gap">第一卷</div>
+        <div class="ft-tp-l s5 gap">第二版</div>
+        <div class="ft-tp-l s3 gap">约翰·约翰斯通<span class="ft-orig">[John Johnstone]</span></div>
+        <div class="ft-tp-l s4">爱丁堡王子街 15 号；及</div>
+        <div class="ft-tp-l s4">伦敦帕特诺斯特街 26 号</div>
+        <hr class="ft-tp-rule">
+        <div class="ft-tp-l s4">1849 年</div>
+      </div>
+      <div class="ft-etoc-src" data-pages='{{ site.data.foote_luke_pages | jsonify }}'>
+      {{ content }}
+      </div>
+      {%- else -%}
       <div class="ft-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="ft-hero-author">{{ page.author }}</p>
@@ -21,11 +46,89 @@ layout: default
       </div>
 
       {{ content }}
+      {%- endif %}
 
     </div>
   </div>
 </div>
 
+{% if page.zh %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
+<style>
+/* 中文首页印本样式：书名页字号层级照英文书名页（foote-chapter .ft-tp），整体放大 1.3 倍；字体同中文讲次页 */
+.foote-book .ft-tp, .foote-book .ft-etoc {
+  font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif;
+  font-synthesis-style: none; color: #1b1a18; -webkit-font-smoothing: auto; }
+.foote-book .ft-tp { text-align: center; margin: 10px auto 46px; max-width: 30em; }
+.foote-book .ft-tp-l { line-height: 1.35; margin: 3px 0; }
+.foote-book .ft-tp-l.gap { margin-top: 34px; }
+.foote-book .ft-tp .s0 { font-size: 34px; font-weight: bold; }
+.foote-book .ft-tp .s1 { font-size: 30px; font-weight: bold; }
+.foote-book .ft-tp .s2 { font-size: 20px; font-weight: bold; }
+.foote-book .ft-tp .s3 { font-size: 19px; }
+.foote-book .ft-tp .s4 { font-size: 15.5px; }
+.foote-book .ft-tp .s5 { font-size: 13px; letter-spacing: .06em; }
+.foote-book .ft-tp .ls { letter-spacing: .6em; padding-left: .6em; }
+.foote-book .ft-tp .ls1 { letter-spacing: .3em; padding-left: .3em; }
+.foote-book .ft-tp-rule { width: 70px; margin: 8px auto; border: 0; border-top: 1px solid #1b1a18; }
+.foote-book .ft-tp .ft-orig { font-size: .8em; color: #8a7f84; font-weight: normal; margin: 0 1px; }
+/* 点线目录（JS 生成后才藏起原来的格子） */
+.foote-book .ft-etoc-src.ft-done > :not(.ft-etoc) { display: none; }
+.foote-book .ft-etoc { list-style: none; max-width: 30em; margin: 0 auto 40px; padding: 0; font-size: 17px; line-height: 1.4; }
+.foote-book .ft-etoc li { margin: 0; }
+.foote-book .ft-etoc a { display: flex; align-items: baseline; padding: .1em 0; color: #1b1a18; text-decoration: none; }
+.foote-book .ft-etoc a:hover { color: var(--ft-ink-dark); }
+.foote-book .ft-etoc a::before { content: ""; order: 2; flex: 1; margin: 0 .4em; border-bottom: 1px dotted #6b645e; transform: translateY(-.25em); }
+.foote-book .ft-etoc .ft-etoc-no { order: 0; width: 8.6em; flex: none; padding-left: 1em; white-space: nowrap; }  /* 最长「第一百三十七讲」7 字 */
+.foote-book .ft-etoc .ft-etoc-ref, .foote-book .ft-etoc .ft-etoc-p { white-space: nowrap; }
+.foote-book .ft-etoc .ft-etoc-ref { order: 1; }
+.foote-book .ft-etoc .ft-etoc-p { order: 3; min-width: 2em; text-align: right; }
+.foote-book .ft-etoc-h { text-align: center; letter-spacing: .4em; padding: 0 0 .25em .4em; margin: 1.4em 0 .4em !important;
+  border-bottom: 1px solid #1b1a18; }
+.foote-book .ft-etoc-h:first-child { margin-top: 0 !important; }
+/* 目录每行不折行（用户 2026-12-11：手机也不能换行）：讲号、经文、页码都 nowrap，窄屏只收字号与点线 */
+@media (max-width: 400px) { .foote-book .ft-etoc { font-size: 14px !important; } }
+@media (max-width: 340px) { .foote-book .ft-etoc { font-size: 13px !important; } }
+@media (max-width: 767px) {
+  .foote-book .ft-etoc { font-size: 15.5px; }
+  .foote-book .ft-etoc .ft-etoc-no { width: 7.6em; padding-left: 0; }
+  .foote-book .ft-etoc a::before { margin: 0 .25em; }
+  .foote-book .ft-tp .s0 { font-size: 28px; } .foote-book .ft-tp .s1 { font-size: 25px; }
+}
+</style>
+<script>
+(function () {
+  var src = document.querySelector('.foote-book .ft-etoc-src');
+  if (!src) return;
+  var pages = {}; try { pages = JSON.parse(src.dataset.pages || '{}'); } catch (e) {}
+  var items = [];
+  src.querySelectorAll('.ft-chap a').forEach(function (a) {
+    var b = a.querySelector('b'), n = b ? +b.textContent : 0;
+    var t = (a.getAttribute('title') || '').split(' · ');
+    if (n) items.push({ n: n, href: a.getAttribute('href'), lect: t[0], ref: t[1] || '' });
+  });
+  items.sort(function (x, y) { return x.n - y.n; });
+  var vols = ['', '第一卷', '第二卷', '第三卷'];
+  var ul = document.createElement('ul'); ul.className = 'ft-etoc';
+  var vol = 0;
+  items.forEach(function (it) {
+    var pg = pages[it.n] || {};
+    if (pg.vol && pg.vol !== vol) {
+      vol = pg.vol;
+      var h = document.createElement('li'); h.className = 'ft-etoc-h'; h.textContent = vols[vol]; ul.appendChild(h);
+    }
+    var li = document.createElement('li'), a = document.createElement('a'); a.href = it.href;
+    a.innerHTML = '<span class="ft-etoc-no"></span><span class="ft-etoc-ref"></span><span class="ft-etoc-p"></span>';
+    a.children[0].textContent = it.lect; a.children[1].textContent = it.ref; a.children[2].textContent = pg.p || '';
+    li.appendChild(a); ul.appendChild(li);
+  });
+  src.insertBefore(ul, src.firstChild);
+  src.classList.add('ft-done');
+})();
+</script>
+{% endif %}
 <style>
 /* 2026-12-04 改现代前端风格（同佩特书首页）：无衬线、圆角白卡片、细阴影、悬停浮起；仍不用大色块横幅（用户 2026-10-22）。
    讲次页仍是第 2 版印本版式，与这里是两回事。 */
@@ -79,9 +182,9 @@ layout: default
 .foote-book .ft-chrow .ft-chap { flex: 1; min-width: 0; }
 .foote-book .ft-chap { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
 .foote-book .ft-chap li { margin: 0; }
-/* 小方块：上讲次号、下经文号（用户 2026-12-04：经文字号再小、按钮别太长、数字在上经文在下） */
-.foote-book .ft-chap a { display: inline-flex; flex-direction: column; align-items: center; min-width: 54px;
-  padding: 4px 6px 4px; border: 1px solid var(--ft-rule); border-radius: 7px; background: #fff; box-shadow: var(--ft-shadow);
+/* 小方块：上讲次号、下经文号（用户 2026-12-04：经文字号再小、按钮别太长、数字在上经文在下；2026-12-07：一律等宽等高） */
+.foote-book .ft-chap a { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; width: 66px; height: 40px; box-sizing: border-box;
+  padding: 3px 2px; border: 1px solid var(--ft-rule); border-radius: 7px; background: #fff; box-shadow: var(--ft-shadow);
   text-decoration: none; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums;
   transition: box-shadow .2s, border-color .2s, background .2s; }
 .foote-book .ft-chap b { font-size: 14.5px; font-weight: 700; color: var(--ft-ink-dark); }
@@ -129,12 +232,17 @@ layout: default
 .foote-book .ft-edtab .ft-edgrp td { background: var(--ft-paper); color: var(--ft-ink-dark); font-weight: 600; padding-top: 10px; }
 
 @media (max-width: 767px) {
+  /* 手机上一章一行不换行，格子多的左右滑（用户 2026-12-07） */
+  .foote-book .ft-chap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    padding: 2px 2px 4px; margin: -2px -2px -4px; overscroll-behavior-x: contain; }
+  .foote-book .ft-chap::-webkit-scrollbar { display: none; }
+  .foote-book .ft-chap li { flex: none; }
   .foote-book .ft-hero h1 { font-size: 22px; }
   .foote-book .ft-lecs { gap: 10px 14px; }
   .foote-book .ft-chrow { gap: 8px; }
   .foote-book .ft-chno { width: 40px; padding-top: 8px; font-size: 12px; }
   .foote-book .ft-chap { gap: 3px; }
-  .foote-book .ft-chap a { min-width: 50px; padding: 3px 5px; }
+  .foote-book .ft-chap a { width: 60px; height: 38px; padding: 3px 1px; }
   .foote-book .ft-chap b { font-size: 14px; }
   .foote-book .ft-chap small { font-size: 9.5px; }
   .foote-book .ft-note { padding: 16px 16px; }
