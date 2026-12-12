@@ -118,6 +118,15 @@ layout: default
     if (pg.vol && pg.vol !== vol) {
       vol = pg.vol;
       var h = document.createElement('li'); h.className = 'ft-etoc-h'; h.textContent = vols[vol]; ul.appendChild(h);
+      if (vol === 1) {   // 卷一书名页后的两篇序（原书罗马数字页码）
+        [['preface-2', '第二版序', 'iii'], ['preface-1', '初版序', 'v']].forEach(function (f) {
+          var li = document.createElement('li'), a = document.createElement('a');
+          a.href = '{{ site.baseurl }}/foote/luke/zh/' + f[0] + '/';
+          a.innerHTML = '<span class="ft-etoc-no"></span><span class="ft-etoc-p"></span>';
+          a.children[0].textContent = f[1]; a.children[1].textContent = f[2];
+          li.appendChild(a); ul.appendChild(li);
+        });
+      }
     }
     var li = document.createElement('li'), a = document.createElement('a'); a.href = it.href;
     a.innerHTML = '<span class="ft-etoc-no"></span><span class="ft-etoc-ref"></span><span class="ft-etoc-p"></span>';

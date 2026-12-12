@@ -17,7 +17,7 @@ layout: default
     中文讲次页（2026-12-11 起）同套参数，只换汉字字体（.ft-print.ft-zh）。
 {%- endcomment -%}
 {%- assign ft_print = false -%}
-{%- if page.lecture -%}{%- assign ft_print = true -%}{%- endif -%}
+{%- if page.lecture or page.preface -%}{%- assign ft_print = true -%}{%- endif -%}
 
 <div class="container foote-wrap{% if page.zh %} ft-zh{% endif %}{% if ft_print %} ft-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
@@ -47,7 +47,11 @@ layout: default
       {% include compare-commentary-head.html self=cc_self content_class="ft-content" self_label="福特" %}
       {% endif %}
       <div class="ft-content">
-        {%- if ft_print -%}
+        {%- if ft_print and page.preface -%}
+        {%- comment -%} 序言页（卷一 pp. iii、v）：标题居中，下面一道波纹线，与卷首讲书题同一饰线 {%- endcomment -%}
+        <h2 class="ft-lect ft-pref">{{ page.print_title }}</h2>
+        <p class="bt-orn ft-pref-orn" aria-hidden="true"></p>
+        {%- elsif ft_print -%}
         {%- comment -%} 讲题：每卷首讲（I、XLI、XCI）上方印书题；出处「Luke 15:11–32」→「LUKE XV. 11-32.」 {%- endcomment -%}
         {%- assign ft_ro = "I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV" | split: "," -%}
         {%- if page.zh -%}
@@ -303,6 +307,14 @@ layout: default
 .foote-wrap.ft-print .ft-notes p { margin: 0; text-indent: 1em; text-align: justify; }
 .foote-wrap.ft-print .ft-notes p.ft-short { text-align: center; text-indent: 0; }
 .foote-wrap.ft-print .ft-stamp { max-width: 541px; margin-left: auto; margin-right: auto; }
+/* 序言页：标题（印本为窄体大写，约正文 1.15 倍）下一道波纹饰线，空较大；署名靠右大写；日期行左缩、地名小型大写、月份斜体 */
+.foote-wrap.ft-print .ft-content h2.ft-pref { font-size: 1.15em; letter-spacing: .04em; margin: 1.4em 0 0; }
+.foote-wrap.ft-print .ft-content p.ft-pref-orn { height: .6em; width: 6em; margin: 1.6em auto 2.4em; text-indent: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 8'%3E%3Cpath d='M0 4q3.25-4 6.5 0t6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0' fill='none' stroke='%231b1a18' stroke-width='1.3'/%3E%3C/svg%3E") center / contain repeat-x; }
+.foote-wrap.ft-print .ft-content p.ft-sig { text-align: right; text-indent: 0; letter-spacing: .04em; margin-top: .9em; }
+.foote-wrap.ft-print .ft-content p.ft-date { text-indent: 1em; text-align: left; margin-top: 1.4em; }
+.foote-wrap.ft-print .ft-content p.ft-date .ft-sc { font-variant: small-caps; letter-spacing: .04em; }
+.foote-wrap.ft-print.ft-zh .ft-content p.ft-sig { letter-spacing: .2em; }
 /* 中文讲次页：字号、行距、版心、缩进、经文悬挂、讲题全照英文页；汉字用格林希尔中文页那套 GH Han
    （正体朱雀仿宋、斜体文鼎楷体）+ 霞鹜新致宋补字，拉丁字母仍是 Old Standard TT。首段不缩进（无小型大写）。 */
 .foote-wrap.ft-print.ft-zh .ft-content:not(.cmp-calvin) {
@@ -330,7 +342,7 @@ layout: default
   if (!h) return;
   var c = h.parentNode;
   var p = Array.prototype.find.call(c.children, function (e) {
-    return e.tagName === 'P' && !/\bft-(ref|sub)\b/.test(e.className) && e.textContent.trim();
+    return e.tagName === 'P' && !/\bft-(ref|sub|pref-orn)\b/.test(e.className) && e.textContent.trim();
   });
   if (p) {
     p.classList.add('ft-p1');

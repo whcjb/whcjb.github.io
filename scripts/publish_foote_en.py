@@ -289,6 +289,16 @@ def build():
         front.append(dict(slug=f'title-{v}', title=f'Title Page · Vol. {roman(v)}', label=f'Title Page, Vol. {roman(v)}',
                           subtitle='Second edition, Edinburgh: John Johnstone, 1849',
                           body=mp.read_text(encoding='utf-8'), vol=v, front=True))
+        if v == 1:
+            # 卷一书名页后的两篇序（第 2 版卷一 pp. iii、v–vi；对图校过，2026-12-11）。
+            # 抽取只取讲次，序当初漏了；正文照原书影像手录在 manual_pages/preface-{2,1}.html。
+            for ed, word, pp in ((2, 'Second', 'iii'), (1, 'First', 'v')):
+                front.append(dict(slug=f'preface-{ed}', title=f'Preface to the {word} Edition',
+                                  label=f'Preface to the {word} Edition',
+                                  subtitle=f'Vol. I, p. {pp}',
+                                  print_title=f'PREFACE TO THE {word.upper()} EDITION.',
+                                  body=(RAW / 'manual_pages' / f'preface-{ed}.html').read_text(encoding='utf-8'),
+                                  vol=1, front=True))
     return front + pages, missing
 
 
@@ -354,8 +364,10 @@ def build_index(pages):
                 f'<b>{p["slug"].split("-")[1]}</b><small>{re.sub(r"^Luke ", "", ref)}</small></a></li>')
     for v, (a, b) in VOLS.items():
         out.append(f'<h2 class="ft-group">Volume {roman(v)} · Lectures {roman(a)}–{roman(b)}</h2>')
-        out.append(f'<p class="ft-part-sub"><a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/title-{v}/">'
-                   f'Title page of Volume {roman(v)}</a></p>')
+        subs = [f'<a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/title-{v}/">Title page of Volume {roman(v)}</a>']
+        subs += [f'<a href="{{{{ site.baseurl }}}}/foote/{BOOK_ID}/{p["slug"]}/">{p["title"]}</a>'
+                 for p in pages if p.get('print_title') and p['vol'] == v]
+        out.append('<p class="ft-part-sub">' + ' · '.join(subs) + '</p>')
         out += chapter_groups([li(p) for p in pages if p['vol'] == v and not p.get('front')])
     out.append('<h2 class="ft-group">By Chapter</h2>')
     out.append('<ul class="ft-chgrid">')
@@ -415,6 +427,8 @@ def main():
               f'title: {yq(pg["title"])}', f'subtitle: {yq(pg["subtitle"])}', f'date: {meta[slug]}']
         if not pg.get('front'):
             fm += [f'chapter: {pg["ch"]}', f'lecture: {pg["n"]}']
+        if pg.get('print_title'):                  # 序言页：套讲次页的印本版式（foote-chapter 认 preface）
+            fm += ['preface: true', f'print_title: {yq(pg["print_title"])}']
         fm += fm_nav(pg, 'prev') + fm_nav(pg, 'next')
         if (OUT / 'zh' / f'{slug}.md').exists():
             fm.append(f'zh_url: "/foote/{BOOK_ID}/zh/{slug}/"')

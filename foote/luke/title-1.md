@@ -5,8 +5,8 @@ book_name: "Foote on Luke"
 title: "Title Page · Vol. I"
 subtitle: "Second edition, Edinburgh: John Johnstone, 1849"
 date: 2026-11-06 18:11
-next_url: "/foote/luke/title-2/"
-next_label: "Title Page, Vol. II"
+next_url: "/foote/luke/preface-2/"
+next_label: "Preface to the Second Edition"
 ---
 
 <div class="ft-tp">
