@@ -21,11 +21,11 @@ layout: default
 {%- endcomment -%}
 
 {%- assign pk_ch = page.chapter | append: "" -%}
-{%- comment -%} 英文页照 1604 印本排（.pk-print）；章目录页（/1/ … /6/，原书无对应）与中文页不套 {%- endcomment -%}
+{%- comment -%} 中英页都照 1604 印本排（.pk-print；中文另加 .pk-zh）；章目录页（/1/ … /6/，原书无对应）不套 {%- endcomment -%}
 {%- assign pk_slug = page.url | split: "/" | last -%}
 {%- assign pk_slug_n = pk_slug | plus: 0 | append: "" -%}
 {%- assign pk_print = false -%}
-{%- unless page.zh -%}{%- if page.book_id == "galatians" and pk_slug_n != pk_slug -%}{%- assign pk_print = true -%}{%- endif -%}{%- endunless -%}
+{%- if page.book_id == "galatians" and pk_slug_n != pk_slug -%}{%- assign pk_print = true -%}{%- endif -%}
 {%- if page.zh -%}{%- assign pk_nav = site.data.perkins_galatians_zh[pk_ch] -%}
 {%- else -%}{%- assign pk_nav = site.data.perkins_galatians[pk_ch] -%}{%- endif -%}
 
@@ -305,6 +305,8 @@ function closePerkinsVerseNav() {
 {%- endcomment -%}
 {% if pk_print %}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
 <style>
 .perkins-wrap.pk-print { --pp-ink: #1b1a17; --pp-col: 86cqw; --pp-gap: 1.4cqw; --pp-lh: 1.2; }
 .perkins-wrap.pk-print #cmpCol,
@@ -428,6 +430,28 @@ function closePerkinsVerseNav() {
 .perkins-wrap.pk-print .pp-tp-printed { font-size: 1.5em !important; line-height: 1.2; margin-top: .7em !important; }
 .perkins-wrap.pk-print img.pp-device { display: block; width: 42%; height: auto; margin: .9em auto .5em; }
 
+/* ── 中文页（.pk-zh）：字号、行距、缩进、栏宽、版框、书眉、标题、经文、首字行数全用英文页同一套；
+   汉字字体照格林希尔 / 詹金中文页：合成字族「GH Han」正体朱雀仿宋、斜体文鼎楷体，缺字霞鹜新致宋补；拉丁字母仍用 IM Fell。
+   木刻首字的花饰框里是拉丁字母，中文页不能借用：同尺寸方框（双线）内放本段首个汉字。 */
+.perkins-wrap.pk-print.pk-zh .pk-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.perkins-wrap.pk-print.pk-zh .pk-text { font-family: inherit; }
+.perkins-wrap.pk-print.pk-zh .pk-content h2.pp-book { letter-spacing: .14em; }
+.perkins-wrap.pk-print.pk-zh .pk-content h2.pp-book { font-size: 2.1em; }
+/* 中文书题「圣保罗达加拉太人书」不拆两行（英文拆成 THE EPISTLE OF S. ／ PAVL TO THE GALATIANS.，中文拆开只剩一个「圣」字） */
+.perkins-wrap.pk-print.pk-zh .pk-content h2.pp-book em { display: inline; font-size: 1em; letter-spacing: inherit; margin: 0; font-style: normal; }
+.perkins-wrap.pk-print.pk-zh .pk-content h2.pp-chap { letter-spacing: .3em; }
+.perkins-wrap.pk-print.pk-zh .pk-argument h2 { letter-spacing: .2em; }
+.perkins-wrap.pk-print.pk-zh .pp-ded .pp-big { letter-spacing: .14em; }
+.perkins-wrap.pk-print.pk-zh .pp-tp-big { letter-spacing: .4em; text-indent: .4em; }
+.perkins-wrap.pk-print.pk-zh .pk-title-page p { white-space: normal; }
+.perkins-wrap.pk-print .pp-zcap { float: left; box-sizing: border-box; display: flex; align-items: center; justify-content: center;
+  width: calc(var(--pp-dcl, 7) * var(--pp-lh) * 1em - .25em); height: calc(var(--pp-dcl, 7) * var(--pp-lh) * 1em - .25em);
+  margin: .2em .4em .05em 0; border: 3px double var(--pp-ink); font-style: normal; line-height: 1;
+  font-size: 1em; text-indent: 0; }
+.perkins-wrap.pk-print .pp-zcap > span { font-size: calc((var(--pp-dcl, 7) * var(--pp-lh) - 1.6) * 1em); }
+
 @media (max-width: 767px) {
   .perkins-wrap.pk-print .pk-content:not(.cmp-calvin) { font-size: 17px; }
   .perkins-wrap.pk-print .pk-sheet { padding: 0 .6em .7em; background:
@@ -454,6 +478,8 @@ function closePerkinsVerseNav() {
   var box = wrap.querySelector('.pk-content:not(.cmp-calvin)');
   if (!box) return;
   var slug = wrap.dataset.slug || '', ch = wrap.dataset.ch || '';
+  var ZH = wrap.classList.contains('pk-zh');
+  var CN = ['', '一', '二', '三', '四', '五', '六'];
   var IMG = '{{ site.baseurl }}/img/perkins/';
   function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
 
@@ -504,6 +530,23 @@ function closePerkinsVerseNav() {
           .replace(/RAFE CVDWORTH /, '<span class="pp-tp-sp">RAFE CVDWORTH</span><br>');
         return;
       }
+      if (ZH) {
+        var tx = p.textContent;
+        if (/^加拉太书前五章注释/.test(tx)) {
+          p.innerHTML = h.replace(/^加拉太书前五章注释（或释义）：/, '<span class="pp-tp-a">加拉太书前五章</span><span class="pp-tp-big">注释</span><span class="pp-tp-or">或释义</span>')
+            .replace(/由敬虔、博学、明断的神学家 /, '<br><span class="pp-tp-it">由敬虔、博学、明断的神学家</span><br>')
+            .replace(/W\. 珀金斯先生/, '<span class="pp-tp-sp">W. 珀金斯先生</span>');
+        } else if (/^今为造益教会付梓刊行/.test(tx)) {
+          p.innerHTML = h.replace(/^今为造益教会付梓刊行，/, '<span class="pp-tp-itbig">今为造益教会付梓刊行，</span><br>')
+            .replace(/由神学学士/, '<br><span class="pp-tp-it">由神学学士</span>');
+        } else if (/^剑桥大学印刷商/.test(tx)) {
+          p.classList.add('pp-tp-printed');
+          p.innerHTML = h.replace(/）印行，/, '）<br>印行，');
+        } else if (/^第六章注释之补遗或续篇/.test(tx)) {
+          p.innerHTML = h.replace(/^第六章注释之补遗或续篇/, '<span class="pp-tp-the">第六章注释之</span><span class="pp-tp-big">补遗</span><span class="pp-tp-or">或</span><span class="pp-tp-itbig">续篇</span>');
+        }
+        return;
+      }
       if (/^THE SVPPLEMENT/.test(p.textContent)) {
         p.innerHTML = h.replace(/^THE SVPPLEMENT OR CONTINVATION OF /, '<span class="pp-tp-the">THE</span><span class="pp-tp-big">SVPPLEMENT</span><span class="pp-tp-or">OR</span><span class="pp-tp-itbig pp-tp-sp">CONTINVATION OF</span><br>')
           .replace(/ sixt Chapter\./, '<br><span class="pp-tp-it">sixt Chapter.</span>');
@@ -528,18 +571,19 @@ function closePerkinsVerseNav() {
   var bookH = null;
   box.querySelectorAll(':scope h2').forEach(function (h) {
     var t = h.textContent.trim();
-    if (/^CHAP\. 1 THE EPISTLE/.test(t)) bookH = h;
+    if (/^CHAP\. 1 THE EPISTLE/.test(t) || (ZH && h.querySelector('.pk-pb[data-p="1"]'))) bookH = h;
   });
   var front = /^(dedication|reader|supplement)$/.test(slug);
-  var startsFresh = front || !!bookH || (first.querySelector(':scope > h2') && /^CHAP\./.test(first.querySelector(':scope > h2').textContent.trim()) && first.firstElementChild && first.firstElementChild.tagName === 'H2');
+  var startsFresh = front || !!bookH || (first.querySelector(':scope > h2') && /^(CHAP\.|第.章)/.test(first.querySelector(':scope > h2').textContent.trim()) && first.firstElementChild && first.firstElementChild.tagName === 'H2');
   if (bookH) {
-    main.className += ' pp-center'; main.textContent = 'CHAP. 1'; pcell.textContent = '1';
+    main.className += ' pp-center'; main.textContent = ZH ? '第一章' : 'CHAP. 1'; pcell.textContent = '1';
   } else if (front) {
     pcell.textContent = '';
   } else if (pno) {
-    var chap = 'Chap. ' + (ch || '6') + '.';
-    if (pno % 2) { main.className += ' pp-recto'; main.innerHTML = '<span class="pp-it">the Epistle to the Galatians.</span><span>' + chap + '</span>'; }
-    else { main.className += ' pp-verso'; main.innerHTML = '<span>' + chap + '</span><span class="pp-it">A Commentarie vpon</span>'; }
+    var chap = ZH ? '第' + CN[+(ch || 6)] + '章' : 'Chap. ' + (ch || '6') + '.';
+    var tR = ZH ? '注释' : 'the Epistle to the Galatians.', tV = ZH ? '加拉太书' : 'A Commentarie vpon';  // 中文左右两页连读「加拉太书｜注释」
+    if (pno % 2) { main.className += ' pp-recto'; main.innerHTML = '<span class="pp-it">' + tR + '</span><span>' + chap + '</span>'; }
+    else { main.className += ' pp-verso'; main.innerHTML = '<span>' + chap + '</span><span class="pp-it">' + tV + '</span>'; }
     pcell.textContent = pno;
   }
   first.insertBefore(rh, first.firstChild);
@@ -547,12 +591,12 @@ function closePerkinsVerseNav() {
   // 书题、章题
   if (bookH) {
     var w = document.createTreeWalker(bookH, NodeFilter.SHOW_TEXT, null), n;
-    while ((n = w.nextNode())) { if (/CHAP\. 1\s*/.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/CHAP\. 1\s*/, ''); break; } }
+    while ((n = w.nextNode())) { if (/(CHAP\. 1|第一章)[\s\u3000]*/.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/(CHAP\. 1|第一章)[\s\u3000]*/, ''); break; } }
     bookH.classList.add('pp-book');
   }
   box.querySelectorAll('h2').forEach(function (h) {
     if (h === bookH) return;
-    if (/^CHAP\.\s+[IVX]+\.?$/.test(h.textContent.trim())) h.classList.add('pp-chap');
+    if (/^(CHAP\.\s+[IVX]+\.?|第[一二三四五六]章)$/.test(h.textContent.trim())) h.classList.add('pp-chap');
   });
 
   // The Argument：首字两行
@@ -560,7 +604,7 @@ function closePerkinsVerseNav() {
   if (arg) {
     var tw = document.createTreeWalker(arg, NodeFilter.SHOW_TEXT, null), t;
     while ((t = tw.nextNode()) && !/\S/.test(t.nodeValue)) {}
-    if (t) { var m = t.nodeValue.match(/^\s*([A-Z])/);
+    if (t) { var m = t.nodeValue.match(/^\s*([A-Z\u3400-\u9fff])/);
       if (m) { t.nodeValue = t.nodeValue.slice(m[0].length); t.parentNode.insertBefore(el('span', 'pp-dc2', m[1]), t); } }
   }
 
@@ -570,6 +614,16 @@ function closePerkinsVerseNav() {
     var h = d.querySelector('h2'); if (!h) return;
     h.classList.add('pp-ded');
     if (hp) { var im = el('img', 'pp-headpiece' + (hp[1] ? ' pp-ruled' : '')); im.src = IMG + hp[0] + '.png'; im.alt = ''; h.parentNode.insertBefore(im, h); }
+    if (ZH) {
+      // 首行大号疏排（照原书 TO THE RIGHT HO- / TO THE COVR- 的分量），余下渐小
+      var first2 = { dedication: /^(致尊贵、德行卓著、)/, reader: /^(致谦和的)/, supplement: /^(致尊敬的)/ }[slug];
+      if (first2) h.innerHTML = h.innerHTML.replace(first2, '<span class="pp-big">$1</span><br>');
+      h.innerHTML = h.innerHTML
+        .replace(/(罗伯特·里奇勋爵[\s\S]*?……)\s*/, '<span class="pp-small">$1</span>')
+        .replace(/<em>(愿恩惠、平安。)<\/em>/, '<span class="pp-smaller">$1</span>');
+      if (slug !== 'dedication') d.classList.add('pp-italic-body');
+      return;
+    }
     // 首行：开头连续的全大写串（TO THE RIGHT HO / TO THE COVR），后接小写处原书断行加连字符
     var w2 = document.createTreeWalker(h, NodeFilter.SHOW_TEXT, null), n2 = w2.nextNode();
     if (n2) {
@@ -593,6 +647,12 @@ function closePerkinsVerseNav() {
     var L = dc.textContent.trim(), c = cuts[L];
     if (L === 'I' && slug === 'reader') c = ['initial-I-reader', 7.4];
     var p = dc.closest('p'); if (p) p.classList.add('pp-dcp');
+    if (ZH) {
+      // 木刻框里是拉丁字母，中文页改用同尺寸双线方框 + 首个汉字；行数照英文页同一处的木刻
+      var lines = { reader: 7.4, supplement: 6.6, '2-1': 6.6 }[slug] || 7;
+      var z = el('span', 'pp-zcap'); z.style.setProperty('--pp-dcl', lines);
+      z.appendChild(el('span', '', dc.textContent.trim())); dc.replaceWith(z); return;
+    }
     if (!c) return;
     var img = el('img', 'pp-woodcut'); img.src = IMG + c[0] + '.png'; img.alt = L;
     img.style.setProperty('--pp-dcl', c[1]);
