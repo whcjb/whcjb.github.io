@@ -99,6 +99,9 @@ RE_ANY = re.compile(RE_GAP.pattern + '|' + RE_TAG.pattern + '|' + RE_IAL.pattern
 RE_PH = re.compile(r'⟦(\d+)⟧')
 
 
+_MASKED_TAGS = {}   # 遮盖后的原文 → 标签表；structural_diff 只拿到遮盖文本，判占位符换序时要查回标签
+
+
 def mask(text: str):
     tags = []
 
@@ -106,7 +109,51 @@ def mask(text: str):
         tags.append(m.group(0))
         return f'⟦{len(tags)}⟧'
     # 一趟扫完，编号跟着出现顺序走；缺字记号连同里面的 ▪ 整个一个占位
-    return RE_ANY.sub(put, text), tags
+    masked = RE_ANY.sub(put, text)
+    _MASKED_TAGS[masked] = tags
+    return masked, tags
+
+
+RE_VOID = re.compile(r'<(?:br|img|hr|wbr|input|meta)\b|<!--|/>$', re.I)
+
+
+def tags_nest_ok(html: str) -> bool:
+    """标签成对、先开后合、不交叉。"""
+    stack = []
+    for t in RE_TAG.findall(html):
+        if RE_VOID.search(t):
+            continue
+        m = re.match(r'<(/?)([A-Za-z][\w-]*)', t)
+        if not m:
+            continue
+        if not m.group(1):
+            stack.append(m.group(2).lower())
+        elif not stack or stack.pop() != m.group(2).lower():
+            return False
+    return not stack
+
+
+def ph_reorder_ok(en: str, zh: str, pe, pz) -> bool:
+    """2026-12-11 毕列志箴言：占位符个数、编号都对（<br> 可多用），只是照中文语序调换了先后（「⟦3⟧产业⟦4⟧的⟦1⟧荣耀⟦2⟧」）→ 放行，
+    前提是还原后的标签仍成对、不交叉（原文本身也得是成对的）。含 kramdown 属性行（{: …}）的段一律要求原顺序。
+    查不到标签（别的脚本自己 mask 的文本）照旧按原顺序判。"""
+    tags = _MASKED_TAGS.get(en)
+    if not tags:
+        return False
+    # 换行 <br> 可以多用：拉丁诗句引文照录后，括注里的中文译意也照诗句分行，把换行占位符再用一次
+    # （毕列志箴言 24#78、27#74，2026-12-12）。只放 <br>，别的占位符多一个照拦
+    def is_br(x):
+        return 0 < int(x) <= len(tags) and re.fullmatch(r'<br\s*/?>', tags[int(x) - 1], re.I)
+    extra = list(pz)
+    for x in pe:
+        if x in extra:
+            extra.remove(x)
+    if sorted(set(pe)) != sorted(set(pz)) or any(not is_br(x) for x in extra) \
+            or any(pz.count(x) < pe.count(x) for x in set(pe)) or len(set(pe)) != len(pe):
+        return False
+    if any(RE_IAL.fullmatch(t) for t in tags):
+        return False
+    return tags_nest_ok(unmask(en, tags)) and tags_nest_ok(unmask(zh, tags))
 
 
 def unmask(text: str, tags):
@@ -196,6 +243,12 @@ def stray_english(zh: str, en: str):
     # 注 59「vii. pp. 658」）。小写的只认合乎罗马数字写法的（ill、civil 这类英文词不合法，照旧报）
     romans = {w for w in re.findall(r'\b(?:[IVXLC]{2,}|[ivxlc]{2,})\b', en)
               if re.fullmatch(r'(?i)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})', w)}
+    # 原文里紧挨引号的词（‘meum and tuum’ 的 meum、tuum），模型照录时引号贴在词边上（‘meum’与‘tuum’），
+    # STRAY_EN 切出 `meum’`，按原样比对不上，被判漏译（毕列志箴言 25#12，2026-12-12）。只对这种词去掉首尾引号再比，
+    # 不普遍去引号——否则原文里本有的常见词（which）带个撇号漏在译文里就放过了
+    quoted = {w.lower() for w in re.findall(r"(?<=[‘'“\"])[A-Za-zÀ-ɏ]{3,}|[A-Za-zÀ-ɏ]{3,}(?=[’'”\"])", en)}
+    # 这样放行的范围与不带引号的词相同（原文里有的 ≥4 字母词本就放行），引号不再左右结论
+    out = [w for w in out if w.strip("'’") == w or len(w.strip("'’")) < 4 or w.strip("'’").lower() not in quoted]
     return [w for w in out if (w.lower() not in en_words or len(w) < 4) and w.lower() not in abbr
             and w not in romans]
 
@@ -390,6 +443,13 @@ def structural_diff(en: str, zh: str) -> str:
         if len(ws) >= 4 and sum(w in EN_FUNC for w in ws) >= 2 and run.strip(' .,;:') not in en:
             problems.append('模型自语 ' + run.strip()[:60])
             break
+        # 推敲笔记没有虚词也照样是自语（毕列志箴言 15#84 整段只剩 `Seneca 塞涅卡, first occurrence, needs
+        # parenthetical`，2026-12-12 全书质检才发现）：一串英文里有 ≥3 个原文没有的词（≥3 字母）→ 拦。
+        # 保留的拉丁引文、照录的书名都是原文里的词，不受影响
+        en_low = {w.lower() for w in re.findall(r"[A-Za-zÀ-ɏ]{3,}", en)}
+        if sum(len(w) >= 3 and w.strip("'’") not in en_low for w in ws) >= 3:
+            problems.append('模型自语 ' + run.strip()[:60])
+            break
     typo = [w for w in KNOWN_TYPOS if w in zh]
     if typo:
         problems.append('已知错字 ' + '、'.join(f'{w}→{KNOWN_TYPOS[w]}' for w in typo))
@@ -397,7 +457,7 @@ def structural_diff(en: str, zh: str) -> str:
     if odd:
         problems.append('异常字符 ' + ' '.join(f'{c}(U+{ord(c):04X})' for c in odd[:4]))
     pe, pz = RE_PH.findall(en), RE_PH.findall(zh)
-    if pe != pz:
+    if pe != pz and not ph_reorder_ok(en, zh, pe, pz):
         problems.append(f'占位符不符 {pe} → {pz}')
     stray = stray_english(zh, en)
     if stray:

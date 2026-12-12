@@ -1,0 +1,44 @@
+0/882
+20/882
+40/882
+60/882
+80/882
+100/882
+120/882
+140/882
+160/882
+180/882
+200/882
+220/882
+240/882
+260/882
+280/882
+300/882
+320/882
+340/882
+360/882
+380/882
+400/882
+420/882
+440/882
+460/882
+480/882
+500/882
+Traceback (most recent call last):
+  File "/Users/yanpeifa/Documents/whcjb.github.io/scripts/petter_bim_ocr.py", line 73, in <module>
+    main()
+  File "/Users/yanpeifa/Documents/whcjb.github.io/scripts/petter_bim_ocr.py", line 65, in main
+    for i, r in enumerate(ex.map(one, leaves)):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 608, in result_iterator
+    yield fs.pop().result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 438, in result
+    return self.__get_result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 390, in __get_result
+    raise self._exception
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/Users/yanpeifa/Documents/whcjb.github.io/scripts/petter_bim_ocr.py", line 37, in one
+    im = Image.open(full).convert('L')
+  File "/Users/yanpeifa/Library/Python/3.9/lib/python/site-packages/PIL/Image.py", line 3498, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file '/Users/yanpeifa/Documents/whcjb.github.io/petter_raw/mark/witness/img/bim_0537_full.jpg'

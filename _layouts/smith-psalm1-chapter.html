@@ -5,13 +5,15 @@ layout: default
   Smith on Psalm 1 正文页。由 scripts/publish_tcp_psalm.py 生成（BOOKS['smith-psalm1']），底本 EEBO-TCP B00721（CC0）。
   ⚠️ 不复用别家 layout（每本书独立样式）；配色 #27707a / #3aa0af，类名 so- 前缀。
   - 本页所含目录条目 → `.so-contents`；所讲经文 → `.so-text`；页边旁注 → `.so-margin`；印本页码 → `.so-pb`（#pN）。
-  - 录入本读不出的字 → `.so-gap`（标红）。目前只有英文版，不接经文弹层（模块只认中文书卷名）。
+  - 录入本读不出的字 → `.so-gap`（标红）。中文页（smith/psalm1/zh/，publish_smith_zh.py 生成）靠 page.zh 切换：挂经文弹层、不放英文入口；
+    英文页在有对应中文页时显示「中文版 →」（按 URL 在 site.pages 里查，英文 md 由 publish_tcp_psalm 生成、不写 zh_url）。
 {%- endcomment -%}
 
-<div class="container so-wrap" style="padding-top: 70px;">
+<div class="container so-wrap{% if page.zh %} so-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-      <div class="so-chrome"><a href="{{ site.baseurl }}/smith/psalm1/">&larr; {{ page.book_name }}</a></div>
+      <div class="so-chrome"><a href="{{ site.baseurl }}/smith/psalm1/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
+        {% unless page.zh %}{% assign zh_url = page.url | replace_first: "/smith/psalm1/", "/smith/psalm1/zh/" %}{% assign zh_pg = site.pages | where: "url", zh_url | first %}{% if zh_pg %}<a href="{{ site.baseurl }}{{ zh_url }}">中文版 &rarr;</a>{% endif %}{% endunless %}</div>
       <h1 class="so-title">{{ page.title }}</h1>
       {% if page.subtitle %}<p class="so-subtitle">{{ page.subtitle }}</p>{% endif %}
       <div class="so-nav">
@@ -21,7 +23,7 @@ layout: default
       <div class="so-content">
         {{ content }}
       </div>
-      {% if page.date %}<div class="so-stamp">Published {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>{% endif %}
+      {% if page.date %}<div class="so-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>{% endif %}
       <div class="so-nav so-nav-foot">
         {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
         {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
@@ -29,6 +31,8 @@ layout: default
     </div>
   </div>
 </div>
+
+{% if page.zh %}{% include scripture-popup.html container_selector=".so-content" accent="#3aa0af" vnum="#27707a" slide="down" %}{% endif %}
 
 <style>
 .so-wrap { --ink: #3aa0af; --ink-dark: #27707a; --rule: #e1f1f3; --paper: #f7fbfc; --body: #2d2b28; }
@@ -78,6 +82,12 @@ layout: default
   background: #fffdf7; }
 .so-wrap .so-fill-h { font-size: 13px; line-height: 1.6; color: #8a6d3b; text-align: left !important; margin-bottom: 12px !important; }
 .so-wrap .so-lost { font-size: 14px; color: #a0522d; border: 1px dashed #e0b8a0; border-radius: 4px; padding: 8px 12px; }
+.so-wrap.so-zh .so-content, .so-wrap.so-zh .so-title, .so-wrap.so-zh .so-chrome, .so-wrap.so-zh .so-nav {
+  font-family: Georgia, "Songti SC", "Noto Serif SC", "Source Han Serif SC", serif; }
+.so-wrap.so-zh .so-content { line-height: 1.95; }
+.so-wrap.so-zh .so-content em { font-style: normal; font-family: Georgia, "Kaiti SC", "STKaiti", "KaiTi", serif; }
+.so-wrap.so-zh .so-text p { font-style: normal; }
+.so-wrap.so-zh .so-dropcap { font-size: 2.6em; line-height: 1; margin-top: 2px; }
 .so-wrap .so-stamp { text-align: right; color: #aaa59d; font-size: 12px; margin-top: 30px; font-family: Georgia, serif; }
 @media (max-width: 767px) {
   .so-wrap .so-title { font-size: 23px; }

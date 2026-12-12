@@ -1,0 +1,1 @@
+bundle exec jekyll build > logs/dickson_jekyll_full.log 2>&1  138.92s user 4.32s system 94% cpu 2:31.14 total

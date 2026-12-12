@@ -1,0 +1,31 @@
+Configuration file: /Users/yanpeifa/Documents/whcjb.github.io/_config.yml
+            Source: /Users/yanpeifa/Documents/whcjb.github.io
+       Destination: /Users/yanpeifa/Documents/whcjb.github.io/_site
+ Incremental build: enabled
+      Generating... 
+[33m    Liquid Warning: Liquid syntax error (line 38): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 87): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 38): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 87): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 38): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 87): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 9): [:dotdot, ".."] is not a valid expression in "{{ ... }}" in /_layouts/manton-chapter.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 38): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 87): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+                    done in 476.024 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.

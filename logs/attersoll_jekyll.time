@@ -1,0 +1,1 @@
+bundle exec jekyll build > logs/attersoll_jekyll.log 2>&1  2.63s user 0.70s system 75% cpu 4.414 total

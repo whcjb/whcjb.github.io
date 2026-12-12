@@ -1,0 +1,109 @@
+verdict	lecture	page	ours	read	note
+P	002	33	c	C	T='\n\n \n\n' S=None
+T	003	38	*V*	"?"""	"T='?"" ' S=''"
+pending	004	59	f	†	注号读成字面符号
+T	005	64	*r*	"?"""	"T='?""\n\n' S=None"
+T	006	80	J'*	"."""	"T='.*"" ' S=''"
+pending	010	139	t	⁽†⁾	注号读成字面符号
+T	013	192	t	t	T=', t' S=None
+pending	016	229	"""t"	"""⁽ⁿ⁾"	注号个数
+?	016	231	L	?	
+S	021	297	s	s	T=None S='s'
+pending	024	336	J	⁽‡⁾	注号读成字面符号
+T	024	345	"f"""	"?"""	"T='?*"" ' S=None"
+T	025	355	J	J	T=' J ' S='j'
+pending	026	371	t	⁽†⁾	注号读成字面符号
+T	029	416	f	?	T='? ' S=None
+?	031	439	*V*	?	
+T	031	443	s	's	"T=""'s "" S=None"
+pending	034	484	f	†	注号读成字面符号
+pending	034	484	*t*	‡	注号读成字面符号
+pending	034	488	*V*	"?"""	T=None S=''
+T	036	509	f	?	T='? ' S=''
+T	036	515	y*	,	T=', ' S=None
+pending	037	529	f	?	T=None S=''
+pending	038	546	f	†	注号读成字面符号
+pending	038	546	*X*	‡	注号读成字面符号
+T	041	6	T*	"!"""	"T='!*"" ' S=''"
+?	044	48	(v.	?	
+?	045	64	x.	?	
+pending	047	84	H	""""	T=None S=''
+pending	049	126	J	1	T=None S=''
+?	050	130	x.	?	
+pending	050	143	v		T=' ' S=''
+P	052	168	x.	x.	T=None S=None
+?	053	185	*V*	?	
+T	054	209	m	m	T=' m' S=None
+?	055	213	*V*	?	
+pending	056	228	J	⁽‡⁾	注号读成字面符号
+T	056	229	*V*	"?"""	"T='?"" ' S=''"
+pending	057	244	f	?	T=None S=None
+P	060	292	x.	x.	T=None S=None
+T	061	304	y*	"."""	"T='.*"" ' S=''"
+T	061	304	f	(	T=' (' S=None
+?	063	336	x.	?	
+T	069	419	X.	x.	T='. x. 34, ' S=None
+pending	070	433	*S.	3.	"T='.""\n\n3. *' S=''"
+pending	072	461	M	all	T=None S=None
+T	074	475	"f"""	"?"""	"T='?*"" ' S=''"
+pending	076	503	f	†	注号读成字面符号
+pending	076	503	*X	‡	注号读成字面符号
+T	077	513	"f""*"	"?"""	"T='?*"" ' S=''"
+T	077	515	"f""*"	"?"""	"T='?*"" ' S=''"
+?	079	537	x.	?	
+pending	079	539	f	†	注号读成字面符号
+pending	079	547	f t		T=None S=None
+pending	083	594	m	in	T=None S=None
+?	084	601	"f""*"	?	
+T	085	618	f*	"?"""	"T='?*"" ' S=''"
+?	085	624	H. *2* R	?	
+T	087	644	r*	"!"""	"T='!*"" ' S=''"
+pending	089	668	t	†	注号读成字面符号
+P	089	668	x.	x.	T=None S=None
+T	089	675	f	?	T='? ' S=None
+T	090	683	t	:	T=': ' S=''
+T	091	7	f*	!	T='!* ' S=''
+T	096	73	*V*	"?"""	"T='?"" ' S=None"
+?	096	73	*V*	?	
+P	096	82	x,	x.	T=None S=None
+T	096	83	*V*	"?"""	T='?” ' S=''
+P	097	87	x.	x.	T=None S=None
+?	097	89	J	?	
+P	098	100	x.	x.	T=None S=None
+S	099	123	J	J	T=', I ' S='j'
+pending	101	145	f	†	注号读成字面符号
+pending	101	148	X	),	"T='), ""' S=None"
+pending	103	174	f	†	注号读成字面符号
+pending	106	218	t	⁽†⁾	注号读成字面符号
+pending	107	227	t	†	注号读成字面符号
+pending	107	227	t. 9, x.	v. 9, x.	T=None S=None
+?	108	239	f	?	
+?	108	245	*V*	?	
+pending	108	248	f	†	注号读成字面符号
+?	110	266	"*l""*"	?	
+pending	112	296	f	†	注号读成字面符号
+pending	114	333	L	i.	T=None S=None
+pending	115	350	f	?	T=None S=None
+T	116	366	J	)	T=') ' S=''
+pending	116	369	*V*	"?"""	T=None S=''
+?	117	378	J	?	
+T	120	423	(v.	(v.	T=' (v. 7), ' S=None
+T	120	426	f	?	T='? ' S=''
+?	121	430	j	?	
+T	125	495	t	t	T=' t ' S='t'
+P	126	505	x.	x.	T=None S=None
+?	128	529	j	?	
+pending	130	565	t	⁽†⁾	注号读成字面符号
+T	130	567	T	"?"""	"T='?"" ' S=None"
+?	132	591	J	?	
+?	132	591	g	?	
+?	132	591	g	?	
+?	132	591	f	?	
+pending	132	594	t	†	注号读成字面符号
+P	132	594	x.	x.	T=None S=None
+T	135	629	f	?	T='? ' S=''
+pending	135	630	t	⁽†⁾	注号读成字面符号
+T	135	633	"f""*"	"?"""	"T='?*"" ' S=''"
+T	135	638	s	's	"T=""'s\n\n\n"" S=None"
+T	135	640	*V*	"?"""	T='?” ' S=''
+?	137	655	J	?	

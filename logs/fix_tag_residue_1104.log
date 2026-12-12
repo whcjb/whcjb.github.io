@@ -1,0 +1,147 @@
+[1-17] 共 182 块，需翻译 173 段，已缓存 166，待调用 1，约 117,724 字符
+  [1-17] 10/173 段
+  [1-17] 20/173 段
+  [1-17] 30/173 段
+  [1-17] 40/173 段
+  [1-17] 50/173 段
+  [1-17] 60/173 段
+  [1-17] 70/173 段
+  [1-17] 80/173 段
+  [1-17] 90/173 段
+  [1-17] 100/173 段
+  [1-17] 110/173 段
+  [1-17] 120/173 段
+    [tok] 1-17#127 #1 入 3,030（新缓存 3,028 / 读缓存 0） 出 123 = 3,153 | 累计 3,153 tok $0.027
+  [1-17] 130/173 段
+  [1-17] 140/173 段
+  [1-17] 150/173 段
+  [1-17] 160/173 段
+  [1-17] 170/173 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/jenkyn_raw/jude/zh_chapters/1-17.md（115,108 bytes，已 chmod 444）
+[1-20] 共 87 块，需翻译 84 段，已缓存 82，待调用 1，约 52,911 字符
+  [1-20] 10/84 段
+  [1-20] 20/84 段
+  [1-20] 30/84 段
+  [1-20] 40/84 段
+    [tok] 1-20#50 #2 入 3,103（新缓存 694 / 读缓存 2,407） 出 169 = 3,272 | 累计 6,425 tok $0.036
+  [1-20] 50/84 段
+  [1-20] 60/84 段
+  [1-20] 70/84 段
+  [1-20] 80/84 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/jenkyn_raw/jude/zh_chapters/1-20.md（53,177 bytes，已 chmod 444）
+
+──────── claude CLI 用量汇总 ────────
+  调用      2 次
+  输入      6,133（未缓存 4 / 新建缓存 3,722 / 读缓存 2,407）
+  输出      292
+  合计      6,425 tok
+  均次      3,212 tok
+  费用      $0.0361
+  用时      0m11s
+────────────────────────────────────
+[questions] 共 68 块，需翻译 68 段，已缓存 67，待调用 1，约 7,577 字符
+  [questions] 10/68 段
+  [questions] 20/68 段
+  [questions] 30/68 段
+    [tok] questions#34 #1 入 3,057（新缓存 3,055 / 读缓存 0） 出 88 = 3,145 | 累计 3,145 tok $0.026
+  [questions] 40/68 段
+  [questions] 50/68 段
+  [questions] 60/68 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/taylor_raw/titus/zh_chapters/questions.md（7,318 bytes，已 chmod 444）
+
+──────── claude CLI 用量汇总 ────────
+  调用      1 次
+  输入      3,057（未缓存 2 / 新建缓存 3,055 / 读缓存 0）
+  输出      88
+  合计      3,145 tok
+  均次      3,145 tok
+  费用      $0.0262
+  用时      0m04s
+────────────────────────────────────
+[contents-table] 共 583 块，需翻译 582 段，已缓存 581，待调用 1，约 52,795 字符
+  [contents-table] 10/582 段
+  [contents-table] 20/582 段
+  [contents-table] 30/582 段
+  [contents-table] 40/582 段
+  [contents-table] 50/582 段
+  [contents-table] 60/582 段
+  [contents-table] 70/582 段
+  [contents-table] 80/582 段
+  [contents-table] 90/582 段
+  [contents-table] 100/582 段
+  [contents-table] 110/582 段
+  [contents-table] 120/582 段
+  [contents-table] 130/582 段
+  [contents-table] 140/582 段
+  [contents-table] 150/582 段
+  [contents-table] 160/582 段
+  [contents-table] 170/582 段
+  [contents-table] 180/582 段
+  [contents-table] 190/582 段
+  [contents-table] 200/582 段
+  [contents-table] 210/582 段
+  [contents-table] 220/582 段
+  [contents-table] 230/582 段
+  [contents-table] 240/582 段
+  [contents-table] 250/582 段
+  [contents-table] 260/582 段
+  [contents-table] 270/582 段
+  [contents-table] 280/582 段
+  [contents-table] 290/582 段
+  [contents-table] 300/582 段
+  [contents-table] 310/582 段
+  [contents-table] 320/582 段
+  [contents-table] 330/582 段
+  [contents-table] 340/582 段
+  [contents-table] 350/582 段
+  [contents-table] 360/582 段
+  [contents-table] 370/582 段
+  [contents-table] 380/582 段
+  [contents-table] 390/582 段
+  [contents-table] 400/582 段
+    [tok] contents-table#403 #1 入 3,078（新缓存 3,076 / 读缓存 0） 出 161 = 3,239 | 累计 3,239 tok $0.028
+  [contents-table] 410/582 段
+  [contents-table] 420/582 段
+  [contents-table] 430/582 段
+  [contents-table] 440/582 段
+  [contents-table] 450/582 段
+  [contents-table] 460/582 段
+  [contents-table] 470/582 段
+  [contents-table] 480/582 段
+  [contents-table] 490/582 段
+  [contents-table] 500/582 段
+  [contents-table] 510/582 段
+  [contents-table] 520/582 段
+  [contents-table] 530/582 段
+  [contents-table] 540/582 段
+  [contents-table] 550/582 段
+  [contents-table] 560/582 段
+  [contents-table] 570/582 段
+  [contents-table] 580/582 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/attersoll_raw/philemon/zh_chapters/contents-table.md（54,333 bytes，已 chmod 444）
+
+──────── claude CLI 用量汇总 ────────
+  调用      1 次
+  输入      3,078（未缓存 2 / 新建缓存 3,076 / 读缓存 0）
+  输出      161
+  合计      3,239 tok
+  均次      3,239 tok
+  费用      $0.0278
+  用时      0m05s
+────────────────────────────────────
+[lecture-10] 共 44 块，需翻译 39 段，已缓存 38，待调用 1，约 27,760 字符
+  [lecture-10] 10/39 段
+  [lecture-10] 20/39 段
+    [tok] lecture-10#29 #1 入 3,113（新缓存 665 / 读缓存 2,446） 出 249 = 3,362 | 累计 3,362 tok $0.011
+  [lecture-10] 30/39 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/candlish_raw/1john/zh_chapters/lecture-10.md（28,471 bytes，已 chmod 444）
+
+──────── claude CLI 用量汇总 ────────
+  调用      1 次
+  输入      3,113（未缓存 2 / 新建缓存 665 / 读缓存 2,446）
+  输出      249
+  合计      3,362 tok
+  均次      3,362 tok
+  费用      $0.0108
+  用时      0m06s
+────────────────────────────────────

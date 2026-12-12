@@ -1,0 +1,1 @@
+bundle exec jekyll build > logs/hall_barlow_jekyll.log 2>&1  130.70s user 9.00s system 87% cpu 2:40.51 total

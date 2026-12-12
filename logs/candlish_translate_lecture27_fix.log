@@ -1,0 +1,17 @@
+[lecture-27] 共 34 块，需翻译 30 段，已缓存 29，待调用 1，约 25,613 字符
+  [lecture-27] 10/30 段
+  [lecture-27] 20/30 段
+    [tok] lecture-27#29 #1 入 3,522（新缓存 0 / 读缓存 3,520） 出 830 = 4,352 | 累计 4,352 tok $0.017
+  [lecture-27] 30/30 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/candlish_raw/1john/zh_chapters/lecture-27.md（24,077 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+
+──────── claude CLI 用量汇总 ────────
+  调用      1 次
+  输入      3,522（未缓存 2 / 新建缓存 0 / 读缓存 3,520）
+  输出      830
+  合计      4,352 tok
+  均次      4,352 tok
+  费用      $0.0173
+  用时      0m19s
+────────────────────────────────────

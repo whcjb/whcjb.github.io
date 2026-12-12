@@ -305,13 +305,6 @@ def build_index(pages, done, chs):
             lis.append(cell(pg, done, n, v, f'以西结书 {pg["short"]} · 第{cn(n)}讲'))
         out += row(f'ch{c}', f'第 {c} 章', lis)
     out.append('</div>')
-    n = sum(1 for pg in pages if pg['group'] == 'section' and pg['slug'] in done)
-    nl = sum(1 for pg in pages if pg['group'] == 'section')
-    out += ['', f'<p class="gh-note-zh">中译已上线 {n} / {nl} 段；虚线框的段暂只有英文。'
-            '原书录入本里读不出的字，中文里同样<span class="gh-gap">标红</span>；'
-            '编者推补的字以另色方括号标出，如 <span class="gh-conj">[如此]</span>。'
-            '底本说明（所据版本、残缺处怎样补、逐条依据）见'
-            '<a href="{{ site.baseurl }}/greenhill/ezekiel/en/">英文版首页</a>。</p>']
     return '\n'.join(out) + '\n'
 
 

@@ -9,7 +9,7 @@
     from claude_usage import call_cli, CLI_TRIM_FLAGS, tracker
     text = call_cli(['--model', 'opus', '--system-prompt', SYSTEM], prompt)
 """
-import atexit, json, subprocess, sys, threading, time
+import atexit, json, os, subprocess, sys, threading, time
 from pathlib import Path
 
 # 翻译是纯文本任务，用不着工具、MCP、CLAUDE.md、skills、hooks。默认调用把这些
@@ -118,8 +118,10 @@ def call_cli(extra_flags, prompt: str, timeout: int = 300, label: str = '',
     if trim:
         cmd += CLI_TRIM_FLAGS
     cmd += list(extra_flags) + ['--output-format', 'json']
+    # launchd 定时任务里 claude 读不了 ~/Documents（TCC，报 EPERM），由 CLAUDE_CLI_CWD 指一个不受保护的目录；
+    # 调用不读仓库（提示走 stdin），换目录不影响结果。未设时照旧用当前目录。
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                       timeout=timeout)
+                       timeout=timeout, cwd=os.environ.get('CLAUDE_CLI_CWD') or None)
     if r.returncode != 0 or not r.stdout.strip():
         tracker.record_failure()
         # rc≠0 时 stdout 往往仍是合法 JSON，里面的 result/subtype 才说明原因。

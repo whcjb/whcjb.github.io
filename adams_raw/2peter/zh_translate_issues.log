@@ -1,0 +1,21 @@
+[1-19#33] 漏译的英文词 Actually、Hmm、Output、Use；模型自语「Hmm」
+  EN: 'The Attention, προσέχοντες, *Yee take heed,* intend, observe.'
+  ZH: '注意：προσέχοντες，*你们……留意*，即专心、谨守。\n\nHmm, no placeholders in source. "Yee take heed" — 和合本彼后1:19 "你们……留意" ("在暗中的灯…你们在心里留意它"). Actually 和合本: "如同灯照在暗处。你们在这预言上留意，直等到天发'
+[2-5-2#39] 漏译的英文词 Placeholders；起稿残留（→）
+  EN: '*And saved Noah the eight person, a preacher of righteousnesse.* What a wonder of mercie was this? one poore family called out of a whole world: eight graines o'
+  ZH: '绎 2:5 和合本："就是上古的世代，神也没有宽容，曾叫洪水临到那不敬虔的世代，却保护了传义道的挪亚一家八口。" Quoted portion: "And saved Noah the eight person, a preacher of righteousness" → "却保护了传义道的挪亚一家八口". Plac'
+[2-7-2#2] 占位符不符 ['1', '2'] → ['1', '2', '1', '2', '1', '2']；漏译的英文词 Keep、Translation、it's；同一句出现两次（重复起稿）：人若不把自己的顺服定在神的安排上，是何等
+  EN: '3 His feare to tarry in *Zoar,* which the Lord had given his word to spare for his sake. But he that was so hasty to chuse it, is now againe as hasty to leave i'
+  ZH: "/Zoar: 琐珥 — in Hebrew Bible, it's 琐珥 (和合本). Biblical place, no annotation needed. Italic Zoar both times: *琐珥*.\n\n[fugitive] in brackets with placeholders: ⟦1⟧[飘"
+[3-1#38] 占位符不符 ['1', '2', '3', '4'] → ['3', '4', '1', '2', '3', '4', '1', '2', '3', '4']；漏译的英文词 Italics、Translate、and、between、order；同一句出现两次（重复起稿）：大世界造得何等精工、何等从容，万物何等全
+  EN: 'Lastly, in the sixth day, he made man: and here he re-malies him, creates him a new man in Christ Iesus. You will say, hee is able to doe this in a moment, as h'
+  ZH: '⟦3⟧⟦4⟧ between "wee" and "shall" — place them accordingly. "re-malies" = re-makes. Malefactor on the cross: 十字架上的强盗.\n\nItalics: none marked in source. Keep no as'
+[3-18#55] 漏译的英文词 cpu、fadeout
+  EN: 'For the latter; *knowledge* hath two properties, not common or obvious; but both remarkable.'
+  ZH: '<fadeout_cpu>至于后者，*知识*有两种特性，虽不寻常、也不显明，却都值得留意。'
+[3-18-5#48] 模型在对话而非翻译
+  EN: 'To conclude; *Hugo Cardinalis* hath a pretty observation: That *Amen,* under the Law, was answered to the curses, but not to the blessings: But *Amen,* under th'
+  ZH: '总结一句：*休格枢机*（Hugo Cardinalis）有个巧妙的观察：在律法之下，*阿们*是用来应答咒诅的，不是应答祝福的；在福音之下，*阿们*却是用来应答祝福的，不是应答咒诅的。论到律法，显然有命令要人对咒诅说*阿们*；而且不是笼统地说，一声*阿们*统括一切，乃是逐条地说，每一条咒诅都须有各自的*阿们*。查考以下经'
+[3-18-5#48] 模型在对话而非翻译
+  EN: 'To conclude; *Hugo Cardinalis* hath a pretty observation: That *Amen,* under the Law, was answered to the curses, but not to the blessings: But *Amen,* under th'
+  ZH: '总而言之，*雨果枢机*（Hugo Cardinalis）有一个精巧的观察：在律法之下，*阿们*是用来回应咒诅的，不回应祝福；在福音之下，*阿们*却是回应祝福的，不回应咒诅。就律法而言，显然经上吩咐人对咒诅说*阿们*，而且不是笼统地一概说一个*阿们*了事，乃是逐条而说，每一句咒诅都要各有一个*阿们*。查考下列经文便可知道'

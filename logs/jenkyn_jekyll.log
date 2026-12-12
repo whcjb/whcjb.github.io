@@ -1,0 +1,9 @@
+Configuration file: /Users/yanpeifa/Documents/whcjb.github.io/_config.yml
+            Source: /Users/yanpeifa/Documents/whcjb.github.io
+       Destination: /Users/yanpeifa/Documents/whcjb.github.io/_site
+ Incremental build: enabled
+      Generating... 
+[33m    Liquid Warning: Liquid syntax error (line 38): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+[33m    Liquid Warning: Liquid syntax error (line 87): Unexpected character { in "tag[1].size > {{site.featured-condition-size}}" in /_layouts/page.html[0m
+                    done in 4.522 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.

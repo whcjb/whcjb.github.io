@@ -3,10 +3,11 @@ layout: default
 ---
 {%- comment -%}
   Smith on Psalm 1 书卷首页。由 scripts/publish_tcp_psalm.py 生成（BOOKS['smith-psalm1']）：卷首各页 + 正文方格（悬停看本页首条目录）+ 文本说明。
-  ⚠️ 不复用别家 layout；配色 #27707a / #3aa0af。目前只有英文版。
+  ⚠️ 不复用别家 layout；配色 #27707a / #3aa0af。中文首页 smith/psalm1/zh/（page.zh，publish_smith_zh.py 生成）放「English edition →」；英文首页在有中文首页时放「中文版 →」。
 {%- endcomment -%}
 
 <div class="container so-book" style="padding-top:80px; max-width:900px;">
+  <div class="so-lang">{% if page.zh %}<a href="{{ site.baseurl }}/smith/psalm1/">English edition &rarr;</a>{% else %}{% assign zh_pg = site.pages | where: "url", "/smith/psalm1/zh/" | first %}{% if zh_pg %}<a href="{{ site.baseurl }}/smith/psalm1/zh/">中文版 &rarr;</a>{% endif %}{% endif %}</div>
   <div class="so-hero">
     <h1>{{ page.hero | default: page.book_name }}</h1>
     <div class="so-tagline">{{ page.tagline }}</div>
@@ -39,5 +40,10 @@ layout: default
 .so-book .so-grid a:hover small { color: #eee; }
 .so-book .so-note { text-align: center; color: #8a8a82; font-size: 13px; line-height: 1.8; max-width: 640px; margin: 40px auto 0; }
 .so-book .so-note p { margin: 0 0 10px; }
+.so-book .so-lang { text-align: right; font-size: 13px; font-family: Georgia, serif; min-height: 18px; }
+.so-book .so-lang a { color: #27707a; text-decoration: none; }
+.so-book .so-lang a:hover { text-decoration: underline; }
+.so-book a.so-other { border-style: dashed !important; background: transparent !important; opacity: .75; }
+.so-book .so-zhnote { text-align: center; color: #8a8a82; font-size: 13px; margin: 6px 0 0; }
 @media (max-width: 600px) { .so-book .so-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
 </style>

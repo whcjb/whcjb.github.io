@@ -1,0 +1,617 @@
+
+=== 2026-11-10 15:53:26 python3 -u scripts/batch_prefill.py --module translate_adams --section alphabetical-index
+[translate_adams:alphabetical-index] 共 573 段，待预填 532 条，分 14 批
+    [tok] alphabetical-index·batch1 #1 入 5,751（新缓存 3,411 / 读缓存 2,338） 出 3,400 = 9,151 | 累计 9,151 tok $0.096
+  批 1/14：累计合格 40、留给单条重译 0
+    [tok] alphabetical-index·batch2 #2 入 6,069（新缓存 3,729 / 读缓存 2,338） 出 4,049 = 10,118 | 累计 19,269 tok $0.207
+  批 2/14：累计合格 80、留给单条重译 0
+    [tok] alphabetical-index·batch3 #3 入 6,332（新缓存 3,992 / 读缓存 2,338） 出 4,379 = 10,711 | 累计 29,980 tok $0.327
+  批 3/14：累计合格 120、留给单条重译 0
+    [tok] alphabetical-index·batch4 #4 入 6,204（新缓存 3,864 / 读缓存 2,338） 出 4,438 = 10,642 | 累计 40,622 tok $0.447
+  批 4/14：累计合格 160、留给单条重译 0
+    [tok] alphabetical-index·batch5 #5 入 7,159（新缓存 4,819 / 读缓存 2,338） 出 6,214 = 13,373 | 累计 53,995 tok $0.610
+  批 5/14：累计合格 200、留给单条重译 0
+    [tok] alphabetical-index·batch6 #6 入 5,887（新缓存 3,547 / 读缓存 2,338） 出 7,289 = 13,176 | 累计 67,171 tok $0.785
+  批 6/14：累计合格 240、留给单条重译 0
+    [tok] alphabetical-index·batch7 #7 入 6,856（新缓存 4,516 / 读缓存 2,338） 出 4,781 = 11,637 | 累计 78,808 tok $0.917
+  批 7/14：累计合格 280、留给单条重译 0
+    [tok] alphabetical-index·batch8 #8 入 5,862（新缓存 3,522 / 读缓存 2,338） 出 4,120 = 9,982 | 累计 88,790 tok $1.028
+  批 8/14：累计合格 320、留给单条重译 0
+    [tok] alphabetical-index·batch9 #9 入 6,791（新缓存 4,451 / 读缓存 2,338） 出 7,778 = 14,569 | 累计 103,359 tok $1.220
+  批 9/14：累计合格 360、留给单条重译 0
+    [tok] alphabetical-index·batch10 #10 入 5,995（新缓存 3,655 / 读缓存 2,338） 出 4,338 = 10,333 | 累计 113,692 tok $1.337
+  批 10/14：累计合格 400、留给单条重译 0
+    [tok] alphabetical-index·batch11 #11 入 6,756（新缓存 4,416 / 读缓存 2,338） 出 5,105 = 11,861 | 累计 125,553 tok $1.474
+  批 11/14：累计合格 440、留给单条重译 0
+    [tok] alphabetical-index·batch12 #12 入 5,322（新缓存 2,982 / 读缓存 2,338） 出 3,347 = 8,669 | 累计 134,222 tok $1.566
+  批 12/14：累计合格 480、留给单条重译 0
+    [tok] alphabetical-index·batch13 #13 入 6,122（新缓存 3,782 / 读缓存 2,338） 出 3,821 = 9,943 | 累计 144,165 tok $1.673
+  批 13/14：累计合格 520、留给单条重译 0
+    [tok] alphabetical-index·batch14 #14 入 4,373（新缓存 2,033 / 读缓存 2,338） 出 2,994 = 7,367 | 累计 151,532 tok $1.749
+  批 14/14：累计合格 532、留给单条重译 0
+✓ 预填完成：合格 532，不合格 0（随后 translate --resume 会单条重译这些）
+
+──────── claude CLI 用量汇总 ────────
+  调用      14 次
+  输入      85,479（未缓存 28 / 新建缓存 52,719 / 读缓存 32,732）
+  输出      66,053
+  合计      151,532 tok
+  均次      10,823 tok
+  费用      $1.7495
+  用时      11m10s
+────────────────────────────────────
+
+=== 2026-11-10 16:04:36 python3 -u scripts/translate_adams.py --resume --section title1 --section title2 --section alphabetical-index --section errata
+[title1] 共 1 块，需翻译 1 段，已缓存 0，待调用 1，约 1,486 字符
+    [tok] title1#1 #1 入 3,603（新缓存 1,263 / 读缓存 2,338） 出 2,299 = 5,902 | 累计 5,902 tok $0.057
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/adams_raw/2peter/zh_chapters/title1.md（1,552 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+[title2] 共 1 块，需翻译 1 段，已缓存 0，待调用 1，约 1,601 字符
+    [tok] title2#1 #2 入 3,643（新缓存 1,303 / 读缓存 2,338） 出 2,974 = 6,617 | 累计 12,519 tok $0.127
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/adams_raw/2peter/zh_chapters/title2.md（1,693 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+[alphabetical-index] 共 573 块，需翻译 573 段，已缓存 573，待调用 0，约 101,272 字符
+  [alphabetical-index] 10/573 段
+  [alphabetical-index] 20/573 段
+  [alphabetical-index] 30/573 段
+  [alphabetical-index] 40/573 段
+  [alphabetical-index] 50/573 段
+  [alphabetical-index] 60/573 段
+  [alphabetical-index] 70/573 段
+  [alphabetical-index] 80/573 段
+  [alphabetical-index] 90/573 段
+  [alphabetical-index] 100/573 段
+  [alphabetical-index] 110/573 段
+  [alphabetical-index] 120/573 段
+  [alphabetical-index] 130/573 段
+  [alphabetical-index] 140/573 段
+  [alphabetical-index] 150/573 段
+  [alphabetical-index] 160/573 段
+  [alphabetical-index] 170/573 段
+  [alphabetical-index] 180/573 段
+  [alphabetical-index] 190/573 段
+  [alphabetical-index] 200/573 段
+  [alphabetical-index] 210/573 段
+  [alphabetical-index] 220/573 段
+  [alphabetical-index] 230/573 段
+  [alphabetical-index] 240/573 段
+  [alphabetical-index] 250/573 段
+  [alphabetical-index] 260/573 段
+  [alphabetical-index] 270/573 段
+  [alphabetical-index] 280/573 段
+  [alphabetical-index] 290/573 段
+  [alphabetical-index] 300/573 段
+  [alphabetical-index] 310/573 段
+  [alphabetical-index] 320/573 段
+  [alphabetical-index] 330/573 段
+  [alphabetical-index] 340/573 段
+  [alphabetical-index] 350/573 段
+  [alphabetical-index] 360/573 段
+  [alphabetical-index] 370/573 段
+  [alphabetical-index] 380/573 段
+  [alphabetical-index] 390/573 段
+  [alphabetical-index] 400/573 段
+  [alphabetical-index] 410/573 段
+  [alphabetical-index] 420/573 段
+  [alphabetical-index] 430/573 段
+  [alphabetical-index] 440/573 段
+  [alphabetical-index] 450/573 段
+  [alphabetical-index] 460/573 段
+  [alphabetical-index] 470/573 段
+  [alphabetical-index] 480/573 段
+  [alphabetical-index] 490/573 段
+  [alphabetical-index] 500/573 段
+  [alphabetical-index] 510/573 段
+  [alphabetical-index] 520/573 段
+  [alphabetical-index] 530/573 段
+  [alphabetical-index] 540/573 段
+  [alphabetical-index] 550/573 段
+  [alphabetical-index] 560/573 段
+  [alphabetical-index] 570/573 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/adams_raw/2peter/zh_chapters/alphabetical-index.md（103,010 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+[errata] 共 3 块，需翻译 3 段，已缓存 0，待调用 3，约 1,967 字符
+    [tok] errata#1 #3 入 2,922（新缓存 582 / 读缓存 2,338） 出 41 = 2,963 | 累计 15,482 tok $0.133
+    [tok] errata#2 #4 入 3,851（新缓存 1,511 / 读缓存 2,338） 出 1,998 = 5,849 | 累计 21,331 tok $0.185
+    [retry-struct] errata#2: 漏译的英文词 Formatting、Header、Hmm、Keep、Latin；起稿残留（→）；模型自语「Hmm」
+    [tok] errata#2·retry1 #5 入 3,902（新缓存 1,562 / 读缓存 2,338） 出 2,153 = 6,055 | 累计 27,386 tok $0.241
+    [tok] errata#3 #6 入 3,059（新缓存 719 / 读缓存 2,338） 出 389 = 3,448 | 累计 30,834 tok $0.255
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/adams_raw/2peter/zh_chapters/errata.md（2,652 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+
+──────── claude CLI 用量汇总 ────────
+  调用      6 次
+  输入      20,980（未缓存 12 / 新建缓存 6,940 / 读缓存 14,028）
+  输出      9,854
+  合计      30,834 tok
+  均次      5,139 tok
+  费用      $0.2555
+  用时      2m57s
+────────────────────────────────────
+
+=== 2026-11-10 16:07:34 python3 -u scripts/batch_prefill.py --module translate_petter --section alphabetical-table
+[translate_petter:alphabetical-table] 共 2200 段，待预填 2191 条，分 55 批
+    [tok] alphabetical-table·batch1 #1 入 5,442（新缓存 5,440 / 读缓存 0） 出 2,573 = 8,015 | 累计 8,015 tok $0.095
+  批 1/55：累计合格 40、留给单条重译 0
+    [tok] alphabetical-table·batch2 #2 入 5,546（新缓存 2,699 / 读缓存 2,845） 出 1,981 = 7,527 | 累计 15,542 tok $0.157
+  批 2/55：累计合格 80、留给单条重译 0
+    [tok] alphabetical-table·batch3 #3 入 5,248（新缓存 2,401 / 读缓存 2,845） 出 1,966 = 7,214 | 累计 22,756 tok $0.216
+  批 3/55：累计合格 120、留给单条重译 0
+    [tok] alphabetical-table·batch4 #4 入 6,039（新缓存 3,192 / 读缓存 2,845） 出 2,478 = 8,517 | 累计 31,273 tok $0.292
+    [retry 1] CLI 返回空响应 | wait 5s
+    [tok] alphabetical-table·batch4 #5 入 6,039（新缓存 0 / 读缓存 6,037） 出 2,604 = 8,643 | 累计 39,916 tok $0.345
+  批 4/55：累计合格 160、留给单条重译 0
+    [tok] alphabetical-table·batch5 #6 入 5,051（新缓存 2,204 / 读缓存 2,845） 出 1,633 = 6,684 | 累计 46,600 tok $0.396
+  批 5/55：累计合格 200、留给单条重译 0
+    [tok] alphabetical-table·batch6 #7 入 5,271（新缓存 2,424 / 读缓存 2,845） 出 2,067 = 7,338 | 累计 53,938 tok $0.457
+  批 6/55：累计合格 240、留给单条重译 0
+    [tok] alphabetical-table·batch7 #8 入 6,140（新缓存 3,293 / 读缓存 2,845） 出 2,705 = 8,845 | 累计 62,783 tok $0.538
+  批 7/55：累计合格 280、留给单条重译 0
+    [tok] alphabetical-table·batch8 #9 入 6,028（新缓存 3,181 / 读缓存 2,845） 出 2,490 = 8,518 | 累计 71,301 tok $0.614
+  批 8/55：累计合格 320、留给单条重译 0
+    [tok] alphabetical-table·batch9 #10 入 5,142（新缓存 2,295 / 读缓存 2,845） 出 1,995 = 7,137 | 累计 78,438 tok $0.673
+  批 9/55：累计合格 360、留给单条重译 0
+    [tok] alphabetical-table·batch10 #11 入 4,933（新缓存 2,086 / 读缓存 2,845） 出 1,533 = 6,466 | 累计 84,904 tok $0.721
+  批 10/55：累计合格 400、留给单条重译 0
+    [tok] alphabetical-table·batch11 #12 入 5,273（新缓存 2,426 / 读缓存 2,845） 出 1,782 = 7,055 | 累计 91,959 tok $0.776
+  批 11/55：累计合格 440、留给单条重译 0
+    [tok] alphabetical-table·batch12 #13 入 5,205（新缓存 2,358 / 读缓存 2,845） 出 1,836 = 7,041 | 累计 99,000 tok $0.832
+  批 12/55：累计合格 480、留给单条重译 0
+    [tok] alphabetical-table·batch13 #14 入 5,217（新缓存 2,370 / 读缓存 2,845） 出 1,674 = 6,891 | 累计 105,891 tok $0.885
+  批 13/55：累计合格 520、留给单条重译 0
+    [tok] alphabetical-table·batch14 #15 入 5,080（新缓存 2,233 / 读缓存 2,845） 出 1,778 = 6,858 | 累计 112,749 tok $0.939
+  批 14/55：累计合格 560、留给单条重译 0
+    [tok] alphabetical-table·batch15 #16 入 5,385（新缓存 2,538 / 读缓存 2,845） 出 2,048 = 7,433 | 累计 120,182 tok $1.001
+  批 15/55：累计合格 600、留给单条重译 0
+    [tok] alphabetical-table·batch16 #17 入 5,335（新缓存 2,488 / 读缓存 2,845） 出 2,612 = 7,947 | 累计 128,129 tok $1.074
+  批 16/55：累计合格 640、留给单条重译 0
+    [tok] alphabetical-table·batch17 #18 入 5,087（新缓存 2,240 / 读缓存 2,845） 出 1,680 = 6,767 | 累计 134,896 tok $1.126
+  批 17/55：累计合格 680、留给单条重译 0
+    [tok] alphabetical-table·batch18 #19 入 5,273（新缓存 2,426 / 读缓存 2,845） 出 1,902 = 7,175 | 累计 142,071 tok $1.184
+  批 18/55：累计合格 720、留给单条重译 0
+    [tok] alphabetical-table·batch19 #20 入 5,627（新缓存 2,780 / 读缓存 2,845） 出 2,307 = 7,934 | 累计 150,005 tok $1.253
+  批 19/55：累计合格 760、留给单条重译 0
+    [tok] alphabetical-table·batch20 #21 入 5,309（新缓存 2,462 / 读缓存 2,845） 出 2,039 = 7,348 | 累计 157,353 tok $1.314
+  批 20/55：累计合格 800、留给单条重译 0
+    [tok] alphabetical-table·batch21 #22 入 4,934（新缓存 2,087 / 读缓存 2,845） 出 1,616 = 6,550 | 累计 163,903 tok $1.364
+  批 21/55：累计合格 840、留给单条重译 0
+    [tok] alphabetical-table·batch22 #23 入 5,404（新缓存 2,557 / 读缓存 2,845） 出 2,327 = 7,731 | 累计 171,634 tok $1.431
+  批 22/55：累计合格 880、留给单条重译 0
+    [tok] alphabetical-table·batch23 #24 入 5,162（新缓存 2,315 / 读缓存 2,845） 出 1,733 = 6,895 | 累计 178,529 tok $1.485
+  批 23/55：累计合格 920、留给单条重译 0
+    [tok] alphabetical-table·batch24 #25 入 5,353（新缓存 2,506 / 读缓存 2,845） 出 1,994 = 7,347 | 累计 185,876 tok $1.546
+  批 24/55：累计合格 960、留给单条重译 0
+    [tok] alphabetical-table·batch25 #26 入 5,278（新缓存 2,431 / 读缓存 2,845） 出 1,776 = 7,054 | 累计 192,930 tok $1.601
+  批 25/55：累计合格 1000、留给单条重译 0
+    [tok] alphabetical-table·batch26 #27 入 5,489（新缓存 2,642 / 读缓存 2,845） 出 2,398 = 7,887 | 累计 200,817 tok $1.671
+  批 26/55：累计合格 1040、留给单条重译 0
+    [tok] alphabetical-table·batch27 #28 入 5,191（新缓存 2,344 / 读缓存 2,845） 出 1,876 = 7,067 | 累计 207,884 tok $1.728
+  批 27/55：累计合格 1080、留给单条重译 0
+    [tok] alphabetical-table·batch28 #29 入 4,982（新缓存 2,135 / 读缓存 2,845） 出 1,745 = 6,727 | 累计 214,611 tok $1.780
+  批 28/55：累计合格 1120、留给单条重译 0
+    [tok] alphabetical-table·batch29 #30 入 5,125（新缓存 2,278 / 读缓存 2,845） 出 1,789 = 6,914 | 累计 221,525 tok $1.835
+  批 29/55：累计合格 1160、留给单条重译 0
+    [tok] alphabetical-table·batch30 #31 入 5,119（新缓存 2,272 / 读缓存 2,845） 出 1,800 = 6,919 | 累计 228,444 tok $1.890
+  批 30/55：累计合格 1200、留给单条重译 0
+    [tok] alphabetical-table·batch31 #32 入 4,988（新缓存 2,141 / 读缓存 2,845） 出 1,634 = 6,622 | 累计 235,066 tok $1.940
+  批 31/55：累计合格 1240、留给单条重译 0
+    [tok] alphabetical-table·batch32 #33 入 5,299（新缓存 2,452 / 读缓存 2,845） 出 2,041 = 7,340 | 累计 242,406 tok $2.001
+  批 32/55：累计合格 1280、留给单条重译 0
+    [tok] alphabetical-table·batch33 #34 入 5,459（新缓存 2,612 / 读缓存 2,845） 出 2,181 = 7,640 | 累计 250,046 tok $2.066
+  批 33/55：累计合格 1320、留给单条重译 0
+    [tok] alphabetical-table·batch34 #35 入 5,629（新缓存 2,782 / 读缓存 2,845） 出 2,573 = 8,202 | 累计 258,248 tok $2.140
+  批 34/55：累计合格 1360、留给单条重译 0
+    [tok] alphabetical-table·batch35 #36 入 5,083（新缓存 2,236 / 读缓存 2,845） 出 1,855 = 6,938 | 累计 265,186 tok $2.196
+  批 35/55：累计合格 1400、留给单条重译 0
+    [tok] alphabetical-table·batch36 #37 入 5,317（新缓存 2,470 / 读缓存 2,845） 出 31 = 5,348 | 累计 270,534 tok $2.217
+  批 36/55：累计合格 1400、留给单条重译 40
+    [tok] alphabetical-table·batch37 #38 入 5,172（新缓存 2,325 / 读缓存 2,845） 出 1,646 = 6,818 | 累计 277,352 tok $2.269
+  批 37/55：累计合格 1440、留给单条重译 40
+    [tok] alphabetical-table·batch38 #39 入 5,091（新缓存 2,244 / 读缓存 2,845） 出 2,563 = 7,654 | 累计 285,006 tok $2.339
+  批 38/55：累计合格 1480、留给单条重译 40
+    [tok] alphabetical-table·batch39 #40 入 5,520（新缓存 2,673 / 读缓存 2,845） 出 2,016 = 7,536 | 累计 292,542 tok $2.401
+  批 39/55：累计合格 1520、留给单条重译 40
+    [tok] alphabetical-table·batch40 #41 入 5,180（新缓存 2,333 / 读缓存 2,845） 出 1,938 = 7,118 | 累计 299,660 tok $2.459
+  批 40/55：累计合格 1560、留给单条重译 40
+    [tok] alphabetical-table·batch41 #42 入 5,016（新缓存 2,169 / 读缓存 2,845） 出 1,581 = 6,597 | 累计 306,257 tok $2.509
+  批 41/55：累计合格 1600、留给单条重译 40
+    [tok] alphabetical-table·batch42 #43 入 5,473（新缓存 2,626 / 读缓存 2,845） 出 2,054 = 7,527 | 累计 313,784 tok $2.571
+  批 42/55：累计合格 1640、留给单条重译 40
+    [tok] alphabetical-table·batch43 #44 入 5,156（新缓存 2,309 / 读缓存 2,845） 出 1,659 = 6,815 | 累计 320,599 tok $2.623
+    [retry 1] CLI 返回空响应 | wait 5s
+    [tok] alphabetical-table·batch43 #45 入 5,156（新缓存 0 / 读缓存 5,154） 出 1,891 = 7,047 | 累计 327,646 tok $2.662
+  批 43/55：累计合格 1680、留给单条重译 40
+    [tok] alphabetical-table·batch44 #46 入 5,130（新缓存 2,283 / 读缓存 2,845） 出 1,759 = 6,889 | 累计 334,535 tok $2.716
+  批 44/55：累计合格 1720、留给单条重译 40
+    [tok] alphabetical-table·batch45 #47 入 5,226（新缓存 2,379 / 读缓存 2,845） 出 1,807 = 7,033 | 累计 341,568 tok $2.772
+  批 45/55：累计合格 1760、留给单条重译 40
+    [tok] alphabetical-table·batch46 #48 入 5,228（新缓存 2,381 / 读缓存 2,845） 出 1,928 = 7,156 | 累计 348,724 tok $2.830
+  批 46/55：累计合格 1800、留给单条重译 40
+    [tok] alphabetical-table·batch47 #49 入 5,190（新缓存 2,343 / 读缓存 2,845） 出 2,092 = 7,282 | 累计 356,006 tok $2.891
+  批 47/55：累计合格 1840、留给单条重译 40
+    [tok] alphabetical-table·batch48 #50 入 5,079（新缓存 2,232 / 读缓存 2,845） 出 1,801 = 6,880 | 累计 362,886 tok $2.946
+  批 48/55：累计合格 1880、留给单条重译 40
+    [tok] alphabetical-table·batch49 #51 入 5,143（新缓存 2,296 / 读缓存 2,845） 出 1,906 = 7,049 | 累计 369,935 tok $3.003
+  批 49/55：累计合格 1920、留给单条重译 40
+    [tok] alphabetical-table·batch50 #52 入 4,962（新缓存 2,115 / 读缓存 2,845） 出 2,465 = 7,427 | 累计 377,362 tok $3.070
+  批 50/55：累计合格 1960、留给单条重译 40
+    [tok] alphabetical-table·batch51 #53 入 4,978（新缓存 2,131 / 读缓存 2,845） 出 1,852 = 6,830 | 累计 384,192 tok $3.124
+  批 51/55：累计合格 2000、留给单条重译 40
+    [tok] alphabetical-table·batch52 #54 入 5,317（新缓存 2,470 / 读缓存 2,845） 出 2,033 = 7,350 | 累计 391,542 tok $3.185
+  批 52/55：累计合格 2040、留给单条重译 40
+    [tok] alphabetical-table·batch53 #55 入 5,305（新缓存 2,458 / 读缓存 2,845） 出 2,872 = 8,177 | 累计 399,719 tok $3.263
+  批 53/55：累计合格 2080、留给单条重译 40
+    [tok] alphabetical-table·batch54 #56 入 5,246（新缓存 2,399 / 读缓存 2,845） 出 1,726 = 6,972 | 累计 406,691 tok $3.317
+  批 54/55：累计合格 2120、留给单条重译 40
+    [tok] alphabetical-table·batch55 #57 入 4,780（新缓存 1,933 / 读缓存 2,845） 出 1,654 = 6,434 | 累计 413,125 tok $3.366
+  批 55/55：累计合格 2151、留给单条重译 40
+✓ 预填完成：合格 2151，不合格 40（随后 translate --resume 会单条重译这些）
+
+──────── claude CLI 用量汇总 ────────
+  调用      57 次
+  输入      300,830（未缓存 114 / 新建缓存 135,895 / 读缓存 164,821）
+  输出      112,295
+  合计      413,125 tok
+  均次      7,247 tok
+  费用      $3.3665
+  用时      17m38s
+────────────────────────────────────
+
+=== 2026-11-10 16:25:12 python3 -u scripts/translate_petter.py --resume --section title --section preface --section alphabetical-table
+[title] 共 2 块，需翻译 1 段，已缓存 0，待调用 1，约 2,314 字符
+    [tok] title#1 #1 入 4,628（新缓存 1,781 / 读缓存 2,845） 出 3,339 = 7,967 | 累计 7,967 tok $0.082
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/petter_raw/mark/zh_chapters/title.md（3,173 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+[preface] 共 21 块，需翻译 21 段，已缓存 0，待调用 21，约 18,405 字符
+    [tok] preface#1 #2 入 3,694（新缓存 847 / 读缓存 2,845） 出 154 = 3,848 | 累计 11,815 tok $0.092
+    [tok] preface#2 #3 入 3,838（新缓存 991 / 读缓存 2,845） 出 1,490 = 5,328 | 累计 17,143 tok $0.130
+    [tok] preface#3 #4 入 4,764（新缓存 1,917 / 读缓存 2,845） 出 3,516 = 8,280 | 累计 25,423 tok $0.217
+    [tok] preface#4 #5 入 3,747（新缓存 900 / 读缓存 2,845） 出 870 = 4,617 | 累计 30,040 tok $0.242
+    [tok] preface#5 #6 入 4,062（新缓存 1,215 / 读缓存 2,845） 出 1,830 = 5,892 | 累计 35,932 tok $0.289
+    [tok] preface#6 #7 入 3,569（新缓存 722 / 读缓存 2,845） 出 161 = 3,730 | 累计 39,662 tok $0.298
+    [tok] preface#7 #8 入 3,771（新缓存 924 / 读缓存 2,845） 出 1,356 = 5,127 | 累计 44,789 tok $0.333
+    [tok] preface#8 #9 入 3,843（新缓存 996 / 读缓存 2,845） 出 2,624 = 6,467 | 累计 51,256 tok $0.394
+    [tok] preface#9 #10 入 3,582（新缓存 735 / 读缓存 2,845） 出 203 = 3,785 | 累计 55,041 tok $0.405
+    [tok] preface#10 #11 入 3,645（新缓存 798 / 读缓存 2,845） 出 702 = 4,347 | 累计 59,388 tok $0.426
+  [preface] 10/21 段
+    [tok] preface#11 #12 入 3,880（新缓存 1,033 / 读缓存 2,845） 出 68 = 3,948 | 累计 63,336 tok $0.436
+    [tok] preface#12 #13 入 3,746（新缓存 899 / 读缓存 2,845） 出 647 = 4,393 | 累计 67,729 tok $0.457
+    [tok] preface#13 #14 入 3,569（新缓存 722 / 读缓存 2,845） 出 543 = 4,112 | 累计 71,841 tok $0.474
+    [tok] preface#14 #15 入 3,599（新缓存 752 / 读缓存 2,845） 出 345 = 3,944 | 累计 75,785 tok $0.487
+    [tok] preface#15 #16 入 3,836（新缓存 989 / 读缓存 2,845） 出 71 = 3,907 | 累计 79,692 tok $0.497
+    [tok] preface#16 #17 入 3,762（新缓存 915 / 读缓存 2,845） 出 1,231 = 4,993 | 累计 84,685 tok $0.530
+    [tok] preface#17 #18 入 3,565（新缓存 718 / 读缓存 2,845） 出 198 = 3,763 | 累计 88,448 tok $0.540
+    [tok] preface#18 #19 入 3,806（新缓存 959 / 读缓存 2,845） 出 391 = 4,197 | 累计 92,645 tok $0.556
+    [tok] preface#19 #20 入 4,558（新缓存 1,711 / 读缓存 2,845） 出 1,808 = 6,366 | 累计 99,011 tok $0.607
+    [tok] preface#20 #21 入 3,784（新缓存 937 / 读缓存 2,845） 出 1,165 = 4,949 | 累计 103,960 tok $0.638
+  [preface] 20/21 段
+    [tok] preface#21 #22 入 3,790（新缓存 943 / 读缓存 2,845） 出 478 = 4,268 | 累计 108,228 tok $0.656
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/petter_raw/mark/zh_chapters/preface.md（17,513 bytes，已 chmod 444）
+    [autopublish] 已提交（攒着，稍后统一推送）
+[alphabetical-table] 共 2201 块，需翻译 2200 段，已缓存 2151，待调用 40，约 251,362 字符
+  [alphabetical-table] 10/2200 段
+  [alphabetical-table] 20/2200 段
+  [alphabetical-table] 30/2200 段
+  [alphabetical-table] 40/2200 段
+  [alphabetical-table] 50/2200 段
+  [alphabetical-table] 60/2200 段
+  [alphabetical-table] 70/2200 段
+  [alphabetical-table] 80/2200 段
+  [alphabetical-table] 90/2200 段
+  [alphabetical-table] 100/2200 段
+  [alphabetical-table] 110/2200 段
+  [alphabetical-table] 120/2200 段
+  [alphabetical-table] 130/2200 段
+  [alphabetical-table] 140/2200 段
+  [alphabetical-table] 150/2200 段
+  [alphabetical-table] 160/2200 段
+  [alphabetical-table] 170/2200 段
+  [alphabetical-table] 180/2200 段
+  [alphabetical-table] 190/2200 段
+  [alphabetical-table] 200/2200 段
+  [alphabetical-table] 210/2200 段
+  [alphabetical-table] 220/2200 段
+  [alphabetical-table] 230/2200 段
+  [alphabetical-table] 240/2200 段
+  [alphabetical-table] 250/2200 段
+  [alphabetical-table] 260/2200 段
+  [alphabetical-table] 270/2200 段
+  [alphabetical-table] 280/2200 段
+  [alphabetical-table] 290/2200 段
+  [alphabetical-table] 300/2200 段
+  [alphabetical-table] 310/2200 段
+  [alphabetical-table] 320/2200 段
+  [alphabetical-table] 330/2200 段
+  [alphabetical-table] 340/2200 段
+  [alphabetical-table] 350/2200 段
+  [alphabetical-table] 360/2200 段
+  [alphabetical-table] 370/2200 段
+  [alphabetical-table] 380/2200 段
+  [alphabetical-table] 390/2200 段
+  [alphabetical-table] 400/2200 段
+  [alphabetical-table] 410/2200 段
+  [alphabetical-table] 420/2200 段
+  [alphabetical-table] 430/2200 段
+  [alphabetical-table] 440/2200 段
+  [alphabetical-table] 450/2200 段
+  [alphabetical-table] 460/2200 段
+  [alphabetical-table] 470/2200 段
+  [alphabetical-table] 480/2200 段
+  [alphabetical-table] 490/2200 段
+  [alphabetical-table] 500/2200 段
+  [alphabetical-table] 510/2200 段
+  [alphabetical-table] 520/2200 段
+  [alphabetical-table] 530/2200 段
+  [alphabetical-table] 540/2200 段
+  [alphabetical-table] 550/2200 段
+  [alphabetical-table] 560/2200 段
+  [alphabetical-table] 570/2200 段
+  [alphabetical-table] 580/2200 段
+  [alphabetical-table] 590/2200 段
+  [alphabetical-table] 600/2200 段
+  [alphabetical-table] 610/2200 段
+  [alphabetical-table] 620/2200 段
+  [alphabetical-table] 630/2200 段
+  [alphabetical-table] 640/2200 段
+  [alphabetical-table] 650/2200 段
+  [alphabetical-table] 660/2200 段
+  [alphabetical-table] 670/2200 段
+  [alphabetical-table] 680/2200 段
+  [alphabetical-table] 690/2200 段
+  [alphabetical-table] 700/2200 段
+  [alphabetical-table] 710/2200 段
+  [alphabetical-table] 720/2200 段
+  [alphabetical-table] 730/2200 段
+  [alphabetical-table] 740/2200 段
+  [alphabetical-table] 750/2200 段
+  [alphabetical-table] 760/2200 段
+  [alphabetical-table] 770/2200 段
+  [alphabetical-table] 780/2200 段
+  [alphabetical-table] 790/2200 段
+  [alphabetical-table] 800/2200 段
+  [alphabetical-table] 810/2200 段
+  [alphabetical-table] 820/2200 段
+  [alphabetical-table] 830/2200 段
+  [alphabetical-table] 840/2200 段
+  [alphabetical-table] 850/2200 段
+  [alphabetical-table] 860/2200 段
+  [alphabetical-table] 870/2200 段
+  [alphabetical-table] 880/2200 段
+  [alphabetical-table] 890/2200 段
+  [alphabetical-table] 900/2200 段
+  [alphabetical-table] 910/2200 段
+  [alphabetical-table] 920/2200 段
+  [alphabetical-table] 930/2200 段
+  [alphabetical-table] 940/2200 段
+  [alphabetical-table] 950/2200 段
+  [alphabetical-table] 960/2200 段
+  [alphabetical-table] 970/2200 段
+  [alphabetical-table] 980/2200 段
+  [alphabetical-table] 990/2200 段
+  [alphabetical-table] 1000/2200 段
+  [alphabetical-table] 1010/2200 段
+  [alphabetical-table] 1020/2200 段
+  [alphabetical-table] 1030/2200 段
+  [alphabetical-table] 1040/2200 段
+  [alphabetical-table] 1050/2200 段
+  [alphabetical-table] 1060/2200 段
+  [alphabetical-table] 1070/2200 段
+  [alphabetical-table] 1080/2200 段
+  [alphabetical-table] 1090/2200 段
+  [alphabetical-table] 1100/2200 段
+  [alphabetical-table] 1110/2200 段
+  [alphabetical-table] 1120/2200 段
+  [alphabetical-table] 1130/2200 段
+  [alphabetical-table] 1140/2200 段
+  [alphabetical-table] 1150/2200 段
+  [alphabetical-table] 1160/2200 段
+  [alphabetical-table] 1170/2200 段
+  [alphabetical-table] 1180/2200 段
+  [alphabetical-table] 1190/2200 段
+  [alphabetical-table] 1200/2200 段
+  [alphabetical-table] 1210/2200 段
+  [alphabetical-table] 1220/2200 段
+  [alphabetical-table] 1230/2200 段
+  [alphabetical-table] 1240/2200 段
+  [alphabetical-table] 1250/2200 段
+  [alphabetical-table] 1260/2200 段
+  [alphabetical-table] 1270/2200 段
+  [alphabetical-table] 1280/2200 段
+  [alphabetical-table] 1290/2200 段
+  [alphabetical-table] 1300/2200 段
+  [alphabetical-table] 1310/2200 段
+  [alphabetical-table] 1320/2200 段
+  [alphabetical-table] 1330/2200 段
+  [alphabetical-table] 1340/2200 段
+  [alphabetical-table] 1350/2200 段
+  [alphabetical-table] 1360/2200 段
+  [alphabetical-table] 1370/2200 段
+  [alphabetical-table] 1380/2200 段
+  [alphabetical-table] 1390/2200 段
+  [alphabetical-table] 1400/2200 段
+    [tok] alphabetical-table#1403 #23 入 3,605（新缓存 758 / 读缓存 2,845） 出 80 = 3,685 | 累计 111,913 tok $0.664
+    [tok] alphabetical-table#1404 #24 入 3,590（新缓存 743 / 读缓存 2,845） 出 79 = 3,669 | 累计 115,582 tok $0.672
+    [tok] alphabetical-table#1405 #25 入 3,615（新缓存 768 / 读缓存 2,845） 出 82 = 3,697 | 累计 119,279 tok $0.680
+    [tok] alphabetical-table#1406 #26 入 3,703（新缓存 856 / 读缓存 2,845） 出 221 = 3,924 | 累计 123,203 tok $0.692
+    [tok] alphabetical-table#1407 #27 入 3,617（新缓存 770 / 读缓存 2,845） 出 129 = 3,746 | 累计 126,949 tok $0.702
+    [tok] alphabetical-table#1408 #28 入 3,584（新缓存 737 / 读缓存 2,845） 出 102 = 3,686 | 累计 130,635 tok $0.710
+    [tok] alphabetical-table#1409 #29 入 3,583（新缓存 736 / 读缓存 2,845） 出 107 = 3,690 | 累计 134,325 tok $0.719
+    [tok] alphabetical-table#1410 #30 入 3,583（新缓存 736 / 读缓存 2,845） 出 106 = 3,689 | 累计 138,014 tok $0.727
+  [alphabetical-table] 1410/2200 段
+    [tok] alphabetical-table#1411 #31 入 3,584（新缓存 737 / 读缓存 2,845） 出 186 = 3,770 | 累计 141,784 tok $0.737
+    [tok] alphabetical-table#1412 #32 入 3,588（新缓存 741 / 读缓存 2,845） 出 104 = 3,692 | 累计 145,476 tok $0.746
+    [tok] alphabetical-table#1413 #33 入 3,576（新缓存 729 / 读缓存 2,845） 出 214 = 3,790 | 累计 149,266 tok $0.757
+    [tok] alphabetical-table#1414 #34 入 3,588（新缓存 741 / 读缓存 2,845） 出 100 = 3,688 | 累计 152,954 tok $0.765
+    [tok] alphabetical-table#1415 #35 入 3,575（新缓存 728 / 读缓存 2,845） 出 55 = 3,630 | 累计 156,584 tok $0.773
+    [tok] alphabetical-table#1416 #36 入 3,584（新缓存 737 / 读缓存 2,845） 出 93 = 3,677 | 累计 160,261 tok $0.781
+    [tok] alphabetical-table#1417 #37 入 3,585（新缓存 738 / 读缓存 2,845） 出 137 = 3,722 | 累计 163,983 tok $0.790
+    [tok] alphabetical-table#1418 #38 入 3,609（新缓存 762 / 读缓存 2,845） 出 105 = 3,714 | 累计 167,697 tok $0.799
+    [tok] alphabetical-table#1419 #39 入 3,601（新缓存 754 / 读缓存 2,845） 出 154 = 3,755 | 累计 171,452 tok $0.809
+    [tok] alphabetical-table#1420 #40 入 3,583（新缓存 736 / 读缓存 2,845） 出 530 = 4,113 | 累计 175,565 tok $0.826
+  [alphabetical-table] 1420/2200 段
+    [tok] alphabetical-table#1421 #41 入 3,576（新缓存 729 / 读缓存 2,845） 出 92 = 3,668 | 累计 179,233 tok $0.834
+    [tok] alphabetical-table#1422 #42 入 3,593（新缓存 746 / 读缓存 2,845） 出 69 = 3,662 | 累计 182,895 tok $0.842
+    [tok] alphabetical-table#1423 #43 入 3,595（新缓存 748 / 读缓存 2,845） 出 97 = 3,692 | 累计 186,587 tok $0.851
+    [tok] alphabetical-table#1424 #44 入 3,583（新缓存 736 / 读缓存 2,845） 出 95 = 3,678 | 累计 190,265 tok $0.859
+    [tok] alphabetical-table#1425 #45 入 3,591（新缓存 744 / 读缓存 2,845） 出 169 = 3,760 | 累计 194,025 tok $0.869
+    [tok] alphabetical-table#1426 #46 入 3,597（新缓存 750 / 读缓存 2,845） 出 116 = 3,713 | 累计 197,738 tok $0.878
+    [tok] alphabetical-table#1427 #47 入 3,576（新缓存 729 / 读缓存 2,845） 出 78 = 3,654 | 累计 201,392 tok $0.886
+    [tok] alphabetical-table#1428 #48 入 3,580（新缓存 733 / 读缓存 2,845） 出 87 = 3,667 | 累计 205,059 tok $0.894
+    [tok] alphabetical-table#1429 #49 入 3,581（新缓存 734 / 读缓存 2,845） 出 179 = 3,760 | 累计 208,819 tok $0.904
+    [tok] alphabetical-table#1430 #50 入 3,583（新缓存 736 / 读缓存 2,845） 出 143 = 3,726 | 累计 212,545 tok $0.913
+  [alphabetical-table] 1430/2200 段
+    [tok] alphabetical-table#1431 #51 入 3,610（新缓存 763 / 读缓存 2,845） 出 236 = 3,846 | 累计 216,391 tok $0.925
+    [tok] alphabetical-table#1432 #52 入 3,599（新缓存 752 / 读缓存 2,845） 出 100 = 3,699 | 累计 220,090 tok $0.933
+    [tok] alphabetical-table#1433 #53 入 3,617（新缓存 770 / 读缓存 2,845） 出 201 = 3,818 | 累计 223,908 tok $0.944
+    [tok] alphabetical-table#1434 #54 入 3,654（新缓存 807 / 读缓存 2,845） 出 232 = 3,886 | 累计 227,794 tok $0.956
+    [tok] alphabetical-table#1435 #55 入 3,614（新缓存 767 / 读缓存 2,845） 出 75 = 3,689 | 累计 231,483 tok $0.964
+    [tok] alphabetical-table#1436 #56 入 3,597（新缓存 750 / 读缓存 2,845） 出 103 = 3,700 | 累计 235,183 tok $0.972
+    [tok] alphabetical-table#1437 #57 入 3,593（新缓存 746 / 读缓存 2,845） 出 109 = 3,702 | 累计 238,885 tok $0.981
+    [tok] alphabetical-table#1438 #58 入 3,589（新缓存 742 / 读缓存 2,845） 出 105 = 3,694 | 累计 242,579 tok $0.990
+    [tok] alphabetical-table#1439 #59 入 3,585（新缓存 738 / 读缓存 2,845） 出 149 = 3,734 | 累计 246,313 tok $0.999
+    [tok] alphabetical-table#1440 #60 入 3,591（新缓存 744 / 读缓存 2,845） 出 175 = 3,766 | 累计 250,079 tok $1.009
+  [alphabetical-table] 1440/2200 段
+    [tok] alphabetical-table#1441 #61 入 3,607（新缓存 760 / 读缓存 2,845） 出 160 = 3,767 | 累计 253,846 tok $1.019
+    [tok] alphabetical-table#1442 #62 入 3,590（新缓存 743 / 读缓存 2,845） 出 82 = 3,672 | 累计 257,518 tok $1.027
+  [alphabetical-table] 1450/2200 段
+  [alphabetical-table] 1460/2200 段
+  [alphabetical-table] 1470/2200 段
+  [alphabetical-table] 1480/2200 段
+  [alphabetical-table] 1490/2200 段
+  [alphabetical-table] 1500/2200 段
+  [alphabetical-table] 1510/2200 段
+  [alphabetical-table] 1520/2200 段
+  [alphabetical-table] 1530/2200 段
+  [alphabetical-table] 1540/2200 段
+  [alphabetical-table] 1550/2200 段
+  [alphabetical-table] 1560/2200 段
+  [alphabetical-table] 1570/2200 段
+  [alphabetical-table] 1580/2200 段
+  [alphabetical-table] 1590/2200 段
+  [alphabetical-table] 1600/2200 段
+  [alphabetical-table] 1610/2200 段
+  [alphabetical-table] 1620/2200 段
+  [alphabetical-table] 1630/2200 段
+  [alphabetical-table] 1640/2200 段
+  [alphabetical-table] 1650/2200 段
+  [alphabetical-table] 1660/2200 段
+  [alphabetical-table] 1670/2200 段
+  [alphabetical-table] 1680/2200 段
+  [alphabetical-table] 1690/2200 段
+  [alphabetical-table] 1700/2200 段
+  [alphabetical-table] 1710/2200 段
+  [alphabetical-table] 1720/2200 段
+  [alphabetical-table] 1730/2200 段
+  [alphabetical-table] 1740/2200 段
+  [alphabetical-table] 1750/2200 段
+  [alphabetical-table] 1760/2200 段
+  [alphabetical-table] 1770/2200 段
+  [alphabetical-table] 1780/2200 段
+  [alphabetical-table] 1790/2200 段
+  [alphabetical-table] 1800/2200 段
+  [alphabetical-table] 1810/2200 段
+  [alphabetical-table] 1820/2200 段
+  [alphabetical-table] 1830/2200 段
+  [alphabetical-table] 1840/2200 段
+  [alphabetical-table] 1850/2200 段
+  [alphabetical-table] 1860/2200 段
+  [alphabetical-table] 1870/2200 段
+  [alphabetical-table] 1880/2200 段
+  [alphabetical-table] 1890/2200 段
+  [alphabetical-table] 1900/2200 段
+  [alphabetical-table] 1910/2200 段
+  [alphabetical-table] 1920/2200 段
+  [alphabetical-table] 1930/2200 段
+  [alphabetical-table] 1940/2200 段
+  [alphabetical-table] 1950/2200 段
+  [alphabetical-table] 1960/2200 段
+  [alphabetical-table] 1970/2200 段
+  [alphabetical-table] 1980/2200 段
+  [alphabetical-table] 1990/2200 段
+  [alphabetical-table] 2000/2200 段
+  [alphabetical-table] 2010/2200 段
+  [alphabetical-table] 2020/2200 段
+  [alphabetical-table] 2030/2200 段
+  [alphabetical-table] 2040/2200 段
+  [alphabetical-table] 2050/2200 段
+  [alphabetical-table] 2060/2200 段
+  [alphabetical-table] 2070/2200 段
+  [alphabetical-table] 2080/2200 段
+  [alphabetical-table] 2090/2200 段
+  [alphabetical-table] 2100/2200 段
+  [alphabetical-table] 2110/2200 段
+  [alphabetical-table] 2120/2200 段
+  [alphabetical-table] 2130/2200 段
+  [alphabetical-table] 2140/2200 段
+  [alphabetical-table] 2150/2200 段
+  [alphabetical-table] 2160/2200 段
+  [alphabetical-table] 2170/2200 段
+  [alphabetical-table] 2180/2200 段
+  [alphabetical-table] 2190/2200 段
+  [alphabetical-table] 2200/2200 段
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/petter_raw/mark/zh_chapters/alphabetical-table.md（250,915 bytes，已 chmod 444）
+    [autopublish] 已提交（攒着，稍后统一推送）
+
+──────── claude CLI 用量汇总 ────────
+  调用      62 次
+  输入      228,892（未缓存 124 / 新建缓存 52,378 / 读缓存 176,390）
+  输出      28,626
+  合计      257,518 tok
+  均次      4,153 tok
+  费用      $1.0273
+  用时      9m14s
+────────────────────────────────────
+
+=== 2026-11-10 16:34:26 python3 -u scripts/translate_jones.py --book 2john --resume --section errata
+[errata] 共 2 块，需翻译 2 段，已缓存 0，待调用 2，约 413 字符
+    [tok] errata#1 #1 入 3,215（新缓存 3,213 / 读缓存 0） 出 191 = 3,406 | 累计 3,406 tok $0.030
+    [tok] errata#2 #2 入 3,436（新缓存 842 / 读缓存 2,592） 出 766 = 4,202 | 累计 7,608 tok $0.052
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/jones_raw/2john/zh_chapters/errata.md（640 bytes，已 chmod 444）
+    [autopublish] 发布失败 ripts/publish_jones_zh.py", line 59, in title
+    return label(book, pg) if pg['group'] == 'front' else rng_zh(book, pg)
+  File "/Users/yanpeifa/Documents/whcjb.github.io/scripts/publish_jones_zh.py", line 51, in rng_zh
+    return pg['rng'].replace(P.REF[book], BOOK_ZH[book]['ref'])
+KeyError: 'rng'
+
+
+──────── claude CLI 用量汇总 ────────
+  调用      2 次
+  输入      6,651（未缓存 4 / 新建缓存 4,055 / 读缓存 2,592）
+  输出      957
+  合计      7,608 tok
+  均次      3,804 tok
+  费用      $0.0521
+  用时      0m16s
+────────────────────────────────────
+
+=== 2026-11-10 16:34:43 python3 -u scripts/translate_jones.py --book 3john --resume --section errata
+[errata] 共 2 块，需翻译 2 段，已缓存 2，待调用 0，约 413 字符
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/jones_raw/3john/zh_chapters/errata.md（640 bytes，已 chmod 444）
+    [autopublish] 发布失败 ripts/publish_jones_zh.py", line 59, in title
+    return label(book, pg) if pg['group'] == 'front' else rng_zh(book, pg)
+  File "/Users/yanpeifa/Documents/whcjb.github.io/scripts/publish_jones_zh.py", line 51, in rng_zh
+    return pg['rng'].replace(P.REF[book], BOOK_ZH[book]['ref'])
+KeyError: 'rng'
+
+
+=== 2026-11-10 16:34:43 python3 -u scripts/translate_alexander_acts.py --resume --section title-1 --section title-2
+[title-1] 共 1 块，需翻译 1 段，已缓存 0，待调用 1，约 488 字符
+    [tok] title-1#1 #1 入 3,246（新缓存 3,244 / 读缓存 0） 出 953 = 4,199 | 累计 4,199 tok $0.045
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/alexander_raw/acts/zh_chapters/title-1.md（576 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+[title-2] 共 1 块，需翻译 1 段，已缓存 0，待调用 1，约 489 字符
+    [tok] title-2#1 #2 入 3,246（新缓存 862 / 读缓存 2,382） 出 1,207 = 4,453 | 累计 8,652 tok $0.077
+✓ 写入 /Users/yanpeifa/Documents/whcjb.github.io/alexander_raw/acts/zh_chapters/title-2.md（567 bytes，已 chmod 444）
+    [autopublish] 已提交并推送
+
+──────── claude CLI 用量汇总 ────────
+  调用      2 次
+  输入      6,492（未缓存 4 / 新建缓存 4,106 / 读缓存 2,382）
+  输出      2,160
+  合计      8,652 tok
+  均次      4,326 tok
+  费用      $0.0765
+  用时      0m40s
+────────────────────────────────────
+
+=== 2026-11-10 16:35:24 全部完成

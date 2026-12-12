@@ -1,0 +1,70 @@
+[indexes/errata] 索引条目 7、段落 0
+    [tok] indexes/errata·batch1 #1 入 3,081（新缓存 1,091 / 读缓存 1,988） 出 837 = 3,918 | 累计 3,918 tok $0.026
+  [indexes/errata] 批 1/1
+    [tok] indexes/errata·head #2 入 2,833（新缓存 843 / 读缓存 1,988） 出 116 = 2,949 | 累计 6,867 tok $0.035
+✓ 写入 davenant/colossians/indexes/errata/zh/index.md
+[addenda] 索引条目 0、段落 21
+    [tok] addenda #3 入 2,850（新缓存 860 / 读缓存 1,988） 出 103 = 2,953 | 累计 9,820 tok $0.045
+    [tok] addenda #4 入 3,146（新缓存 1,156 / 读缓存 1,988） 出 559 = 3,705 | 累计 13,525 tok $0.066
+    [tok] addenda #5 入 3,084（新缓存 1,094 / 读缓存 1,988） 出 64 = 3,148 | 累计 16,673 tok $0.076
+    [tok] addenda #6 入 2,905（新缓存 915 / 读缓存 1,988） 出 93 = 2,998 | 累计 19,671 tok $0.086
+    [tok] addenda #7 入 2,913（新缓存 923 / 读缓存 1,988） 出 118 = 3,031 | 累计 22,702 tok $0.096
+    [tok] addenda #8 入 2,925（新缓存 935 / 读缓存 1,988） 出 104 = 3,029 | 累计 25,731 tok $0.106
+    [tok] addenda #9 入 2,913（新缓存 923 / 读缓存 1,988） 出 160 = 3,073 | 累计 28,804 tok $0.117
+    [tok] addenda #10 入 2,941（新缓存 951 / 读缓存 1,988） 出 404 = 3,345 | 累计 32,149 tok $0.133
+    [tok] addenda #11 入 3,061（新缓存 1,071 / 读缓存 1,988） 出 402 = 3,463 | 累计 35,612 tok $0.150
+    [tok] addenda #12 入 3,038（新缓存 1,048 / 读缓存 1,988） 出 77 = 3,115 | 累计 38,727 tok $0.160
+    [tok] addenda #13 入 3,061（新缓存 1,071 / 读缓存 1,988） 出 331 = 3,392 | 累计 42,119 tok $0.176
+    [tok] addenda #14 入 3,060（新缓存 1,070 / 读缓存 1,988） 出 23 = 3,083 | 累计 45,202 tok $0.185
+    [tok] addenda #15 入 3,174（新缓存 1,184 / 读缓存 1,988） 出 1,398 = 4,572 | 累计 49,774 tok $0.223
+    [tok] addenda #16 入 3,385（新缓存 1,395 / 读缓存 1,988） 出 513 = 3,898 | 累计 53,672 tok $0.245
+    [tok] addenda #17 入 3,078（新缓存 1,088 / 读缓存 1,988） 出 68 = 3,146 | 累计 56,818 tok $0.255
+    [tok] addenda #18 入 3,086（新缓存 1,096 / 读缓存 1,988） 出 523 = 3,609 | 累计 60,427 tok $0.275
+    [tok] addenda #19 入 3,075（新缓存 1,085 / 读缓存 1,988） 出 59 = 3,134 | 累计 63,561 tok $0.285
+    [tok] addenda #20 入 3,013（新缓存 1,023 / 读缓存 1,988） 出 393 = 3,406 | 累计 66,967 tok $0.302
+    [tok] addenda #21 入 3,027（新缓存 1,037 / 读缓存 1,988） 出 61 = 3,088 | 累计 70,055 tok $0.312
+    [tok] addenda #22 入 3,151（新缓存 1,161 / 读缓存 1,988） 出 555 = 3,706 | 累计 73,761 tok $0.332
+    [tok] addenda #23 入 3,074（新缓存 1,084 / 读缓存 1,988） 出 51 = 3,125 | 累计 76,886 tok $0.342
+✓ 写入 davenant/colossians/addenda/zh/index.md
+[indexes/notes] 索引条目 82、段落 0
+    [tok] indexes/notes·batch1 #24 入 4,003（新缓存 2,013 / 读缓存 1,988） 出 1,738 = 5,741 | 累计 82,627 tok $0.394
+    [retry 1] CLI 返回空响应 | wait 5s
+    [tok] indexes/notes·batch1 #25 入 4,003（新缓存 0 / 读缓存 4,001） 出 3,523 = 7,526 | 累计 90,153 tok $0.465
+  [indexes/notes] 批 1/3
+    [tok] indexes/notes·batch2 #26 入 4,008（新缓存 2,018 / 读缓存 1,988） 出 2,560 = 6,568 | 累计 96,721 tok $0.533
+  [indexes/notes] 批 2/3
+    [tok] indexes/notes·batch3 #27 入 2,822（新缓存 832 / 读缓存 1,988） 出 70 = 2,892 | 累计 99,613 tok $0.541
+  [indexes/notes] 批 3/3
+✓ 写入 davenant/colossians/indexes/notes/zh/index.md
+[indexes/general] 索引条目 395、段落 0
+    [tok] indexes/general·batch1 #28 入 5,233（新缓存 3,243 / 读缓存 1,988） 出 3,415 = 8,648 | 累计 108,261 tok $0.636
+  [indexes/general] 批 1/10
+    [tok] indexes/general·batch2 #29 入 5,522（新缓存 3,532 / 读缓存 1,988） 出 6,553 = 12,075 | 累计 120,336 tok $0.796
+  [indexes/general] 批 2/10
+    [tok] indexes/general·batch3 #30 入 4,650（新缓存 2,660 / 读缓存 1,988） 出 2,343 = 6,993 | 累计 127,329 tok $0.864
+  [indexes/general] 批 3/10
+    [tok] indexes/general·batch4 #31 入 5,502（新缓存 3,512 / 读缓存 1,988） 出 4,507 = 10,009 | 累计 137,338 tok $0.983
+  [indexes/general] 批 4/10
+    [tok] indexes/general·batch5 #32 入 4,558（新缓存 2,568 / 读缓存 1,988） 出 4,340 = 8,898 | 累计 146,236 tok $1.090
+  [indexes/general] 批 5/10
+    [tok] indexes/general·batch6 #33 入 5,325（新缓存 3,335 / 读缓存 1,988） 出 2,774 = 8,099 | 累计 154,335 tok $1.173
+  [indexes/general] 批 6/10
+    [tok] indexes/general·batch7 #34 入 4,877（新缓存 2,887 / 读缓存 1,988） 出 2,458 = 7,335 | 累计 161,670 tok $1.246
+  [indexes/general] 批 7/10
+    [tok] indexes/general·batch8 #35 入 5,100（新缓存 3,110 / 读缓存 1,988） 出 5,565 = 10,665 | 累计 172,335 tok $1.382
+  [indexes/general] 批 8/10
+    [tok] indexes/general·batch9 #36 入 4,494（新缓存 2,504 / 读缓存 1,988） 出 2,554 = 7,048 | 累计 179,383 tok $1.454
+  [indexes/general] 批 9/10
+    [tok] indexes/general·batch10 #37 入 4,430（新缓存 2,440 / 读缓存 1,988） 出 3,677 = 8,107 | 累计 187,490 tok $1.547
+  [indexes/general] 批 10/10
+✓ 写入 davenant/colossians/indexes/general/zh/index.md
+
+──────── claude CLI 用量汇总 ────────
+  调用      37 次
+  输入      134,401（未缓存 74 / 新建缓存 58,758 / 读缓存 75,569）
+  输出      53,089
+  合计      187,490 tok
+  均次      5,067 tok
+  费用      $1.5473
+  用时      10m39s
+────────────────────────────────────

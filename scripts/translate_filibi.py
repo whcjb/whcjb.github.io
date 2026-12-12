@@ -1682,6 +1682,11 @@ LEAK_PREAMBLE_RE = re.compile(
 LEAK_REFUSAL_RE = re.compile(
     r'(?:抱歉|对不起)[，,。]?\s*我?(?:无法|不能)|无法继续(?:输出|提供|翻译|生成)|不能再生成|'
     r'这段译文(?:无法|不能)|(?:输出|译文)被系统中断|占位符')
+# 用中文复述提示词规则：布里奇斯箴言脚注「Bishop Hall.」只有一个人名，模型吐出「霍尔主教——需括注原名，本段首次出现：
+# 霍尔主教（Bishop Hall）。」，原有判据只认英文自语，过闸进缓存，被 1–3 章同一条注复用 4 次。2026-12-11 回归：全站
+# 21.9 万段缓存只命中这一段、0 误报（「首次出现，」「须依规则」是正当译文，不收）；注入 8 种写法 2,400 次全抓。
+LEAK_RULE_ECHO_RE = re.compile(
+    r'需(?:要)?(?:加)?括注|括注原名|本段首次|首次出现[：:]|(?:按|照)(?:提示词|系统提示)|输出格式|(?:只|仅)输出译文')
 
 
 def output_leak(text: str) -> str:
@@ -1698,6 +1703,9 @@ def output_leak(text: str) -> str:
     m = LEAK_REFUSAL_RE.search(text or '')
     if m:
         bad.append(f'模型拒译「{m.group(0)}」')
+    m = LEAK_RULE_ECHO_RE.search(text or '')
+    if m:
+        bad.append(f'模型复述规则「{m.group(0)}」')
     return '；'.join(bad)
 
 
