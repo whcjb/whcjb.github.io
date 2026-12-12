@@ -7,6 +7,7 @@ subtitle: "Chapters 11–13 · 1651 · EEBO-TCP A30575"
 date: 2026-11-26 11:07
 prev_url: "/burroughs/hosea/13-11/"
 prev_label: "13:11"
+zh_url: "/burroughs/hosea/zh/vol4-supervisor/"
 ---
 
 ### <span class="jb-pb" data-facs="266"></span>The <span class="jb-up">Supervisor</span> to the READER.
