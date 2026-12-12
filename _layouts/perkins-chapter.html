@@ -21,10 +21,15 @@ layout: default
 {%- endcomment -%}
 
 {%- assign pk_ch = page.chapter | append: "" -%}
+{%- comment -%} 英文页照 1604 印本排（.pk-print）；章目录页（/1/ … /6/，原书无对应）与中文页不套 {%- endcomment -%}
+{%- assign pk_slug = page.url | split: "/" | last -%}
+{%- assign pk_slug_n = pk_slug | plus: 0 | append: "" -%}
+{%- assign pk_print = false -%}
+{%- unless page.zh -%}{%- if page.book_id == "galatians" and pk_slug_n != pk_slug -%}{%- assign pk_print = true -%}{%- endif -%}{%- endunless -%}
 {%- if page.zh -%}{%- assign pk_nav = site.data.perkins_galatians_zh[pk_ch] -%}
 {%- else -%}{%- assign pk_nav = site.data.perkins_galatians[pk_ch] -%}{%- endif -%}
 
-<div class="container perkins-wrap{% if page.zh %} pk-zh{% endif %}" style="padding-top: 70px;">
+<div class="container perkins-wrap{% if page.zh %} pk-zh{% endif %}{% if pk_print %} pk-print{% endif %}"{% if pk_print %} data-slug="{{ pk_slug }}" data-ch="{{ page.chapter }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -283,3 +288,316 @@ function closePerkinsVerseNav() {
   .perkins-wrap .pk-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+
+{%- comment -%}
+  ── 英文页照 1604 剑桥 Legat 初版印本排（.pk-print，2026-12-12）──
+  md 不动：translate_perkins.py 直接读 perkins/galatians/<slug>.md，版式全在本 layout 的 CSS/JS 里。
+  看过的影像（IA bim 1604 叶号 = witness_1604/jp2 文件号，别再读）：
+    叶 0 书名页（双线框、Cambridge Alma Mater 印章）、叶 2 献辞首页（花饰带、木刻首字 T、旁注栏）、
+    叶 9 致读者首页（两行花饰带 + 横线、人物木刻首字 I、正文斜体）、叶 14 第 1 页（书题、The Argument、大号经文、木刻 T）、
+    叶 16 第 3 页（正文 + 旁注栏）、叶 85 第 72 页（verso 书眉、CHAP. II. 章题）、叶 86 第 73 页（经文段、木刻 I）、
+    叶 472 补编扉页、叶 474 补编献辞首页（花饰带、木刻 R、正文斜体）。
+  量得：框内正文栏 : 旁注栏 ≈ 86 : 14（叶 14/16），正文每行约 60 字符；被讲解的经文排大号正体（约正文 1.8 倍），
+  经文里原本的强调反排斜体；段首缩约 1em、段间无空行；旁注小一号左齐。
+  木刻（img/perkins/）：device-1604（叶 0）、headpiece-1604（叶 2）、headpiece2-1604（叶 474）、headpiece3-1604（叶 9）、
+  initial-T（叶 14）、initial-I（叶 86）、initial-R（叶 474）、initial-I-reader（叶 9）。
+  没做：版心外的行号（5、10、15…，网页断行与原书不同，对不上）、页脚书帖号与接页词（catchword）、verso 旁注栏在左（网页一律在右）。
+{%- endcomment -%}
+{% if pk_print %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+<style>
+.perkins-wrap.pk-print { --pp-ink: #1b1a17; --pp-col: 86cqw; --pp-gap: 1.4cqw; --pp-lh: 1.2; }
+.perkins-wrap.pk-print #cmpCol,
+.perkins-wrap.pk-print .pk-content.cmp-calvin { container-type: inline-size; }
+/* 网站自加的页题、返回链接、中文版按钮不印；顶部上一页/下一页改成左右各半的隐形点击区 */
+.perkins-wrap.pk-print .pk-chrome,
+.perkins-wrap.pk-print .pk-title,
+.perkins-wrap.pk-print .pk-subtitle { display: none !important; }
+.perkins-wrap.pk-print .pk-nav:not(.pk-nav-foot) { opacity: 0; margin: 0; gap: 0; }
+.perkins-wrap.pk-print .pk-nav:not(.pk-nav-foot) > * { flex: 1 1 50%; display: block; height: 90px; cursor: default; }
+
+.perkins-wrap.pk-print .pk-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: calc(var(--pp-col) / 30.5); line-height: var(--pp-lh); color: var(--pp-ink);
+}
+/* 一页版面：顶线横跨旁注栏；左线、栏间竖线、底线只围正文栏（叶 14/16） */
+.perkins-wrap.pk-print .pk-sheet {
+  display: flow-root; position: relative; border-top: 1.5px solid var(--pp-ink);
+  padding: 0 calc(100cqw - var(--pp-col) + var(--pp-gap)) .9em var(--pp-gap);
+  background:
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat left top / 1.5px 100%,
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat left calc(var(--pp-col) - 1.5px) top / 1.5px 100%,
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat left bottom / var(--pp-col) 1.5px;
+}
+.perkins-wrap.pk-print .pk-content p { margin: 0; text-indent: 1em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.perkins-wrap.pk-print .pk-content a { color: inherit; }
+.perkins-wrap.pk-print .pp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.perkins-wrap.pk-print .pk-gap { font-family: Georgia, serif; font-size: .85em; }
+
+/* 书眉：正文栏内「斜体栏题 ／ Chap. N.」，旁注栏顶是页码，各自一道下线 */
+.perkins-wrap.pk-print .pp-rh { display: grid; grid-template-columns: calc(var(--pp-col) - var(--pp-gap)) 1fr;
+  margin: 0 calc(var(--pp-col) - 100cqw - var(--pp-gap)) .5em 0; font-size: 1.05em; line-height: 1.5; }
+.perkins-wrap.pk-print .pp-rh-main { display: flex; justify-content: space-between; align-items: baseline; gap: 1em;
+  border-bottom: 1.5px solid var(--pp-ink); padding: .1em 0 0; min-height: 1.55em; }
+.perkins-wrap.pk-print .pp-rh-main .pp-it { font-style: italic; }
+.perkins-wrap.pk-print .pp-rh-main.pp-center { justify-content: center; letter-spacing: .06em; border-bottom: 0; }
+.perkins-wrap.pk-print .pp-rh-main.pp-recto .pp-it { flex: 1; text-align: center; padding-left: 3em; }
+.perkins-wrap.pk-print .pp-rh-main.pp-verso .pp-it { flex: 1; text-align: center; padding-right: 3em; }
+.perkins-wrap.pk-print .pp-rh-p { text-align: center; margin: 0 18% 0 calc(var(--pp-gap) + 6%); border-bottom: 1.5px solid var(--pp-ink);
+  padding-top: .1em; }
+
+/* 原书页码锚点：保留，退成极淡的小字 */
+.perkins-wrap.pk-print .pk-pb::before { font-size: 10px; color: #c4bfb6; margin: 0 1px; vertical-align: 2px; }
+
+/* 卷首书题（第 1 页）：大号疏排大写 + 斜体疏排第二行，下一道线 */
+.perkins-wrap.pk-print .pk-content h2 { font-family: inherit; font-weight: normal; color: inherit; line-height: 1.12; }
+.perkins-wrap.pk-print .pk-content h2.pp-book { font-size: 2.35em; letter-spacing: .1em; text-align: center;
+  margin: .15em calc(-1 * var(--pp-gap)) .25em; padding: 0 0 .2em; border-bottom: 1.5px solid var(--pp-ink); }
+.perkins-wrap.pk-print .pk-content h2.pp-book em { display: block; font-size: .44em; letter-spacing: .32em; margin-top: .15em; }
+/* 章题 CHAP. II.：上一道线，居中大号（叶 85） */
+.perkins-wrap.pk-print .pk-content h2.pp-chap { font-size: 1.75em; letter-spacing: .04em; text-align: center;
+  margin: .6em calc(-1 * var(--pp-gap)) .3em; padding-top: .55em; border-top: 1.5px solid var(--pp-ink); }
+.perkins-wrap.pk-print .pk-sheet > h2.pp-chap:first-of-type,
+.perkins-wrap.pk-print .pp-rh + h2.pp-chap { border-top: 0; padding-top: .2em; margin-top: .3em; }
+
+/* The Argument：标题正体居中，正文斜体（强调反正体），两行首字，上下有线 */
+.perkins-wrap.pk-print .pk-argument { border: 0; padding: 0 0 .35em; margin: 0 calc(-1 * var(--pp-gap)) .45em;
+  padding-left: var(--pp-gap); padding-right: var(--pp-gap); border-bottom: 1.5px solid var(--pp-ink); font-size: 1em; color: inherit; }
+.perkins-wrap.pk-print .pk-argument h2 { font-size: 1.12em; letter-spacing: 0; margin: .15em 0 .05em; text-align: center; }
+.perkins-wrap.pk-print .pk-argument p { font-style: italic; text-indent: 0; }
+.perkins-wrap.pk-print .pk-argument p em { font-style: normal; }
+.perkins-wrap.pk-print .pp-dc2 { float: left; font-size: calc(2 * var(--pp-lh) * 1em - .12em); line-height: .8;
+  margin: .06em .04em 0 0; font-style: normal; }
+
+/* 被讲解的经文：大号正体（原书经文正体，经文里的强调反斜体），节号随段首缩进；下一道线（叶 14/86） */
+.perkins-wrap.pk-print .pk-text { background: none; border: 0; border-left: 0; color: inherit; cursor: pointer;
+  margin: 0 calc(-1 * var(--pp-gap)) .35em; padding: .05em var(--pp-gap) .3em; font-size: 1.8em; line-height: 1.13;
+  border-bottom: 1.5px solid var(--pp-ink); }
+.perkins-wrap.pk-print .pk-text + .commentary-anchor + .pk-text,
+.perkins-wrap.pk-print .pk-text + .pk-text { margin-top: -.35em; }
+.perkins-wrap.pk-print .pk-text:has(+ .commentary-anchor + .pk-text),
+.perkins-wrap.pk-print .pk-text:has(+ .pk-text) { border-bottom: 0; padding-bottom: 0; }
+.perkins-wrap.pk-print .pk-text p { text-align: justify; text-indent: .55em; font-style: italic; }
+.perkins-wrap.pk-print .pk-text p em { font-style: normal; }
+.perkins-wrap.pk-print .pk-text p + p { margin-top: 0; }
+.perkins-wrap.pk-print .pk-text .pk-margin { font-size: calc(.72em / 1.8); line-height: 1.15; }
+
+/* 木刻首字（正方形花饰框）；没有木刻的字母退成普通大写首字 */
+.perkins-wrap.pk-print .pk-dropcap { float: left; color: inherit; font-family: inherit; line-height: .8;
+  font-size: calc(5 * var(--pp-lh) * 1em); margin: .04em .08em 0 0; }
+.perkins-wrap.pk-print img.pp-woodcut { float: left; height: calc(var(--pp-dcl, 7) * var(--pp-lh) * 1em - .25em); width: auto;
+  margin: .2em .3em .05em 0; }
+.perkins-wrap.pk-print .pp-dcp { text-indent: 0 !important; }
+
+/* 旁注：右栏小字（原书旁注约为正文 0.72） */
+.perkins-wrap.pk-print .pk-margin { float: right; clear: right;
+  width: calc(100cqw - var(--pp-col) - 2 * var(--pp-gap));
+  margin: .15em calc(var(--pp-col) - 100cqw) .2em var(--pp-gap);
+  padding: 0; border: 0; text-indent: 0; text-align: left; font-style: normal; font-size: .72em; line-height: 1.15;
+  color: inherit; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: anywhere; }
+.perkins-wrap.pk-print .pk-margin b { color: inherit; font-style: normal; }
+
+/* 献辞、致读者的标题：首行大号疏排大写（叶 2/9/474），余下渐小 */
+.perkins-wrap.pk-print .pp-headpiece { display: block; width: 100%; height: auto; margin: .5em 0 .5em; }
+.perkins-wrap.pk-print .pp-headpiece.pp-ruled { padding-bottom: .5em; border-bottom: 1.5px solid var(--pp-ink);
+  margin-left: calc(-1 * var(--pp-gap)); margin-right: calc(-1 * var(--pp-gap)); width: calc(100% + 2 * var(--pp-gap));
+  padding-left: var(--pp-gap); padding-right: var(--pp-gap); box-sizing: border-box; }
+.perkins-wrap.pk-print .pk-content h2.pp-ded { font-size: 1.85em; text-align: center; margin: .3em 0 .45em; line-height: 1.12; }
+.perkins-wrap.pk-print .pp-ded .pp-big { font-size: 1.2em; letter-spacing: .09em; }
+.perkins-wrap.pk-print .pp-ded .pp-small { display: block; font-size: .56em; line-height: 1.3; }
+.perkins-wrap.pk-print .pp-ded .pp-smaller { display: block; font-size: .45em; font-style: italic; }
+/* 致读者、补编献辞正文斜体，人名地名反正体（叶 9/474）；献辞（叶 2）正文正体 */
+.perkins-wrap.pk-print .pp-italic-body p { font-style: italic; }
+.perkins-wrap.pk-print .pp-italic-body p em { font-style: normal; }
+.perkins-wrap.pk-print .pk-closer { color: inherit; text-align: right; margin-top: .4em !important; }
+.perkins-wrap.pk-print .pk-errata { font-size: .9em; }
+.perkins-wrap.pk-print .pk-errata th, .perkins-wrap.pk-print .pk-errata td { border-color: #d8d3ca; }
+
+/* 书名页：双线框，逐行照原书断行（叶 0/472） */
+.perkins-wrap.pk-print .pk-title-page { border: 1.5px solid var(--pp-ink); outline: 1.5px solid var(--pp-ink); outline-offset: 5px;
+  margin: 12px 5% 2.4em; padding: 1.1em 1em 1.2em; letter-spacing: 0; line-height: 1.18; }
+.perkins-wrap.pk-print .pk-title-page p { text-align: center !important; text-indent: 0; font-size: 1.1em; margin: 0; hyphens: manual; white-space: nowrap; }
+.perkins-wrap.pk-print .pk-title-page p + p { margin-top: .55em; }
+.perkins-wrap.pk-print .pp-tp-a { display: block; font-style: italic; font-size: 1.6em; line-height: 1; }
+.perkins-wrap.pk-print .pp-tp-big { display: block; font-size: 2.15em; letter-spacing: .16em; line-height: 1.12; }
+.perkins-wrap.pk-print .pp-tp-or { display: block; font-style: italic; font-size: .85em; letter-spacing: .1em; }
+.perkins-wrap.pk-print .pp-tp-the { display: block; font-size: .85em; letter-spacing: .1em; }
+.perkins-wrap.pk-print .pp-tp-it { font-style: italic; }
+.perkins-wrap.pk-print .pp-tp-itbig { font-style: italic; font-size: 1.3em; }
+.perkins-wrap.pk-print .pp-tp-sp { letter-spacing: .12em; }
+.perkins-wrap.pk-print .pp-tp-printed { font-size: 1.5em !important; line-height: 1.2; margin-top: .7em !important; }
+.perkins-wrap.pk-print img.pp-device { display: block; width: 42%; height: auto; margin: .9em auto .5em; }
+
+@media (max-width: 767px) {
+  .perkins-wrap.pk-print .pk-content:not(.cmp-calvin) { font-size: 17px; }
+  .perkins-wrap.pk-print .pk-sheet { padding: 0 .6em .7em; background:
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat left top / 1.5px 100%,
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat right top / 1.5px 100%,
+    linear-gradient(var(--pp-ink), var(--pp-ink)) no-repeat left bottom / 100% 1.5px; }
+  .perkins-wrap.pk-print .pp-rh { grid-template-columns: 1fr auto; margin: 0 0 .5em; }
+  .perkins-wrap.pk-print .pp-rh-p { margin: 0 0 0 .8em; }
+  .perkins-wrap.pk-print .pk-margin { float: none; display: block; width: auto; margin: .15em 0 .25em 1.4em;
+    font-size: 12.5px; color: #5d5850; }
+  .perkins-wrap.pk-print .pk-text, .perkins-wrap.pk-print .pk-argument,
+  .perkins-wrap.pk-print .pk-content h2.pp-book, .perkins-wrap.pk-print .pk-content h2.pp-chap { margin-left: -.6em; margin-right: -.6em; padding-left: .6em; padding-right: .6em; }
+  .perkins-wrap.pk-print .pk-text { font-size: 1.45em; }
+  .perkins-wrap.pk-print .pk-content h2.pp-book { font-size: 1.6em; }
+  .perkins-wrap.pk-print .pk-content h2.pp-ded { font-size: 1.45em; }
+  .perkins-wrap.pk-print .pk-title-page { margin: 10px 2% 2em; }
+  .perkins-wrap.pk-print .pk-title-page p { white-space: normal; font-size: .95em; }
+}
+</style>
+<script>
+(function () {
+  var wrap = document.querySelector('.perkins-wrap.pk-print');
+  if (!wrap) return;
+  var box = wrap.querySelector('.pk-content:not(.cmp-calvin)');
+  if (!box) return;
+  var slug = wrap.dataset.slug || '', ch = wrap.dataset.ch || '';
+  var IMG = '{{ site.baseurl }}/img/perkins/';
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+
+  // 全大写词（≥2 字母）拆成首字母 + 小型大写；罗马数字保留大写
+  function smallCaps(node) {
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null), list = [];
+    while (w.nextNode()) list.push(w.currentNode);
+    list.forEach(function (t) {
+      if (t.parentElement.closest('.pk-margin, .pk-gap, .pp-sc, .pp-big')) return;
+      var s = t.nodeValue; if (!/[A-Z]{2}/.test(s)) return;
+      var f = document.createDocumentFragment(), last = 0;
+      s.replace(/\b([A-Z])([A-Z]+)\b/g, function (m, a, b, i) {
+        f.appendChild(document.createTextNode(s.slice(last, i)));
+        if (/^[IVXLC]+$/.test(m)) f.appendChild(document.createTextNode(m));
+        else { f.appendChild(document.createTextNode(a)); f.appendChild(el('span', 'pp-sc', b.toLowerCase())); }
+        last = i + m.length; return m;
+      });
+      f.appendChild(document.createTextNode(s.slice(last)));
+      t.parentNode.replaceChild(f, t);
+    });
+  }
+
+  // ── 书名页（献辞页、补编页开头）：按原书断行重排，印章换成木刻 ──
+  box.querySelectorAll('.pk-title-page').forEach(function (tp) {
+    tp.querySelectorAll('p').forEach(function (p) {
+      var h = p.innerHTML;
+      if (p.classList.contains('pk-center')) {
+        var img = el('img', 'pp-device'); img.src = IMG + 'device-1604.png'; img.alt = p.textContent.trim();
+        p.replaceWith(img); return;
+      }
+      if (/^Printed by/.test(p.textContent)) {
+        p.classList.add('pp-tp-printed');
+        p.innerHTML = h.replace(/IOHN LEGAT/, '<span class="pp-tp-sp">I<span class="pp-sc">ohn</span> L<span class="pp-sc">egat</span></span>')
+          .replace(/Printer to the /, 'Printer<br>to the ')
+          .replace(/CAMBRIDGE\./, '<span class="pp-tp-sp">C<span class="pp-sc">am</span>-<br>BRIDGE.</span>');
+        return;
+      }
+      if (/^A COMMENTARIE OR /.test(p.textContent)) {
+        p.innerHTML = h.replace(/^A COMMENTARIE OR /, '<span class="pp-tp-a">A</span><span class="pp-tp-big">COMMENTARIE</span><span class="pp-tp-or">OR</span>')
+          .replace(/Chapters of /, 'Chap-<br>ters of ').replace(/ penned by the /, ' penned by the<br>')
+          .replace(/godly, learned, and Judiciall Diuine,/, '<span class="pp-tp-it">godly, learned, and Judiciall Diuine,</span><br>')
+          .replace(/PERKINS/, '<span class="pp-tp-sp">PERKINS</span>');
+        return;
+      }
+      if (/^Now published/.test(p.textContent)) {
+        p.innerHTML = h.replace(/^Now published for the benefit of the /, '<span class="pp-tp-itbig">Now published for the benefit of the</span><br>')
+          .replace(/ sixt Chapter, by /, ' sixt<br><span class="pp-tp-it">Chapter, by</span> ')
+          .replace(/RAFE CVDWORTH /, '<span class="pp-tp-sp">RAFE CVDWORTH</span><br>');
+        return;
+      }
+      if (/^THE SVPPLEMENT/.test(p.textContent)) {
+        p.innerHTML = h.replace(/^THE SVPPLEMENT OR CONTINVATION OF /, '<span class="pp-tp-the">THE</span><span class="pp-tp-big">SVPPLEMENT</span><span class="pp-tp-or">OR</span><span class="pp-tp-itbig pp-tp-sp">CONTINVATION OF</span><br>')
+          .replace(/ sixt Chapter\./, '<br><span class="pp-tp-it">sixt Chapter.</span>');
+        return;
+      }
+    });
+  });
+
+  // ── 版面（pk-sheet）：有书名页的页面，版框只套在献辞上；其余整页一个版框 ──
+  var sheets = [];
+  var ded = box.querySelectorAll(':scope > .pk-dedication');
+  if (box.querySelector(':scope > .pk-title-page')) ded.forEach(function (d) { sheets.push(d); });
+  else sheets.push(box);
+  sheets.forEach(function (s) { s.classList.add('pk-sheet'); });
+
+  // 书眉
+  var first = sheets[0];
+  var pb = box.querySelector('.pk-pb[data-p]');
+  var pno = pb ? parseInt(pb.dataset.p, 10) : 0;
+  var rh = el('div', 'pp-rh'), main = el('div', 'pp-rh-main'), pcell = el('div', 'pp-rh-p');
+  rh.appendChild(main); rh.appendChild(pcell);
+  var bookH = null;
+  box.querySelectorAll(':scope h2').forEach(function (h) {
+    var t = h.textContent.trim();
+    if (/^CHAP\. 1 THE EPISTLE/.test(t)) bookH = h;
+  });
+  var front = /^(dedication|reader|supplement)$/.test(slug);
+  var startsFresh = front || !!bookH || (first.querySelector(':scope > h2') && /^CHAP\./.test(first.querySelector(':scope > h2').textContent.trim()) && first.firstElementChild && first.firstElementChild.tagName === 'H2');
+  if (bookH) {
+    main.className += ' pp-center'; main.textContent = 'CHAP. 1'; pcell.textContent = '1';
+  } else if (front) {
+    pcell.textContent = '';
+  } else if (pno) {
+    var chap = 'Chap. ' + (ch || '6') + '.';
+    if (pno % 2) { main.className += ' pp-recto'; main.innerHTML = '<span class="pp-it">the Epistle to the Galatians.</span><span>' + chap + '</span>'; }
+    else { main.className += ' pp-verso'; main.innerHTML = '<span>' + chap + '</span><span class="pp-it">A Commentarie vpon</span>'; }
+    pcell.textContent = pno;
+  }
+  first.insertBefore(rh, first.firstChild);
+
+  // 书题、章题
+  if (bookH) {
+    var w = document.createTreeWalker(bookH, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) { if (/CHAP\. 1\s*/.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(/CHAP\. 1\s*/, ''); break; } }
+    bookH.classList.add('pp-book');
+  }
+  box.querySelectorAll('h2').forEach(function (h) {
+    if (h === bookH) return;
+    if (/^CHAP\.\s+[IVX]+\.?$/.test(h.textContent.trim())) h.classList.add('pp-chap');
+  });
+
+  // The Argument：首字两行
+  var arg = box.querySelector('.pk-argument p');
+  if (arg) {
+    var tw = document.createTreeWalker(arg, NodeFilter.SHOW_TEXT, null), t;
+    while ((t = tw.nextNode()) && !/\S/.test(t.nodeValue)) {}
+    if (t) { var m = t.nodeValue.match(/^\s*([A-Z])/);
+      if (m) { t.nodeValue = t.nodeValue.slice(m[0].length); t.parentNode.insertBefore(el('span', 'pp-dc2', m[1]), t); } }
+  }
+
+  // 献辞、致读者：花饰带 + 标题分行（首行大写疏排、余下渐小）+ 斜体正文
+  var hp = { dedication: ['headpiece-1604', false], reader: ['headpiece3-1604', true], supplement: ['headpiece2-1604', false] }[slug];
+  box.querySelectorAll('.pk-dedication, .pk-to-the-reader').forEach(function (d) {
+    var h = d.querySelector('h2'); if (!h) return;
+    h.classList.add('pp-ded');
+    if (hp) { var im = el('img', 'pp-headpiece' + (hp[1] ? ' pp-ruled' : '')); im.src = IMG + hp[0] + '.png'; im.alt = ''; h.parentNode.insertBefore(im, h); }
+    // 首行：开头连续的全大写串（TO THE RIGHT HO / TO THE COVR），后接小写处原书断行加连字符
+    var w2 = document.createTreeWalker(h, NodeFilter.SHOW_TEXT, null), n2 = w2.nextNode();
+    if (n2) {
+      var mm = n2.nodeValue.match(/^(\s*(?:[A-Z]+\s+)*[A-Z]{2,})([a-z])/);
+      if (mm) {
+        var rest = n2.splitText(mm[1].length);
+        n2.nodeValue = '';
+        var big = el('span', 'pp-big', mm[1].trim() + '-'); h.insertBefore(big, rest); h.insertBefore(document.createElement('br'), rest);
+      }
+    }
+    h.innerHTML = h.innerHTML
+      .replace(/ (Lord RICHE, Baron of Leeze, &amp;c\.)\s*/, '<span class="pp-small">$1</span>')
+      .replace(/<em>(Grace and peace\.)<\/em>/, '<span class="pp-smaller">$1</span>');
+    smallCaps(h);
+    if (slug !== 'dedication') d.classList.add('pp-italic-body');
+  });
+
+  // 木刻首字：T（叶 14）、I（叶 86；致读者用叶 9 的人物框）、R（叶 474）
+  var cuts = { T: ['initial-T', 7], I: ['initial-I', 6.6], R: ['initial-R', 6.6] };
+  box.querySelectorAll('.pk-dropcap').forEach(function (dc) {
+    var L = dc.textContent.trim(), c = cuts[L];
+    if (L === 'I' && slug === 'reader') c = ['initial-I-reader', 7.4];
+    var p = dc.closest('p'); if (p) p.classList.add('pp-dcp');
+    if (!c) return;
+    var img = el('img', 'pp-woodcut'); img.src = IMG + c[0] + '.png'; img.alt = L;
+    img.style.setProperty('--pp-dcl', c[1]);
+    dc.replaceWith(img);
+  });
+})();
+</script>
+{% endif %}
