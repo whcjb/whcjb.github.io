@@ -124,6 +124,10 @@ layout: default
       }
     });
   });
+  // 书末要点表（原书卷末 Common Places）
+  var cpli = document.createElement('li'); cpli.className = 'pk-etoc-h'; cpli.innerHTML = zh ? '书末' : 'T<span class="pk-etoc-sc">able</span>.'; ul.appendChild(cpli);
+  row('{{ site.baseurl }}/perkins/galatians/' + (zh ? 'zh/' : '') + 'common-places/',
+      zh ? '本注释所论要点' : 'Common Places handled in this Commentarie.', '', 'pk-etoc-c');
   src.insertBefore(ul, src.firstChild);
   src.classList.add('pk-done');
 })();

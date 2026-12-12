@@ -437,6 +437,28 @@ function closePerkinsVerseNav() {
   font-size: 1em; text-indent: 0; }
 .perkins-wrap.pk-print .pp-zcap > span { font-size: calc((var(--pp-dcl, 7) * var(--pp-lh) - 1.6) * 1em); }
 
+/* 书末要点表（Common Places，叶 680–681）：花饰带；COMMON PLACES 大号疏排、HANDLED IN THIS 疏排、Commentarie. 正体；
+   说明一行小字，下一道线；条目斜体，编号正体在左，「页.行」正体靠右，长条回行时页码另起一行靠右；第 1 条两行首字 */
+.perkins-wrap.pk-print .pk-cp-h { text-align: center; margin: .2em 0 .1em; line-height: 1.1; }
+.perkins-wrap.pk-print .pk-cp-h span { display: block; }
+.perkins-wrap.pk-print .pk-cp-big { font-size: 2.3em; letter-spacing: .08em; }
+.perkins-wrap.pk-print .pk-cp-mid { font-size: 1.35em; letter-spacing: .22em; margin-top: .05em; }
+.perkins-wrap.pk-print .pk-cp-small { font-size: 1.15em; margin-top: .1em; }
+.perkins-wrap.pk-print .pk-content p.pk-cp-note { text-align: center; text-indent: 0; font-size: .75em; margin: .2em calc(-1 * var(--pp-gap)) .5em;
+  padding-bottom: .4em; border-bottom: 1.5px solid var(--pp-ink); }
+.perkins-wrap.pk-print .pk-cp-list { list-style: none; margin: 0; padding: 0; }
+.perkins-wrap.pk-print .pk-cp-list li { display: grid; grid-template-columns: 1.6em 1fr auto; column-gap: .25em; align-items: baseline; margin: 0; }
+.perkins-wrap.pk-print .pk-cp-n { text-align: left; }
+.perkins-wrap.pk-print .pk-cp-t { font-style: italic; display: block; }
+.perkins-wrap.pk-print .pk-cp-p { white-space: nowrap; text-align: right; align-self: end; }
+.perkins-wrap.pk-print .pk-cp-p a { color: inherit; text-decoration: none; border-bottom: 1px dotted #9b8f88; }
+.perkins-wrap.pk-print .pk-cp-p a:hover { color: #9b2d5f; border-bottom-color: #9b2d5f; }
+.perkins-wrap.pk-print .pk-cp-ed { font-size: .72em; color: #8a5a00; margin-left: .15em; cursor: help; font-style: normal; }
+.perkins-wrap.pk-print #cp-1 .pk-cp-t::first-letter { float: left; font-style: normal; font-size: calc(2 * var(--pp-lh) * 1em - .1em);
+  line-height: .82; margin: .05em .06em 0 0; }
+.perkins-wrap.pk-print.pk-zh .pk-cp-big { letter-spacing: .4em; }
+.perkins-wrap.pk-print.pk-zh .pk-cp-mid { letter-spacing: .3em; }
+
 @media (max-width: 767px) {
   .perkins-wrap.pk-print .pk-content:not(.cmp-calvin) { font-size: 17px; }
   .perkins-wrap.pk-print .pk-sheet { padding: 0 .6em .7em; background:
@@ -506,7 +528,7 @@ function closePerkinsVerseNav() {
     var t = h.textContent.trim();
     if (/^CHAP\. 1 THE EPISTLE/.test(t) || (ZH && h.querySelector('.pk-pb[data-p="1"]'))) bookH = h;
   });
-  var front = /^(dedication|reader|supplement)$/.test(slug);
+  var front = /^(dedication|reader|supplement|common-places)$/.test(slug);
   var startsFresh = front || !!bookH || (first.querySelector(':scope > h2') && /^(CHAP\.|第.章)/.test(first.querySelector(':scope > h2').textContent.trim()) && first.firstElementChild && first.firstElementChild.tagName === 'H2');
   if (bookH) {
     main.className += ' pp-center'; main.textContent = ZH ? '第一章' : 'CHAP. 1'; pcell.textContent = '1';
@@ -573,6 +595,10 @@ function closePerkinsVerseNav() {
     smallCaps(h);
     if (slug !== 'dedication') d.classList.add('pp-italic-body');
   });
+
+  // 书末要点表（Common Places，叶 680）：标题上一道花饰带
+  var cph = box.querySelector('.pk-cp-h');
+  if (cph) { var im4 = el('img', 'pp-headpiece'); im4.src = IMG + 'headpiece4-1604.png'; im4.alt = ''; cph.parentNode.insertBefore(im4, cph); }
 
   // 木刻首字：T（叶 14）、I（叶 86；致读者用叶 9 的人物框）、R（叶 474）
   var cuts = { T: ['initial-T', 7], I: ['initial-I', 6.6], R: ['initial-R', 6.6] };
