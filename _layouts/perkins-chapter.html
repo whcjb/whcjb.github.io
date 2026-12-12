@@ -304,6 +304,7 @@ function closePerkinsVerseNav() {
   没做：版心外的行号（5、10、15…，网页断行与原书不同，对不上）、页脚书帖号与接页词（catchword）、verso 旁注栏在左（网页一律在右）。
 {%- endcomment -%}
 {% if pk_print %}
+{% include perkins-tp.html %}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
 {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
@@ -415,20 +416,6 @@ function closePerkinsVerseNav() {
 .perkins-wrap.pk-print .pk-errata { font-size: .9em; }
 .perkins-wrap.pk-print .pk-errata th, .perkins-wrap.pk-print .pk-errata td { border-color: #d8d3ca; }
 
-/* 书名页：双线框，逐行照原书断行（叶 0/472） */
-.perkins-wrap.pk-print .pk-title-page { border: 1.5px solid var(--pp-ink); outline: 1.5px solid var(--pp-ink); outline-offset: 5px;
-  margin: 12px 5% 2.4em; padding: 1.1em 1em 1.2em; letter-spacing: 0; line-height: 1.18; }
-.perkins-wrap.pk-print .pk-title-page p { text-align: center !important; text-indent: 0; font-size: 1.1em; margin: 0; hyphens: manual; white-space: nowrap; }
-.perkins-wrap.pk-print .pk-title-page p + p { margin-top: .55em; }
-.perkins-wrap.pk-print .pp-tp-a { display: block; font-style: italic; font-size: 1.6em; line-height: 1; }
-.perkins-wrap.pk-print .pp-tp-big { display: block; font-size: 2.15em; letter-spacing: .16em; line-height: 1.12; }
-.perkins-wrap.pk-print .pp-tp-or { display: block; font-style: italic; font-size: .85em; letter-spacing: .1em; }
-.perkins-wrap.pk-print .pp-tp-the { display: block; font-size: .85em; letter-spacing: .1em; }
-.perkins-wrap.pk-print .pp-tp-it { font-style: italic; }
-.perkins-wrap.pk-print .pp-tp-itbig { font-style: italic; font-size: 1.3em; }
-.perkins-wrap.pk-print .pp-tp-sp { letter-spacing: .12em; }
-.perkins-wrap.pk-print .pp-tp-printed { font-size: 1.5em !important; line-height: 1.2; margin-top: .7em !important; }
-.perkins-wrap.pk-print img.pp-device { display: block; width: 42%; height: auto; margin: .9em auto .5em; }
 
 /* ── 中文页（.pk-zh）：字号、行距、缩进、栏宽、版框、书眉、标题、经文、首字行数全用英文页同一套；
    汉字字体照格林希尔 / 詹金中文页：合成字族「GH Han」正体朱雀仿宋、斜体文鼎楷体，缺字霞鹜新致宋补；拉丁字母仍用 IM Fell。
@@ -444,8 +431,6 @@ function closePerkinsVerseNav() {
 .perkins-wrap.pk-print.pk-zh .pk-content h2.pp-chap { letter-spacing: .3em; }
 .perkins-wrap.pk-print.pk-zh .pk-argument h2 { letter-spacing: .2em; }
 .perkins-wrap.pk-print.pk-zh .pp-ded .pp-big { letter-spacing: .14em; }
-.perkins-wrap.pk-print.pk-zh .pp-tp-big { letter-spacing: .4em; text-indent: .4em; }
-.perkins-wrap.pk-print.pk-zh .pk-title-page p { white-space: normal; }
 .perkins-wrap.pk-print .pp-zcap { float: left; box-sizing: border-box; display: flex; align-items: center; justify-content: center;
   width: calc(var(--pp-dcl, 7) * var(--pp-lh) * 1em - .25em); height: calc(var(--pp-dcl, 7) * var(--pp-lh) * 1em - .25em);
   margin: .2em .4em .05em 0; border: 3px double var(--pp-ink); font-style: normal; line-height: 1;
@@ -467,8 +452,6 @@ function closePerkinsVerseNav() {
   .perkins-wrap.pk-print .pk-text { font-size: 1.45em; }
   .perkins-wrap.pk-print .pk-content h2.pp-book { font-size: 1.6em; }
   .perkins-wrap.pk-print .pk-content h2.pp-ded { font-size: 1.45em; }
-  .perkins-wrap.pk-print .pk-title-page { margin: 10px 2% 2em; }
-  .perkins-wrap.pk-print .pk-title-page p { white-space: normal; font-size: .95em; }
 }
 </style>
 <script>
@@ -502,58 +485,8 @@ function closePerkinsVerseNav() {
     });
   }
 
-  // ── 书名页（献辞页、补编页开头）：按原书断行重排，印章换成木刻 ──
-  box.querySelectorAll('.pk-title-page').forEach(function (tp) {
-    tp.querySelectorAll('p').forEach(function (p) {
-      var h = p.innerHTML;
-      if (p.classList.contains('pk-center')) {
-        var img = el('img', 'pp-device'); img.src = IMG + 'device-1604.png'; img.alt = p.textContent.trim();
-        p.replaceWith(img); return;
-      }
-      if (/^Printed by/.test(p.textContent)) {
-        p.classList.add('pp-tp-printed');
-        p.innerHTML = h.replace(/IOHN LEGAT/, '<span class="pp-tp-sp">I<span class="pp-sc">ohn</span> L<span class="pp-sc">egat</span></span>')
-          .replace(/Printer to the /, 'Printer<br>to the ')
-          .replace(/CAMBRIDGE\./, '<span class="pp-tp-sp">C<span class="pp-sc">am</span>-<br>BRIDGE.</span>');
-        return;
-      }
-      if (/^A COMMENTARIE OR /.test(p.textContent)) {
-        p.innerHTML = h.replace(/^A COMMENTARIE OR /, '<span class="pp-tp-a">A</span><span class="pp-tp-big">COMMENTARIE</span><span class="pp-tp-or">OR</span>')
-          .replace(/Chapters of /, 'Chap-<br>ters of ').replace(/ penned by the /, ' penned by the<br>')
-          .replace(/godly, learned, and Judiciall Diuine,/, '<span class="pp-tp-it">godly, learned, and Judiciall Diuine,</span><br>')
-          .replace(/PERKINS/, '<span class="pp-tp-sp">PERKINS</span>');
-        return;
-      }
-      if (/^Now published/.test(p.textContent)) {
-        p.innerHTML = h.replace(/^Now published for the benefit of the /, '<span class="pp-tp-itbig">Now published for the benefit of the</span><br>')
-          .replace(/ sixt Chapter, by /, ' sixt<br><span class="pp-tp-it">Chapter, by</span> ')
-          .replace(/RAFE CVDWORTH /, '<span class="pp-tp-sp">RAFE CVDWORTH</span><br>');
-        return;
-      }
-      if (ZH) {
-        var tx = p.textContent;
-        if (/^加拉太书前五章注释/.test(tx)) {
-          p.innerHTML = h.replace(/^加拉太书前五章注释（或释义）：/, '<span class="pp-tp-a">加拉太书前五章</span><span class="pp-tp-big">注释</span><span class="pp-tp-or">或释义</span>')
-            .replace(/由敬虔、博学、明断的神学家 /, '<br><span class="pp-tp-it">由敬虔、博学、明断的神学家</span><br>')
-            .replace(/W\. 珀金斯先生/, '<span class="pp-tp-sp">W. 珀金斯先生</span>');
-        } else if (/^今为造益教会付梓刊行/.test(tx)) {
-          p.innerHTML = h.replace(/^今为造益教会付梓刊行，/, '<span class="pp-tp-itbig">今为造益教会付梓刊行，</span><br>')
-            .replace(/由神学学士/, '<br><span class="pp-tp-it">由神学学士</span>');
-        } else if (/^剑桥大学印刷商/.test(tx)) {
-          p.classList.add('pp-tp-printed');
-          p.innerHTML = h.replace(/）印行，/, '）<br>印行，');
-        } else if (/^第六章注释之补遗或续篇/.test(tx)) {
-          p.innerHTML = h.replace(/^第六章注释之补遗或续篇/, '<span class="pp-tp-the">第六章注释之</span><span class="pp-tp-big">补遗</span><span class="pp-tp-or">或</span><span class="pp-tp-itbig">续篇</span>');
-        }
-        return;
-      }
-      if (/^THE SVPPLEMENT/.test(p.textContent)) {
-        p.innerHTML = h.replace(/^THE SVPPLEMENT OR CONTINVATION OF /, '<span class="pp-tp-the">THE</span><span class="pp-tp-big">SVPPLEMENT</span><span class="pp-tp-or">OR</span><span class="pp-tp-itbig pp-tp-sp">CONTINVATION OF</span><br>')
-          .replace(/ sixt Chapter\./, '<br><span class="pp-tp-it">sixt Chapter.</span>');
-        return;
-      }
-    });
-  });
+  // ── 书名页（献辞页、补编页开头）：见 _includes/perkins-tp.html ──
+  perkinsTitlePage(box, ZH);
 
   // ── 版面（pk-sheet）：有书名页的页面，版框只套在献辞上；其余整页一个版框 ──
   var sheets = [];

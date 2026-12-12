@@ -14,6 +14,23 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {%- if page.book_id == 'galatians' -%}
+      {%- comment -%}
+        首页照原书（2026-12-12，中英同一套）：页头换成 1604 书名页（取献辞页 dedication 里同一段书名页，
+        由 _includes/perkins-tp.html 照叶 0 断行、配印章），下面的按钮格子由 JS 改排成印本式点线目录：
+        CHAP. I.／第一章 居中，各段「Ver. N.／第 N 节 ……… 原书页码」，卷首卷末各篇居中斜体。
+        页码一律按英文页算（中文页同 slug 用同一页码）= 该页第一个页码锚点；锚点前已有正文（该页从上一印本页中间开始）则减一。原书本无目录，点线目录是仿原书体例的导航。
+      {%- endcomment -%}
+      {%- if page.zh -%}{%- assign pk_dp = site.pages | where: "url", "/perkins/galatians/zh/dedication/" | first -%}
+      {%- else -%}{%- assign pk_dp = site.pages | where: "url", "/perkins/galatians/dedication/" | first -%}{%- endif -%}
+      {%- assign pk_tp = pk_dp.content | split: 'class="pk-title-page"' -%}
+      {%- assign pk_tp = pk_tp[1] | remove_first: ' markdown="1"' | remove_first: '>' | split: '</div>' | first -%}
+      <div class="perkins-wrap pk-print pk-btp{% if page.zh %} pk-zh{% endif %}"><div class="pk-content"><div class="pk-title-page">{{ pk_tp | markdownify }}</div></div></div>
+      {%- capture pk_pmap -%}{%- for pg in site.pages -%}{%- if pg.layout == 'perkins-chapter' and pg.book_id == 'galatians' and pg.zh != true -%}{%- assign pk_s = pg.url | split: '/' | last -%}{%- assign pk_p = pg.content | split: 'data-p="' -%}{%- if pk_p.size > 1 -%}{%- assign pk_n = pk_p[1] | split: '"' | first | plus: 0 -%}{%- assign pk_pre = pg.content | split: '<span class="pk-pb"' | first | strip_html | remove: '#' | remove: '*' | strip -%}{%- if pk_pre.size > 20 -%}{%- assign pk_n = pk_n | minus: 1 -%}{%- endif -%}{{ pk_s }}:{{ pk_n }};{%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+      <div class="pk-etoc-src{% if page.zh %} pk-etoc-zh{% endif %}" data-pages="{{ pk_pmap }}">
+      {{ content }}
+      </div>
+      {%- else -%}
       <div class="pk-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="pk-hero-author">{{ page.author }}</p>
@@ -21,11 +38,97 @@ layout: default
       </div>
 
       {{ content }}
+      {%- endif %}
 
     </div>
   </div>
 </div>
 
+{% if page.book_id == 'galatians' %}
+{% include perkins-tp.html %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.perkins-book .pk-btp { --pp-ink: #1b1a17; color: var(--pp-ink); }
+.perkins-book .pk-btp .pk-content,
+.perkins-book .pk-etoc-src { font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; }
+.perkins-book .pk-btp.pk-zh .pk-content,
+.perkins-book .pk-etoc-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.perkins-book .pk-btp .pk-content { font-size: 21px; }
+.perkins-book .pk-btp .pk-title-page { margin: 6px 10% 2.2em; }
+/* 点线目录 */
+.perkins-book .pk-etoc-src.pk-done > h2.pk-group,
+.perkins-book .pk-etoc-src.pk-done > ul.pk-toc { display: none; }
+.perkins-book .pk-etoc { list-style: none; margin: 0 auto; padding: 0; max-width: 34em; font-size: 19px; line-height: 1.5; }
+.perkins-book .pk-etoc li { margin: 0; }
+.perkins-book .pk-etoc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.perkins-book .pk-etoc a:hover { color: #9b2d5f; }
+.perkins-book .pk-etoc .pk-etoc-no { white-space: nowrap; }
+.perkins-book .pk-etoc .pk-etoc-no::after { content: ""; }
+.perkins-book .pk-etoc .pk-etoc-dots { flex: 1; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.28em); min-width: 1.5em; }
+.perkins-book .pk-etoc .pk-etoc-p { white-space: nowrap; min-width: 1.8em; text-align: right; }
+.perkins-book .pk-etoc li.pk-etoc-h { text-align: center; font-size: 1.25em; letter-spacing: .05em; margin: 1.1em 0 .35em;
+  padding-top: .5em; border-top: 1.5px solid #1b1a17; }
+.perkins-book .pk-etoc li.pk-etoc-h:first-child { border-top: 0; padding-top: 0; margin-top: .2em; }
+.perkins-book .pk-etoc li.pk-etoc-sub { text-align: center; font-style: italic; font-size: .9em; margin: -.3em 0 .4em; }
+.perkins-book .pk-etoc li.pk-etoc-c a { justify-content: center; font-style: italic; }
+.perkins-book .pk-etoc li.pk-etoc-c .pk-etoc-dots { flex: 0 0 2.5em; }
+.perkins-book .pk-etoc .pk-etoc-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.perkins-book .pk-etoc-zh .pk-etoc li.pk-etoc-h { letter-spacing: .3em; }
+.perkins-book .pk-etoc-src .pk-note { font-family: inherit; font-size: 14px; color: #6d6860; margin-top: 2.4em; }
+@media (max-width: 767px) {
+  .perkins-book .pk-btp .pk-content { font-size: 16px; }
+  .perkins-book .pk-btp .pk-title-page { margin: 6px 0 2em; }
+  .perkins-book .pk-etoc { font-size: 17px; }
+}
+</style>
+<script>
+(function () {
+  var tp = document.querySelector('.perkins-book .pk-btp');
+  if (tp) perkinsTitlePage(tp, tp.classList.contains('pk-zh'));
+  var src = document.querySelector('.perkins-book .pk-etoc-src');
+  if (!src) return;
+  var zh = src.classList.contains('pk-etoc-zh');
+  var pages = {};
+  (src.dataset.pages || '').split(';').forEach(function (kv) { var a = kv.split(':'); if (a[1]) pages[a[0]] = a[1]; });
+  var ROM = ['', 'I', 'II', 'III', 'IIII', 'V', 'VI'], CN = ['', '一', '二', '三', '四', '五', '六'];
+  var ul = document.createElement('ul'); ul.className = 'pk-etoc';
+  function row(href, lab, pg, cls) {
+    var li = document.createElement('li'); if (cls) li.className = cls;
+    var a = document.createElement('a'); a.href = href;
+    a.innerHTML = '<span class="pk-etoc-no">' + lab + '</span>' + (pg ? '<span class="pk-etoc-dots"></span><span class="pk-etoc-p">' + pg + '</span>' : '');
+    li.appendChild(a); ul.appendChild(li);
+  }
+  src.querySelectorAll(':scope > h2.pk-group').forEach(function (h) {
+    var t = h.textContent.trim(), m = zh ? /^第([一二三四五六])章/.exec(t) : /^Chapter (\d)/.exec(t);
+    if (m) {
+      var n = zh ? CN.indexOf(m[1]) : +m[1];
+      var li = document.createElement('li'); li.className = 'pk-etoc-h';
+      li.innerHTML = zh ? '第' + CN[n] + '章' : 'C<span class="pk-etoc-sc">hap</span>. ' + ROM[n] + '.';
+      ul.appendChild(li);
+    }
+    var list = h.nextElementSibling;
+    if (!list || !list.matches('ul.pk-toc')) return;
+    list.querySelectorAll('a').forEach(function (a) {
+      var href = a.getAttribute('href'), slug = href.replace(/\/$/, '').split('/').pop();
+      var v = (zh ? /^加拉太书 \d+:(\d+)(?:[–-](\d+))?/ : /^Galatians \d+:(\d+)(?:[–-](\d+))?/).exec(a.textContent.trim());
+      if (v) {
+        var x = v[1], y = v[2], lab;
+        if (zh) lab = '第 ' + x + (y ? (+y - +x > 1 ? '–' : '、') + y : '') + ' 节';
+        else lab = 'Ver. ' + x + (y ? (+y - +x > 1 ? '—' : ', ') + y : '') + '.';
+        row(href, lab, pages[slug], '');
+      } else {
+        var lab2 = a.textContent.trim(); if (!zh && !/[.:]$/.test(lab2)) lab2 += '.';
+        row(href, lab2, pages[slug], 'pk-etoc-c');
+      }
+    });
+  });
+  src.insertBefore(ul, src.firstChild);
+  src.classList.add('pk-done');
+})();
+</script>
+{% endif %}
 <style>
 .perkins-book { --pk-ink: #9b2d5f; --pk-ink-dark: #7a2249; --pk-rule: #e6d5dd; --pk-paper: #fdfafb; }
 .perkins-book .pk-booklang { text-align: right; margin: 0 0 10px; font-size: 13px; font-family: Georgia, serif; }
