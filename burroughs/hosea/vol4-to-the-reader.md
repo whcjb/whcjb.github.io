@@ -9,6 +9,7 @@ prev_url: "/burroughs/hosea/vol4-title/"
 prev_label: "Vol. IV · Title Page"
 next_url: "/burroughs/hosea/1-1/"
 next_label: "Lecture 1 · 1:1–2"
+zh_url: "/burroughs/hosea/zh/vol4-to-the-reader/"
 ---
 
 ### <span class="jb-pb" data-facs="2"></span><span class="jb-pb" data-facs="2"></span>To the READER.

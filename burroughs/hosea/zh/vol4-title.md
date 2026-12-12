@@ -7,8 +7,8 @@ subtitle: "第 11–13 章 · 1651"
 date: 2026-12-12 16:21
 prev_url: "/burroughs/hosea/zh/vol3-to-the-reader/"
 prev_label: "第三卷 · 致读者"
-next_url: "/burroughs/hosea/zh/1-1/"
-next_label: "何西阿书 1:1–2 · 第一讲"
+next_url: "/burroughs/hosea/zh/vol4-to-the-reader/"
+next_label: "第四卷 · 致读者"
 en_url: "/burroughs/hosea/vol4-title/"
 zh: true
 ---
