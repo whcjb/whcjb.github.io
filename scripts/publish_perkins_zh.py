@@ -151,9 +151,7 @@ def build_index(names, total):
         for p in lst:
             out.append(f'  <li><a href="{{{{ site.baseurl }}}}/perkins/galatians/zh/{p["slug"]}/">{label(p)}</a></li>')
         out.append('</ul>')
-    out.append(f'<p class="pk-note">已译 {len(names)} / {total} 篇，逐篇上线。底本：EEBO-TCP A09383'
-               '（1604 年剑桥初版人工录入本），缺字与录入错已对照 1604、1607、1617 三版影像校订；'
-               '处理过程见 <code>perkins_raw/galatians/PROVENANCE.md</code>。</p>')
+    # 首页底部的「已译 N / M 篇…底本…」说明，用户 2026-12-13 要求去掉，不再生成
     return '\n'.join(out) + '\n'
 
 
