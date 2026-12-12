@@ -293,7 +293,7 @@ def translate_one(text, resume, label, ctx=''):
         print(f'    [retry-struct] {label}: {diff[:90]}', flush=True)
         with T.BAD_LOG.open('a', encoding='utf-8') as fh:
             fh.write(f'[{label}·first] {diff[:120]}\n  RAW: {raw[:400]!r}\n')
-        fix = (f"上一版译文有结构问题：{diff}。\n重译下面这段。**必须逐一保留** ⟦N⟧ 占位符（个数与先后都要对上）；"
+        fix = (f"上一版译文有结构问题：{diff}。\n重译下面这段。**必须逐一保留** ⟦N⟧ 占位符（一个不少、不重复；成对的斜体占位符可随中文语序整对挪动，但先开后合、不可交叉）；"
                "原文没有的外文不许添；**不得把任何英文词原样留在中文句子里**。"
                "把译文完整放在 <译文> 与 </译文> 之间，标签外的文字一律丢弃。\n\n")
         for k in (1, 2):
