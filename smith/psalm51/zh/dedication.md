@@ -5,6 +5,8 @@ book_name: "史密斯《大卫的悔改》"
 title: "献辞"
 subtitle: "The Epistle Dedicatory"
 date: 2026-12-13 20:36
+prev_url: "/smith/psalm51/zh/title/"
+prev_label: "书名页"
 en_url: "/smith/psalm51/dedication/"
 zh: true
 ---
