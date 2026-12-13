@@ -7,6 +7,8 @@ subtitle: "The Table of the Principal Doctrines"
 date: 2026-12-13 20:54
 prev_url: "/smith/psalm51/zh/the-psalm/"
 prev_label: "全篇经文"
+next_url: "/smith/psalm51/zh/the-title/"
+next_label: "诗题"
 en_url: "/smith/psalm51/doctrines/"
 zh: true
 ---
