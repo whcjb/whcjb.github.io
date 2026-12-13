@@ -7,6 +7,8 @@ subtitle: "The Epistle Dedicatory"
 date: 2026-12-14 04:02
 prev_url: "/smith/psalm1/zh/title/"
 prev_label: "书名页"
+next_url: "/smith/psalm1/zh/doctrines/"
+next_label: "要义一览"
 en_url: "/smith/psalm1/dedication/"
 zh: true
 ---
