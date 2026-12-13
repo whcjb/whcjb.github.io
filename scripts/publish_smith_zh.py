@@ -90,6 +90,10 @@ def clean(body: str, P: str) -> str:
     body = re.sub(r'<<<[^>]*>>>', '', body)
     body = REF_BOOK_ITALIC.sub(_unitalic_ref, body)        # 斜体包住的书卷名拆出来，经文弹层才认得
     body = re.sub(r'^(#+ .*)$', lambda m: m.group(1).replace('*', ''), body, flags=re.M)
+    # HTML 块里的行（书名页 tpg-l、献辞抬头 ded-head、落款 ded-tail 等以 <div 开头的行）不经 Markdown：
+    # 模型按遮盖时的约定给斜体写了 *…*，这里换回 <i>…</i>，否则页面露出星号（试译诗 51 篇献辞「*埃塞克斯*」，2026-12-13）
+    body = re.sub(r'^<div\b.*$', lambda m: re.sub(r'(?<![*A-Za-z0-9])\*([^*\n<>]+?)\*(?![*A-Za-z0-9])', r'<i>\1</i>', m.group(0)),
+                  body, flags=re.M)
     # 首字下沉：中文首字装回空框（跳过前面的分页标记与斜体星号）
     body = re.sub(rf'<span class="{P}-dropcap"></span>((?:<span class="{P}-pb"[^>]*></span>)*)(\*?)([^\s<*])',
                   rf'\1\2<span class="{P}-dropcap">\3</span>', body)
