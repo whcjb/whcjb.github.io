@@ -7,6 +7,8 @@ subtitle: "1656 年版第 2–42 页"
 date: 2026-12-14 00:04
 prev_url: "/smith/psalm90/zh/the-psalm/"
 prev_label: "全篇经文"
+next_url: "/smith/psalm90/zh/v1/"
+next_label: "第 1 节"
 en_url: "/smith/psalm90/the-title/"
 zh: true
 ---
