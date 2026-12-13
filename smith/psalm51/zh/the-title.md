@@ -7,6 +7,8 @@ subtitle: "1614 年版第 2–50 页"
 date: 2026-12-13 21:07
 prev_url: "/smith/psalm51/zh/doctrines/"
 prev_label: "要义一览"
+next_url: "/smith/psalm51/zh/v1/"
+next_label: "第 1 节"
 en_url: "/smith/psalm51/the-title/"
 zh: true
 ---
