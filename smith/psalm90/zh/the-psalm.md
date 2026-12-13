@@ -7,6 +7,8 @@ subtitle: "The XC Psalme"
 date: 2026-12-13 23:41
 prev_url: "/smith/psalm90/zh/to-the-reader/"
 prev_label: "致读者"
+next_url: "/smith/psalm90/zh/the-title/"
+next_label: "诗题"
 en_url: "/smith/psalm90/the-psalm/"
 zh: true
 ---
