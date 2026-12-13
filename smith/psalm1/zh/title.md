@@ -5,6 +5,8 @@ book_name: "史密斯《大卫的有福之人》"
 title: "书名页"
 subtitle: "Title Page"
 date: 2026-12-14 04:01
+next_url: "/smith/psalm1/zh/dedication/"
+next_label: "献辞"
 en_url: "/smith/psalm1/title/"
 zh: true
 ---
