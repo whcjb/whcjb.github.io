@@ -247,6 +247,7 @@ sources:
     - {key: cowper-en, author: cowper, lang: en, label: "考珀注释（英文版）", label_en: "William Cowper", url_tpl: "/cowper/psalm119/", accent: "#a49746", ch_from: 119, ch_to: 119}
     - {key: smith-en, author: smith, lang: en, label: "史密斯讲解（英文版）", label_en: "Samuel Smith", url_tpl: "/smith/psalm1/", accent: "#3aa0af", ch_from: 1, ch_to: 1}
     - {key: smith-en, author: smith, lang: en, label: "史密斯讲解（英文版）", label_en: "Samuel Smith", url_tpl: "/smith/psalm51/", accent: "#3aa0af", ch_from: 51, ch_to: 51}
+    - {key: smith, author: smith, lang: zh, label: "史密斯讲解", url_tpl: "/smith/psalm51/zh/", accent: "#3aa0af", ch_from: 51, ch_to: 51}
     - {key: smith-en, author: smith, lang: en, label: "史密斯讲解（英文版）", label_en: "Samuel Smith", url_tpl: "/smith/psalm90/", accent: "#3aa0af", ch_from: 90, ch_to: 90}
     - {key: gouge-en, author: gouge, lang: en, label: "古治注释（英文版）", label_en: "William Gouge", url_tpl: "/gouge/psalm116/", accent: "#592b82", ch_from: 116, ch_to: 116}
     - {key: pierson-en, author: pierson, lang: en, label: "皮尔森讲解（英文版）", label_en: "Thomas Pierson", url_tpl: "/pierson/psalm27/", accent: "#354aa0", ch_from: 27, ch_to: 27}
