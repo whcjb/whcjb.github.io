@@ -7,6 +7,8 @@ subtitle: "To the Reader"
 date: 2026-12-13 23:39
 prev_url: "/smith/psalm90/zh/dedication/"
 prev_label: "献辞"
+next_url: "/smith/psalm90/zh/the-psalm/"
+next_label: "全篇经文"
 en_url: "/smith/psalm90/to-the-reader/"
 zh: true
 ---
