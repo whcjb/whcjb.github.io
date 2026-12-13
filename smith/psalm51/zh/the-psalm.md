@@ -7,6 +7,8 @@ subtitle: "The Contents: Psalm 51"
 date: 2026-12-13 20:40
 prev_url: "/smith/psalm51/zh/to-the-reader/"
 prev_label: "致读者"
+next_url: "/smith/psalm51/zh/doctrines/"
+next_label: "要义一览"
 en_url: "/smith/psalm51/the-psalm/"
 zh: true
 ---
