@@ -7,6 +7,8 @@ subtitle: "A Table of the Principal Doctrines"
 date: 2026-12-14 04:06
 prev_url: "/smith/psalm1/zh/dedication/"
 prev_label: "献辞"
+next_url: "/smith/psalm1/zh/introduction/"
+next_label: "总论"
 en_url: "/smith/psalm1/doctrines/"
 zh: true
 ---
