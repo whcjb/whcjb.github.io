@@ -5,6 +5,8 @@ book_name: "史密斯《摩西的祷告》"
 title: "书名页"
 subtitle: "Title Page"
 date: 2026-12-13 23:37
+next_url: "/smith/psalm90/zh/dedication/"
+next_label: "献辞"
 en_url: "/smith/psalm90/title/"
 zh: true
 ---
