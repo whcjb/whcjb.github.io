@@ -7,6 +7,8 @@ subtitle: "The Epistle Dedicatory"
 date: 2026-12-13 23:38
 prev_url: "/smith/psalm90/zh/title/"
 prev_label: "书名页"
+next_url: "/smith/psalm90/zh/to-the-reader/"
+next_label: "致读者"
 en_url: "/smith/psalm90/dedication/"
 zh: true
 ---
