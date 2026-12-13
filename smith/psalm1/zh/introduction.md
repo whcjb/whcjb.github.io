@@ -7,6 +7,8 @@ subtitle: "1616 年版第 2–20 页"
 date: 2026-12-14 04:12
 prev_url: "/smith/psalm1/zh/doctrines/"
 prev_label: "要义一览"
+next_url: "/smith/psalm1/zh/v1-1/"
+next_label: "第 1 节 · 之一"
 en_url: "/smith/psalm1/introduction/"
 zh: true
 ---
