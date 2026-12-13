@@ -7,6 +7,8 @@ subtitle: "To the Reader"
 date: 2026-12-13 20:38
 prev_url: "/smith/psalm51/zh/dedication/"
 prev_label: "献辞"
+next_url: "/smith/psalm51/zh/the-psalm/"
+next_label: "全篇经文"
 en_url: "/smith/psalm51/to-the-reader/"
 zh: true
 ---
