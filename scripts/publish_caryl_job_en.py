@@ -233,15 +233,20 @@ end of each part are not included.</p>''')
         return '\n'.join(out) + '\n'
 
 
+def make_book():
+    """全书对象（中文发布脚本 publish_caryl_job_zh.py 也用它取页序）。"""
+    return Caryl(tc=tc, NV=NV, slug='caryl', book='job', P='cy', layout='caryl-job-chapter',
+                 author='Joseph Caryl', years='1602–1673', name='An Exposition upon the Book of Job', ref='Job',
+                 edition='An Exposition with Practical Observations upon the Book of Job · London, 1643–1666 · '
+                         'Parts 1–3, 5, 7, 10–12 (EEBO-TCP); Parts 4, 6, 8, 9 (OCR; part 8 from the 1676–77 folio)',
+                 front=[], back=[])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--apply', action='store_true')
     a = ap.parse_args()
-    b = Caryl(tc=tc, NV=NV, slug='caryl', book='job', P='cy', layout='caryl-job-chapter',
-              author='Joseph Caryl', years='1602–1673', name='An Exposition upon the Book of Job', ref='Job',
-              edition='An Exposition with Practical Observations upon the Book of Job · London, 1643–1666 · '
-                      'Parts 1–3, 5, 7, 10–12 (EEBO-TCP); Parts 4, 6, 8, 9 (OCR; part 8 from the 1676–77 folio)',
-              front=[], back=[])
+    b = make_book()
     b.publish(a.apply)
     if a.apply:
         placeholders(b)
