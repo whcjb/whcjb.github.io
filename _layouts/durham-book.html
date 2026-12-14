@@ -37,6 +37,11 @@ layout: default
       {% if page.book_id == 'revelation' and page.zh != true %}
       {%- comment -%} 英文首页照 1658 初版书名页（用户 2026-12-11「严格按照 pdf」） {%- endcomment -%}
       {% include durham-rev-titlepage.html %}
+      {% elsif page.book_id == 'songofsolomon' %}
+      {%- comment -%} 英文首页照 1669 伦敦本书名页（用户 2026-12-14「与印刷本保持一致」），正文章节页也照这一版排 {%- endcomment -%}
+      {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+      {% include durham-song-titlepage.html %}
       {% else %}
       <h1 class="durham-title">{{ page.book_name }}</h1>
       <div class="durham-sub">James Durham · 1622–1658 · Glasgow</div>
@@ -50,7 +55,41 @@ layout: default
         数据同浮框：_data/durham_revelation_lectures.json。中文首页仍是格子 + 浮框。
       {%- endcomment -%}
       {% assign rev_en = false %}{% if page.book_id == 'revelation' and page.zh != true %}{% assign rev_en = true %}{% endif %}
-      {% if rev_en %}
+      {% assign song_en = false %}{% if page.book_id == 'songofsolomon' %}{% assign song_en = true %}{% endif %}
+      {% if song_en %}
+      {%- comment -%}
+        雅歌英文首页（用户 2026-12-14「改成目录点线」，同启示录首页 .rtoc）：书名页下接点线目录。
+        页码是 1669 本原书页码（扫描 OCR 的 pageNumber 与章首叶：总论叶 10＝p.1，结论起首句叶 29＝p.20，
+        各章 CHAP. 叶 52/123/159/202/253/342/380/423）；两篇序原书不编页码，居中无页码。
+        欧文序原题与致读者序同为 TO THE CHRISTIAN READER，为免两行同名，照书名页「With a Preface prefixed by Dr. OWEN」称之。
+        各章下逐段经文（用户 2026-12-14「细化到每一讲」→ 选「雅歌细到每段经文」）：数据 _data/durham_song_toc.json，
+        scripts/durham_song_toc.py 从章页 md 的 <!-- PAGE N -->（1669 页码）算出，md 改了要重跑。
+        格子与经文索引入口在英文首页不出。
+      {%- endcomment -%}
+      {%- comment -%} 中文首页（2026-12-14「中文也改成一致」）：同一套点线与页码，标签中文、锚点取中文章页（data 的 zl / zid） {%- endcomment -%}
+      {%- assign rom8 = "I,II,III,IV,V,VI,VII,VIII" | split: "," -%}
+      {%- assign han8 = "一,二,三,四,五,六,七,八" | split: "," -%}
+      {%- assign sb = site.baseurl | append: '/durham/songofsolomon/' -%}{% if page.zh %}{% assign sb = sb | append: 'zh/' %}{% endif %}
+      <ul class="rtoc stoc{% if page.zh %} stoc-zh{% endif %}">
+        {% if page.zh %}
+        <li class="rtoc-c"><a href="{{ sb }}preface/#致基督徒读者约翰欧文">欧文博士序</a></li>
+        <li class="rtoc-c"><a href="{{ sb }}preface/#致基督徒读者">致基督徒读者</a></li>
+        <li class="stoc-gap"><a href="{{ sb }}key/"><span class="rtoc-no"><i>雅歌之钥</i>：开启此歌的钥匙</span><span class="rtoc-v">1</span></a></li>
+        <li><a href="{{ sb }}conclusions/"><span class="rtoc-no">从这些命题引出的结论</span><span class="rtoc-v">20</span></a></li>
+        {% else %}
+        <li class="rtoc-c"><a href="{{ sb }}preface/#to-the-christian-reader--john-owen">The Preface by Dr. Owen</a></li>
+        <li class="rtoc-c"><a href="{{ sb }}preface/#to-the-christian-reader">To the Christian Reader</a></li>
+        <li class="stoc-gap"><a href="{{ sb }}key/"><span class="rtoc-no"><i>Clavis Cantici:</i> or, A Key of the Song.</span><span class="rtoc-v">1</span></a></li>
+        <li><a href="{{ sb }}conclusions/"><span class="rtoc-no">Conclusions drawn from these Propositions.</span><span class="rtoc-v">20</span></a></li>
+        {% endif %}
+        {% for n in (1..page.chapters) %}{% assign key = n | append: '' %}
+        <li class="rtoc-ch stoc-ch"><a href="{{ sb }}{{ n }}/">{% if page.zh %}第{{ han8[forloop.index0] }}章{% else %}Chap. {{ rom8[forloop.index0] }}{% endif %}</a></li>
+        {% for v in site.data.durham_song_toc[key] %}
+        <li><a href="{{ sb }}{{ n }}/#{% if page.zh %}{{ v.zid }}{% else %}{{ v.id }}{% endif %}"><span class="rtoc-no">{% if page.zh %}{{ v.zl }}{% else %}{{ v.l }}{% endif %}</span><span class="rtoc-v">{{ v.p }}</span></a></li>
+        {% endfor %}
+        {% endfor %}
+      </ul>
+      {% elsif rev_en %}
       {%- assign lecs = site.data.durham_revelation_lectures -%}
       {%- assign rom = "I,II,III,IIII,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIIII,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII" | split: "," -%}
       <ul class="rtoc">
@@ -63,6 +102,8 @@ layout: default
         {% endfor %}
         <li class="rtoc-c rtoc-end"><a href="{{ site.baseurl }}/durham/revelation/verse-index/">Index of Verses</a></li>
       </ul>
+      {% endif %}
+      {% if song_en or rev_en %}
       <style>
         .rtoc { list-style: none; max-width: 26em; margin: 2em auto 34px; padding: 0; font-size: 17px; line-height: 1.35;
           font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; }
@@ -79,6 +120,17 @@ layout: default
         .rtoc-c a::after { content: "."; }
         .rtoc-end { margin-top: 1.1em !important; }
         @media (max-width: 767px) { .rtoc { font-size: 16px; } }
+        .stoc .rtoc-no { padding-left: 0; }
+        .stoc .rtoc-no::after { content: ""; }
+        .stoc .stoc-gap { margin-top: 1em !important; }
+        .stoc .rtoc-ch a { justify-content: center; }
+        .stoc .rtoc-ch a::before { display: none; }
+        .stoc .rtoc-ch::after { content: ""; }
+        .stoc .rtoc-ch a::after { content: "."; }
+        .stoc .stoc-ch ~ li .rtoc-no { padding-left: 1.2em; }
+        .stoc-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+        .stoc-zh .rtoc-c a, .stoc-zh .rtoc-ch { letter-spacing: .3em; }
+        .stoc-zh .rtoc-c a::after, .stoc-zh .rtoc-ch a::after { content: ""; }
       </style>
       {% else %}
       {%- comment -%}

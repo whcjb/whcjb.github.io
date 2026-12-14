@@ -1,0 +1,129 @@
+{%- comment -%}
+  达拉谟《雅歌之钥》英文首页的书名页：照 1669 伦敦本书名页（IA bim_early-english-books-1641-1700_clavis-cantici-_durham-james_1669
+  叶 0，2026-12-14 已读，别再读）逐行排。正文用的就是这一版（章节页 .dp-print 照它排），1668 爱丁堡初版无原图。
+  长 ſ 作 s。中文页（page.zh）同一栏位、同一套 data-w 逐行定号，汉字用 GH Han（正体朱雀仿宋、斜体文鼎楷体），
+  原书斜体处中文斜体；三处经文用和合本，自然折行。单线外框、框下另有一道线；框内四道横线分五栏；三处经文引文左齐、回行缩进、两端对齐。
+  每行宽度按 OCR 词框量的「占框内宽的比例」（data-w，框内宽 ≈ 原图 2716px），JS 等字体到位后逐行定字号；做法同 durham-rev-titlepage.html。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}
+<div class="stp stp-zh" id="stp">
+  <div class="stp-in">
+    <div class="stp-l" data-w=".70">雅歌之钥：</div>
+    <div class="stp-l stp-sp" data-w=".14">又名</div>
+    <div class="stp-l stp-sp1" data-w=".68">所罗门之歌</div>
+    <div class="stp-l stp-sp" data-w=".25">讲解</div>
+    <hr class="stp-rule">
+    <div class="stp-l" data-w=".05">著</div>
+    <div class="stp-l stp-i stp-sp" data-w=".72">詹姆斯·达拉谟</div>
+    <div class="stp-l" data-w=".63">生前任<i>格拉斯哥</i>福音传道人</div>
+    <hr class="stp-rule">
+    <div class="stp-q">
+      <p class="stp-zq">歌罗西书 3:16　<i>当用各样的智慧，把基督的道理丰丰富富地存在心里，用诗章、颂词、灵歌，彼此教导，互相劝戒，心被恩感，歌颂神。</i></p>
+      <p class="stp-zq">以弗所书 5:2　<i>也要凭爱心行事，正如基督爱我们</i>——</p>
+      <p class="stp-zq">哥林多前书 13:13　<i>如今常存的有信，有望，有爱这三样，其中最大的是爱。</i></p>
+    </div>
+    <hr class="stp-rule">
+    <div class="stp-l" data-w=".60">卷首有<i>欧文</i>博士所撰序言。</div>
+    <hr class="stp-rule">
+    <div class="stp-l stp-i stp-sp" data-w=".20">伦敦</div>
+    <div class="stp-l" data-w=".80"><i>J. W.</i> 印行，由<i>多尔曼·纽曼</i>发售，</div>
+    <div class="stp-l" data-w=".72">店在<i>小不列颠街</i>外科医师纹章招牌下，</div>
+    <div class="stp-l" data-w=".30"><i>主后</i> 1669 年。</div>
+  </div>
+</div>
+{% else %}
+<div class="stp" id="stp">
+  <div class="stp-in">
+    <div class="stp-l" data-w=".935">Clavis Cantici:</div>
+    <div class="stp-l stp-sp" data-w=".21">OR, AN</div>
+    <div class="stp-l stp-sp1" data-w=".95">EXPOSITION</div>
+    <div class="stp-l stp-sp" data-w=".25">OF THE</div>
+    <div class="stp-l stp-sp1" data-w=".90">SONG <small>of</small> SOLOMON.</div>
+    <hr class="stp-rule">
+    <div class="stp-l stp-sp" data-w=".066">BY</div>
+    <div class="stp-l stp-i stp-sp" data-w=".80">JAMES DURHAM,</div>
+    <div class="stp-l" data-w=".63">Late Minister of the Gospel in <i>Glasgow.</i></div>
+    <hr class="stp-rule">
+    <div class="stp-q">
+      <div class="stp-l stp-j" data-w=".93">Col. 3. 16, <i>Let the word of Christ dwell in you richly in all</i></div>
+      <div class="stp-l stp-j stp-ind" data-same="1"><i>wisdom, teaching and admonishing one another in Psalms</i></div>
+      <div class="stp-l stp-j stp-ind" data-same="1"><i>and Hymns, and spiritual Songs, singing with grace in your</i></div>
+      <div class="stp-l stp-left stp-ind" data-same="1"><i>hearts to the Lord.</i></div>
+      <div class="stp-l stp-j" data-same="1">Ephes. 5. 2, <i>And walk in love, as Christ also hath loved us</i>—</div>
+      <div class="stp-l stp-j" data-same="1">1 Cor. 13. 13, <i>And now abideth faith, hope, love, these three,</i></div>
+      <div class="stp-l stp-left stp-ind" data-same="1"><i>but the greatest of these is love.</i></div>
+    </div>
+    <hr class="stp-rule">
+    <div class="stp-l" data-w=".68">With a Preface prefixed by Dr. <i class="stp-sp">OWEN.</i></div>
+    <hr class="stp-rule">
+    <div class="stp-l stp-i stp-sp" data-w=".26">LONDON,</div>
+    <div class="stp-l" data-w=".95">Printed by <i>J. W.</i> and are to be sold by <i>Dorman Newman</i></div>
+    <div class="stp-l" data-w=".85">at his Shop in little <i>Brittain</i> at the Chirurgeons Arms,</div>
+    <div class="stp-l" data-w=".30"><i>Anno Dom.</i> 1669.</div>
+  </div>
+</div>
+{% endif %}
+<style>
+  .stp { font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; background: #fbfaf7;
+    border: 1.5px solid #1b1a17; padding: 3% 0 2.4%; margin: 6px 0 36px; container-type: inline-size; position: relative; }
+  .stp::after { content: ""; position: absolute; left: -1px; right: -1px; bottom: -9px; border-top: 1.5px solid #1b1a17; }
+  .stp-in { margin: 0 2.5%; text-align: center; }
+  .stp-l { white-space: nowrap; line-height: 1.1; font-size: 16px; }
+  .stp-l > .stp-fit { display: inline-block; }
+  .stp-l small { font-size: .62em; letter-spacing: 0; }
+  .stp-i { font-style: italic; }
+  .stp-sp { letter-spacing: .16em; }
+  .stp-sp1 { letter-spacing: .03em; }
+  .stp-q { text-align: left; padding: 0 0 0 2.4%; }
+  .stp-ind { padding-left: 4%; }
+  .stp-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+  .stp-zh .stp-sp { letter-spacing: .5em; text-indent: .5em; }
+  .stp-zq { margin: 0 0 .35em; padding-left: 2em; text-indent: -2em; text-align: justify; line-height: 1.45; font-size: 2.9cqw; }
+  .stp-rule { border: 0; border-top: 1.5px solid #1b1a17; margin: 2.2cqw -2% 2cqw; }
+</style>
+<script>
+(function () {
+  var box = document.getElementById('stp'); if (!box) return;
+  var lines = box.querySelectorAll('.stp-l');
+  var ZH = box.classList.contains('stp-zh');
+  function natural(l) {
+    var probe = document.createElement('span'); probe.className = 'stp-fit';
+    while (l.firstChild) probe.appendChild(l.firstChild);
+    l.appendChild(probe);
+    var w = probe.getBoundingClientRect().width;
+    while (probe.firstChild) l.insertBefore(probe.firstChild, probe);
+    l.removeChild(probe);
+    return w;
+  }
+  // 引文段：行内两端对齐，段末行左齐
+  function block(l) {
+    if (!(l.classList.contains('stp-j') || l.classList.contains('stp-left'))) return;
+    l.style.whiteSpace = 'nowrap'; l.style.textAlign = 'justify';
+    l.style.textAlignLast = l.classList.contains('stp-j') ? 'justify' : 'left';
+  }
+  function fit() {
+    var W = box.querySelector('.stp-in').clientWidth / 0.95, prev = 16;   // .stp-in 左右各留 2.5%，data-w 是占框内宽的比例
+    lines.forEach(function (l) {
+      l.style.fontSize = '16px';
+      if (l.hasAttribute('data-same')) { l.style.fontSize = prev + 'px'; block(l); return; }
+      var want = parseFloat(l.getAttribute('data-w')) * W, w = natural(l);
+      if (l.classList.contains('stp-j')) want *= .97;   // 两端对齐行留一点字距给对齐
+      if (w > 0) { prev = 16 * want / w; l.style.fontSize = prev + 'px'; }
+      block(l);
+    });
+    if (ZH) return;   // 中文引文段自然折行（.stp-zq），不照英文逐行撑
+    // 引文段同一副字：取各行「可用宽 ÷ 自然宽」的最小值，保证最长一行（含回行缩进）不出框
+    var q = box.querySelectorAll('.stp-q .stp-l'), k = Infinity, fs = parseFloat(q[0].style.fontSize);
+    q.forEach(function (l) {
+      l.style.textAlignLast = 'left';
+      var cs = getComputedStyle(l), avail = l.clientWidth - parseFloat(cs.paddingLeft), w = natural(l);
+      if (w > 0 && !l.classList.contains('stp-left')) k = Math.min(k, avail / w);
+    });
+    if (k < Infinity) q.forEach(function (l) { l.style.fontSize = fs * k * .985 + 'px'; block(l); });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+})();
+</script>
