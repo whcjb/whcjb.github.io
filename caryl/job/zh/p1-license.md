@@ -5,8 +5,8 @@ book_name: "卡里尔《约伯记释义》"
 title: "第一部 · 出版许可"
 subtitle: "第 1–3 章"
 date: 2026-12-14 10:51
-next_url: "/caryl/job/zh/9-25/"
-next_label: "约伯记 9:25–26"
+next_url: "/caryl/job/zh/p1-reader/"
+next_label: "第一部 · 致读者"
 en_url: "/caryl/job/p1-license/"
 zh: true
 ---

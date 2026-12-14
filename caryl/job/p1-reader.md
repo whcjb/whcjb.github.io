@@ -9,6 +9,7 @@ prev_url: "/caryl/job/p1-license/"
 prev_label: "Part 1: Imprimatur"
 next_url: "/caryl/job/p1-intro/"
 next_label: "Part 1: The Preface to the Exposition"
+zh_url: "/caryl/job/zh/p1-reader/"
 ---
 
 ### <span class="cy-pb" data-facs="2"></span>TO THE CHRISTIAN READER, To those especially of this City, who have bin the *Movers* and *Promoters* of this work.
