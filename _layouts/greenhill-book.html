@@ -20,6 +20,29 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {%- if page.book_id == 'ezekiel' and page.zh != true -%}
+      {%- comment -%}
+        英文首页照原书（2026-12-14）：原书五卷都没有章目录（卷首书名页、献辞、致读者，卷末主题索引与经文索引；查过胶片 v1/v3/v4/v5 OCR），
+        所以不仿造目录，导航全用原书印在各处的原文与原样式：
+        - 页头：第一卷书名页（vol1-title 同一段 .gh-tp 连同说明）；第二至五卷以各卷书名页开头几行（至 EZEKIEL）为分卷题，链到该卷书名页；
+        - 卷首各篇：用原书篇题／书眉原文（The Epistle Dedicatory. 等）；
+        - 各章：用原书章首原文（录入本 head：CHAP. VI. / CHAPTER XIV. / CHAP. 15. / Ezekiel, CHAP. 17. …）；
+          第一卷章首无章题（只有经文框），用书眉「Chap. N.」；花饰带照各卷章首（第一卷章首无、第四卷无）。
+        下方原有的按钮格子由 JS 改排后隐藏。样式脚本见 _includes/greenhill-tp.html 与本文件末尾。
+      {%- endcomment -%}
+      {%- assign gh_tpp = site.pages | where: "url", "/greenhill/ezekiel/vol1-title/" | first -%}
+      {%- assign gh_tp = gh_tpp.content | split: '<div class="gh-tp">' | last -%}
+      <div class="greenhill-wrap gh-print gh-tpage gh-v1 gh-f-vol1-title gh-btp"><div class="gh-content"><div class="gh-tp">{{ gh_tp }}</div></div>
+      {%- for gh_v in (2..5) -%}
+      {%- assign gh_u = "/greenhill/ezekiel/vol" | append: gh_v | append: "-title/" -%}
+      {%- assign gh_vp = site.pages | where: "url", gh_u | first -%}
+      {%- assign gh_vt = gh_vp.content | split: '<div class="gh-tp">' | last | split: 'EZEKIEL,' | first -%}
+      <template class="gh-vtp" data-vol="{{ gh_v }}" data-href="{{ site.baseurl }}{{ gh_u }}">{{ gh_vt }}EZEKIEL,</div></template>
+      {%- endfor %}
+      <div class="gh-ptoc-src">
+      {{ content }}
+      </div>
+      {%- else -%}
       <div class="gh-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="gh-hero-author">{{ page.author }}</p>
@@ -29,6 +52,7 @@ layout: default
       </div>
 
       {{ content }}
+      {%- endif %}
 
     </div>
   </div>
@@ -145,3 +169,93 @@ layout: default
 }
 @media (prefers-reduced-motion: reduce) { .greenhill-book .gh-chap a { transition: none; } }
 </style>
+{% if page.book_id == 'ezekiel' and page.zh != true %}
+{% include greenhill-tp.html %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
+<style>
+.greenhill-book .gh-btp .gh-content,
+.greenhill-book .gh-ptoc { font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; font-size: 18.5px; }
+.greenhill-book .gh-btp .gh-tp { margin-top: 6px; }
+.greenhill-book .gh-btp .gh-tp-note { line-height: 1.6; }
+.greenhill-book .gh-ptoc-src.gh-done > h2.gh-group,
+.greenhill-book .gh-ptoc-src.gh-done > ul.gh-toc,
+.greenhill-book .gh-ptoc-src.gh-done > ul.gh-chgrid { display: none; }
+.greenhill-book .gh-ptoc { max-width: 600px; margin: 0 auto; text-align: center; line-height: 1.2; }
+.greenhill-book .gh-ptoc a { color: inherit; text-decoration: none; }
+.greenhill-book .gh-ptoc a:hover { color: var(--gh-ink); }
+/* 分卷：该卷书名页开头几行，外框同原书书名页（第四卷单线） */
+.greenhill-book .gh-ptoc .gh-pv { margin: 2.6em 0 1.2em; }
+.greenhill-book .gh-ptoc .gh-pv .gh-content { font-size: 12px; }
+.greenhill-book .gh-ptoc .gh-pv .gh-tp { margin: 0 auto; max-width: 420px; padding-bottom: 10px; }
+.greenhill-book .gh-ptoc .gh-pv a { display: block; }
+.greenhill-book .gh-ptoc .gh-pv a:hover .gh-tp { color: var(--gh-ink); }
+/* 卷首各篇：原书篇题，正体居中 */
+.greenhill-book .gh-ptoc .gh-pf { display: block; font-size: 1.15em; margin: .35em auto; max-width: 26em; }
+.greenhill-book .gh-ptoc .gh-pf .gh-up { font-style: italic; }
+/* 各章：原书章首；有花饰带的卷照章页 h2.gh-h-c::before */
+.greenhill-book .gh-ptoc .gh-pc { display: block; font-size: 1.45em; letter-spacing: .2em; margin: .9em 0 .2em; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-band::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center; letter-spacing: .35em;
+  font-size: .6em; line-height: 1; margin: 0 0 .7em; color: #3a3833; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-v4 { font-size: 1.2em; letter-spacing: .08em; margin: .5em 0; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-v1 { font-size: 1.2em; font-style: italic; letter-spacing: 0; margin: .4em 0; }
+.greenhill-book .gh-ptoc .gh-pc-first { margin-top: 1.3em; }
+.greenhill-book .gh-ptoc-src .gh-note { margin-top: 3em; }
+@media (max-width: 767px) {
+  .greenhill-book .gh-btp .gh-content, .greenhill-book .gh-ptoc { font-size: 15px; }
+  .greenhill-book .gh-ptoc .gh-pv .gh-content { font-size: 10px; }
+}
+</style>
+<script>
+(function () {
+  var tp = document.querySelector('.greenhill-book .gh-btp');
+  if (tp) greenhillFitTp(tp);
+  var src = document.querySelector('.greenhill-book .gh-ptoc-src');
+  if (!src) return;
+  // 原书章首原文（录入本 head；第一卷用书眉）
+  var HEAD = { 1: 'Chap. 1.', 2: 'Chap. 2.', 3: 'Chap. 3.', 4: 'Chap. 4.', 5: 'Chap. 5.', 10: 'CHAP. X', 14: 'CHAPTER XIV.', 15: 'CHAP. 15.',
+    16: 'CHAP. 16.', 17: 'Ezekiel, CHAP. 17.', 18: 'Ezekiel, CHAP. 18.', 19: 'Ezekiel, CHAP. 19.' };
+  function rom(n) { var r = ''; [[40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; }
+  // 卷首各篇：原书篇题／书眉
+  var FRONT = { 'vol1-dedication': 'The Epistle Dedicatory.', 'vol1-well-willers': 'To all Wel-willers of <span class="gh-up">TRUTH</span>.',
+    'vol1-introduction': 'The Introduction to the Work.',
+    'prolegomena': 'The Antiquity, Scope and Occasion of Writing, Nature, Benefit and Parts of this Prophecie handled in the Title.',
+    'vol2-dedication': 'The Epistle Dedicatory.', 'vol3-dedication': 'The Epistle Dedicatory.', 'vol4-dedication': 'The Epistle Dedicatory.',
+    'vol5-to-the-reader': 'To the Christian Reader.' };
+  var VOL = [[1, 5], [6, 13], [14, 19], [20, 29], [30, 48]];
+  var front = [[], [], [], [], []], cur = 0;
+  src.querySelectorAll(':scope > ul.gh-toc a').forEach(function (a) {
+    var href = a.getAttribute('href'), slug = href.replace(/\/$/, '').split('/').pop(), m = /^vol(\d)/.exec(slug);
+    if (m) cur = +m[1] - 1;
+    if (FRONT[slug]) front[cur].push([href, FRONT[slug]]);
+  });
+  var chaps = {};
+  src.querySelectorAll(':scope > ul.gh-chgrid a').forEach(function (a) { var m = /(\d+)/.exec(a.textContent); if (m) chaps[+m[1]] = a.getAttribute('href'); });
+  var box = document.createElement('div'); box.className = 'gh-ptoc';
+  VOL.forEach(function (v, i) {
+    var vn = i + 1;
+    if (vn > 1) {
+      var t = document.querySelector('template.gh-vtp[data-vol="' + vn + '"]');
+      if (t) {
+        var w = document.createElement('div');
+        w.className = 'greenhill-wrap gh-print gh-tpage gh-pv gh-v' + vn + ' gh-f-vol' + vn + '-title';
+        w.innerHTML = '<a href="' + t.dataset.href + '"><div class="gh-content"><div class="gh-tp">' + t.innerHTML + '</div></div></a>';
+        box.appendChild(w);
+      }
+    }
+    front[i].forEach(function (f) { var a = document.createElement('a'); a.className = 'gh-pf'; a.href = f[0]; a.innerHTML = f[1]; box.appendChild(a); });
+    for (var n = v[0]; n <= v[1]; n++) {
+      if (!chaps[n]) continue;
+      var a = document.createElement('a'); a.href = chaps[n];
+      a.className = 'gh-pc ' + (vn === 1 ? 'gh-pc-v1' : vn === 4 ? 'gh-pc-v4' : 'gh-pc-band') + (n === v[0] ? ' gh-pc-first' : '');
+      a.textContent = HEAD[n] || 'CHAP. ' + rom(n) + '.';
+      box.appendChild(a);
+    }
+  });
+  src.insertBefore(box, src.firstChild);
+  src.classList.add('gh-done');
+  box.querySelectorAll('.gh-pv').forEach(function (w) { greenhillFitTp(w); });
+})();
+</script>
+{% endif %}
