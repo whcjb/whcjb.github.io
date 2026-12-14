@@ -7,7 +7,7 @@
        渲染成可点击的 inline span；点击弹出和合本经文气泡。
 
   依赖：page.book_id (英文 book key)、page.book_name (中文卷名)
-        /assets/cuv.json (和合本经文 JSON)
+        /assets/cuv/v1/<卷号>.json (和合本分卷，scripts/split_cuv.py 生成)
 -->{% endraw %}
 {% assign sp_accent = include.accent | default: '#800000' %}
 {% assign sp_vnum = include.vnum | default: '#000080' %}
@@ -305,24 +305,41 @@
         return out;
     }
 
-    // ── CUV data loader (lazy; cached by Service Worker) ─
-    var _cuv = null, _loading = false, _cbs = [];
-    function loadCUV(cb) {
-        if (_cuv) { cb(_cuv); return; }
-        _cbs.push(cb);
-        if (_loading) return;
-        _loading = true;
+    // ── CUV data loader：按卷取 + 本机缓存 ─────────────
+    // 分卷文件 assets/cuv/v<CUV_VER>/<卷号>.json 由 scripts/split_cuv.py 从 cuv.json 生成。
+    // 不取整本 cuv.json：GitHub Pages 只给 max-age=600，且每次部署都换 ETag，
+    // 整本 1.2MB（gzip）几乎每次都得重下。单卷取一次存进 localStorage，经文不变就不再联网；
+    // 改了经文要把 CUV_VER 加一（与 split_cuv.py 的 VER 同步），旧缓存随之作废。
+    var CUV_VER = 1, CUV_LS = 'cuv' + CUV_VER + ':';
+    var _cuv = {}, _pending = {};
+    function lsGet(vol) {
+        try { var t = localStorage.getItem(CUV_LS + vol); return t ? JSON.parse(t) : null; }
+        catch(e) { return null; }
+    }
+    function lsPut(vol, text) {
+        try { localStorage.setItem(CUV_LS + vol, text); } catch(e) { /* 无痕/超额：只用内存 */ }
+    }
+    function loadVol(vol, cb) {
+        vol = String(vol);
+        if (_cuv[vol]) { cb(_cuv[vol]); return; }
+        var hit = lsGet(vol);
+        if (hit) { _cuv[vol] = hit; cb(hit); return; }
+        if (_pending[vol]) { _pending[vol].push(cb); return; }
+        _pending[vol] = [cb];
+        var done = function(book, text) {
+            if (book) { _cuv[vol] = book; if (text) lsPut(vol, text); }
+            var cbs = _pending[vol]; delete _pending[vol];
+            cbs.forEach(function(fn){ fn(book || null); });
+        };
         var xhr = new XMLHttpRequest();
-        xhr.open('GET', '{{ site.baseurl }}/assets/cuv.json');
+        xhr.open('GET', '{{ site.baseurl }}/assets/cuv/v' + CUV_VER + '/' + vol + '.json');
         xhr.onload = function() {
-            try { _cuv = JSON.parse(xhr.responseText); } catch(e) { _cuv = {}; }
-            _loading = false;
-            _cbs.forEach(function(fn){ fn(_cuv); }); _cbs = [];
+            if (xhr.status !== 200) { done(null); return; }
+            var book = null;
+            try { book = JSON.parse(xhr.responseText); } catch(e) {}
+            done(book, book && xhr.responseText);
         };
-        xhr.onerror = function() {
-            _cuv = {}; _loading = false;
-            _cbs.forEach(function(fn){ fn({}); }); _cbs = [];
-        };
+        xhr.onerror = function() { done(null); };
         xhr.send();
     }
 
@@ -379,8 +396,7 @@
         setTimeout(function(){ if (popup.classList.contains('sp-open')) popup.style.overflow = 'visible'; }, 470);
     }
 
-    function getVerses(cuv, vol, ch, verses) {
-        var book = cuv[String(vol)];
+    function getVerses(book, ch, verses) {
         if (!book) return null;
         var chapter = book[String(ch)];
         if (!chapter) return null;
@@ -411,6 +427,62 @@
             + '>'
             + escHtml(displayText) + '</span>';
     }
+
+    var CONT_RE = /^(?:\s*等[处語语等]{0,2})?(?:\s*[;；、,，]\s*|\s+)(\d{1,3})\s*[：:]\s*(\d{1,3})(?:\s*[－\-–—]\s*(\d{1,3}))?((?:\s*[,，、]\s*\d{1,3}(?!\d*\s*[：:])(?:\s*[－\-–—]\s*\d{1,3})?){0,9})/;
+
+    // 书卷名单独排成斜体的引用：「<em>以弗所书</em> 5:19」——书名和章节号落在两个
+    // 文本节点，下面逐节点的扫描认不出来（达拉谟雅歌、赫奇森约翰中文页照印本把
+    // 书名排斜体）。先在这里把 <em>/<i> 连同紧跟的「章:节…」一起包成 scripture-ref，
+    // 斜体原样保留；剩下的文本照常交给后面的扫描。
+    Array.prototype.slice.call(col.querySelectorAll('em, i')).forEach(function(em) {
+        if (em.closest('.scripture-ref, a, .mh-verse, .calvin-verse, .bridges-unit-head, .verse-anchor')) return;
+        var next = em.nextSibling;
+        if (!next || next.nodeType !== 3 || !/^\s*\d{1,3}\s*[：:]/.test(next.textContent)) return;
+        // 斜体把前面的词一起框进去的（「<em>约沙法，历代志上</em> 17:3」）：把结尾的
+        // 书卷名拆成独立的 <em>，前半截留在原样式的另一个 <em> 里，显示不变。
+        var full = em.textContent;
+        if (!bookMap[full.trim()] && em.childNodes.length === 1 && em.firstChild.nodeType === 3) {
+            for (var k = 1; k < full.length - 1; k++) {
+                var tail = full.substring(k);
+                if (bookMap[tail] && !BOOK_PAIRS[full[k - 1] + tail[0]]) {
+                    var head = em.cloneNode(false);
+                    head.textContent = full.substring(0, k);
+                    em.parentNode.insertBefore(head, em);
+                    em.textContent = tail;
+                    break;
+                }
+            }
+        }
+        var bookText = em.textContent;
+        var vol = bookMap[bookText.trim()];
+        if (!vol) return;
+        var s = bookText + next.textContent;
+        REF_RE.lastIndex = 0;
+        var m = REF_RE.exec(s);
+        if (!m || m.index !== 0 || m[0].length <= bookText.length) return;
+        var endIdx = m[0].length;
+        var groups = [{ ch: parseInt(m[2]), verses: parseVerses(m[3], m[4], m[5]) }];
+        for (var ci = 0; ci < 5; ci++) {
+            var mc = s.substring(endIdx).match(CONT_RE);
+            if (!mc) break;
+            groups.push({ ch: parseInt(mc[1]), verses: parseVerses(mc[2], mc[3], mc[4]) });
+            endIdx += mc[0].length;
+        }
+        var label = VOL_NAME[vol] + ' ' + groups.map(function(g) {
+            return g.ch + ':' + (g.verses.length > 1
+                ? g.verses[0] + '-' + g.verses[g.verses.length - 1] : g.verses[0]);
+        }).join('；');
+        var span = document.createElement('span');
+        span.className = 'scripture-ref';
+        span.dataset.vol = vol;
+        span.dataset.groups = groups.map(function(x){ return x.ch + ':' + x.verses.join(','); }).join(';');
+        span.dataset.label = label;
+        var consumed = endIdx - bookText.length;
+        if (consumed < next.textContent.length) next.splitText(consumed);
+        em.parentNode.insertBefore(span, em);
+        span.appendChild(em);
+        span.appendChild(next);
+    });
 
     var walker = document.createTreeWalker(col, NodeFilter.SHOW_TEXT, null, false);
     var textNodes = [];
@@ -456,7 +528,7 @@
         // 冒号（「箴言 14:17、29」的 29 已由 VERSES_TAIL 处理），这里要求续接段必须
         // 形如 N:N；逗号后跟卷名的（「诗篇 25:14，箴言 3:32」）也不匹配，由 REF_RE
         // 各自成对。语义上就是 principles §0.1：无卷名前缀的引用延续前一卷。
-        var CONT_RE = /^(?:\s*等[处語语等]{0,2})?(?:\s*[;；、,，]\s*|\s+)(\d{1,3})\s*[：:]\s*(\d{1,3})(?:\s*[－\-–—]\s*(\d{1,3}))?((?:\s*[,，、]\s*\d{1,3}(?!\d*\s*[：:])(?:\s*[－\-–—]\s*\d{1,3})?){0,9})/;
+        // （CONT_RE 定义已提到扫描之前——斜体书名预处理也要用。）
 
         REF_RE.lastIndex = 0;
         while ((m = REF_RE.exec(text)) !== null) {
@@ -564,10 +636,26 @@
         node.parentNode.replaceChild(span, node);
     });
 
+    // ── 空闲预取：本页引用最多的几卷先取好，第一次点就不用等 ─
+    (function(){
+        var cnt = {};
+        col.querySelectorAll('.scripture-ref').forEach(function(r){
+            var v = r.dataset.vol; if (v) cnt[v] = (cnt[v] || 0) + 1;
+        });
+        if (PAGE_VOL) cnt[PAGE_VOL] = 1e9;  // 本卷排第一
+        var vols = Object.keys(cnt).sort(function(a,b){ return cnt[b] - cnt[a]; }).slice(0, 6);
+        var idle = window.requestIdleCallback || function(fn){ return setTimeout(fn, 1500); };
+        (function next(){
+            if (!vols.length) return;
+            idle(function(){ loadVol(vols.shift(), next); });
+        })();
+    })();
+
     // ── Click handler ────────────────────────────────────
     col.addEventListener('click', function(e) {
-        var ref = e.target;
-        if (!ref.classList || !ref.classList.contains('scripture-ref')) return;
+        // 斜体书名包在 scripture-ref 里（见上），点到的可能是里面的 <em>
+        var ref = e.target.closest ? e.target.closest('.scripture-ref') : null;
+        if (!ref || !col.contains(ref)) return;
         e.stopPropagation();
 
         // 再点同一引用 → 滑动收回（toggle）
@@ -591,11 +679,11 @@
             '<div class="sp-header">' + escHtml(headerText) + '</div>'
             + '<div class="sp-loading">加载中…</div>');
 
-        loadCUV(function(cuv) {
+        loadVol(vol, function(book) {
             var inner = '<div class="sp-header">' + escHtml(headerText) + '</div>';
             var any = false;
             groups.forEach(function(grp) {
-                var verses = getVerses(cuv, vol, grp.ch, grp.verses);
+                var verses = getVerses(book, grp.ch, grp.verses);
                 if (verses && verses.length) {
                     any = true;
                     // 多组时每组前加小标题「章:节」以区分不同章
