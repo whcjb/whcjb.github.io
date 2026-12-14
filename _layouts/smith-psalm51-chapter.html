@@ -8,8 +8,11 @@ layout: default
   - 录入本读不出的字 → `.sm-gap`（标红）。中文页（smith/psalm51/zh/，publish_smith_zh.py 生成）靠 page.zh 切换：挂经文弹层、不放英文入口；
     英文页在有对应中文页时显示「中文版 →」（按 URL 在 site.pages 里查，英文 md 由 publish_tcp_psalm 生成、不写 zh_url）。
 {%- endcomment -%}
+{%- assign sp_slug = page.url | split: "/" | last -%}
+{%- assign sp_print = true -%}
+{%- if sp_slug == "title" or sp_slug == "dedication" -%}{%- assign sp_print = false -%}{%- endif -%}
 
-<div class="container sm-wrap{% if page.zh %} sm-zh{% endif %}" style="padding-top: 70px;">
+<div class="container sm-wrap{% if page.zh %} sm-zh{% endif %}{% if sp_print %} smith-print{% if page.zh %} sp-zh{% endif %} sp-1614{% endif %}"{% if sp_print %} data-pfx="sm" data-book="psalm51" data-slug="{{ sp_slug }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
       <div class="sm-chrome"><a href="{{ site.baseurl }}/smith/psalm51/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
@@ -91,3 +94,5 @@ layout: default
   .sm-wrap .sm-content { font-size: 16px; }
 }
 </style>
+
+{% if sp_print %}{% include smith-print.html %}{% endif %}

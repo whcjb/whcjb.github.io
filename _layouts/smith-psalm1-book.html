@@ -6,13 +6,9 @@ layout: default
   ⚠️ 不复用别家 layout；配色 #27707a / #3aa0af。中文首页 smith/psalm1/zh/（page.zh，publish_smith_zh.py 生成）放「English edition →」；英文首页在有中文首页时放「中文版 →」。
 {%- endcomment -%}
 
-<div class="container so-book" style="padding-top:80px; max-width:900px;">
+<div class="container so-book smith-book-print" style="padding-top:80px; max-width:900px;">
   <div class="so-lang">{% if page.zh %}<a href="{{ site.baseurl }}/smith/psalm1/">English edition &rarr;</a>{% else %}{% assign zh_pg = site.pages | where: "url", "/smith/psalm1/zh/" | first %}{% if zh_pg %}<a href="{{ site.baseurl }}/smith/psalm1/zh/">中文版 &rarr;</a>{% endif %}{% endif %}</div>
-  <div class="so-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="so-tagline">{{ page.tagline }}</div>
-    <div class="so-edition">{{ page.edition }}</div>
-  </div>
+  {% include smith-book-print.html pfx="so" book="psalm1" %}
   {{ content }}
 </div>
 

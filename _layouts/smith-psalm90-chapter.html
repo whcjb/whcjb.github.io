@@ -8,8 +8,11 @@ layout: default
   - 录入本读不出的字 → `.sx-gap`（标红）。中文页（smith/psalm90/zh/，publish_smith_zh.py 生成）靠 page.zh 切换：挂经文弹层、不放英文入口；
     英文页在有对应中文页时显示「中文版 →」（按 URL 在 site.pages 里查，英文 md 由 publish_tcp_psalm 生成、不写 zh_url）。
 {%- endcomment -%}
+{%- assign sp_slug = page.url | split: "/" | last -%}
+{%- assign sp_print = true -%}
+{%- if sp_slug == "title" -%}{%- assign sp_print = false -%}{%- endif -%}
 
-<div class="container sx-wrap{% if page.zh %} sx-zh{% endif %}" style="padding-top: 70px;">
+<div class="container sx-wrap{% if page.zh %} sx-zh{% endif %}{% if sp_print %} smith-print{% if page.zh %} sp-zh{% endif %}{% endif %}"{% if sp_print %} data-pfx="sx" data-book="psalm90" data-slug="{{ sp_slug }}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
       <div class="sx-chrome"><a href="{{ site.baseurl }}/smith/psalm90/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
@@ -91,3 +94,5 @@ layout: default
   .sx-wrap .sx-content { font-size: 16px; }
 }
 </style>
+
+{% if sp_print %}{% include smith-print.html %}{% endif %}
