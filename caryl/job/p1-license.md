@@ -9,6 +9,7 @@ prev_url: "/caryl/job/p1-title/"
 prev_label: "Part 1: Title Page"
 next_url: "/caryl/job/p1-reader/"
 next_label: "Part 1: To the Christian Reader"
+zh_url: "/caryl/job/zh/p1-license/"
 ---
 
 <span class="cy-pb" data-facs="2"></span>IT is this eleventh Day of *May,* 1643. Ordered by the Committee of the House of Commons in Parliament, concerning Printing, that this Book, intituled (*An Exposition upon the three first Chapters of* IOB) be printed for
