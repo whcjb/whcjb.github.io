@@ -9,6 +9,7 @@ prev_url: "/caryl/job/p1-reader/"
 prev_label: "Part 1: To the Christian Reader"
 next_url: "/caryl/job/p1-errata/"
 next_label: "Part 1: Errata"
+zh_url: "/caryl/job/zh/p1-intro/"
 ---
 
 ## <span class="cy-pb" data-facs="6"></span><span class="cy-pb" id="p1" data-p="1" data-facs="6" title="Page 1 of the 1643 edition begins here (原书第 1 页起)"></span>AN EXPOSITION Vpon the three first Chapters of the BOOKE of *JOB.*
