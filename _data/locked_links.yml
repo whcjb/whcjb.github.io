@@ -1,0 +1,4 @@
+# 凭访问码阅读的书卷卡片（可提交）。页面是 scripts/murray_lock.py 出的加密壳页，访问码不在仓库里。
+# 慕理罗马书：版权期内（Eerdmans 1959/1965），2026-12-15 用户定加访问码上站
+romans:
+  - {name: "慕理", en: "John Murray", path: "/murray-lock/romans/zh/", title_cn: "罗马书注释", title_en: "The Epistle to the Romans (NICNT)", c0: "#34495e", c1: "#4f6d8a"}

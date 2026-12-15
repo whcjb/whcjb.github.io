@@ -60,6 +60,26 @@
           <span class="cxp-work">《{{ l.title_cn }}》</span>
         </a>
         {%- endfor -%}
+        {%- comment -%} 只在本地的卡片：_data/local_links.yml 在 .gitignore 里，线上没有这个文件，这里什么也不出。 {%- endcomment -%}
+        {%- for l in site.data.local_links[include.book] -%}
+        <a class="cxp-card" href="{{ site.baseurl }}{{ l.path }}" style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+           title="{{ l.name }} · 《{{ l.title_cn }}》 · {{ l.title_en }}">
+          <span class="cxp-au">{{ l.name }}</span>
+          <span class="cxp-au-en">{{ l.en }}</span>
+          <span class="cxp-work">《{{ l.title_cn }}》</span>
+        </a>
+        {%- endfor -%}
+        {%- comment -%} 凭访问码阅读的卡片（_data/locked_links.yml，可提交）；本地已有同名明文卡片时不重复出。 {%- endcomment -%}
+        {%- assign local_here = site.data.local_links[include.book] -%}
+        {%- for l in site.data.locked_links[include.book] -%}
+        {%- if local_here -%}{%- assign dup = local_here | where: "name", l.name | size -%}{%- if dup > 0 -%}{%- continue -%}{%- endif -%}{%- endif -%}
+        <a class="cxp-card" href="{{ site.baseurl }}{{ l.path }}" style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+           title="{{ l.name }} · 《{{ l.title_cn }}》 · {{ l.title_en }} · 凭访问码阅读">
+          <span class="cxp-au">🔒 {{ l.name }}</span>
+          <span class="cxp-au-en">{{ l.en }}</span>
+          <span class="cxp-work">《{{ l.title_cn }}》</span>
+        </a>
+        {%- endfor -%}
       </div>
       <div class="cxp-bios">生平：
         {%- assign bio_prev = "" -%}
