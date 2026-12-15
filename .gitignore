@@ -150,3 +150,18 @@ burroughs_raw/hosea/witness/
 
 # 毕列志箴言英文底本：sg-audiotreasures 抓下的 580 个网页（66MB），可重抓；入库的是生成的英文页与 en_fixes/en_marg
 bridges_raw/proverbs/en_src/
+
+# 慕理罗马书：版权期内（Eerdmans 1959/1965），只在本地，不推送
+murray_raw/
+murray/
+_layouts/murray-chapter.html
+_data/local_links.yml
+# 加密上站（murray-lock/）的访问码与盐：绝不提交（上面 murray_raw/ 已含，这里单列防误删）
+murray_raw/lock_code.txt
+murray_raw/lock_salt.txt
+**/lock_code.txt
+
+# 杨以赛亚书：版权期内（Eerdmans 1965），只在本地
+young_raw/
+young/
+_layouts/young-chapter.html
