@@ -68,6 +68,8 @@ async function open(raw){
   var key=await crypto.subtle.importKey("raw",raw,"AES-GCM",false,["decrypt"]);
   var pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:u8(D.iv)},key,u8(D.ct));
   var h=new TextDecoder().decode(pt);
+  // 壳页还没解析完就 document.write，会把正文接在壳页后面而不是换掉整页：等 load 之后再换
+  if(document.readyState!=="complete")await new Promise(function(r){addEventListener("load",r,{once:true})});
   document.open();document.write(h);document.close();
   if(location.hash){var t=location.hash;setTimeout(function(){location.hash="";location.hash=t},0)}
 }
@@ -77,7 +79,8 @@ async function derive(code){
   return new Uint8Array(bits);
 }
 var saved=null;try{saved=localStorage.getItem(K)}catch(_){}
-if(saved){open(u8(saved)).catch(function(){try{localStorage.removeItem(K)}catch(_){}})}
+if(saved){document.documentElement.style.visibility="hidden";   // 已存密钥：不闪输码框
+  open(u8(saved)).catch(function(){try{localStorage.removeItem(K)}catch(_){}document.documentElement.style.visibility=""})}
 document.getElementById("f").addEventListener("submit",async function(ev){
   ev.preventDefault();var b=document.getElementById("b"),e=document.getElementById("e");
   b.disabled=true;e.textContent="";b.textContent="验证中…";
@@ -111,6 +114,7 @@ def main():
         h = page_of(m).read_text()
         h = re.sub(r'https?://(localhost|127\.0\.0\.1):\d+', ORIGIN, h)
         h = h.replace('/murray/romans/', '/murray-lock/romans/')
+        h = h.replace('本地阅读 · 不上站', '🔒 凭访问码阅读')        # 本地 layout 的标签，上站版换掉
         if '/murray/' in h:
             sys.exit(f'⛔ {m.relative_to(SITE)} 仍有指向本地明文 /murray/ 的链接')
         iv = secrets.token_bytes(12)
