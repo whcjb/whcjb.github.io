@@ -213,7 +213,7 @@ def stray_english(zh: str, en: str):
     abbr = {w.lower() for w in re.findall(r'\b([A-Z][a-z]{1,3})\.', en)}
     # 原文里原样出现的罗马数字（卷号 III / vii、页码 XIV）照录不算漏译（2026-11-10 霍志恒注 3「a. o. III」、
     # 注 59「vii. pp. 658」）。小写的只认合乎罗马数字写法的（ill、civil 这类英文词不合法，照旧报）
-    romans = {w for w in re.findall(r'\b(?:[IVXLC]{2,}|[ivxlc]{2,})\b', en)
+    romans = {w for w in re.findall(r'\b(?:[IVXLC]{2,}|[ivxlc]{2,})(?=\b|ff?\.)', en)   # 页码粘 f./ff.（xxxviff.，慕理导论 2026-12-14）
               if re.fullmatch(r'(?i)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})', w)}
     return [w for w in out if (w.lower() not in en_words or len(w) < 4) and w.lower() not in abbr
             and w not in romans]
@@ -264,8 +264,18 @@ def restore_greek(zh: str, en: str) -> str:
                                      if not unicodedata.combining(c)).replace('ς', 'σ')
             look = base(''.join(HOMO.get(c, c) for c in nfc(w)))
             cand = [t for t in cand if base(t) == look]
+        if not cand:
+            # 中间混进的拉丁字母数与原词希腊字母数不等（μεταξύ → μεataξὺ），或是带重音的拉丁字母（δυνάμει → δυνámει）：
+            # 希腊前缀、后缀（各 ≥1 字母）都与原文某词相同、中间长度差 ≤1，且原文只有这一个词才换回（慕理罗马书 1#103、2#86，2026-12-14）
+            mid = re.match(rf'([{GREEK}̀-ͯ]+)([A-Za-zÀ-ɏ]+)([{GREEK}̀-ͯ]+)$', nfc(w))
+            if mid:
+                p_, m_, s_ = mid.groups()
+                c2 = [t for t in src if t.startswith(p_) and t.endswith(s_)
+                      and abs((len(t) - len(p_) - len(s_)) - len(m_)) <= 1 and len(t) > len(p_) + len(s_)]
+                if len(c2) == 1:
+                    return c2[0]
         return cand[0] if len(cand) == 1 else w
-    return re.sub(rf'[{GREEK}̀-ͯ]+[A-Za-z]{{1,4}}[{GREEK}̀-ͯ]*', fix, zh)
+    return re.sub(rf'[{GREEK}̀-ͯ]+[A-Za-zÀ-ɏ]{{1,4}}[{GREEK}̀-ͯ]*', fix, zh)
 
 
 RE_EN_RUN = re.compile(r"[A-Za-z][A-Za-z'’]*(?:[ ,.;:]+[A-Za-z][A-Za-z'’]*){3,}")

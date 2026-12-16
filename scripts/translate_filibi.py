@@ -16,6 +16,7 @@ translate_filibi.py — Calvin 注释 MD → 中文 MD（支持多书卷）
 """
 import sys, os, re, subprocess, hashlib, argparse
 from pathlib import Path
+from collections import Counter
 import threading
 from concurrent.futures import ThreadPoolExecutor
 
@@ -1724,12 +1725,25 @@ _SHORT_FW = {'the', 'of', 'and', 'to', 'that', 'is', 'be', 'by', 'with', 'his', 
 def short_truncation(en: str, zh: str) -> str:
     """返回截断说明；空字符串表示通过。en 为送译文本（占位符 ⟦N⟧ 照留）。"""
     t = re.sub(r'⟦\d+⟧|<[^>]+>|\[\^\d+\]:?|\{:[^}]*\}', ' ', en)
+    # 照录进译文的英文词（书名、出版地等按规则不译）不算待译：慕理罗马书 1#145 注文只有一个英文书名 + ad loc.，
+    # 译文完全正确却判「疑似截断」（2026-12-14）。真截断的译文里几乎没有英文，不受影响；整段照抄不译另有漏译闸
+    # 只抵扣「连续 ≥3 个英文词、在原文里也连续出现」的照录词串（书名、出版信息），零散人名、拉丁词不扣
+    en_seq = ' ' + ' '.join(re.findall(r'[A-Za-zÀ-ɏ]{2,}', t)) + ' '
+    kept = Counter()
+    for run in re.findall(r'[A-Za-zÀ-ɏ]{2,}(?:[^一-鿿A-Za-zÀ-ɏ]{1,6}[A-Za-zÀ-ɏ]{2,}){2,}', zh):
+        ws_ = re.findall(r'[A-Za-zÀ-ɏ]{2,}', run)
+        if ' ' + ' '.join(ws_) + ' ' in en_seq:
+            kept.update(ws_)
     n = 0
     for part in re.split(r'(\*[^*\n]+\*)', t):
         ws = re.findall(r'[A-Za-zÀ-ɏ]{2,}', part)
         if part.startswith('*') and sum(w.lower() in _SHORT_FW for w in ws) < 2:
             continue
-        n += len(ws)
+        for w in ws:
+            if kept[w] > 0:
+                kept[w] -= 1
+            else:
+                n += 1
     han = len(re.findall(r'[一-鿿]', zh))
     if n >= 6 and han < n * 0.3:
         return f'疑似截断（原文 {n} 个英文词，译文汉字 {han}）'
