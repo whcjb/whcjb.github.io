@@ -1,0 +1,168 @@
+{%- comment -%}
+  中文首页 /davenant/colossians/ 同套（2026-12-16 用户要求）：书名页同位置排中译、不撑宽；目录有中译的指 zh/，论基督之死与索引无中译指英文页。
+  达文南特《歌罗西书注释》英文首页 /davenant/colossians/en/ 照 1831 Allport 英译本（2026-12-16，配合 _includes/davenant-print.html）。
+  书名页照卷一 pdf 11（已读，220dpi，别再读）：各行中心位置、字号、行宽都由该图量得，正文栏 638px = 25.4em（与章节页同一栏）。
+    top 是该行中心距书名页顶（以基准字号 --dvb-fs 计，不能用 em——em 会跟着该行字号变）；data-w 是该行在原书里的宽度（em），
+    JS 按它调字距撑满，超宽的用 scaleX 压。原书小型大写那几行用 small-caps。
+  下面的点线目录：原书注释部分本无目录（卷二只有《论基督之死》目次），这是仿印本体例的导航。
+    页码是原书页码（卷一 = 扫描页 − 85、卷二 = 扫描页 − 9，见 DIAGNOSIS.md 与 extract_davenant_appx.PIECES）；
+    六种索引原书不编页码，不标。
+{%- endcomment -%}
+{%- assign b = site.baseurl | append: '/davenant/' | append: page.book_id -%}
+<div class="dvb-print{% unless page.en %} dvb-zh{% endunless %}">
+<div class="dvb-tp" lang="{% if page.en %}en{% else %}zh{% endif %}">
+{%- if page.en %}
+  <div class="dvb-l" style="top:calc(1.78 * var(--dvb-fs));font-size:.5em" data-w="1.26">AN</div>
+  <div class="dvb-l" style="top:calc(3.56 * var(--dvb-fs));font-size:1.3em" data-w="9.4">EXPOSITION</div>
+  <div class="dvb-l dvb-sc" style="top:calc(5.26 * var(--dvb-fs));font-size:.62em" data-w="2.7">of the</div>
+  <div class="dvb-l" style="top:calc(7.04 * var(--dvb-fs));font-size:1.9em" data-w="22.6">EPISTLE OF ST. PAUL</div>
+  <div class="dvb-l dvb-sc" style="top:calc(8.62 * var(--dvb-fs));font-size:.62em" data-w="2.9">to the</div>
+  <div class="dvb-l" style="top:calc(10.36 * var(--dvb-fs));font-size:1.3em" data-w="8.7">COLOSSIANS,</div>
+  <div class="dvb-l dvb-sc" style="top:calc(11.74 * var(--dvb-fs));font-size:.62em" data-w=".9">by</div>
+  <div class="dvb-l" style="top:calc(13.3 * var(--dvb-fs));font-size:1.2em" data-w="25.1">THE RIGHT REV. JOHN DAVENANT, D.D.</div>
+  <div class="dvb-l dvb-sc" style="top:calc(15.1 * var(--dvb-fs));font-size:.62em" data-w="11.1">Lord Bishop of Salisbury;</div>
+  <div class="dvb-l dvb-sc" style="top:calc(16.6 * var(--dvb-fs));font-size:.62em" data-w="20.75">President of Queen’s College, and Lady Margaret’s</div>
+  <div class="dvb-l dvb-sc" style="top:calc(18.1 * var(--dvb-fs));font-size:.62em" data-w="16.3">Professor of Divinity in Cambridge:</div>
+  <div class="dvb-l dvb-sc" style="top:calc(19.5 * var(--dvb-fs));font-size:.62em" data-w="23.6">Originally delivered, in a series of lectures, before the</div>
+  <div class="dvb-l dvb-sc" style="top:calc(20.5 * var(--dvb-fs));font-size:.62em" data-w="4.5">University.</div>
+  <div class="dvb-l" style="top:calc(22.2 * var(--dvb-fs));font-size:1em" data-w="20.7">TRANSLATED FROM THE ORIGINAL LATIN;</div>
+  <div class="dvb-l" style="top:calc(23.75 * var(--dvb-fs));font-size:.9em" data-w="14.8">WITH A LIFE OF THE AUTHOR,</div>
+  <div class="dvb-l" style="top:calc(25.3 * var(--dvb-fs));font-size:.9em" data-w="5.65">AND NOTES</div>
+  <div class="dvb-l dvb-sc" style="top:calc(26.9 * var(--dvb-fs));font-size:.62em" data-w="23.6">Illustrative of the writers and authorities referred to</div>
+  <div class="dvb-l dvb-sc" style="top:calc(27.9 * var(--dvb-fs));font-size:.62em" data-w="6">in the work:</div>
+  <div class="dvb-l" style="top:calc(29.5 * var(--dvb-fs));font-size:1.2em" data-w="13.4">BY JOSIAH ALLPORT,</div>
+  <div class="dvb-l dvb-sc" style="top:calc(31.1 * var(--dvb-fs));font-size:.62em" data-w="15.7">Minister of St. James’s, Birmingham.</div>
+  <div class="dvb-l" style="top:calc(32.7 * var(--dvb-fs));font-size:.75em" data-w="21.5">TO THE WHOLE IS ADDED, A TRANSLATION OF</div>
+  <div class="dvb-l" style="top:calc(34.15 * var(--dvb-fs));font-size:.95em" data-w="15.8">DISSERTATIO DE MORTE CHRISTI,</div>
+  <div class="dvb-l dvb-sc" style="top:calc(35.45 * var(--dvb-fs));font-size:.58em" data-w="8.7">by the same prelate.</div>
+  <div class="dvb-rule" style="top:calc(36.8 * var(--dvb-fs));width:4.9em;margin-left:-2.45em"></div>
+  <div class="dvb-l" style="top:calc(38.2 * var(--dvb-fs));font-size:.72em" data-w="23.6"><i>Quæ Pauli Epistola non melle dulcior, lacte candidior?</i>—Ambr. Serm. 68.</div>
+  <div class="dvb-rule dvb-dash" style="top:calc(39.25 * var(--dvb-fs));width:3.75em;margin-left:-1.875em"></div>
+  <div class="dvb-l" style="top:calc(40.75 * var(--dvb-fs));font-size:1em" data-w="3.9">VOL. I.</div>
+  <div class="dvb-rule dvb-dash" style="top:calc(42 * var(--dvb-fs));width:8.3em;margin-left:-4.15em"></div>
+  <div class="dvb-l" style="top:calc(43.3 * var(--dvb-fs));font-size:.8em" data-w="4.6">LONDON:</div>
+  <div class="dvb-l" style="top:calc(44.7 * var(--dvb-fs));font-size:.8em" data-w="15.1">HAMILTON, ADAMS, AND CO.</div>
+  <div class="dvb-l" style="top:calc(46.1 * var(--dvb-fs));font-size:.8em" data-w="6.2">BIRMINGHAM:</div>
+  <div class="dvb-l" style="top:calc(47.35 * var(--dvb-fs));font-size:.8em" data-w="12.8">BEILBY, KNOTT, AND BEILBY.</div>
+  <div class="dvb-rule" style="top:calc(48.2 * var(--dvb-fs));width:2.45em;margin-left:-1.225em"></div>
+  <div class="dvb-l" style="top:calc(49.6 * var(--dvb-fs));font-size:.8em" data-w="5.2">MDCCCXXXI.</div>
+{%- else %}
+  <div class="dvb-l" style="top:calc(3.56 * var(--dvb-fs));font-size:1.3em;letter-spacing:.6em;text-indent:.6em">圣保罗</div>
+  <div class="dvb-l" style="top:calc(5.26 * var(--dvb-fs));font-size:.62em">达</div>
+  <div class="dvb-l" style="top:calc(7.04 * var(--dvb-fs));font-size:1.9em;letter-spacing:.35em;text-indent:.35em">歌罗西人书</div>
+  <div class="dvb-l" style="top:calc(8.62 * var(--dvb-fs));font-size:.62em">之</div>
+  <div class="dvb-l" style="top:calc(10.36 * var(--dvb-fs));font-size:1.3em;letter-spacing:1em;text-indent:1em">注释</div>
+  <div class="dvb-l" style="top:calc(11.74 * var(--dvb-fs));font-size:.62em;letter-spacing:.5em;text-indent:.5em">著者</div>
+  <div class="dvb-l" style="top:calc(13.3 * var(--dvb-fs));font-size:1.2em">约翰·达文南特主教　神学博士</div>
+  <div class="dvb-l" style="top:calc(15.1 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">索尔兹伯里主教</div>
+  <div class="dvb-l" style="top:calc(16.6 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">剑桥王后学院院长、玛格丽特夫人讲座</div>
+  <div class="dvb-l" style="top:calc(18.1 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">神学教授</div>
+  <div class="dvb-l" style="top:calc(19.8 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">原为在剑桥大学所作之系列讲演</div>
+  <div class="dvb-l" style="top:calc(22.2 * var(--dvb-fs));font-size:1em;letter-spacing:.2em">译自拉丁文原本</div>
+  <div class="dvb-l" style="top:calc(23.75 * var(--dvb-fs));font-size:.9em;letter-spacing:.2em">附著者传略</div>
+  <div class="dvb-l" style="top:calc(25.3 * var(--dvb-fs));font-size:.9em;letter-spacing:.2em">及注释</div>
+  <div class="dvb-l" style="top:calc(27.2 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">说明书中所引之作者与典据</div>
+  <div class="dvb-l" style="top:calc(29.5 * var(--dvb-fs));font-size:1.2em">约西亚·奥尔波特　译</div>
+  <div class="dvb-l" style="top:calc(31.1 * var(--dvb-fs));font-size:.68em;letter-spacing:.15em">伯明翰圣雅各堂牧师</div>
+  <div class="dvb-l" style="top:calc(32.7 * var(--dvb-fs));font-size:.75em;letter-spacing:.2em">另附同一主教所著</div>
+  <div class="dvb-l" style="top:calc(34.15 * var(--dvb-fs));font-size:.95em">《论基督之死》译文</div>
+  <div class="dvb-rule" style="top:calc(36.8 * var(--dvb-fs));width:4.9em;margin-left:-2.45em"></div>
+  <div class="dvb-l" style="top:calc(38.2 * var(--dvb-fs));font-size:.72em"><i>保罗书信，岂不比蜜更甜、比奶更白？</i>——安波罗修，讲章第六十八</div>
+  <div class="dvb-rule dvb-dash" style="top:calc(39.25 * var(--dvb-fs));width:3.75em;margin-left:-1.875em"></div>
+  <div class="dvb-l" style="top:calc(40.75 * var(--dvb-fs));font-size:1em;letter-spacing:.3em;text-indent:.3em">卷一</div>
+  <div class="dvb-rule dvb-dash" style="top:calc(42 * var(--dvb-fs));width:8.3em;margin-left:-4.15em"></div>
+  <div class="dvb-l" style="top:calc(43.3 * var(--dvb-fs));font-size:.8em;letter-spacing:.3em;text-indent:.3em">伦敦</div>
+  <div class="dvb-l" style="top:calc(44.7 * var(--dvb-fs));font-size:.8em;letter-spacing:.15em">汉密尔顿、亚当斯公司</div>
+  <div class="dvb-l" style="top:calc(46.1 * var(--dvb-fs));font-size:.8em;letter-spacing:.3em;text-indent:.3em">伯明翰</div>
+  <div class="dvb-l" style="top:calc(47.35 * var(--dvb-fs));font-size:.8em;letter-spacing:.15em">比尔比、诺特与比尔比</div>
+  <div class="dvb-rule" style="top:calc(48.2 * var(--dvb-fs));width:2.45em;margin-left:-1.225em"></div>
+  <div class="dvb-l" style="top:calc(49.6 * var(--dvb-fs));font-size:.8em;letter-spacing:.1em">一八三一年</div>
+{%- endif %}
+</div>
+
+<div class="dvb-orn"></div>
+{%- comment -%} 中文页：有中译的（四章、补注、法国教会之争）指 zh/，其余指英文页 {%- endcomment -%}
+{%- if page.en -%}{%- assign z = '' -%}{%- else -%}{%- assign z = 'zh/' -%}{%- endif -%}
+<div class="dvb-toc-h">{% if page.en %}CONTENTS.{% else %}目　录{% endif %}</div>
+<ul class="dvb-toc">
+  <li class="dvb-vol">{% if page.en %}VOL. I.{% else %}卷　一{% endif %}</li>
+  <li><a href="{{ b }}/1/{{ z }}"><span class="dvb-no">{% if page.en %}EXPOSITION. CHAP. I.{% else %}注释　第一章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">1</span></a></li>
+  <li><a href="{{ b }}/2/{{ z }}"><span class="dvb-no">{% if page.en %}CHAP. II.{% else %}第二章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">337</span></a></li>
+  <li><a href="{{ b }}/addenda/{{ z }}"><span class="dvb-no">{% if page.en %}ADDENDA TO VOL. I.{% else %}卷一补注{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">546</span></a></li>
+  <li class="dvb-vol">{% if page.en %}VOL. II.{% else %}卷　二{% endif %}</li>
+  <li><a href="{{ b }}/3/{{ z }}"><span class="dvb-no">{% if page.en %}EXPOSITION. CHAP. III.{% else %}注释　第三章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">3</span></a></li>
+  <li><a href="{{ b }}/4/{{ z }}"><span class="dvb-no">{% if page.en %}CHAP. IV.{% else %}第四章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">214</span></a></li>
+  <li class="dvb-grp">{% if page.en %}A DISSERTATION ON THE DEATH OF CHRIST.{% else %}论基督之死（英文）{% endif %}</li>
+  {%- assign dvb_ps = '313,317,340,366,401,440,473,513' | split: ',' -%}
+  {%- assign dvb_rom = ',I,II,III,IV,V,VI,VII' | split: ',' -%}
+  {%- assign appx = site.data.davenant_appendix[page.book_id] | first -%}
+  {%- for it in appx.items -%}
+  {%- assign k = 'davenant/' | append: page.book_id | append: '/dissertation/' | append: forloop.index0 | append: '.md' -%}
+  {%- assign pg = site.pages | where: "path", k | first -%}
+  {%- assign j = forloop.index0 %}
+  <li class="dvb-sub"><a href="{{ site.baseurl }}{{ it.url }}"><span class="dvb-no">{% if page.en %}{% if j == 0 %}To the Kind Reader{% else %}Chap. {{ dvb_rom[j] }}.{% endif %}{% else %}{{ it.cn | split: ' · ' | first }}{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">{{ dvb_ps[j] }}</span></a>
+    {%- if page.en and pg.subtitle %}<p class="dvb-arg">{{ pg.subtitle | downcase | capitalize | replace: 'christ', 'Christ' }}.</p>{% elsif page.en != true and it.cn contains ' · ' %}<p class="dvb-arg">{{ it.cn | split: ' · ' | last }}</p>{% endif %}</li>
+  {%- endfor %}
+  <li><a href="{{ b }}/gallican/{{ z }}"><span class="dvb-no">{% if page.en %}ON THE GALLICAN CONTROVERSY.{% else %}论法国教会之争{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">561</span></a></li>
+  {%- assign idxs = site.data.davenant_indexes[page.book_id] -%}
+  {%- for grp in idxs %}
+  <li class="dvb-grp">{% if page.en %}INDEXES.{% else %}原书索引（英文）{% endif %}</li>
+  {%- for it in grp.items %}
+  <li class="dvb-sub dvb-nopg"><a href="{{ site.baseurl }}{{ it.url }}"><span class="dvb-no">{% if page.en %}{{ it.label }}{% else %}{{ it.cn }}{% endif %}</span></a></li>
+  {%- endfor %}
+  {%- endfor %}
+</ul>
+</div>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+{% unless page.en %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endunless %}
+<style>
+.dvb-print { --dvb-fs: clamp(13px, calc((100vw - 34px) / 25.4), 20px); --dvb-ink: #1c1b19;
+  font-family: "Old Standard TT", "Times New Roman", serif; font-size: var(--dvb-fs); color: var(--dvb-ink); }
+.dvb-tp { position: relative; width: 25.4em; max-width: 100%; height: 50.6em; margin: 1.6em auto 0; }
+.dvb-l { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; line-height: 1; margin-top: -.5em; }
+.dvb-sc { text-transform: uppercase; font-size: .55em !important; }
+.dvb-rule { position: absolute; left: 50%; height: 0; border-top: 1.5px solid var(--dvb-ink); }
+.dvb-dash { border-top: 1px dashed #77736a; }
+.dvb-orn { width: 6em; margin: 3.4em auto 2em; border-top: 1.5px solid var(--dvb-ink); }
+.dvb-toc-h { text-align: center; font-size: 1.15em; letter-spacing: .12em; margin: 0 0 1.3em; }
+.dvb-toc { list-style: none; margin: 0 auto 3em; padding: 0; max-width: 25.4em; line-height: 1.3; }
+.dvb-toc li { margin: 0 0 .5em; }
+.dvb-toc .dvb-vol { text-align: center; letter-spacing: .1em; margin: 1.3em 0 .6em; }
+.dvb-toc .dvb-grp { margin: .9em 0 .4em; font-size: .9em; letter-spacing: .04em; }
+.dvb-toc .dvb-sub { padding-left: 1.2em; }
+.dvb-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.dvb-toc a:hover { color: #3f5122; }
+.dvb-toc a:hover .dvb-no { text-decoration: underline; }
+.dvb-no { white-space: nowrap; letter-spacing: .03em; }
+.dvb-dots { flex: 1; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); min-width: 1.5em; }
+.dvb-p { white-space: nowrap; min-width: 1.8em; text-align: right; }
+.dvb-print [lang="zh"], .dvb-print.dvb-zh { font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.dvb-print.dvb-zh .dvb-toc { line-height: 1.6; }
+.dvb-print.dvb-zh .dvb-no { letter-spacing: .12em; }
+.dvb-print.dvb-zh .dvb-arg { font-style: normal; }
+.dvb-arg { font-size: .8em; line-height: 1.2; margin: .1em 2.4em 0 1.2em; font-style: italic; color: #4a4741; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var tp = document.querySelector('.dvb-tp');
+  if (!tp) return;
+  function fit() {
+    var em = parseFloat(getComputedStyle(tp).fontSize), box = tp.clientWidth;
+    tp.querySelectorAll('.dvb-l[data-w]').forEach(function (el) {
+      el.style.letterSpacing = ''; el.style.textIndent = ''; el.style.transform = '';
+      var target = Math.min(parseFloat(el.dataset.w) * em, box);
+      var r = document.createRange(); r.selectNodeContents(el);
+      var w = r.getBoundingClientRect().width, n = el.textContent.length;
+      if (n > 1 && w < target) {
+        var ls = (target - w) / (n - 1);
+        el.style.letterSpacing = ls + 'px'; el.style.textIndent = ls + 'px';
+      } else if (w > target) el.style.transform = 'scaleX(' + (target / w).toFixed(4) + ')';
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+});
+</script>

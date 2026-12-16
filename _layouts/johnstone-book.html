@@ -14,6 +14,8 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+      {%- comment -%} 腓立比书中英首页照 1875 印本书名页 + 原书目录，见 _includes/johnstone-book-print.html {%- endcomment -%}
+      {% if page.book_id == 'philippians' %}{% include johnstone-book-print.html %}{% else %}
       <div class="jh-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="jh-hero-author">{{ page.author }}</p>
@@ -21,6 +23,7 @@ layout: default
       </div>
 
       {{ content }}
+      {% endif %}
 
     </div>
   </div>

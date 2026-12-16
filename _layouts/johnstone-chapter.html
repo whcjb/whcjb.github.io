@@ -23,7 +23,7 @@ layout: default
     **不要**再加 italic（那是字体不是强调，见 johnstone_common._drop_greek）。
 {%- endcomment -%}
 
-<div class="container johnstone-wrap{% if page.zh %} jh-zh{% endif %}" style="padding-top: 70px;">
+<div class="container johnstone-wrap{% if page.zh %} jh-zh{% endif %}{% if page.book_id == 'philippians' %} jh-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -74,6 +74,7 @@ layout: default
 {% include scripture-popup.html container_selector=".jh-content" accent="#106ab2" vnum="#0d5690" slide="down" %}
 {% endif %}
 
+{%- comment -%} 中英页照 1875 印本版式，见 _includes/johnstone-print.html（放在本 layout 的 <style> 之后才压得住） {%- endcomment -%}
 <style>
 .johnstone-wrap {
   --jh-ink: #106ab2;
@@ -259,3 +260,4 @@ layout: default
   .johnstone-wrap.jh-zh .jh-content { line-height: 1.6; }
 }
 </style>
+{% if page.book_id == 'philippians' %}{% include johnstone-print.html %}{% endif %}

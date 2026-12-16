@@ -18,6 +18,8 @@ layout: default
         {% else %}<a class="dv-lang" href="{{ site.baseurl }}/davenant/{{ page.book_id }}/en/">English edition &rarr;</a>{% endif %}
       </div>
 
+      {%- comment -%} 中英首页照 1831 印本书名页 + 点线目录，见 _includes/davenant-book-print.html {%- endcomment -%}
+      {% if page.book_id == 'colossians' %}{% include davenant-book-print.html %}{% else %}
       <h1 class="dv-title">{{ page.book_name }}</h1>
       <div class="dv-sub">John Davenant · 1572–1641 · Bishop of Salisbury</div>
 
@@ -108,6 +110,7 @@ layout: default
         </div>
         {% endfor %}
       </div>
+      {% endif %}
       {% endif %}
 
     </div>

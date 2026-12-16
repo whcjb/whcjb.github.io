@@ -21,7 +21,7 @@ layout: default
   - 脚注符是每页重置的 `*` / `†` / `‡`，非全书连号；定义末尾缀原书页码。
 {%- endcomment -%}
 
-<div class="container davenant-wrap{% if page.zh %} dv-zh{% endif %}" style="padding-top: 70px;">
+<div class="container davenant-wrap{% if page.zh %} dv-zh{% endif %}{% if page.book_id == 'colossians' %} dv-print{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -267,6 +267,8 @@ layout: default
   accent/vnum 必须写字面量，Jekyll 3 的 include 参数不接受变量。
   取本卷的橄榄绿 --dv-ink #556b2f / --dv-rule 一档的浅色 #8a9b6a。
 {%- endcomment -%}
+{%- comment -%} 中英页照 1831 印本版式，见 _includes/davenant-print.html {%- endcomment -%}
+{% if page.book_id == 'colossians' %}{% include davenant-print.html %}{% endif %}
 {% if page.zh %}{% include scripture-popup.html container_selector=".dv-content" accent="#556b2f" vnum="#8a9b6a" slide="down" %}{% endif %}
 
 <script>
