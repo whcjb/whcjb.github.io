@@ -282,18 +282,12 @@ AUTHORS = OrderedDict([
                  years='1862–1949', dir='vos',
                  work_cn='诗篇的末世论',
                  work_en='Eschatology of the Psalter')),
-    # 佚名：用户 2026-11-13 令以赛亚书再加一本，作者写「佚名」；目前只有书首页与 66 章占位页（只写第几章），
-    # 没有生平页（历代解经「本页收录」与选择页的生平链接都跳过 NO_BIO 里的作者）。
-    ('anon', dict(name='佚名', short='佚名', en='Anonymous',
-                  years='', dir='anon',
-                  work_cn='以赛亚书注释',
-                  work_en='')),
 ])
 
 # 没有生平页的作者：commentaries/index.html「本页收录」与 commentary-pick.html 的生平链接都跳过
-NO_BIO = {'anon', 'calvin'}   # 加尔文没有 commentaries/authors/ 生平页
+NO_BIO = {'calvin'}   # 加尔文没有 commentaries/authors/ 生平页
 # 只有占位页、还没有正文的作者：不进对比抽屉（点过去只有「第 N 章」）
-NO_COMPARE = {'anon'}
+NO_COMPARE = set()
 
 # ── 主题色 ─────────────────────────────────────────────────────
 # **按注释家一色**：同一位注释家的所有书卷共用（用户 2026-08-31 指定）。
@@ -388,8 +382,6 @@ AUTHOR_COLORS = {
     # 霍尔丹灰紫：卡片明度彩度区间内与全部既有色最小 ΔE 15.3（曼顿、费尔贝恩）；色板已挤。罗马书是合列卡片，
     # 作者色只在选择页（与贺智深蓝并排）与生平页出现。
     'haldane': ('#774e76', '#9b6899'),
-    # 佚名钢蓝：LCh (48→60, 25→30, 260°)，卡片明度彩度区间内与全部既有色最小 ΔE 16.1；只在以赛亚选择页上与亚历山大石榴石并排。
-    'anon': ('#4a769b', '#5e96c4'),
     # 博纳尔砖红：LCh (48→60, 35→40, 30°)，两端与既有各色及加尔文酒红、马太亨利金、站点 Hux 蓝
     # 最小 ΔE 16.6（CIE76）；色板已挤，与霍尔丹 15.3、霍志恒 17.2 同档。只在诗篇选择页出现。
     'bonar': ('#a95c56', '#d2776f'),
@@ -439,7 +431,7 @@ DUO_BOOKS = {}
 # 2026-11-17 博纳尔上线，诗篇三家合列。
 PICK_BOOKS = {'psalms': ('alexander', 'spurgeon', 'vos', 'bonar', 'owen', 'manton', 'bridges', 'knox', 'hildersham', 'reynolds', 'cowper', 'smith', 'taylor', 'gouge', 'pierson'), 'matthew': ('spurgeon', 'dickson', 'alexander'),
               'romans': ('hodge', 'haldane'),   # 2026-11-10 霍尔丹上线，罗马书两家合列
-              'isaiah': ('alexander', 'anon'),  # 2026-11-13 用户令以赛亚书加一本佚名注释，两家合列
+              'isaiah': ('alexander',),  # 2026-11-13 加佚名合列；12-16 用户令删佚名，留选择页（杨以赛亚书 🔒 卡片在此）
               'job': ('hutcheson', 'caryl')}    # 2026-11-24 卡里尔上线，约伯记两家合列
 # 合列卡片用书卷自己的独立色，不用任何一家的作者色（用户 2026-11-10：「专门为诗篇挑选」；同日「颜色不能太相近」）。
 # 全站作者色已占满色板，与全部颜色都 ≥25 的只剩一族艳粉，挑不出两种；改按**同区可见**比：

@@ -362,15 +362,6 @@ authors:
     work_en: "Eschatology of the Psalter"
     no_bio: false
     books: 1
-  - id: anon
-    name: "佚名"
-    short: "佚名"
-    en: "Anonymous"
-    years: ""
-    work_cn: "以赛亚书注释"
-    work_en: ""
-    no_bio: true
-    books: 1
 
 books:
   - id: genesis
@@ -545,12 +536,11 @@ books:
     testament: ot
     chapters: 66
     pick: true
-    pick_n: 2
+    pick_n: 1
     pick_c0: "#567b59"
     pick_c1: "#6d9c71"
     links:
       - {author: alexander, path: "/alexander/isaiah/zh/", url_tpl: "/alexander/isaiah/zh/__CH__/", title_cn: "以赛亚书注释", title_en: "The Earlier and Later Prophecies of Isaiah", c0: "#5f2323", c1: "#7d2f2f"}
-      - {author: anon, path: "/anon/isaiah/", url_tpl: "/anon/isaiah/__CH__/", title_cn: "以赛亚书注释", title_en: "", c0: "#4a769b", c1: "#5e96c4"}
   - id: jeremiah
     name: "耶利米书"
     en: "Jeremiah"
