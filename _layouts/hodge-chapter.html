@@ -22,7 +22,17 @@ layout: default
 {%- assign hodge_ink_dark = '#16293f' -%}
 {%- assign hodge_rule = '#cfd8e4' -%}
 
-<div class="container hodge-wrap" style="padding-top: 70px;">
+{%- comment -%}
+  哥林多后书章节页照 1862 印本、哥林多前书照 1860 印本、以弗所书照 1856 初版排（_includes/hodge-print.html），中英都套：
+  只套有分页表（_data/hodge_2cor_pages.json / hodge_1cor_pages.json）的章；节题原书大小写在 hodge_<书>_secs.json。
+{%- endcomment -%}
+{%- assign hp_ch = page.url | split: '/' | last -%}
+{%- assign hp_pages = nil -%}{%- assign hp_book = '' -%}
+{%- if page.book_id == '2corinthians' -%}{%- assign hp_pages = site.data.hodge_2cor_pages[hp_ch] -%}{%- assign hp_secs = site.data.hodge_2cor_secs[hp_ch] -%}{%- assign hp_rh = 'II. CORINTHIANS' -%}{%- assign hp_zhn = '哥林多后书' -%}
+{%- elsif page.book_id == '1corinthians' -%}{%- assign hp_pages = site.data.hodge_1cor_pages[hp_ch] -%}{%- assign hp_secs = site.data.hodge_1cor_secs[hp_ch] -%}{%- assign hp_rh = 'I. CORINTHIANS' -%}{%- assign hp_zhn = '哥林多前书' -%}
+{%- elsif page.book_id == 'ephesians' -%}{%- assign hp_pages = site.data.hodge_eph_pages[hp_ch] -%}{%- assign hp_secs = nil -%}{%- assign hp_rh = 'EPHESIANS' -%}{%- assign hp_zhn = '以弗所书' -%}{%- assign hp_book = 'eph' -%}{%- endif -%}
+
+<div class="container hodge-wrap{% if hp_pages %} hodge-print{% if hp_book == 'eph' %} hp-eph{% endif %}{% if page.zh %} hp-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -261,3 +271,4 @@ function closeHodgeVerseNav() {
   hodge_ink 是两处同值，改主题色要一起改。
 {%- endcomment -%}
 {% include scripture-popup.html container_selector=".hodge-content" accent="#1f3a5f" vnum="#2b5080" slide="down" %}
+{% if hp_pages %}{% include hodge-print.html pages=hp_pages secs=hp_secs rh=hp_rh zhname=hp_zhn ch=hp_ch book=hp_book adds=site.data.hodge_eph_kjv_add %}{% endif %}

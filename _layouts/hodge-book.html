@@ -16,7 +16,8 @@ layout: default
 {%- assign hodge_ink_dark = '#16293f' -%}
 {%- assign hodge_rule = '#cfd8e4' -%}
 
-<div class="container hodge-wrap" style="padding-top: 70px;">
+{%- assign hb_print = false -%}{%- if page.book_id == "2corinthians" or page.book_id == "1corinthians" or page.book_id == "ephesians" -%}{%- assign hb_print = true -%}{%- endif -%}
+<div class="container hodge-wrap{% if hb_print %} hodge-book-print{% if page.book_id == "ephesians" %} hb-eph{% endif %}{% if page.zh %} hb-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -44,8 +45,11 @@ layout: default
         {% else %}<a class="hodge-lang" href="{{ site.baseurl }}{{ page.zh_index | default: zh_fallback }}">中文版 &rarr;</a>{% endif %}
       </div>
 
+      {%- comment -%} 哥林多后书（1862）、前书（1860）、以弗所书（1856）首页照印本：书名页 + 点线目录（_includes/hodge-book-print.html），不出页题与按钮格子 {%- endcomment -%}
+      {% unless hb_print %}
       <h1 class="hodge-title">{{ page.book_name }}</h1>
       <div class="hodge-sub">Charles Hodge · 1797–1878 · Princeton</div>
+      {% endunless %}
 
       {%- assign zh_seg = '' -%}{% if page.zh %}{% assign zh_seg = 'zh/' %}{% endif %}
 
@@ -63,6 +67,7 @@ layout: default
       {%- comment -%} 已生成的中文页清单，用来决定中文版里哪些章可点 {%- endcomment -%}
       {%- assign zh_pages = site.pages | where_exp: "p", "p.path contains 'hodge/'" | map: "path" | join: "," -%}
 
+      {% if hb_print %}{% include hodge-book-print.html %}{% else %}
       {% if page.has_preface %}
       {%- assign kp = 'hodge/' | append: page.book_id | append: '/zh/preface.md' -%}
       {%- assign pre_zh = false -%}
@@ -93,6 +98,7 @@ layout: default
         {% endif %}
         {% endfor %}
       </div>
+      {% endif %}
 
     </div>
   </div>

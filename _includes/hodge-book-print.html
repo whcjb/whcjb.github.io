@@ -1,0 +1,187 @@
+{%- comment -%}
+  贺智《哥林多后书注释》（1862）、《哥林多前书注释》（1860）中英首页照印本。哥前书名页照 hodge_1cor_1860.pdf 第 8 页，
+    与哥后同一家 Carter、同一副版式，未读影像，行位行宽全由 OCR 词框量（300dpi，栏 1065px = 26.6em）。下面是哥后的原始说明：
+  贺智《哥林多后书注释》中英首页照 1862 印本（2026-12-16，配合 _includes/hodge-print.html 的章节页）。
+  页头换成书名页：照 hodge_2cor_1862.pdf 第 4 页（已读，别再读）排，各行位置、字号、行宽都由 OCR 词框量得
+    （200dpi；正文栏宽 ≈ 704px = 26.6em，与章节页同一栏），data-w 是该行在原书里的宽度（em），JS 按它调字距撑满；
+    主书名一行原书用窄体，JS 改用 scaleX 压到原宽。书名页地址 530 BROADWAY（OCR 误作 580）。中文页同位置排中译，不撑宽。
+  下面的按钮格子改成点线目录：原书本无目录，这是仿印本体例的导航——章题 + 原书提要（各章 md 章题之后、首个粗体节题之前的文字）+ 原书起页
+    （_data/hodge_2cor_pages.json 每章第一项；导论是哥林多前书 1860 本的 iii 起，见 hodge-print.html 说明）。中英同号。
+  以弗所书（1856 初版，.hb-eph）：书名页照 hodge_ephesians_1856.pdf 第 7 页 OCR 量（300dpi，栏 1022px = 23.85em；只读过社址那一小条：
+    原书「BROADWAY.」前没有门牌号）。COMMENTARY / ON THE / EPISTLE TO THE EPHESIANS. / BY / CHARLES HODGE, D. D., / PROFESSOR … /
+    NEW YORK: / ROBERT CARTER AND BROTHERS, / BROADWAY. / 1856.。中文「保罗达以弗所人书／之／注释」。
+    目录：以弗所 md 的章题没有 title-block-h2，取首个居中段之后到下一个 <p 之前的提要；英文提要照章首排粗小型大写。导论原书 v 起。
+{%- endcomment -%}
+{%- assign hb_eph = false -%}
+{%- if page.book_id == '1corinthians' -%}{%- assign hb_pages = site.data.hodge_1cor_pages -%}{%- assign hb_1 = true -%}
+{%- elsif page.book_id == 'ephesians' -%}{%- assign hb_pages = site.data.hodge_eph_pages -%}{%- assign hb_1 = false -%}{%- assign hb_eph = true -%}
+{%- else -%}{%- assign hb_pages = site.data.hodge_2cor_pages -%}{%- assign hb_1 = false -%}{%- endif -%}
+{%- assign hb_dir = 'hodge/' | append: page.book_id | append: '/' -%}{%- if page.zh -%}{%- assign hb_dir = hb_dir | append: 'zh/' -%}{%- endif -%}
+<div class="hb-tp" lang="{% if page.zh %}zh{% else %}en{% endif %}">
+{%- if hb_eph and page.zh %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:1.75em">保罗达以弗所人书</div>
+  <div class="hb-l" style="top:calc(6.7 * var(--hb-fs));font-size:.62em">之</div>
+  <div class="hb-l" style="top:calc(12.35 * var(--hb-fs));font-size:2.1em;letter-spacing:.9em;text-indent:.9em">注释</div>
+  <div class="hb-l" style="top:calc(20.9 * var(--hb-fs));font-size:.62em;letter-spacing:.5em;text-indent:.5em">著者</div>
+  <div class="hb-l" style="top:calc(22.48 * var(--hb-fs));font-size:1.13em">查尔斯·贺智　神学博士</div>
+  <div class="hb-l" style="top:calc(24.4 * var(--hb-fs));font-size:.62em;letter-spacing:.15em">新泽西州普林斯顿神学院教授</div>
+  <div class="hb-l" style="top:calc(34.57 * var(--hb-fs));font-size:1.07em;letter-spacing:.3em;text-indent:.3em">纽约</div>
+  <div class="hb-l" style="top:calc(35.9 * var(--hb-fs));font-size:1.03em;letter-spacing:.2em">罗伯特·卡特兄弟公司</div>
+  <div class="hb-l" style="top:calc(37.2 * var(--hb-fs));font-size:.7em;letter-spacing:.2em">百老汇</div>
+  <div class="hb-l" style="top:calc(38.3 * var(--hb-fs));font-size:.92em">一八五六年</div>
+{%- elsif hb_eph %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:2.5em" data-w="14.26">COMMENTARY</div>
+  <div class="hb-l" style="top:calc(6.91 * var(--hb-fs));font-size:.6em" data-w="2.45">ON THE</div>
+  <div class="hb-l hb-cond" style="top:calc(12.35 * var(--hb-fs));font-size:2em" data-w="23.85">EPISTLE TO THE EPHESIANS.</div>
+  <div class="hb-l hb-by" style="top:calc(20.89 * var(--hb-fs));font-size:.6em">BY</div>
+  <div class="hb-l" style="top:calc(22.48 * var(--hb-fs));font-size:1.37em" data-w="12.88">CHARLES HODGE, D. D.,</div>
+  <div class="hb-l" style="top:calc(24.11 * var(--hb-fs));font-size:.53em" data-w="17.15">PROFESSOR IN THE THEOLOGICAL SEMINARY, PRINCETON, N. J.</div>
+  <div class="hb-l" style="top:calc(34.57 * var(--hb-fs));font-size:1.07em" data-w="6.21">NEW YORK:</div>
+  <div class="hb-l hb-bold" style="top:calc(35.9 * var(--hb-fs));font-size:1.03em" data-w="22.64">ROBERT CARTER AND BROTHERS,</div>
+  <div class="hb-l" style="top:calc(37.04 * var(--hb-fs));font-size:.7em" data-w="4.2">BROADWAY.</div>
+  <div class="hb-l" style="top:calc(38.02 * var(--hb-fs));font-size:1em" data-w="1.91">1856.</div>
+{%- elsif hb_1 and page.zh %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:1.75em">保罗达哥林多人前书</div>
+  <div class="hb-l" style="top:calc(6.9 * var(--hb-fs));font-size:.62em">之</div>
+  <div class="hb-l" style="top:calc(12.75 * var(--hb-fs));font-size:2.1em;letter-spacing:.9em;text-indent:.9em">释义</div>
+  <div class="hb-l" style="top:calc(22.25 * var(--hb-fs));font-size:.62em;letter-spacing:.5em;text-indent:.5em">著者</div>
+  <div class="hb-l" style="top:calc(24.6 * var(--hb-fs));font-size:1.13em">查尔斯·贺智　神学博士</div>
+  <div class="hb-l" style="top:calc(26.85 * var(--hb-fs));font-size:.62em;letter-spacing:.15em">新泽西州普林斯顿神学院教授</div>
+  <div class="hb-l" style="top:calc(37.9 * var(--hb-fs));font-size:1.13em;letter-spacing:.3em;text-indent:.3em">纽约</div>
+  <div class="hb-l" style="top:calc(39.55 * var(--hb-fs));font-size:1.08em;letter-spacing:.2em">罗伯特·卡特兄弟公司</div>
+  <div class="hb-l" style="top:calc(41.15 * var(--hb-fs));font-size:.75em;letter-spacing:.2em">百老汇五三〇号</div>
+  <div class="hb-l" style="top:calc(42.65 * var(--hb-fs));font-size:.92em">一八六〇年</div>
+{%- elsif hb_1 %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:2.1em" data-w="16.3">AN EXPOSITION</div>
+  <div class="hb-l" style="top:calc(6.98 * var(--hb-fs));font-size:.59em" data-w="2.73">OF THE</div>
+  <div class="hb-l hb-cond" style="top:calc(12.8 * var(--hb-fs));font-size:1.62em" data-w="26.4">FIRST EPISTLE TO THE CORINTHIANS.</div>
+  <div class="hb-l hb-by" style="top:calc(22.3 * var(--hb-fs));font-size:.6em">BY</div>
+  <div class="hb-l" style="top:calc(24.7 * var(--hb-fs));font-size:1.13em" data-w="13.8">CHARLES HODGE, D.D.,</div>
+  <div class="hb-l hb-sc" style="top:calc(26.9 * var(--hb-fs));font-size:.68em" data-w="19.5">Professor in the Theological Seminary, Princeton, N. J.</div>
+  <div class="hb-l" style="top:calc(37.95 * var(--hb-fs));font-size:1.13em" data-w="7.1">NEW YORK:</div>
+  <div class="hb-l" style="top:calc(39.6 * var(--hb-fs));font-size:1.08em" data-w="21.25">ROBERT CARTER &amp; BROTHERS,</div>
+  <div class="hb-l" style="top:calc(41.2 * var(--hb-fs));font-size:.75em" data-w="8.8">530 BROADWAY.</div>
+  <div class="hb-l" style="top:calc(42.7 * var(--hb-fs));font-size:.92em" data-w="2.1">1860.</div>
+{%- elsif page.zh %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:1.75em">保罗达哥林多人后书</div>
+  <div class="hb-l" style="top:calc(7.25 * var(--hb-fs));font-size:.62em">之</div>
+  <div class="hb-l" style="top:calc(13.2 * var(--hb-fs));font-size:2.1em;letter-spacing:.9em;text-indent:.9em">释义</div>
+  <div class="hb-l" style="top:calc(23.05 * var(--hb-fs));font-size:.62em;letter-spacing:.5em;text-indent:.5em">著者</div>
+  <div class="hb-l" style="top:calc(25.15 * var(--hb-fs));font-size:1.13em">查尔斯·贺智　神学博士</div>
+  <div class="hb-l" style="top:calc(27.2 * var(--hb-fs));font-size:.62em;letter-spacing:.15em">新泽西州普林斯顿神学院教授</div>
+  <div class="hb-l" style="top:calc(38.5 * var(--hb-fs));font-size:1.13em;letter-spacing:.3em;text-indent:.3em">纽约</div>
+  <div class="hb-l" style="top:calc(39.95 * var(--hb-fs));font-size:1.08em;letter-spacing:.2em">罗伯特·卡特兄弟公司</div>
+  <div class="hb-l" style="top:calc(41.4 * var(--hb-fs));font-size:.75em;letter-spacing:.2em">百老汇五三〇号</div>
+  <div class="hb-l" style="top:calc(42.65 * var(--hb-fs));font-size:.92em">一八六二年</div>
+{%- else %}
+  <div class="hb-l" style="top:calc(0 * var(--hb-fs));font-size:2.16em" data-w="16.2">AN EXPOSITION</div>
+  <div class="hb-l" style="top:calc(7.35 * var(--hb-fs));font-size:.59em" data-w="2.64">OF THE</div>
+  <div class="hb-l hb-cond" style="top:calc(13.25 * var(--hb-fs));font-size:1.62em" data-w="26.4">SECOND EPISTLE TO THE CORINTHIANS.</div>
+  <div class="hb-l hb-by" style="top:calc(23.15 * var(--hb-fs));font-size:.6em">BY</div>
+  <div class="hb-l" style="top:calc(25.35 * var(--hb-fs));font-size:1.13em" data-w="13.2">CHARLES HODGE, D.D.,</div>
+  <div class="hb-l hb-sc" style="top:calc(27.4 * var(--hb-fs));font-size:.68em" data-w="18.8">Professor in the Theological Seminary, Princeton, N. J.</div>
+  <div class="hb-l" style="top:calc(38.6 * var(--hb-fs));font-size:1.13em" data-w="7.1">NEW YORK:</div>
+  <div class="hb-l" style="top:calc(40.05 * var(--hb-fs));font-size:1.08em" data-w="21.3">ROBERT CARTER &amp; BROTHERS,</div>
+  <div class="hb-l" style="top:calc(41.6 * var(--hb-fs));font-size:.75em" data-w="9.4">530 BROADWAY.</div>
+  <div class="hb-l" style="top:calc(42.85 * var(--hb-fs));font-size:.92em" data-w="2.1">1862.</div>
+{%- endif %}
+</div>
+
+<svg class="hb-orn" viewBox="0 0 106 10" aria-hidden="true"><path d="M0 5H42M64 5H106" stroke="currentColor" stroke-width=".9"/><path d="M46.5 2.2L49.1 5L46.5 7.8L43.9 5Z" fill="currentColor"/><path d="M53 2.2L55.6 5L53 7.8L50.4 5Z" fill="currentColor"/><path d="M59.5 2.2L62.1 5L59.5 7.8L56.9 5Z" fill="currentColor"/></svg>
+<div class="hb-toc-h">{% if page.zh %}目　录{% else %}CONTENTS.{% endif %}</div>
+<ul class="hb-toc">
+{%- if page.has_preface %}
+  {%- assign hb_k = hb_dir | append: 'preface.md' -%}{%- assign hb_pg = site.pages | where: "path", hb_k | first -%}
+  {%- if hb_pg %}
+  <li><a href="{{ site.baseurl }}/{{ hb_dir }}preface/"><span class="hb-no">{% if page.zh %}导论{% else %}INTRODUCTION.{% endif %}</span><span class="hb-dots"></span><span class="hb-p">{{ hb_pages.preface[0].p }}</span></a></li>
+  {%- endif %}
+{%- endif %}
+{%- for n in (1..page.chapters) %}
+  {%- assign hb_k = hb_dir | append: n | append: '.md' -%}{%- assign hb_pg = site.pages | where: "path", hb_k | first -%}
+  {%- assign hb_key = n | append: '' -%}
+  {%- if hb_pg %}
+  {%- if hb_eph -%}
+  {%- comment -%} 以弗所：章题是首个居中段（无 title-block-h2），提要在其后、下一个 <p 之前 {%- endcomment -%}
+  {%- assign hb_rom = 'I,II,III,IV,V,VI' | split: ',' -%}{%- assign hb_i = n | minus: 1 -%}
+  {%- assign hb_head = hb_pg.content | split: '</p>' | first -%}
+  {%- if page.zh -%}{%- assign hb_lab = hb_head | strip_html | remove: '*' | strip -%}{%- else -%}{%- assign hb_lab = 'CHAPTER ' | append: hb_rom[hb_i] | append: '.' -%}{%- endif -%}
+  {%- assign hb_arg = hb_pg.content | remove_first: hb_head | remove_first: '</p>' | split: '<p' | first | split: '<!--' | first | strip_html | normalize_whitespace | strip -%}
+  {%- else -%}
+  {%- assign hb_tb = hb_pg.content | split: 'title-block-h2' -%}
+  {%- assign hb_lab = hb_tb[1] | split: '</p>' | first | prepend: '<p ' | strip_html | strip -%}
+  {%- comment -%} 提要 = 章题之后、第一个粗体节题之前的全部文字（6、11 章 md 里排成居中段，8、12 章分成两段） {%- endcomment -%}
+  {%- assign hb_head = hb_tb[1] | split: '</p>' | first -%}
+  {%- assign hb_arg = hb_tb[1] | remove_first: hb_head | remove_first: '</p>' | split: '**' | first | split: '<strong>' | first | split: '<!--' | first | strip_html | normalize_whitespace | strip -%}
+  {%- endif -%}
+  {%- if page.zh -%}{%- assign hb_arg = hb_arg | replace: '。 ', '。' -%}{%- endif -%}
+  <li><a href="{{ site.baseurl }}/{{ hb_dir }}{{ n }}/"><span class="hb-no">{{ hb_lab }}</span><span class="hb-dots"></span><span class="hb-p">{{ hb_pages[hb_key][0].p }}</span></a>
+    {%- if hb_arg != '' %}<p class="hb-arg">{{ hb_arg }}</p>{% endif %}</li>
+  {%- else %}
+  <li class="hb-pending"><span class="hb-no">{% if page.zh %}第 {{ n }} 章（尚未翻译）{% else %}CHAPTER {{ n }}.{% endif %}</span></li>
+  {%- endif %}
+{%- endfor %}
+</ul>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.hodge-book-print { --hb-ink: #1c1b19; --hb-fs: clamp(13px, calc((100vw - 34px) / 26.6), 20px); }
+.hodge-book-print .hb-tp, .hodge-book-print .hb-toc, .hodge-book-print .hb-toc-h {
+  font-family: "Old Standard TT", "GFS Didot", "Times New Roman", serif; font-size: var(--hb-fs); color: var(--hb-ink); }
+.hodge-book-print [lang="zh"], .hodge-book-print.hb-zh .hb-toc, .hodge-book-print.hb-zh .hb-toc-h {
+  font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+/* 书名页：各行绝对定位，top 是该行大写字顶距首行字顶（原书 OCR 量，以栏的基准字号 --hb-fs 计，不能用 em——em 会跟着该行字号变） */
+.hodge-book-print .hb-tp { position: relative; width: 26.6em; max-width: 100%; height: 44.4em; margin: 2.2em auto 0; }
+.hodge-book-print .hb-l { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; line-height: 1; margin-top: -.2em; }
+.hodge-book-print .hb-cond { transform-origin: 50% 50%; }
+.hodge-book-print .hb-by { font-size: .6em; letter-spacing: .02em; }
+.hodge-book-print .hb-sc { font-variant: small-caps; }
+/* 目录 */
+.hodge-book-print .hb-orn { display: block; width: 5.9em; height: .55em; margin: 3.4em auto 2em; color: var(--hb-ink); font-size: var(--hb-fs); }
+.hodge-book-print .hb-toc-h { text-align: center; font-size: calc(var(--hb-fs) * 1.2); letter-spacing: .1em; margin: 0 0 1.4em; }
+.hodge-book-print .hb-toc { list-style: none; margin: 0 auto 3em; padding: 0; max-width: 26.6em; line-height: 1.35; }
+.hodge-book-print .hb-toc li { margin: 0 0 .75em; }
+.hodge-book-print .hb-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.hodge-book-print .hb-toc a:hover { color: #1f3a5f; }
+.hodge-book-print .hb-toc a:hover .hb-no { text-decoration: underline; }
+.hodge-book-print .hb-no { white-space: nowrap; letter-spacing: .05em; }
+.hodge-book-print .hb-dots { flex: 1; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); min-width: 1.5em; }
+.hodge-book-print .hb-p { white-space: nowrap; min-width: 1.8em; text-align: right; }
+/* 提要：照章节页章首提要，小一号悬挂缩进 */
+.hodge-book-print .hb-arg { font-size: .79em; line-height: 1.15; margin: .25em 2.4em 0 0; padding-left: 1.38em; text-indent: -1.38em; text-align: justify; color: #4a4741; }
+.hodge-book-print .hb-pending { color: #a8b2bd; }
+/* 以弗所 1856 本：栏 23.85em；社名粗体宽字距；提要照章首粗小型大写 */
+.hodge-book-print.hb-eph { --hb-fs: clamp(13px, calc((100vw - 34px) / 23.85), 20px); }
+.hodge-book-print.hb-eph .hb-tp { width: 23.85em; height: 39.6em; }
+.hodge-book-print.hb-eph .hb-toc { max-width: 23.85em; }
+.hodge-book-print .hb-bold { font-weight: 700; }
+.hodge-book-print.hb-eph:not(.hb-zh) .hb-arg { text-transform: lowercase; font-variant: small-caps; font-weight: 700; font-size: .71em; line-height: 1.4; padding-left: 1.65em; text-indent: -1.65em; }
+.hodge-book-print.hb-zh .hb-toc { line-height: 1.6; }
+.hodge-book-print.hb-zh .hb-arg { line-height: 1.55; padding-left: 0; text-indent: 0; }
+.hodge-book-print.hb-zh .hb-no { letter-spacing: .15em; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var tp = document.querySelector('.hodge-book-print .hb-tp');
+  if (!tp) return;
+  // 按原书行宽调字距（主书名窄体一行改用 scaleX）；字体载入后再量一次
+  function fit() {
+    var em = parseFloat(getComputedStyle(tp).fontSize), box = tp.clientWidth;
+    tp.querySelectorAll('.hb-l[data-w]').forEach(function (el) {
+      var target = Math.min(parseFloat(el.dataset.w) * em, box);
+      el.style.letterSpacing = ''; el.style.textIndent = ''; el.style.transform = '';
+      var r = document.createRange(); r.selectNodeContents(el);
+      var w = r.getBoundingClientRect().width, n = el.textContent.length;
+      if (el.classList.contains('hb-cond')) { el.style.transform = 'scaleX(' + (target / w).toFixed(4) + ')'; return; }
+      if (n > 1 && w < target) {
+        var ls = (target - w) / (n - 1);
+        el.style.letterSpacing = ls + 'px'; el.style.textIndent = ls + 'px';  // 末字后也有字距，用首行缩进抵掉保持居中
+      } else if (w > target) el.style.transform = 'scaleX(' + (target / w).toFixed(4) + ')';
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+});
+</script>
