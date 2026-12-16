@@ -165,3 +165,8 @@ murray_raw/lock_salt.txt
 young_raw/
 young/
 _layouts/young-chapter.html
+
+# 罗伯森《诗篇的脉络》：版权期内（P&R 2015，作者在世），只在本地
+robertson_raw/
+robertson/
+_layouts/robertson-chapter.html
