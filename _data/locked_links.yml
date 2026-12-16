@@ -2,3 +2,9 @@
 # 慕理罗马书：版权期内（Eerdmans 1959/1965），2026-12-15 用户定加访问码上站
 romans:
   - {name: "慕理", en: "John Murray", path: "/murray-lock/romans/zh/", title_cn: "罗马书注释", title_en: "The Epistle to the Romans (NICNT)", c0: "#34495e", c1: "#4f6d8a"}
+# 杨以赛亚书三卷：版权期内（Eerdmans 1965–1972），2026-12-16 用户定照慕理加访问码上站（共用一个码）
+isaiah:
+  - {name: "杨", en: "Edward J. Young", path: "/young-lock/isaiah/", title_cn: "以赛亚书注释（三卷·英文）", title_en: "The Book of Isaiah (NICOT)", c0: "#4a3d28", c1: "#6b5a3e"}
+# 罗伯森《诗篇的脉络》：版权期内（P&R 2015），2026-12-16 用户定加访问码上站（共用一个码）
+psalms:
+  - {name: "罗伯森", en: "O. Palmer Robertson", path: "/robertson-lock/psalms/zh/", title_cn: "诗篇的脉络", title_en: "The Flow of the Psalms", c0: "#2f4a5a", c1: "#4d6b7d"}
