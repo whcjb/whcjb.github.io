@@ -211,7 +211,11 @@ def stray_english(zh: str, en: str):
         w0 = m.group(0)
         core = w0.strip("'’")      # 编码的 aleph 是撇号，原文常与下一词粘连（53#33 `ny'is`）
         # 编码字母里也有 a/e/o/u（54#34 `tmu`、`hajx`、`ywob`），不能按元音分；按「不是英语词」分（词典 + 去词尾）
-        if core and core.islower() and len(core) <= 8 and not is_english(core) \
+        # 首字母大写的希伯来词转写也照此放行（卡里尔约伯记 1-1#33 `the sonne of Ish`，2026-12-16 三次被拦）；
+        # 但系统提示里明定了译名的旧拼法人名（`Iob→约伯`、`Vz=乌斯`）不放，那是真漏译
+        if core and len(core) <= 8 and (core.islower() or (core[:1].isupper() and core[1:].islower()
+                                                           and not re.search(r'(?<![A-Za-z])' + re.escape(core) + r'\s*[→=/]', SYSTEM))) \
+                and not is_english(core.lower()) \
                 and re.search(r'(?<![A-Za-z])' + re.escape(core) + r"(?=['’]|[^A-Za-z]|$)", en):
             continue
         # 原文里逐字原样的特殊写法照录（司布真 32#66 奥古斯丁 `PEC-CA-VI` 按音节拆写的 peccavi）：限带连字符或全大写、
