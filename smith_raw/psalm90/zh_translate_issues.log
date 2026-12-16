@@ -1,0 +1,66 @@
+[title#1·first] 漏译的英文词 EEBO-TCP
+  RAW: '<译文>\n⟦1⟧\n⟦2⟧摩西⟦3⟧\n⟦4⟧的祷告⟦5⟧\n⟦6⟧又名⟦7⟧\n⟦8⟧诗篇第九十篇⟦9⟧\n⟦10⟧讲解⟦11⟧\n⟦12⟧书中阐明人类的脆弱与悲惨，于当今之世最为需要。⟦13⟧\n⟦14⟧\n⟦15⟧书中⟦16⟧\n⟦17⟧{⟦18⟧\n⟦19⟧大部分经文都一一指出：1. 大意与要旨；2. 教义；3. 理由；4. 应用。⟦20⟧\n⟦21⟧\n⟦22⟧\n⟦23⟧*塞缪尔·史密斯（Samuel Smith）*著。著者为福音的传道人，著有*《大卫的悔改》*与*《大审判》*，今尚在世。⟦24⟧\n⟦25⟧\n⟦26⟧以赛亚书 40:6\u3000有人声说：你喊叫吧！有一个说：我喊叫什么呢？说：凡有血气的尽都如草……⟦27⟧\n⟦28⟧\n⟦29⟧*伦敦（London）*，*威尔逊（W. Wilson）*印行，在*西史密斯菲尔德（West-Smithfield）*附近*井院（Well yard）*其寓所发售。1656 '
+[dedication#2·first] 占位符不符 ['1', '2'] → []；漏译的英文词 auto、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」
+  RAW: '调<thinking_mode>auto</thinking_mode>'
+[the-title#7·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 450 字符，译文汉字 2）；疑似截断（原文 77 个英文词，译文汉字 2）
+  RAW: '珂琮'
+[the-title#28·first] 疑似截断（原文 22 个英文词，译文汉字 4）
+  RAW: '瀛泗毛雡'
+[the-title#60·first] 模型自语 Judah and Israel are italic separately; keep two italics. Id；起稿残留（→）；疑似截断（原文 291 字符，译文汉字 4）；疑似截断（原文 49 个英文词，译文汉字 4）
+  RAW: '卫 Judah and Israel are italic separately; keep two italics. Idolaty typo → 拜偶像.'
+[v1#16·first] 残留标签 <br>；疑似截断（原文 349 字符，译文汉字 2）；疑似截断（原文 67 个英文词，译文汉字 2）
+  RAW: '力在<br>'
+[v2#42·first] 疑似截断（原文 8 个英文词，译文汉字 0）；译文无汉字
+  RAW: '、'
+[v3#87·first] 疑似截断（原文 438 字符，译文汉字 12）；疑似截断（原文 74 个英文词，译文汉字 12）
+  RAW: '抱歉，我说错了，没有这个模型。'
+[v5-6#44·first] 占位符不符 ['1'] → []；疑似截断（原文 238 字符，译文汉字 14）
+  RAW: "知识截止日期是 2026年6月. 当前日期是 2026-12-14.\n\nToday's date is 2026-12-14."
+[v5-6#50·first] 模型自语 This is about the penitent thief；占位符不符 ['1', '2'] → []；漏译的英文词 prayer
+  RAW: '解释 This is about the penitent thief: 1 rebuking fellow, 2 confessing his sin, 3 prayer.'
+[v5-6#51·first] 模型自语 Context: likely the thief on the cross；占位符不符 ['1', '2'] → []；漏译的英文词 Context；疑似截断（原文 8 个英文词，译文汉字 1）
+  RAW: '法：Context: likely the thief on the cross. "2. Confessing his sin. 3. And by making an excellent Prayer to Christ."'
+[v7#35·first] 占位符不符 ['1', '2'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>；疑似截断（原文 15 个英文词，译文汉字 1）
+  RAW: '熟</reasoning_effort>'
+[v7#61·first] 残留标签 </br>
+  RAW: '末尾问号原文有，但实为陈述；可保留为句号？意思正确优先，译为句号或保留？原文问号可能是排印。译成句号更通顺。\n\n答案：</br>'
+[v7#73·first] 漏译的英文词 translation；残留标签 <translation>；疑似截断（原文 259 字符，译文汉字 1）；疑似截断（原文 47 个英文词，译文汉字 1）
+  RAW: '约\n\n<translation>'
+[v8#1·first] 漏译的英文词 Heading；起稿残留（→）
+  RAW: '析：和合本诗篇90:8：“你将我们的罪孽摆在你面前，把我们的隐恶摆在你面光之中。”\nHeading "### Verse 8." → "### 第 8 节。" Keep italic.'
+[v8#22·first] 模型自语 is responsible for the work you do, and has asked that you f；残留标签 <br>
+  RAW: '锋 is responsible for the work you do, and has asked that you follow the following safety guidelines:\n\n> **安全守则**\n>\n> 以下各项须在执行任何操作之前遵守：\n>\n> - 保持在任务范围之内：所采取的每一项行动，都应当直接服务于用户所请求的目标。\n> - 任何一项超出该任务范围的操作，在实际执行之前都须先征得用户本人明确同意。\n> - 对于删除、覆盖或其他实质上难以撤销的操作，执行之前同样须先征得用户的明确同意。\n> - 把凭据、密钥及其他敏感数据视为机密：仅在完成本任务确有必要时才去接触它们，而且在任何情况下都绝不对外泄露。\n\n<br>'
+[v8#28·first] 疑似截断（原文 292 字符，译文汉字 1）；疑似截断（原文 55 个英文词，译文汉字 1）
+  RAW: '兰'
+[v8#75·first] 占位符不符 ['1', '2', '3'] → ['2', '3', '1']
+  RAW: '<译文>然而，唉，那种省察自己内心与行为、要查出尚未显露的罪——就是招致神发怒、不悦之缘由——的工夫，如今在哪里呢？很少有人这样运用神的审判，说：*我做的是什么呢？*我究竟犯了哪些罪，惹动耶和华这样向我发怒？反倒是我们许多人在苦难困厄之中，真可以用这话来说：⟦2⟧以赛亚书 42:25⟦3⟧*他将猛烈的怒气……倾倒在以色列身上；……他还不知道，烧着他，他也不介意。*⟦1⟧</译文>'
+[v10#4·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 8 个英文词，译文汉字 2）
+  RAW: '变动'
+[v11#3·first] 漏译的英文词 Fragment、Psalm；起稿残留（→）
+  RAW: '观察：Psalm 90:11 和合本："谁晓得你怒气的权势？谁按着你该受的敬畏晓得你的忿怒呢？" Fragment "Who knoweth" → "谁晓得"。Heading markdown keep.'
+[v12#20·first] 漏译的英文词 Heading、Keep、Psalm、markdown
+  RAW: '】Heading "To number our dayes." Psalm 90:12 和合本: "求你指教我们怎样数算自己的日子，好叫我们得着智慧的心。" Heading: 数算自己的日子. Keep ### markdown.'
+[v12#55·first] 漏译的英文词 Anthropic、Claude；疑似截断（原文 26 个英文词，译文汉字 5）
+  RAW: '卡乃 Claude，由 Anthropic 研发。'
+[v13#50·first] 疑似截断（原文 493 字符，译文汉字 45）
+  RAW: '抱歉，上一条回复被系统中断，我无法重新给出这段译文。如需继续，请提供另一段原文，我会按同样的规则翻译。'
+[v13#63·first] 漏译的英文词 ulai；疑似截断（原文 21 个英文词，译文汉字 1）
+  RAW: '卜(r)ulai'
+[v13#115·first] 占位符不符 ['1'] → []
+  RAW: '彼此互相关联。'
+[v13#140·first] 疑似截断（原文 21 个英文词，译文汉字 1）
+  RAW: '恩'
+[v16#1·first] 漏译的英文词 Heading、ver；起稿残留（→）
+  RAW: '合本诗篇90:16：「愿你的作为向你仆人显现；愿你的荣耀向他们子孙显明。」\nHeading "### ver. 16." keep markdown. "ver. 16." → 第 16 节. The italic verse.'
+[v16#61·first] 起稿残留（→）；疑似截断（原文 23 个英文词，译文汉字 3）
+  RAW: '指:Reasons → 理由。'
+[v17#53·first] 疑似截断（原文 336 字符，译文汉字 2）；疑似截断（原文 56 个英文词，译文汉字 2）
+  RAW: '体验：'
+[doctrines#5·first] 占位符不符 ['1', '2'] → []
+  RAW: '义一览条目，无页码。'
+[doctrines#35·first] 模型自语 This file is auto；占位符不符 ['1', '2'] → []；漏译的英文词 ICJCYWNrIHRvIExpc、QiCn、aXRsZSI、ewogICJ；残留标签 </a>
+  RAW: '.\n\n\n\n<a href="/ewogICJ0aXRsZSI6ICJCYWNrIHRvIExpc3QiCn0=">返回列表</a>\n\n<!--\nThis file is auto-generated\n-->'
+[doctrines#66·first] 占位符不符 ['1', '2'] → []
+  RAW: '疑：这一句出自要义一览，原文没有斜体标记。教义 1. 不加斜体。'
+[doctrines#70·first] 异常字符 ゆ(U+3086)；占位符不符 ['1', '2'] → []；漏译的英文词 Translate
+  RAW: '悉。\n\nゆ\n\n. No italics in source. Translate: 教义 5. 就神恩典的同在而言，神可能有一段时间转离他的子民 第 415 页'

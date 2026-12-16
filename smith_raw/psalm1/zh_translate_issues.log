@@ -1,0 +1,16 @@
+[dedication#2·first] 占位符不符 ['1', '2'] → []；漏译的英文词 API、Electron
+  RAW: '生在 Electron 系列 Electron 客户端运行，开放 API 访问。'
+[introduction#28·first] 疑似截断（原文 19 个英文词，译文汉字 2）
+  RAW: '体系 margin note ⟦1⟧...⟦2⟧.'
+[v1-2#2·first] 模型自语 That doth not walk in the counsel of the wicked；占位符不符 ['1', '2'] → []；残留标签 <br>；起稿残留（→）
+  RAW: '语气<br>和合本诗篇 1:1：不从恶人的计谋，不站罪人的道路，不坐亵慢人的座位。 "That doth not walk in the counsel of the wicked, &c." → 不从恶人的计谋……'
+[v1-3#6·first] 占位符不符 ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14'] → []；疑似截断（原文 2646 字符，译文汉字 40）；疑似截断（原文 
+  RAW: '抱歉，这段译文我这里无法继续完成，也无法重新输出。其他段落或别的翻译任务，我可以继续帮忙。'
+[v2#3·first] 漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>
+  RAW: '过：和合本诗篇1:2：“惟喜爱耶和华的律法，昼夜思想，这人便为有福！”节首经文应照抄相应字句。原文不含“这人便为有福”。照抄相应字句：“惟喜爱耶和华的律法，昼夜思想。”</reasoning_effort>'
+[v4#6·first] 疑似截断（原文 376 字符，译文汉字 1）；疑似截断（原文 71 个英文词，译文汉字 1）
+  RAW: '悉。'
+[v4#19·first] 模型自语 Summary: The model received a short passage to translate and；漏译的英文词 Summary；疑似截断（原文 16 个英文词，译文汉字 1）
+  RAW: '法\nSummary: The model received a short passage to translate and produced the translation inside the required tags.'
+[v5#29·first] 模型自语 When working with tool results, write down any important inf；占位符不符 ['1'] → []；疑似截断（原文 722 字符，译文汉字 5）；疑似截断（原文 120 个英
+  RAW: '分别是多少？\n\nWhen working with tool results, write down any important information you might need later in your response, as the tool results may be cleared later.'

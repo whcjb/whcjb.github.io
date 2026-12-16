@@ -1,0 +1,30 @@
+[to-the-reader#3·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 7 个英文词，译文汉字 1）
+  RAW: '义'
+[the-psalm#3·first] 漏译的英文词 Hmm、Simpler、fine；模型自语「Hmm」
+  RAW: '析：和合本诗51:1："神啊，求你按你的慈爱怜恤我，按你丰盛的慈悲涂抹我的过犯。"斜体 "*1 HAVE*" — 斜体包住"1 HAVE"。中文对应：*1* ？规则：不要只包数字。可以包"1 神啊"? Hmm. 斜体对应"1 HAVE"即节号加首词。中文可写"*1 神啊*，求你……"。But HAVE corresponds to 求你…怜恤. Simpler: "*1 神啊*，求你按你的慈爱怜恤我" fine.'
+[doctrines#17·first] 占位符不符 ['1', '2', '3'] → []；漏译的英文词 effort、reasoning；残留标签 </reasoning_effort>；疑似截断（原文 8 个英文词，译文汉字 1）
+  RAW: '得</reasoning_effort>'
+[doctrines#98·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 10 个英文词，译文汉字 1）
+  RAW: '法 ok'
+[doctrines#100·first] 占位符不符 ['1', '2'] → []
+  RAW: '节目，第 14 节。'
+[doctrines#117·first] 占位符不符 ['1', '2'] → []；疑似截断（原文 8 个英文词，译文汉字 2）
+  RAW: '采用'
+[doctrines#132·first] 占位符不符 ['1', '2'] → []
+  RAW: '而去'
+[v3#38·first] 模型自语 Keep as is. The quote: per rule；占位符不符 ['1', '2'] → []；漏译的英文词 Just、Rule、Tim、Translate、actually；起稿残留（→）
+  RAW: '伯来... The quote "Notwithstanding God was mercifull vnto me" — 1 Tim 1:13 actually: "然而我还蒙了怜悯". Marginal says 2 Tim 1 (error). Keep marginal as 提摩太后书 1 章? Rule: convert to 书卷名 章. "2. Timot. 1." → 提摩太后书 1 章. Keep as is. The quote: per rule 4, use 和合本 — 1 Tim 1:13 "然而我还蒙了怜悯，因我是不信不明白的时候而做的". Just "然而我还蒙了怜悯". Paul italic → *保罗*. Paul is a biblical name, no gloss.\n\nTranslate.'
+[v4#28·first] 模型自语 language translation conversation for the project above；疑似截断（原文 21 个英文词，译文汉字 1）
+  RAW: '示:\nAssistant is in a Chinese-language translation conversation for the project above.'
+[v10#38·first] 占位符不符 ['1'] → []；漏译的英文词 auto、mode、thinking；残留标签 <thinking_mode>；模型自语「<thinking」；疑似截断（原文 687 字符，译文汉字 1）；疑似截断（原文 130 个英文词，
+  RAW: '化<thinking_mode>auto</thinking_mode>'
+[v11#9·first] 占位符不符 ['1', '2', '3', '4'] → []；疑似截断（原文 515 字符，译文汉字 1）；疑似截断（原文 88 个英文词，译文汉字 1）
+  RAW: '悉。'
+[v11#42·first] 漏译的英文词 Chinese、Good、Malachi、Note、Sam
+  RAW: '、\n"he will honor them that do so" — allusion to 1 Sam 2:30 "尊重我的，我必看重他" but not quoted directly; translate his words. "cast dung in thy face" — Malachi 2:3 "把粪抹在你们脸上" allusion; keep as his words: "必把粪抹在你脸上". Good.\n\nNote "you" then "thou" switch; Chinese 你们/你.'
+[v14#17·first] 占位符不符 ['1'] → []；疑似截断（原文 688 字符，译文汉字 3）；疑似截断（原文 127 个英文词，译文汉字 3）
+  RAW: '作「应用 1」。'
+[v15#2·first] 占位符不符 ['1', '2'] → []
+  RAW: '抱歉，我上一次的回答被安全系统中断，因此无法再次提供这段译文，换一种措辞也不行。如果你还有其他段落或别的问题，我可以继续帮忙。'
+[v17#6·first] 占位符不符 ['1'] → []；疑似截断（原文 294 字符，译文汉字 3）；疑似截断（原文 54 个英文词，译文汉字 3）
+  RAW: '析完毕。'
