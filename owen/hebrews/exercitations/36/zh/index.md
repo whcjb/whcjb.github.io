@@ -216,7 +216,7 @@ print: true
 
 <p class="ow-sm">"他们藐视罗马的律法，反去学习犹太人的礼仪与风俗，谨守并研习摩西在其隐秘书卷中所传下的全部律例典章。"</p>
 
-<p>塞涅卡（Seneca）的话更为严厉：&quot;Cum interim usque eo sceleratissima gentis consuetudo convaluit, ut per omnes jam terras recepta sit; victi victoribus leges dederunt;&quot;——&quot;这极恶之民的习俗竟得势至此，如今已通行于万国之中；被征服者反倒给征服者立了律法。&quot;塔西佗（Tacitus）《历史》第五卷第五章亦云：&quot;Pessimus quisque, spretis religionibus patriis, tributa et stipes illuc&quot;（即耶路撒冷）&quot;gerebant.&quot;（凡至恶之人，轻慢本国的宗教，却将贡银与献仪送往那里。）同样的报复之心，也见于鲁提利乌斯（Rutilius）《行纪》第一卷中的诗句，虽然他生在其后，活在基督教诸帝之世：——</p>
+<p>塞涅卡（Seneca）的话更为严厉：&quot;Cum interim usque eo sceleratissima gentis consuetudo convaluit, ut per omnes jam terras recepta sit; victi victoribus leges dederunt;&quot;——&quot;这极恶之民的习俗竟得势至此，如今已通行于万国之中；被征服者反倒给征服者立了律法。&quot;塔西佗《历史》第五卷第五章亦云：&quot;Pessimus quisque, spretis religionibus patriis, tributa et stipes illuc&quot;（即耶路撒冷）&quot;gerebant.&quot;（凡至恶之人，轻慢本国的宗教，却将贡银与献仪送往那里。）同样的报复之心，也见于鲁提利乌斯（Rutilius）《行纪》第一卷中的诗句，虽然他生在其后，活在基督教诸帝之世：——</p>
 
 <p>&quot;O utinam nunquam Judæa victa fuisset（但愿犹太从未被征服）</p>
 
@@ -234,7 +234,7 @@ print: true
 
 <p>"若人未受割礼，便不可指引他往公用的泉源去，虽他正渴。"</p>
 
-<p>塔西佗（Tacitus）之讥评正由此而来：&quot;Apud ipsos fides obstinata, misericordia in promptu, adversus omnes alios hostile odium;&quot;（在他们自己中间守信甚坚、施怜悯甚速，对一切他人则怀敌意的仇恨）——&quot;彼此之间信实而有怜悯，对其余众人则怀不可解之仇恨&quot;：这话恰好道出我们救主所责备他们的，即在他们中间流行的一种败坏原则，马太福音 5:43，&quot;当爱你的邻舍，恨你的仇敌&quot;；他们便照此二类划分全人类，按他们的意思，就是本国之人与外邦之人。</p>
+<p>塔西佗之讥评正由此而来：&quot;Apud ipsos fides obstinata, misericordia in promptu, adversus omnes alios hostile odium;&quot;（在他们自己中间守信甚坚、施怜悯甚速，对一切他人则怀敌意的仇恨）——&quot;彼此之间信实而有怜悯，对其余众人则怀不可解之仇恨&quot;：这话恰好道出我们救主所责备他们的，即在他们中间流行的一种败坏原则，马太福音 5:43，&quot;当爱你的邻舍，恨你的仇敌&quot;；他们便照此二类划分全人类，按他们的意思，就是本国之人与外邦之人。</p>
 
 <p>他们败坏邪恶的行事为人，也使自己成了羞辱，他们的宗教被人藐视。自他们初次被分散之时起，情形便是如此，正如神所宣告的：以西结书 36:20,&quot;他们到了所去的列国，就亵渎我的圣名，因为人谈论他们说，这是耶和华的子民。&quot;他们的邪恶又与时俱增；因为他们仍旧习染所居列国中败坏邪恶的伎俩，连同种种诡诈之道，直到因许多人的罪行，以致全民族成为世人共同憎恶的对象。且让我们从这段旁论回到正题：当时世上的情形既是如此，那时代的作者们在记述他们的行径、习俗与宗教礼仪时，或怠惰疏忽，或心怀恶意而加以嫉毁，我们便不必以为奇了。并且众所公认，在那些时代以前，普世所陷溺其中的漫长偶像崇拜与不敬虔的历程，已将安息之日的传统全然败坏而失落。至于在更早的世代中，关于此事尚存留何等的踪迹，前文已经论述过了。</p>
 

@@ -22,7 +22,7 @@ print: true
 
 <p class="ow-sm">Ψηλαφωμἐνῳ ὄρει（可摸的山）。Ὄρει,&quot;the mountain,&quot;（那山）一词不见于叙利亚译本，亦不见于阿拉伯译本；二者只存&quot;which may be touched&quot;（可摸的）一语，而将其系于火，作&quot;那焚烧、可摸的火&quot;。然其舛误显而易见；因&quot;可摸&quot;云云乃指论及那山的禁令而言，非指火而言，若指火亦不合宜。武加大译本（Vulg.）作&quot;ad tractabilem montem;&quot;（到可触摸的山），兰斯译本（Rhem.）作&quot;a palpable mount;&quot;（可触之山），皆不确。伯撒（Bez.）作&quot;contrectabilem.&quot;（可摩挲的）。&quot;Tactus sensui expositum.&quot;（即可付于触觉者）</p>
 
-<p class="ow-sm">Κεκαυμένῳ πυρί（被火烧着的）。武加大译本作 &quot;accessibilem ignem&quot;（可接近的火）；兰姆斯译本（Rhem.）作 &quot;an accessible fire&quot;（可接近的火）：其原意大概是 &quot;accensibilem&quot;（被点燃的），故兰姆斯译者在边注中作"点着的或燃烧的"；因那火本是不可接近的。伯撒（Bez.）作 &quot;et ardentem ignem&quot;（并那燃烧的火）。又有作 &quot;Ignem incensum&quot;（那被点燃的火）者。有人将 κεκαυμένῳ 归于 ὄρει，如我们所译"那燃烧的山"；有人将它与 πυρί 相连，作"那燃烧的火"，我宁取后者。</p>
+<p class="ow-sm">Κεκαυμένῳ πυρί（被火烧着的）。武加大译本作 &quot;accessibilem ignem&quot;（可接近的火）；兰姆斯译本作 &quot;an accessible fire&quot;（可接近的火）：其原意大概是 &quot;accensibilem&quot;（被点燃的），故兰姆斯译者在边注中作"点着的或燃烧的"；因那火本是不可接近的。伯撒作 &quot;et ardentem ignem&quot;（并那燃烧的火）。又有作 &quot;Ignem incensum&quot;（那被点燃的火）者。有人将 κεκαυμένῳ 归于 ὄρει，如我们所译"那燃烧的山"；有人将它与 πυρί 相连，作"那燃烧的火"，我宁取后者。</p>
 
 <p class="ow-sm">Καὶ σάλπιγγος ἤχῳ（以及号筒的响声）。叙利亚译本作 דְּקַיְנָא לְקָלָא,&quot;to the voice of the horn&quot;（"角的声音"）；此乃指公羊角而言，他们用以制成一种号筒。</p>
 

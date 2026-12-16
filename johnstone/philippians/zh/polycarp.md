@@ -76,7 +76,7 @@ zh: true
 <p class="jh-note" id="fn-18" markdown="span"><a class="jh-back" href="#fnref-18">18</a>这显然是保罗「<span class="jh-q">我们是永生神的殿</span>」<span class="jh-orig jh-orig-wrap">[哥林多后书 6:16]</span>这一比喻的变体。</p>
 <p class="jh-note" id="fn-19" markdown="span"><a class="jh-back" href="#fnref-19">19</a>加拉太书 6:7。</p>
 <p class="jh-note" id="fn-20" markdown="span"><a class="jh-back" href="#fnref-20">20</a>严格说来应作「执事」；「执事」一名所本的原文，字义就是「仆人」。</p>
-<p class="jh-note" id="fn-21" markdown="span"><a class="jh-back" href="#fnref-21">21</a>此处似乎是在暗指腓立比书 1:27，因为两处用的是同一个特别的字，其严格的意思是「作为公民而生活」。正如莱特富特<span class="jh-orig">[Lightfoot]</span>博士所言，坡旅甲在这里把这个字放在这样的上下文中，很可能有意让这层意思鲜明地显出来，即：「<span class="jh-q">我们若以配得过祂的方式尽<em class="jh-emph">公民</em>的本分，将来就必与祂一同作<em class="jh-emph">王</em>。</span>」</p>
+<p class="jh-note" id="fn-21" markdown="span"><a class="jh-back" href="#fnref-21">21</a>此处似乎是在暗指腓立比书 1:27，因为两处用的是同一个特别的字，其严格的意思是「作为公民而生活」。正如莱特富特博士所言，坡旅甲在这里把这个字放在这样的上下文中，很可能有意让这层意思鲜明地显出来，即：「<span class="jh-q">我们若以配得过祂的方式尽<em class="jh-emph">公民</em>的本分，将来就必与祂一同作<em class="jh-emph">王</em>。</span>」</p>
 <p class="jh-note" id="fn-22" markdown="span"><a class="jh-back" href="#fnref-22">22</a>提摩太后书 2:12。</p>
 <p class="jh-note" id="fn-23" markdown="span"><a class="jh-back" href="#fnref-23">23</a>哥林多前书 6:9，10。</p>
 <p class="jh-note" id="fn-24" markdown="span"><a class="jh-back" href="#fnref-24">24</a>读者会注意到，这封书信中丝毫看不出腓立比教会的体制有任何趋向高级教阶主教制的迹象。坡旅甲时代的教会职分，仍与保罗时代<span class="jh-orig jh-orig-wrap">[腓立比书 1:1]</span>一样，是「诸位监督」（又称「长老」）「和诸位执事」。</p>
@@ -104,7 +104,7 @@ zh: true
 <p class="jh-note" id="fn-46" markdown="span"><a class="jh-back" href="#fnref-46">46</a>想必是这一译本的某位抄写者无意中漏掉了「受称赞」之类的词。</p>
 <p class="jh-note" id="fn-47" markdown="span"><a class="jh-back" href="#fnref-47">47</a>士每拿人。</p>
 <p class="jh-note" id="fn-48" markdown="span"><a class="jh-back" href="#fnref-48">48</a>译本作「*Him*」（他）。</p>
-<p class="jh-note" id="fn-49" markdown="span"><a class="jh-back" href="#fnref-49">49</a>此处拉丁文译本的文本似有讹误。不过，按照上文所补的字句（这是依照雅各布森<span class="jh-orig">[Jacobson]</span>的提议），文意便可通顺。</p>
+<p class="jh-note" id="fn-49" markdown="span"><a class="jh-back" href="#fnref-49">49</a>此处拉丁文译本的文本似有讹误。不过，按照上文所补的字句（这是依照雅各布森的提议），文意便可通顺。</p>
 ⓘ<p class="jh-note" id="fn-50" markdown="span"><a class="jh-back" href="#fnref-50">50</a>前一条诫命见于诗篇 4:4（据七十士译本与武加大译本），亦见于以弗所书 4:26——而后一条诫命则唯独见于后者。从这种引用方式可以清楚看出：无论我们认为两句都引自以弗所书，还是认为其中一句引自诗篇，坡旅甲以及他写信的对象腓立比人，都认定新约诸书在最完全的意义上属于「圣经」。</p>
 <p class="jh-note" id="fn-51" markdown="span"><a class="jh-back" href="#fnref-51">51</a>使徒行传 8:21。</p>
 <p class="jh-note" id="fn-52" markdown="span"><a class="jh-back" href="#fnref-52">52</a>腓立比书 3:18。</p>

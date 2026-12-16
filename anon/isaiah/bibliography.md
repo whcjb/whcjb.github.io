@@ -152,7 +152,7 @@ Driver, S. R., *Isaiah, His Life and Times*. New York.
 1921、1925 年。
 哈勒（Haller, Max），*旧约著作集*，第二部第 3 分册。哥廷根，1914 年。
 黑内尔（Hänel, J.），*圣洁的宗教*。居特斯洛，1931 年。
-哈图西里（Hattusilis），*自辩书*；参斯特蒂文特（Sturtevant）与贝希特尔（Bechtel），*赫梯文选*。
+哈图西里（Hattusilis），*自辩书*；参斯特蒂文特与贝希特尔，*赫梯文选*。
 
 费城，1935 年。
 海德尔（Heidel, W. A.），*耶和华的日子*。纽约，1929 年。

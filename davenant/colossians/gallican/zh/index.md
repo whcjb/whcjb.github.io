@@ -45,7 +45,7 @@ en_url: "/davenant/colossians/gallican/"
 
 诚然，人心的败坏与刚硬，乃是驱使恶人远离救恩、将他们推入沉沦的真实而积极的原因。此外，同样确定的是：凡神俯允赐予蒙恩之途径的人，神既不愿、也不能在他们里面造成对这些途径的藐视或滥用。因为正如太阳不能在空中造成黑暗或寒冷，照样，神也不能在人心中造成恶毒与邪恶。这种恶毒与邪恶，无论它在抗拒蒙恩之途径上何等猛烈，都应全然归咎于人自己，绝不可归咎于神。然而最后还须补充一点：人的意志中没有任何刚硬是如此顽梗，以致神若愿意也不能使之软化；并且神终必在一切选民身上，借着使徒所说的那特殊的怜悯，使这刚硬软化，正如经上所说：<em>神要怜悯谁就怜悯谁……</em>
 
-因此，我认为卡梅伦<span class="dv-orig">[Cameron]</span>的见解在此处表述欠妥。
+因此，我认为卡梅伦的见解在此处表述欠妥。
 
 <sup>f</sup>据我所知，英国神学家在多特会议上所提出的意见，既未确立普遍恩典，也不承认凡福音之光未曾照及的人都各自领受了适切而充足的得救之途。
 
@@ -61,4 +61,4 @@ en_url: "/davenant/colossians/gallican/"
 
 [^da46]: † 约翰·卡梅伦<span class="dv-orig">[John Cameron]</span>是法国新教徒中的一位杰出神学家，约于 1580 年生于格拉斯哥<span class="dv-orig">[Glasgow]</span>。他在故乡完成文学教育之后，于 1600 年应邀前往波尔多<span class="dv-orig">[Bourdeux]</span>，并由该城的牧师委任，在贝尔热隆<span class="dv-orig">[Bergeron]</span>教授古典语文。此后他被任命为色当<span class="dv-orig">[Sedan]</span>的哲学教授，任职两年，又返回波尔多，转而研习神学。1608 年他在该城出任牧师，后又应聘为索米尔<span class="dv-orig">[Saumur]</span>的神学教席，直至 1621 年该学院解散。随后他迁往英格兰，被詹姆斯王<span class="dv-orig">[King James]</span>任命为格拉斯哥大学校长兼神学教授；但他觉得这一职位极不合意，于是重返法国，而那时两派宗教之间的争端正酿成内战。卡梅伦秉性不喜暴力，曾反对罗昂公爵<span class="dv-orig">[Duke de Rohan]</span>的密使，后者竭力鼓动蒙托邦<span class="dv-orig">[Montauban]</span>的民众拿起武器；卡梅伦因此在街上遭到该派一名狂热分子的袭击，被打成重伤。此事对他的身心打击极大，不久即去世，享年四十六岁。据培尔<span class="dv-orig">[Bayle]</span>所言，他才学过人，但冗长啰唆、自负之甚，令人难以忍受。他曾试图使预定论的教义与一种更能安慰人心的关于神之公义与慈爱的观念相调和；这一理论在其门人亚目拉尔<span class="dv-orig">[Amyraut]</span>的《普遍恩典体系》<span class="dv-orig">[System of Universal Grace]</span>中得到更充分的发挥。但莫斯海姆<span class="dv-orig">[Mosheim]</span>说，他经过考察，确信这不过是经过巧妙装扮的阿民念主义或柏拉糾主义<span class="dv-orig">[Pelagianism]</span>，又用一层似是而非、含糊其辞的半透明面纱巧妙地遮掩起来而已。卡梅伦的《神学讲稿》有索米尔版四开本三卷，以及日内瓦版对开本一卷。  <span class="dv-fn-page">第二卷第 561 页</span>
 
-[^da47]: \* 见《达文南特<span class="dv-orig">[Davenant]</span>主教传》，第 xxxix 页。  <span class="dv-fn-page">第二卷第 561 页</span>
+[^da47]: \* 见《达文南特主教传》，第 xxxix 页。  <span class="dv-fn-page">第二卷第 561 页</span>

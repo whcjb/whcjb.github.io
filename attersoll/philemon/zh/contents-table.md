@@ -772,7 +772,7 @@ Index entry.
 
 <p class="at-item" markdown="1">为证明讲道并非重生之寻常途径而提出的种种反驳。207</p>
 
-<p class="at-item" markdown="1">重洗派<span class="at-orig">[Anabaptists]</span>的反驳。265，367</p>
+<p class="at-item" markdown="1">重洗派的反驳。265，367</p>
 
 <p class="at-item" markdown="1">反对饶恕得罪人者的异议，246。反对使用问安的异议，247</p>
 

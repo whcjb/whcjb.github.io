@@ -54,7 +54,7 @@ H. B.
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">使徒行传注释</span></p>
 
-<p style="text-align:center" markdown="1">由神学院学生克里斯托弗·费瑟斯通（CHRISTOPHER FETHERSTONE）忠实地从拉丁文译成英文，以使我们的同胞获益良多。</p>
+<p style="text-align:center" markdown="1">由神学院学生克里斯托弗·费瑟斯通忠实地从拉丁文译成英文，以使我们的同胞获益良多。</p>
 
 <p style="text-align:center" markdown="1">伦敦，</p>
 
@@ -97,7 +97,7 @@ H. B.
 
 基督徒读者啊，藉着神赐福于我劳苦的恩典，你终于得以读到加尔文先生这部博学的《使徒行传注释》——虽译笔平实，却力求忠信地译为英文。论及承担此项艰巨工作，本不该轮到我这最不配的人；然而敬虔的友人们恳切相求，若我推辞不就，便似乎既显得失礼，又显得不顾神教会的益处。我不愿在此细数你藉读此注释所能收获的种种益处，留待你自己亲身体会。我在此工作中所付出的辛劳如何，唯有经历过同样劳苦的人方能体会。我深知，纵然殚精竭虑，仍难免有疏漏之处；故恳请你（温良的读者啊），不要轻率定罪，而要友善地予以斧正。若你藉读此书在*知识*上得以长进，便当归荣耀于神，因祂藉此使你得益。愿神赐你阅读时蒙福，使你由此既得更深的学识，亦得更美的生活。
 
-<p style="margin-left:2em;" markdown="1">*在主里属你的，克里斯托弗·费瑟斯通（CHRISTOPHER FETHERSTONE）。*</p>
+<p style="margin-left:2em;" markdown="1">*在主里属你的，克里斯托弗·费瑟斯通。*</p>
 
 <!-- PAGE 9 -->
 

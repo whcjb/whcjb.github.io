@@ -30,6 +30,6 @@ zh: true
 <div class="jb-tp-l s3">是为第五卷，出版者</div>
 <div class="jb-tp-pub"><div class="a">*托马斯·古德温<span class="jb-orig">[Thomas Goodwyn]</span>*、<br>*威廉·格林希尔<span class="jb-orig">[William Greenhil]</span>*、<br>*西德拉克·辛普森<span class="jb-orig">[Sydrach Simson]</span>*、</div><div class="b">*威廉·布里奇<span class="jb-orig">[William Bridge]</span>*、<br>*约翰·耶茨<span class="jb-orig">[John Yates]</span>*、<br>*威廉·阿德利<span class="jb-orig">[William Adderly]</span>*。</div></div>
 <hr class="jb-tp-rule">
-<div class="jb-tp-l s3 it ls">伦敦<span class="jb-orig">[London]</span></div>
+<div class="jb-tp-l s3 it ls">伦敦</div>
 <div class="jb-tp-l s4">为*彼得·科尔<span class="jb-orig">[Peter Cole]</span>*印行，店在印刷机招牌下，<br>位于康希尔，近皇家交易所<span class="jb-orig">[Royal Exchange]</span>，1650 年。</div>
 </div>

@@ -148,7 +148,7 @@ next_label: "诗篇 1"
 
 <p style="text-align:center" markdown="1">*英格兰宫廷大臣、布尔贝克子爵，等等* [^fa10]</p>
 
-<p style="text-align:center" markdown="1">阿瑟·戈尔丁（ARTHUR GOLDING）</p>
+<p style="text-align:center" markdown="1">阿瑟·戈尔丁</p>
 
 <p style="text-align:center" markdown="1">*愿敬虔的知识日益增长，并得健康、尊荣与亨通。*</p>
 
@@ -251,7 +251,7 @@ next_label: "诗篇 1"
 
 [^fa8]: 第543页
 
-[^fa9]: 参见《戏剧人物传记》（Biographica Dramatica）；朗兹（Lowndes）所著《英国文学传记手册》（Biographer's Manual of English Literature）；以及沃顿（Warton）《英国诗歌史》（History of English Poetry），第三卷，第409—414页。
+[^fa9]: 参见《戏剧人物传记》（Biographica Dramatica）；朗兹（Lowndes）所著《英国文学传记手册》（Biographer's Manual of English Literature）；以及沃顿《英国诗歌史》（History of English Poetry），第三卷，第409—414页。
 
 [^fa11]: “Jusqu'a ce que nous sentions quelque allegement qui nous appaise et contente.”——法文本。「直到我们感到某种缓解，使我们得以平静满足。」
 
@@ -269,4 +269,4 @@ next_label: "诗篇 1"
 
 [^fa18]: “Mais encore ce n’estoit pas assez d’estre traitte ainsi inhumainement par mes voisins, si non qu’en un pays lointain vers la mer glacee le temps se troublast aussi je ne scay comment par la phrenesie d’aucuns, pour puis apres faire lever contre moy comme un nuee de gens qui sont trop de loisir et n’ont que faire s’ils ne s’escarmouschent a empescher ceux qui travaillent a edification.”—Fr. 意即：“然而，我被邻人如此不近人情地对待，这似乎还不够；竟连在远方靠近冰海的地区，也不知怎地因某些人的狂热而风云骤变，以致随后兴起一大群人如乌云般攻击我——这些人闲暇过多，若不出来阻挠那些勤于建造之人，便无事可做。”
 
-[^fa10]: 爱德华·德·维尔（Edward de Vere），第十七代牛津伯爵，以其才智、勇武与爱国之心极为著名。在两次不同的骑士比武中，他都获得了殊荣，由他的女主人伊丽莎白女王亲手为他颁奖，其时他身披甲胄，由两位贵妇引入王室觐见厅。沃波尔（Walpole）指出，他是一位备受赞赏的诗人，并被视为当时最优秀的喜剧作家。他于1604年6月24日以极高的年岁去世。极有可能的是，那位古时的译者阿瑟·古尔丁（ARTHUR GOLDING）与这位贵族有亲属关系，或许还是近亲。据杜格代尔（Dugdale）及其他权威记载，其父约翰，即第十六代牛津伯爵，曾娶约翰·古尔丁之女、爱德华·古尔丁爵士之妹玛格丽特为第二任妻子，由她生下爱德华伯爵（很可能是照她家族的名字为其命名的）以及一个女儿。
+[^fa10]: 爱德华·德·维尔（Edward de Vere），第十七代牛津伯爵，以其才智、勇武与爱国之心极为著名。在两次不同的骑士比武中，他都获得了殊荣，由他的女主人伊丽莎白女王亲手为他颁奖，其时他身披甲胄，由两位贵妇引入王室觐见厅。沃波尔（Walpole）指出，他是一位备受赞赏的诗人，并被视为当时最优秀的喜剧作家。他于1604年6月24日以极高的年岁去世。极有可能的是，那位古时的译者阿瑟·古尔丁与这位贵族有亲属关系，或许还是近亲。据杜格代尔（Dugdale）及其他权威记载，其父约翰，即第十六代牛津伯爵，曾娶约翰·古尔丁之女、爱德华·古尔丁爵士之妹玛格丽特为第二任妻子，由她生下爱德华伯爵（很可能是照她家族的名字为其命名的）以及一个女儿。

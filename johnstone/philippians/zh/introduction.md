@@ -46,8 +46,8 @@ zh: true
 <p class="jh-note" id="fn-1" markdown="span"><a class="jh-back" href="#fnref-1">1</a>有些学者认为，这封书信是使徒在该撒利亚被囚、尚未解往罗马之前写的。为这一看法所提出的论据，唯一稍有几分道理的，是腓立比书 1:13他说自己「为基督」所受的「捆锁」已经「<span class="jh-q">在全<em class="jh-emph">prætorium</em>（御营）中显明</span>」（我们的译本译作「宫殿」）；而使徒行传 23:35 告诉我们，他在该撒利亚被押在「<span class="jh-q">希律的<em class="jh-emph">prætorium</em></span>」里（钦定本作「衙门」）。然而，书信中用这个词，与使徒在罗马的处境同样吻合：它或指他所住的营地，或更可能（见讲解该段经文的那一讲）指为他轮派看守的那一支军队。另一方面，腓立比书 4:22提到「该撒家里的人」，与他在罗马写信的看法完全相合，若说是在该撒利亚，则非大加牵强不可。书信中还屡次提到他盼望囚禁不久即将了结，或获释放，或被定死罪，这也立刻把我们的思绪引向罗马。其实，整封信的语气都与通常的看法，即此信写于罗马，完全协调；若采取任何别的看法，就会觉得信中好些地方的语气有些不自然。</p>
 <p class="jh-note" id="fn-2" markdown="span"><a class="jh-back" href="#fnref-2">2</a>莱特富特<span class="jh-orig">[Lightfoot]</span>博士在其《*腓立比书注释*》的导论中，用了很长一章讨论保罗被囚期间诸书信的写作先后。绝大多数圣经学者认为，以弗所书、歌罗西书和腓利门书显然同属一组，写于被囚初期，腓立比书则写于后期。莱特富特博士反对这一看法，主张情形恰恰相反。他的论证一如既往，坦诚而有力；但在我看来，通常的意见仍然更为可信。腓立比书中流露出强烈的期待，盼望囚禁很快结束，这似乎明确表明此信写得较晚，比其他几封要晚得多。</p>
 <p class="jh-note" id="fn-3" markdown="span"><a class="jh-back" href="#fnref-3">3</a>布洛克<span class="jh-orig">[Bullock]</span>先生，见史密斯<span class="jh-orig">[Smith]</span>所编*《圣经辞典》*，「腓立比书」条。</p>
-<p class="jh-note" id="fn-4" markdown="span"><a class="jh-back" href="#fnref-4">4</a>莱特富特<span class="jh-orig">[Lightfoot]</span>博士。</p>
+<p class="jh-note" id="fn-4" markdown="span"><a class="jh-back" href="#fnref-4">4</a>莱特富特博士。</p>
 <p class="jh-note" id="fn-5" markdown="span"><a class="jh-back" href="#fnref-5">5</a>另有一份自称是依纳爵写给腓立比人的书信，也流传到了今天。然而，我们有极充分的理由认定它是伪作，出于后世之手。</p>
 <p class="jh-note" id="fn-6" markdown="span"><a class="jh-back" href="#fnref-6">6</a>这封书信全文见于本书卷末；从多方面看，此信都值得细读。</p>
-<p class="jh-note" id="fn-7" markdown="span"><a class="jh-back" href="#fnref-7">7</a>莱特富特<span class="jh-orig">[Lightfoot]</span>博士。</p>
+<p class="jh-note" id="fn-7" markdown="span"><a class="jh-back" href="#fnref-7">7</a>莱特富特博士。</p>
 </div>

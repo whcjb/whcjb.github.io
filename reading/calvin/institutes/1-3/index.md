@@ -47,5 +47,5 @@ date: 2026-05-19 00:09
 <div class="inst-fn">⑩ 加尔文不同意在西塞罗的 Nature of the Gods 里学者科塔（Cotta）的立场。科塔认为：“人对神的信心越久越坚定，也随着人的年龄和世代更为扎实。”（Nature of the Gods II.2.5；LCL edition, pp. 126 f.）</div>
 <div class="inst-fn">⑪ 参阅 I.4.1。</div>
 <div class="inst-fn">⑫ Plato, Theaetetus 176。为了避免邪恶并获得真正的智慧，说人必须“变得像神那样……公义、圣洁、有智慧”（LCL Plato II.128 f.）。参阅 Phaedo 107 C（LCL Plato II.128 f.）。参阅 Phaedo 107 C（LCL Plato I.368–371）。</div>
-<div class="inst-fn">⑬ 他所指的似乎是普鲁塔克的对话录 Bruta animalia ratione uti，其中瑟希（Circe）把葛利勒（Gryllus）变成禽兽。葛利勒指出，禽兽的行为在某些方面比堕落的人类还好（ch.7）（LCL Plutarch, Moralia XII.516 ff.）。</div>
+<div class="inst-fn">⑬ 他所指的似乎是普鲁塔克的对话录 Bruta animalia ratione uti，其中瑟希（Circe）把葛利勒变成禽兽。葛利勒指出，禽兽的行为在某些方面比堕落的人类还好（ch.7）（LCL Plutarch, Moralia XII.516 ff.）。</div>
 <div class="inst-fn">⑭ 参阅 II.2.12, 17，在这些地方“理智”被说成是使人与禽兽有别。</div>

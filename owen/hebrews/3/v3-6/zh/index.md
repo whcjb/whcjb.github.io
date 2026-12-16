@@ -57,9 +57,9 @@ print: true
 
 <p class="ow-sm">Βεβαίαν κατάσχωμεν,&quot;firmam retinuerimus&quot;（我们当坚定持守）。βεβαίαν 一词properly是指着 παῤῥησίαν（坦然无惧的心）说的，因它与 καύχημα（所夸的）性不相合，与 ἐλπίδος（指望的）格亦不相合；不过若设经文中有词序移置（trajection），则它仍可与后者相关。我们的译者甚为恰当地将这几个字译作"坚守我们的指望，使之坚固"；因"坚固"是指所持守之物而言，并非指我们持守的样式。伯撒（Beza）以为此处当作 βεβαίον，然此举实无必要（这类臆改乃是那位伟大解经者惟一的瑕疵），因该词主要是与 παῤῥησίαν 相关。叙利亚译本未将此词译出。</p>
 
-<p class="ow-sm">其余的话明白晓畅。惟独武加大拉丁译本在这一节屡屡失误。它将 ου οἶκός ἐσμεν 译作 &quot;quae domus sumus nos&quot;（我们就是那家），兰斯译本（Rhemists）亦然，作 &quot;which house we are&quot;（我们就是这家），而非 &quot;whose house are we&quot;（我们乃是他的家）。看来这位译者所读的是 ὅς，而非 ου；贝扎（Beza）也证实，他曾在一份希腊文抄本中见到如此作法。</p>
+<p class="ow-sm">其余的话明白晓畅。惟独武加大拉丁译本在这一节屡屡失误。它将 ου οἶκός ἐσμεν 译作 &quot;quae domus sumus nos&quot;（我们就是那家），兰斯译本（Rhemists）亦然，作 &quot;which house we are&quot;（我们就是这家），而非 &quot;whose house are we&quot;（我们乃是他的家）。看来这位译者所读的是 ὅς，而非 ου；贝扎也证实，他曾在一份希腊文抄本中见到如此作法。</p>
 
-<p class="ow-sm">又如，&quot;Christ as a son in domo sua&quot;（基督为儿子，在自己的家中）,&quot;in his house&quot;（在他的家里）；此即将 ἐπὶ τὸν οἴκον（治理他自己的家）读作 ἔν οἴκω αὐτοῦ（在他的家中）。兰斯译者（Rhemists）沿用&quot;in his house&quot;（在他家中），遂败坏了经义。</p>
+<p class="ow-sm">又如，&quot;Christ as a son in domo sua&quot;（基督为儿子，在自己的家中）,&quot;in his house&quot;（在他的家里）；此即将 ἐπὶ τὸν οἴκον（治理他自己的家）读作 ἔν οἴκω αὐτοῦ（在他的家中）。兰斯译者沿用&quot;in his house&quot;（在他家中），遂败坏了经义。</p>
 
 <p class="ow-sm">Αὑτοῦ，而非 αὐτοῦ，即"他自己的家"，而非"他的家"；或者，若仍保留此代词的关系词性，则它所指的是基督——他说："我要建立我的教会"——而非父神。</p>
 

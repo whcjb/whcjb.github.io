@@ -28,7 +28,7 @@ print: true
 
 <p class="ow-sm">Εἰς αὑτὸν（向着他自己）,&quot;adversus semet ipsum,&quot;（与自己相争）&quot;against himself&quot;（顶撞他自己）。此处叙利亚译本离开了原文，作 לְנַפְשְׁחוּן סַקוּבְלָא הֲווּ דְּהָנוּן,&quot;who were enemies&quot;（那些作仇敌的）或作&quot;adversaries unto their own souls&quot;（与自己灵魂为敌的人），暗指那些逼迫祂的人给自己招来的毁灭。</p>
 
-<p class="ow-sm">Ἵνα μὴ κάμητε（免得你们疲倦）。叙利亚译本作 לְכוּן תִּאמַן דְּלָא,&quot;that ye be not weary&quot;（免得你们疲倦），意即免得你们心生厌烦。武加大拉丁译本作 &quot;ut ne fatigemini&quot;（免得你们困乏）。兰斯译本（Rhem.）作 &quot;that ye be not wearied&quot;（免得你们被困乏），取被动之意；又作 &quot;fatiscatis&quot;，即 &quot;faint not&quot;（不至疲乏）。</p>
+<p class="ow-sm">Ἵνα μὴ κάμητε（免得你们疲倦）。叙利亚译本作 לְכוּן תִּאמַן דְּלָא,&quot;that ye be not weary&quot;（免得你们疲倦），意即免得你们心生厌烦。武加大拉丁译本作 &quot;ut ne fatigemini&quot;（免得你们困乏）。兰斯译本作 &quot;that ye be not wearied&quot;（免得你们被困乏），取被动之意；又作 &quot;fatiscatis&quot;，即 &quot;faint not&quot;（不至疲乏）。</p>
 
 <p class="ow-sm">Ἐκλυόμενοι（灰心、疲乏）,&quot;deficientes,&quot;（力竭）&quot;fracti,&quot;（挫折）&quot;remissi;&quot;（松懈）即 &quot;faint,&quot; &quot;be broken in your minds.&quot;（疲倦、心志颓丧）。我们的译本作 &quot;lest ye be wearied, and faint in your minds;&quot;（免得你们疲倦，心中灰心），然而原文并无 &quot;and&quot;（和）一字，加入此字反使人偏离经文的本意；因为所警戒当防备的，已由 κάμητε 一词表明，即 &quot;wearied&quot;（疲倦）或 &quot;faint&quot;（困乏），而其余诸字所表达的，乃是致此的缘由，就是我们心志的消沉、决心的挫折，或心中的丧胆。</p>
 

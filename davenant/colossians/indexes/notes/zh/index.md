@@ -54,7 +54,7 @@ en_url: "/davenant/colossians/indexes/notes/"
 <p class="dv-idx">赎罪券<span class="dv-orig">[Indulgences]</span>，古代经院学者赋予此词之含义，卷一 39；其制度之荒谬，291。</p>
 <p class="dv-idx">无谬论<span class="dv-orig">[Infallibility]</span>，驳斥该论的著作，卷二 185</p>
 <p class="dv-idx">「inform」一词的古时用法，卷二 126。</p>
-<p class="dv-idx">耶稣会士<span class="dv-orig">[Jesuits]</span>，其兴起、势力、人数与阴谋，卷一 535—537。</p>
+<p class="dv-idx">耶稣会士，其兴起、势力、人数与阴谋，卷一 535—537。</p>
 <p class="dv-idx">称义<span class="dv-orig">[Justification]</span>，路德<span class="dv-orig">[Luther]</span>以前关于称义的模糊观念，卷一 7；例证，10、52、67、96、118。</p>
 <p class="dv-idx">凯伊<span class="dv-orig">[Kaye]</span>主教之《教会史》<span class="dv-orig">[Ecclesiastical History]</span>，卷一 172、191；472。</p>
 <p class="dv-idx">兰贝斯信条<span class="dv-orig">[Lambeth articles]</span>，卷二 136。</p>
@@ -94,5 +94,5 @@ en_url: "/davenant/colossians/indexes/notes/"
 <p class="dv-idx">基督二性的联合<span class="dv-orig">[Union of the two natures in Christ]</span>，格拉修<span class="dv-orig">[Gelasius]</span>为之辩护，卷一 420。</p>
 <p class="dv-idx">罗马教会的合一<span class="dv-orig">[Unity]</span>，卷二 322。</p>
 <p class="dv-idx">瓦勒度派<span class="dv-orig">[Waldenses]</span>，圣伯尔纳<span class="dv-orig">[St. Bernard]</span>为之辩护，卷一 116。其行事，140。</p>
-<p class="dv-idx">驳斥教皇制<span class="dv-orig">[Popery]</span>的著作，卷一 19。</p>
+<p class="dv-idx">驳斥教皇制的著作，卷一 19。</p>
 <p class="dv-idx">敬拜<span class="dv-orig">[Worship]</span>，罗马教会所下的定义，卷一 503。</p>

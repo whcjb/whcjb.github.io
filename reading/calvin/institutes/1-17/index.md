@@ -151,7 +151,7 @@ b 虽然圣经记载，神取消对尼尼微城人所预告的毁灭（拿 3：1
 <div class="inst-fn">⑥ Augustine, On Diverse Questions, qu. 27 (MPL 40.18).</div>
 <div class="inst-fn">⑦ 参阅 Calvin, De aeterna Dei praedestinatione, 加尔文攻击索邦神学家教义，因他们将神的无所不能和公义的属性分开。“将神的大能和公义分开，与将太阳的光线和它的热分开，或将它的热和它的火分开一样荒谬……将神与律法分开 [Deum exelem qui facit] 是窃取他的荣耀” (CR VIII. 361)。同样在 Sermons on Job 88, on Job 23; 1–7：“索邦的一些博士说，神无所不能的属性这教义是魔鬼在地狱里所编造的亵渎” (CR XXXIV. 339 f.)。参阅 McNeill, The History and Character of Calvinism, p. 212。他在这里所责备的观点也是奥卡姆 (Ockham) 所赞成的：Super quatuor libros sententiarum subtilissimae quaestiones I. 17.2；参阅 Gabriel Biel, Epithoma et collectiorum circa quatuor sententiarum libros I. 17.2。温德尔 (Wendel) 认为虽然大多数人说这观点来自司各脱，但此作品中并没有这个教导 (Wendel, Calvin, pp. 92 f.)。</div>
 <div class="inst-fn">⑧ 这是阿伽门农对众战士的演讲，Iliad 19.86 f. (LCL Homer, Iliad II. 342 f.)。(加尔文引用自荷马的希腊作品。)</div>
-<div class="inst-fn">⑨ “Deus impulsor fuit,” etc. 来自于利孔尼底（Lyconides）的一篇演讲，Plautus, Aulularia 737, 742；“Deus impulsor mihi fuit… deos credo voluisse, nam nisi vellent, non fieret, scio” (LCL Plautus I. 310)。他上面所说的“青年”是指着普罗托斯的巴克基斯（Bacchides）剧中的皮斯特勒斯（Pisto-clerus）说的。</div>
+<div class="inst-fn">⑨ “Deus impulsor fuit,” etc. 来自于利孔尼底的一篇演讲，Plautus, Aulularia 737, 742；“Deus impulsor mihi fuit… deos credo voluisse, nam nisi vellent, non fieret, scio” (LCL Plautus I. 310)。他上面所说的“青年”是指着普罗托斯的巴克基斯（Bacchides）剧中的皮斯特勒斯（Pisto-clerus）说的。</div>
 <div class="inst-fn">⑩ 这里的“亵渎之人”是指放纵派所说的。参阅 Contre la secte phantastique des Libertins 13–16 (CR VII. 183–198)。本章的3、4、7、8节中的好几句话都引自以上这部作品。</div>
 <div class="inst-fn">⑪ Augustine, Faith and the Creed 4.10 (MPL 40.187; tr. LCC VI 359).</div>
 <div class="inst-fn">⑫ I. 16. 4.</div>

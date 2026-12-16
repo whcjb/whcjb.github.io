@@ -492,7 +492,7 @@ a 至于以上所提过的《路加福音》的经文（路 7：36—50），任
 <div class="inst-fn">㉔ 加尔文的 Ecclesiastical Ordinances（1541）教导：得罪教会的人当顺从教会的纪律程序，重新与教会和好（CR X 1.29 f.；tr. LCC XXII 70 f.）。</div>
 <div class="inst-fn">㉕ Cyprian, Letters 16.2 (CSEL 3.2.518; tr. ANF [letter 9.2] 4.290).</div>
 <div class="inst-fn">㉖ Lombard, Sentences [IV. 18. 4, 6, 7, 8；IV. 19. 1 (MPL 192. 886–889)]。</div>
-<div class="inst-fn">㉗ thesaurus ecclesiae 的教义是哈勒的亚历山大（Alexander of Hales）所设立的（Summa theologiae IV. qu. 83, memb. 1. art. 1；memb. 3. art. 5），也是阿奎那和其他后来的人所编辑的。当时的哲学家们对赦罪与审判权（钥匙的权柄）彼此的关系有各种不同的观点。克莱门六世（Clement VI）在他的法规 Unigenitus（1343）（Friedberg II. 1304；tr. Bettenson, Documents of the Christian Church, pp. 259 f.；J. F. Clarkson, et al., The Church Teaches, p. 31）中对此教义详细地下定义。它被描述成测不透的，因它来自基督白白流的血以及神的母亲和众选民的功劳。参阅 Bonaventura, Commentary on the Sentences IV. 20, part 2. art. 1. qu. 3, 4（Opera omnia IV. 521–525）；Lea, op. cit., 1, ch. 7；1. 506；R. Seeberg, History of Doctrines, tr. C. E. Hay, II. 139。我们也许应该指出哈勒出生的前几百年，补赎礼手册普遍地教导补赎中代替的功劳（McNeill and Gamer, Medieval Handbooks of Penance, p. 48, and index, s. v. “composition”）。从1517年开始路德对此教义进行抨击，他的论敌则对此热烈地辩护；参阅 Fisher, Assertionis Lutheranæ confutatio（1523），ch. 18（pp. 298–313）。</div>
+<div class="inst-fn">㉗ thesaurus ecclesiae 的教义是哈勒的亚历山大所设立的（Summa theologiae IV. qu. 83, memb. 1. art. 1；memb. 3. art. 5），也是阿奎那和其他后来的人所编辑的。当时的哲学家们对赦罪与审判权（钥匙的权柄）彼此的关系有各种不同的观点。克莱门六世（Clement VI）在他的法规 Unigenitus（1343）（Friedberg II. 1304；tr. Bettenson, Documents of the Christian Church, pp. 259 f.；J. F. Clarkson, et al., The Church Teaches, p. 31）中对此教义详细地下定义。它被描述成测不透的，因它来自基督白白流的血以及神的母亲和众选民的功劳。参阅 Bonaventura, Commentary on the Sentences IV. 20, part 2. art. 1. qu. 3, 4（Opera omnia IV. 521–525）；Lea, op. cit., 1, ch. 7；1. 506；R. Seeberg, History of Doctrines, tr. C. E. Hay, II. 139。我们也许应该指出哈勒出生的前几百年，补赎礼手册普遍地教导补赎中代替的功劳（McNeill and Gamer, Medieval Handbooks of Penance, p. 48, and index, s. v. “composition”）。从1517年开始路德对此教义进行抨击，他的论敌则对此热烈地辩护；参阅 Fisher, Assertionis Lutheranæ confutatio（1523），ch. 18（pp. 298–313）。</div>
 <div class="inst-fn">㉘ III. 5. 2。</div>
 <div class="inst-fn">㉙ IV. 10.</div>
 <div class="inst-fn">㉚ “Carnificina”。路德、梅兰希顿和加尔文常常反对告解，因为它折磨人的良心。特别参阅 Luther’s Explanations of the Ninety-five Theses, 7th thesis (Werke WA 1.542 f.；tr. Luther’s Works, American Edition, ed. H. Grimm；general ed., H. T. Lehmann, 31.100, 103)，McNeill, A History of the Cure of Souls, pp. 166 f.</div>
@@ -501,7 +501,7 @@ a 至于以上所提过的《路加福音》的经文（路 7：36—50），任
 <div class="inst-fn">㉝ 参阅 III. 4. 2，注释 6：Alexander of Hales, Summa theologiae IV. qu. 69. memb. 8。</div>
 <div class="inst-fn">㉞ “Iusta et integra enumeratio”. 参阅下面的第二十二节。从 8 世纪开始，libri poenitentiales 强调告解必须是完整、不犹豫以及毫不掩饰的。告解的人必须回答很多问题，为要确定他能达到这目标。参阅 McNeill and Gamer, op. cit., pp. 154, 214, 281, 315 ff., 324 ff., 380, 396, 403。</div>
 <div class="inst-fn">㉟ 参阅 Tertullian, On Repentance 10：“即使我们能在人面前掩饰自己的罪，难道我们能在神面前掩饰罪吗？……在人面前蒙赦罪却在神面前受咒诅有何益处呢？”（CCL Tertullianus I. 337, tr. ANF III. 664）</div>
-<div class="inst-fn">㊱ 署如涅克塔里乌（Nectarius）：参阅上面的第七节。</div>
+<div class="inst-fn">㊱ 署如涅克塔里乌：参阅上面的第七节。</div>
 <div class="inst-fn">㊲ “Proram (ut aiunt) et puppim”。Cicero calls this a Greek proverb; Letters to His Friends XVI.24.1 (LCL edition, III.374)。参阅 IV.17.33；IV.18.18。</div>
 <div class="inst-fn">㊳ Lombard, Sentences IV.17.1 (MPL 192.880)。</div>
 <div class="inst-fn">㊴ 这里指的是上面的第十四节以及下面的 IV.12。</div>

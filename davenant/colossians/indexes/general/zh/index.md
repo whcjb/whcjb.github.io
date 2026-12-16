@@ -132,7 +132,7 @@ en_url: "/davenant/colossians/indexes/general/"
 <p class="dv-idx">本质之存在<span class="dv-orig">[Essence of being]</span>可归于事物，虽其并无实存之存在<span class="dv-orig">[essence of existence]</span>，490。</p>
 <p class="dv-idx">世界永恒说之驳斥，卷一 190；永恒<span class="dv-orig">[Eternity]</span>有双重含义，484。</p>
 <p class="dv-idx">恶言<span class="dv-orig">[Evil-speaking]</span>，何谓，卷二 69；此罪之可憎，70、71；好恶言者不当听从，72；敬虔人受恶言时之安慰，72、73。</p>
-<p class="dv-idx">榜样<span class="dv-orig">[Example]</span>：墨赞提乌斯<span class="dv-orig">[Mezentius]</span>的同情，卷一 273；李锡尼<span class="dv-orig">[Licinius]</span>的麻木不仁，8；宝拉<span class="dv-orig">[Paula]</span>的节制，540；巴勒斯坦修士的节制，539；鞭笞派<span class="dv-orig">[Flagellantes]</span>的苦修，540；受试探拜偶像之殉道者，卷二 253；埃及修士的祷告，卷二 225；旧约圣徒的祷告，226；儆醒的榜样，233；基督徒的榜样乃是基督的生平，卷二 114—116。</p>
+<p class="dv-idx">榜样<span class="dv-orig">[Example]</span>：墨赞提乌斯<span class="dv-orig">[Mezentius]</span>的同情，卷一 273；李锡尼<span class="dv-orig">[Licinius]</span>的麻木不仁，8；宝拉的节制，540；巴勒斯坦修士的节制，539；鞭笞派<span class="dv-orig">[Flagellantes]</span>的苦修，540；受试探拜偶像之殉道者，卷二 253；埃及修士的祷告，卷二 225；旧约圣徒的祷告，226；儆醒的榜样，233；基督徒的榜样乃是基督的生平，卷二 114—116。</p>
 <p class="dv-idx">讲论的引言<span class="dv-orig">[Exordium]</span>，其组成部分，卷一 334；圣保罗所重视者，339。</p>
 <p class="dv-idx-letter">F</p>
 <p class="dv-idx">信心<span class="dv-orig">[Faith]</span>有二：一为未成形的、历史的、一般的信心，一为已成形的、使人称义的、特定的信心，卷一 66；使人称义的信心与不使人称义的信心有何分别，62、67—69。</p>
@@ -222,7 +222,7 @@ en_url: "/davenant/colossians/indexes/general/"
 <p class="dv-idx">基督徒的自由，关于礼仪，卷一 480。</p>
 <p class="dv-idx">恩典的生命与荣耀的生命，而非肉身或属肉体的生命，才是真生命，卷二 20；恩典的生命是进入荣耀的受教时期，同上；自然生命趋向死亡，属灵生命趋向永远的福乐，同上。</p>
 <p class="dv-idx">圣徒的生命如何隐藏，同上及以下；如何与基督一同藏在神里面，21；基督在何种意义上是我们的生命，24；基督因何可称为永生之源，同上；永生在于何处，25。</p>
-<p class="dv-idx">列祖灵薄狱<span class="dv-orig">[Limbus]</span>，并不存在，卷一 471。</p>
+<p class="dv-idx">列祖灵薄狱，并不存在，卷一 471。</p>
 <p class="dv-idx">地位上的承续若无教义上的承续，毫无益处，卷一 20。</p>
 <p class="dv-idx">恒忍，何谓恒忍，卷一 137；与忍耐、与刚毅有何不同，138；在基督徒身上的用处与必要，139、140。</p>
 <p class="dv-idx">爱，并非神自身，乃是神的恩赐，卷一 65；与信心不可分离、随之而来，却并不使信心成形，66、67；在一切事上与他人相通，571；何谓爱，卷一 110、111；永不因分离而减退，372、373；内在之爱藉外在行为显明，卷二 169、282。</p>
@@ -290,9 +290,9 @@ en_url: "/davenant/colossians/indexes/general/"
 <p class="dv-idx">逾越节<span class="dv-orig">[Passover]</span>，为何设立，其所预表，卷一 491。</p>
 <p class="dv-idx">忍耐<span class="dv-orig">[Patience]</span>，何谓忍耐，卷一 137；如何辨其真伪，140；与刚毅之别，137；与恒久忍耐之别，同上；卷二 108；多方面需要忍耐，卷一 138；其多重益处，140；激励忍耐的理由，卷二 108；传道人尤其需要，卷一 331、332。</p>
 <p class="dv-idx">基督的忍耐<span class="dv-orig">[Patience of Christ]</span>，卷二 115。</p>
-<p class="dv-idx">保罗<span class="dv-orig">[Paul]</span>，名之由来，诸家异说，卷一 2；其品格、生平及诸作者的称誉，2、3；具备使徒职分所需的一切，4；是外邦人的使徒，296、297；何以屡次提及自己的使徒职分，4；其劳苦，327、328；其争战，338；何以将提摩太与自己并列，6。</p>
-<p class="dv-idx">宝拉<span class="dv-orig">[Paula]</span>，其节制，卷一 540。</p>
-<p class="dv-idx">平安<span class="dv-orig">[Peace]</span>，此词在希伯来人中及使徒用法中的含义，卷一 30；一切平安皆出于神，31；卷二 123、127；弟兄之间的和睦当出于真诚，325；激励和睦的理由，124—126。</p>
+<p class="dv-idx">保罗，名之由来，诸家异说，卷一 2；其品格、生平及诸作者的称誉，2、3；具备使徒职分所需的一切，4；是外邦人的使徒，296、297；何以屡次提及自己的使徒职分，4；其劳苦，327、328；其争战，338；何以将提摩太与自己并列，6。</p>
+<p class="dv-idx">宝拉，其节制，卷一 540。</p>
+<p class="dv-idx">平安，此词在希伯来人中及使徒用法中的含义，卷一 30；一切平安皆出于神，31；卷二 123、127；弟兄之间的和睦当出于真诚，325；激励和睦的理由，124—126。</p>
 <p class="dv-idx">平安与恩典，何以并提，卷一 29；平安是恩典的果效，同上。</p>
 <p class="dv-idx">婴儿洗礼<span class="dv-orig">[Paedobaptism]</span>，卷一 448、449。</p>
 <p class="dv-idx">柏拉糾主义<span class="dv-orig">[Pelagianism]</span>，其历史，卷二 183。</p>
@@ -355,7 +355,7 @@ en_url: "/davenant/colossians/indexes/general/"
 <p class="dv-idx">仆人：昔日的境况，197；为仆者必备的四件事，216；当顺服主人，197；当从心里服事，因他们所服事的是基督，202、207；我们当忠心服事祂为万有之主，卷一 35、36。</p>
 <p class="dv-idx">服事：服事神比服事人容易，卷二 221。</p>
 <p class="dv-idx">眼前事奉<span class="dv-orig">[eye-service]</span>，何谓，卷二 199。</p>
-<p class="dv-idx">古利奈人西门<span class="dv-orig">[Simon the Cyrenian]</span>并未代替基督受难，卷一 257。</p>
+<p class="dv-idx">古利奈人西门并未代替基督受难，卷一 257。</p>
 <p class="dv-idx">罪：一切罪皆当远避，卷一 130、134；438；459；卷二 64；罪的最初动念从何而起、其性质如何，卷二 48、49；何谓活在罪中，卷二 19、20；60、62；罪是甘甜的毒药，卷一 454；是（原文残缺：dee ud），卷二 257；激动神降下刑罚，卷二 54—56；其深重由赎价之大显明，卷一 163；456；罪身，何谓，438；罪身的肢体，何谓，卷二 34、35；罪在已蒙更新者身上如何是死的，卷二 10。</p>
 <p class="dv-idx">原罪：并非仅仅是原义的缺失或丧失，卷一 452、453；卷二 37；如何败坏全人，同上。</p>
 <p class="dv-idx">罪是魔鬼的锁链，卷一 474；罪的不同种类，卷二 49、51。</p>
@@ -398,7 +398,7 @@ en_url: "/davenant/colossians/indexes/general/"
 <p class="dv-idx">未受割礼<span class="dv-orig">[Uncircumcision]</span>，其多种含义，卷一 451、452。</p>
 <p class="dv-idx">污秽<span class="dv-orig">[Uncleanness]</span>，所指何意，卷二 46。</p>
 <p class="dv-idx">悟性<span class="dv-orig">[Understanding]</span>，判断要紧问题时之必需，卷一 120、121。</p>
-<p class="dv-idx">悟性<span class="dv-orig">[Understanding]</span>，我们的悟性天然昏暗，卷一 252；在信仰之事上全然瞎眼，304；452；如何得光照，120。</p>
+<p class="dv-idx">悟性，我们的悟性天然昏暗，卷一 252；在信仰之事上全然瞎眼，304；452；如何得光照，120。</p>
 <p class="dv-idx">联合<span class="dv-orig">[Union]</span>，基督里的位格联合是什么，卷一 415；并不确立其身体之无所不在，419、421；奥秘的联合借信心与圣灵而成，426；其重要性，卷二 23。</p>
 <p class="dv-idx-letter">V</p>
 <p class="dv-idx">恶习<span class="dv-orig">[Vices]</span>会传染，卷二 257；是魔鬼的锁链，卷一 474；基督徒当弃绝之，卷二 63；须迅速，64；须全然<span class="dv-orig">[in toto]</span>，65；须属灵地，64。</p>

@@ -22,11 +22,11 @@ print: true
 
 <p class="ow-sm">Μὴ παραιτήσησθε. Vulg.作 &quot;ne recusetis,&quot; &quot;你们不可弃绝。&quot; Bez.作 &quot;ne aversemini,&quot; &quot;你们不可转离。&quot; Syr.作 תֶּשְׁתֵּאלוּן דַּלְפָא, &quot;你们不可藐视：&quot; 此意即 ἀθετέω（藐视、废弃）所表达的，如本书 10:28 所云，&quot;干犯（藐视）摩西律法的&quot;，此意亦包含在此处；因为无可逃避的刑罚，乃是特为藐视之人所预备的。</p>
 
-<p class="ow-sm">Χρηματίζοντα。武加大译本作 &quot;loquentem,&quot;（说话的）&quot;that speaketh.&quot;（那说话的）叙利亚译本亦同：עַמְכין דְּטַלֵל,&quot;who speaketh with you,&quot;（那与你们说话的）。伯撒（Beza）作 &quot;divinitùs loquentem,&quot;（以神的权柄说话的）或 &quot;oracula loquentem;&quot;（宣讲神谕的）&quot;who spake divine oracles;&quot;（那宣讲神圣谕言的）；即以神的方式说话，或以神的权柄说话，此乃该字所必然要求的意思。</p>
+<p class="ow-sm">Χρηματίζοντα。武加大译本作 &quot;loquentem,&quot;（说话的）&quot;that speaketh.&quot;（那说话的）叙利亚译本亦同：עַמְכין דְּטַלֵל,&quot;who speaketh with you,&quot;（那与你们说话的）。伯撒作 &quot;divinitùs loquentem,&quot;（以神的权柄说话的）或 &quot;oracula loquentem;&quot;（宣讲神谕的）&quot;who spake divine oracles;&quot;（那宣讲神圣谕言的）；即以神的方式说话，或以神的权柄说话，此乃该字所必然要求的意思。</p>
 
 <p class="ow-sm">Τὸν ἀπʼ οὐρανῶν（那从天上来的）。此处缺一动词。武加大译本、叙利亚译本以及我们的译本，都补上"说话"，作"那从天上说话的"；依我判断，此补法不合；当补的是 ὄντα（是、在），而非 λαλοῦντα（说话的），即"那从天上来的"。参"那从天上来的主"，哥林多前书 15:47；"除了从天降下仍旧在天的人子，没有人升过天"，约翰福音 3:13。</p>
 
-<p class="ow-sm">Ἐσάλευσε。武加大译本作 &quot;movit&quot;，即 &quot;moved&quot;（震动）。叙利亚译本作 אֲזִיעַ，即 &quot;commovit&quot;（使之摇动）。伯撒（Beza）作 &quot;concussit&quot;（震撼）。故我们译作 &quot;whose voice then shook the earth&quot;（他的声音那时震动了地）。</p>
+<p class="ow-sm">Ἐσάλευσε。武加大译本作 &quot;movit&quot;，即 &quot;moved&quot;（震动）。叙利亚译本作 אֲזִיעַ，即 &quot;commovit&quot;（使之摇动）。伯撒作 &quot;concussit&quot;（震撼）。故我们译作 &quot;whose voice then shook the earth&quot;（他的声音那时震动了地）。</p>
 
 <p class="ow-sm">Ἐπήγγελται。武加大译本（Vulg.）作 &quot;repromittit&quot;（应许）；又作 &quot;pollicetur&quot;（许诺）、&quot;denuntiavit&quot;（宣告）；英文作 &quot;promiseth&quot;（应许），或更宜作 &quot;he hath promised&quot;（他已应许），即已宣示、已宣告。此字虽属被动形式，却取中间语态之义。</p>
 

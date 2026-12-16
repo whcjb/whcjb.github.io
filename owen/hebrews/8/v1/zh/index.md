@@ -31,7 +31,7 @@ print: true
 
 <p class="ow-sm">Τοιοῦτον ἔχομεν（我们有这样一位）。叙利亚译本作 &quot;We have an high priest, him who sitteth;&quot;（我们有一位大祭司，就是那坐着的），或是略去此字，或是将其含于 אֵינָא 之内，即 &quot;is&quot;、&quot;ille&quot;（那一位）。</p>
 
-<p class="ow-sm">Τῆς μεγαλωσύνης（威严）。武加大译本作 &quot;magnitudinis&quot;（尊大），兰斯译本（Rhemists）的译者将其译为 &quot;majesty&quot;（威严）；而于 θρόνου（宝座），他们仍保留 &quot;sedis&quot;（座位）。伯撒（Beza）作 &quot;majestatis illius&quot;（他的威严）；或作 &quot;throni virtutis magnificandi&quot;（当被尊崇之权能的宝座）。</p>
+<p class="ow-sm">Τῆς μεγαλωσύνης（威严）。武加大译本作 &quot;magnitudinis&quot;（尊大），兰斯译本的译者将其译为 &quot;majesty&quot;（威严）；而于 θρόνου（宝座），他们仍保留 &quot;sedis&quot;（座位）。伯撒作 &quot;majestatis illius&quot;（他的威严）；或作 &quot;throni virtutis magnificandi&quot;（当被尊崇之权能的宝座）。</p>
 
 <p class="ow-ver"><em>第1节</em>——我们所讲的事，其中第一要紧的，就是我们有这样的大祭司，已经坐在天上至大者宝座的右边。</p>
 

@@ -342,7 +342,7 @@ b其实，我知道古时的神学家轻看信徒天天所犯的罪，认为这�
 <div class="inst-fn">⑬ 上文的第二节。</div>
 <div class="inst-fn">⑭ Augustine, John’s Gospel 45.12 (MPL 35.1725, tr. NPNF VII.253 f.)。</div>
 <div class="inst-fn">⑮ 参阅 Luther, Enchiridion piarum precatio num (1529) (Werke WA X.2.394)。参阅下文第二十节注释 30。</div>
-<div class="inst-fn">⑯ 参阅奥格斯堡信条（Augsburg Confession）第七条，这里对教会的定义是：“教会为圣徒的聚集，而在这个聚集里，福音必须得以正确地教导，圣礼必须得以正确地执行。”虽然加尔文相当看重教会的纪律，但他并没有像布塞那样（参阅 Scripta Anglicana, p.36），把纪律列为真教会的记号（notae）之一（参阅 Wendel, Calvin, p.228）。苏格兰信条（Scots Confession, ch.18）和比利时信条（Belgic Confession, art.29）都视纪律为真教会的第三个“记号”。</div>
+<div class="inst-fn">⑯ 参阅奥格斯堡信条第七条，这里对教会的定义是：“教会为圣徒的聚集，而在这个聚集里，福音必须得以正确地教导，圣礼必须得以正确地执行。”虽然加尔文相当看重教会的纪律，但他并没有像布塞那样（参阅 Scripta Anglicana, p.36），把纪律列为真教会的记号（notae）之一（参阅 Wendel, Calvin, p.228）。苏格兰信条（Scots Confession, ch.18）和比利时信条（Belgic Confession, art.29）都视纪律为真教会的第三个“记号”。</div>
 <div class="inst-fn">⑰ 上文的第九节，请注意下面这句话，“当福音被……虔诚地听从”，参阅加尔文的 Articles of the Faculty of Paris with the Antidote，art. 18 (CR VII 29, 31；“ubi verbum eius auditur”，tr. Calvin, Tracts L 103)。又见 Comm. John 5, 24；“他强调生命是由听他的话而得到，这个‘听’就是指信心……信心不是存在于耳中，而是存在于心里。”</div>
 <div class="inst-fn">⑱ “Ad Lydium lapidem.” 试金石（Lydian stone，黑色的碧玄岩），是一种用来鉴定黄金成色的岩石。</div>
 <div class="inst-fn">⑲ 参阅第四卷第二章第一节。主要的教义和次要的教义要有所分别，这是加尔文一贯的想法，虽然他并没有写作专文来探讨这个主题。温德尔（F. Wendel）论到加尔文拥护教会合一，这个教义的重要性，他引用 Comm. I Cor. 3：11（CR XLIX. 1354）说：“主要的教义，也就是不容许任何妥协的，即我们要忠于基督，因为他是教会唯一的根基（unique fondament）”这些教义以 qualia（就如）这个词带过，可见很多内容加尔文认为不需要全部列举。17世纪时，有许多团体探讨主要教义的内容，主要的领导者有乔治·卡里克斯图（Georg Calixtus）、皮埃尔·朱里厄（Pierre Jurieu）、塞缪尔·温福耳（Samuel Werfenels）、图瑞丁（J. A. Turretin）等等。见 Rouse and Neill, A History of the Ecumenical Movement, pp. 79 ff., 92 f., 107, 111。</div>

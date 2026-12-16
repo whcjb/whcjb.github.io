@@ -39,7 +39,7 @@ zh: true
 
 耶柔米（Hieronymus），书信第 17 封致玛策拉（Marcella）；以保罗与欧斯多修（Eustochius）之名所写书信第 151 封；致阿尔加西亚（Algasia）书，问题 11；《以赛亚书》第 47 章注释；狄迪慕（Didymus）《论圣灵》一书中致保利尼安（Paulinianus）的序言。安伯特（Ambrosius Ansbertus）注此处经文，他说：Hoc manifestum est，即“这是显而易见的”。另有维克多林（Victorinus）、普里马修（Primasius）等人，见富尔克（Fulk）《答兰斯派》一书中论此处经文的第 4 条注释所引。
 
-不但如此，奥古斯丁（虽然有人引他《诗篇第六篇注释》中的话，以为他对巴比伦所指何物另有一说）在《上帝之城》第十八卷第二章及第二十二章中，正是承认了我们所说的这一点。而该撒利亚的亚利达（Arethas Cæsariensis）在其本处的注释中，也承认这是好些人的看法：富尔克（Fulk）因此断定，这乃是古代希腊教父们共同的意见。
+不但如此，奥古斯丁（虽然有人引他《诗篇第六篇注释》中的话，以为他对巴比伦所指何物另有一说）在《上帝之城》第十八卷第二章及第二十二章中，正是承认了我们所说的这一点。而该撒利亚的亚利达（Arethas Cæsariensis）在其本处的注释中，也承认这是好些人的看法：富尔克因此断定，这乃是古代希腊教父们共同的意见。
 
 连最博学的教皇党人自己也承认这一点。巴罗尼乌斯（Baronius，《教会编年史》卷一，第 45 年）有这样的话：Romam, in Apocalypsi Ioannis codem nomine (sci. Pabylonis) notatam esse, in consesso est apud omnes，就是说：罗马在约翰的启示录中，是以同一名号（即巴比伦）被指称的，这是众人所公认的。
 

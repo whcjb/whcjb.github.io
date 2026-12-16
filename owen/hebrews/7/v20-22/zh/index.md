@@ -24,7 +24,7 @@ print: true
 
 <p class="ow-sm">Ὁρκωμοσία 与 ὅρκος 同义，即拉丁文 &quot;jusjurandum&quot;（誓言），意为"起誓"。然而此处它主要是用于那等以誓言确立协定、契约或圣约的场合。因此，ὁρκωμόσια 乃是指为确立所立之誓约而献上的"祭物"。使徒在此处论及此事时三次用到这词，见第 20、21、28 节；新约其余各处则概不复见。</p>
 
-<p class="ow-sm">Οἱ μὲν γάρ。武加大译本作 &quot;alii quidem&quot;（另有些人固然）；兰斯译本（Rhemists）将之改译为 &quot;and the other&quot;（而另一位）。伯撒（Beza）作 &quot;nam illi quidem&quot;（因为那些人固然）。叙利亚译本亦然，作 גֵּיר הָנוּן,&quot;and they&quot;（而他们）。我们的译本作 &quot;for those priests&quot;（因为那些祭司）；宁可作 &quot;and truly those priests&quot;（而那些祭司诚然），虽然 μὲν γάρ 只具因果连词的语力。</p>
+<p class="ow-sm">Οἱ μὲν γάρ。武加大译本作 &quot;alii quidem&quot;（另有些人固然）；兰斯译本（Rhemists）将之改译为 &quot;and the other&quot;（而另一位）。伯撒作 &quot;nam illi quidem&quot;（因为那些人固然）。叙利亚译本亦然，作 גֵּיר הָנוּן,&quot;and they&quot;（而他们）。我们的译本作 &quot;for those priests&quot;（因为那些祭司）；宁可作 &quot;and truly those priests&quot;（而那些祭司诚然），虽然 μὲν γάρ 只具因果连词的语力。</p>
 
 <p class="ow-sm">Εἰσὶ γεγονότες。叙利亚译本作 הֲווּ，即&quot;were&quot;（曾为）。然此处所指乃他们被立为祭司的方式，故当将其意完全表明；&quot;facti sunt&quot;（被立、被设立），即&quot;were made&quot;（被立为祭司）。</p>
 
@@ -44,7 +44,7 @@ print: true
 
 <p>在此命题中，有三事可以考量：——1. 它借连词 καί（并且）与前面论述的连接。2. 命题在引入方式上所受的限定；καθʼ ὅσον,&quot;quanto,&quot; &quot;quatenus,&quot; &quot;in quantum;&quot;（就其程度而言）&quot;inasmuch&quot;（既然、按其分量）。3. 命题本身，以否定的方式表述：Οὐ χωρίς（不是没有）,&quot;Not without&quot;（非无），等等。</p>
 
-<p>Καί。1. 此连接之词 καί，或可指第17节，那里已引入如今所力陈的同一见证，故或表明是对同一论证的进一步申述。若果如此，则其余两节（18、19节）乃作插叙而置于其中，包含使徒先前所已证明之事的推论，并附以其理由：因他先前只引用了父对基督所说的话——"你是永远为祭司的"——并据此指明由此所当有的结果；如今他便进而宣明那些话是以何等方式说出的，即"起了誓"。或者，καί 也可指紧接在前的话，即"引进了更美的指望"；因这指望乃是"凭着起誓"引进的：多数译者从此义，并以重复"更美的指望"来补足这句话中所缺的成分。然而，关于这些话之连接的两种设想，虽都无损于其意义与主旨，但正如我们先前所已指出的，καί 往往等于"而且"（moreover），伯撒（Beza）即译作 etiam（而且）；如此，它所标明的便不是与前文某一处的直接连接或依赖，而只是同一总论证中的推进。故此处它乃是引入一项新的、特别的考量，以印证同一主旨的记号。因此我们的译者所补足的，并非取自前文的任何内容，而是取自后文，即使徒此时特要论到的那件事——"他成为祭司"。</p>
+<p>Καί。1. 此连接之词 καί，或可指第17节，那里已引入如今所力陈的同一见证，故或表明是对同一论证的进一步申述。若果如此，则其余两节（18、19节）乃作插叙而置于其中，包含使徒先前所已证明之事的推论，并附以其理由：因他先前只引用了父对基督所说的话——"你是永远为祭司的"——并据此指明由此所当有的结果；如今他便进而宣明那些话是以何等方式说出的，即"起了誓"。或者，καί 也可指紧接在前的话，即"引进了更美的指望"；因这指望乃是"凭着起誓"引进的：多数译者从此义，并以重复"更美的指望"来补足这句话中所缺的成分。然而，关于这些话之连接的两种设想，虽都无损于其意义与主旨，但正如我们先前所已指出的，καί 往往等于"而且"（moreover），伯撒即译作 etiam（而且）；如此，它所标明的便不是与前文某一处的直接连接或依赖，而只是同一总论证中的推进。故此处它乃是引入一项新的、特别的考量，以印证同一主旨的记号。因此我们的译者所补足的，并非取自前文的任何内容，而是取自后文，即使徒此时特要论到的那件事——"他成为祭司"。</p>
 
 <p>Καθʼ ὅσον。2. 这命题的限定语，乃在此数字之中：Καθʼ ὅσον,&quot;eatenus quantum,&quot; &quot;in quantum&quot;（就其程度而言、按其分量），即"既然如此"、"有多少"。与之相应的是第22节的 κατὰ τοσοῦτον,&quot;in tantum,&quot; &quot;quanto,&quot; &quot;tanto&quot;（就此程度、有多少便有多少）。基督所作中保之约，其超越旧约的卓越，与他的祭司职任超越亚伦的祭司职任，乃是相称的；因为他是凭起誓而立为祭司，他们却不是如此。由此我们可以总括地看出，——</p>
 
@@ -180,7 +180,7 @@ print: true
 
 <p>(3.) 由此可见，这更美之约必须有一位中保为其担保。神与亚当所立的原初之约并无担保者，故此约不久便被破坏、归于废弃。与以色列所立的特殊之约，亦无严格意义上的担保者；其中不过是由大祭司预表：凡担任这样一位担保者的，当作成何事而已。</p>
 
-<p>Ἔγγυος（保人）。此词及其意义，我们在前面已经论过。而我们既要考究基督这作保之职的性质，则全部问题都可归结为一问，即："主基督被立为保人，是否单单站在神那一边向我们作保，使我们确知圣约中属乎神的应许必得成全；抑或他也站在我们这一边作承担者，担保那所要求的必得成全——那所要求的纵非要求于我们，却仍是就我们而言的——好叫应许得以成就？"前一说乃苏西尼派（Socinians）所力主，而格劳秀斯（Grotius）与哈蒙德（Hammond）在他们对本处经文的注释中，亦随从此说。</p>
+<p>Ἔγγυος（保人）。此词及其意义，我们在前面已经论过。而我们既要考究基督这作保之职的性质，则全部问题都可归结为一问，即："主基督被立为保人，是否单单站在神那一边向我们作保，使我们确知圣约中属乎神的应许必得成全；抑或他也站在我们这一边作承担者，担保那所要求的必得成全——那所要求的纵非要求于我们，却仍是就我们而言的——好叫应许得以成就？"前一说乃苏西尼派所力主，而格劳秀斯（Grotius）与哈蒙德（Hammond）在他们对本处经文的注释中，亦随从此说。</p>
 
 <p>施利希廷（Schlichtingius）的话是：&quot;Sponsor fœderis appellatur Jesus, quod nomine Dei nobis spoponderit; id est, fidem fecerit Deum fœderis promissiones servaturum esse. Non verò quasi pro nobis spoponderit Deo, nostrorumve debitorum solutionem in se receperit. Nec enim nos misimus Christum sed Deus, cujus nomine Christus ad nos venit, fœdus nobiscum panxit, ejusque promissiones ratas fore spopondit et in se recepit, ideoque nec sponsor simpliciter sed fœderis sponsor nominatur. Spopondit autem Christus pro fœderis divini veritate, non tantùm quatenùs id firmum ratumque fore verbis perpetuò testatus est, sed etiam quatenus muneris sui fidem maximis rerum ipsarum comprobavit documentis, tum perfectâ vitæ innocentiâ et sanctitate, tum divinis planè quæ patravit operibus, tum mortis adeò truculentæ, quam pro doctrinæ suæ veritate subiit, perpessione.&quot;（大意谓：耶稣之称为约的保证人，乃因他奉神的名向我们作保，使我们深信神必守约中的应许；并非他为我们向神作保，或将我们债务的偿还担于己身。因为并非我们打发了基督，乃是神；基督奉神的名到我们这里来，与我们立约，担保并承当神的应许必得坚立，故此他不单称为保证人，乃称为约的保证人。基督为神之约的真实作保，不仅在乎他常以言语见证此约必坚定不移，更在乎他以事实的极大凭据印证其职任之可信：既以全然无疵的生活与圣洁，又以他所行纯然属神的作为，又以他为自己道理的真实所忍受那般残酷之死。）其后他又附以长篇论述，言我们所有关乎基督诚信的诸般明证。于此我们便得见他们论基督中保之职的全副见解之大略。格罗提乌斯（Grotius）的话是：&quot;Spopondit Christus; i. e., nos certos promissi fecit, non solis verbis, sed perpetuâ vitæ sanctitate, morte ob id toleratâ, et miraculis plurimis;&quot;（大意谓：基督作保，即使我们确信所应许的，不独凭言语，亦凭其一生不辍的圣洁、为此所忍受的死，以及许多奇事。）此语即施利希廷所论之缩略。哈蒙德博士（Dr Hammond）的解释亦同此意，谓&quot;他是为神作保证人或担保人，以坚立约中的应许&quot;。</p>
 
@@ -252,7 +252,7 @@ print: true
 
 <p>Καὶ οἱ μὲν πλείονές εἰσι γεγονότες ἱερεῖς, διὰ τὸ θανάτῳ κωλύεσθαι παραμένειν· ὁ δὲ διὰ τὸ μένειν αὐτὸν εἰς τὸν αἰῶνα, ἀπαράβατον ἔχει τὴν ἱερωσύνην· ὄθεν καὶ σώζειν εἰς τὸ παντελὲς δύναται τοὺς προσερχομένους διʼ αὐτοῦ τῷ Θεῷ, πάντοτε ζῶν, εἰς τὸ ἐντυγχάνειν ὑπὲρ αὐτῶν.（那些成为祭司的人数众多，是因为有死阻隔，不能长久留任；惟独他因永远长存，就有长久不更换的祭司职任；凡靠着他进到神面前的人，他都能拯救到底，因为他是长远活着，替他们祈求。）</p>
 
-<p class="ow-sm">Καὶ οἱ μὲν πλείονες。武加大拉丁译本（Vulg. Lat.）作 &quot;et alii quidem plures facti sunt sacerdotes,&quot;（而另有许多人实在成了祭司），即 &quot;and many others truly were made priests;&quot;（而另有许多人实在成了祭司），或 &quot;and others truly were made many priests.&quot;（而另有些人实在成了许多祭司）。兰斯译本诸译者（the Rhemists）将其归结为这样的意思：&quot;and the other, indeed, were made priests being many;&quot;（而另有些人，实在成了祭司，人数众多）；他们把 οἱ μέν 译作 &quot;alii&quot;（别的人），而不译作 &quot;illi&quot;（那些人），如此便败坏了本意，并且削去了使徒本所直指的、对亚伦一系祭司的关切。当作 &quot;Et illi quidem plures sunt facti sacerdotes,&quot;（而那些人实在成了许多祭司），即 &quot;and they truly were many priests.&quot;（而他们实在是许多祭司）。叙利亚译本亦然，作 כַגְּיָאֵא כּוּמָרֵא חֲווּ וְהֲנוּן,&quot;and they were many priests;&quot;（而他们是许多祭司），惟略去了表确断的语助词 μέν，即 &quot;truly&quot;（实在）。</p>
+<p class="ow-sm">Καὶ οἱ μὲν πλείονες。武加大拉丁译本作 &quot;et alii quidem plures facti sunt sacerdotes,&quot;（而另有许多人实在成了祭司），即 &quot;and many others truly were made priests;&quot;（而另有许多人实在成了祭司），或 &quot;and others truly were made many priests.&quot;（而另有些人实在成了许多祭司）。兰斯译本诸译者（the Rhemists）将其归结为这样的意思：&quot;and the other, indeed, were made priests being many;&quot;（而另有些人，实在成了祭司，人数众多）；他们把 οἱ μέν 译作 &quot;alii&quot;（别的人），而不译作 &quot;illi&quot;（那些人），如此便败坏了本意，并且削去了使徒本所直指的、对亚伦一系祭司的关切。当作 &quot;Et illi quidem plures sunt facti sacerdotes,&quot;（而那些人实在成了许多祭司），即 &quot;and they truly were many priests.&quot;（而他们实在是许多祭司）。叙利亚译本亦然，作 כַגְּיָאֵא כּוּמָרֵא חֲווּ וְהֲנוּן,&quot;and they were many priests;&quot;（而他们是许多祭司），惟略去了表确断的语助词 μέν，即 &quot;truly&quot;（实在）。</p>
 
 <p class="ow-sm">Εἰσι γεγονότες,&quot;were made&quot;（成为、被立为）：此语所指，不仅是事情的结局与实况，亦兼指神的设立。</p>
 

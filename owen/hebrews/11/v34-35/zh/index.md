@@ -66,11 +66,11 @@ print: true
 
 <p>第35节。——Ἄλλοι δέ ἐτυμπανίσθησαν, οὐ προσδεξάμενοι τήν ἀπολύτρωσιν ἵνα κρείττονος ἀναστάσεως τύχωσιν.（又有人受了严刑，不肯苟且得释放，为要得着更美的复活。）</p>
 
-<p class="ow-sm">Ἐτυμπαυίσθησαν（受了拶打之刑）。叙利亚译本作 מִיתוּ בְּשֶׁנְדֵא,&quot;they died with torments&quot;（他们在酷刑中死去）。武加大拉丁译本作 &quot;districti sunt&quot;（被张开、被拉伸）；兰斯译本（Rhem.）作 &quot;were racked&quot;（被拶），即被张开拉伸；——所指乃是那一种刑罚：人被张开绑于轮上，如皮革之绷于鼓面。伯撒（Beza）与伊拉斯谟（Erasmus）即如此解。我们则用一个较为宽泛的词，&quot;were tortured&quot;（受了酷刑）。</p>
+<p class="ow-sm">Ἐτυμπαυίσθησαν（受了拶打之刑）。叙利亚译本作 מִיתוּ בְּשֶׁנְדֵא,&quot;they died with torments&quot;（他们在酷刑中死去）。武加大拉丁译本作 &quot;districti sunt&quot;（被张开、被拉伸）；兰斯译本（Rhem.）作 &quot;were racked&quot;（被拶），即被张开拉伸；——所指乃是那一种刑罚：人被张开绑于轮上，如皮革之绷于鼓面。伯撒（Beza）与伊拉斯谟即如此解。我们则用一个较为宽泛的词，&quot;were tortured&quot;（受了酷刑）。</p>
 
 <p class="ow-sm">Οὐ προσδεξάμενοι τήν ἀπολύτρωσιν（不接受释放）。叙利亚译本作 לְמֶתְפָצָיוּ סַכִיו וְלָא。Trem.（特热梅利乌斯）译为 &quot;neque intenti expectarunt ut liberentur.&quot;（他们也不曾专心切望得释放）。另有人译为 &quot;non speraverunt.&quot;（他们未曾盼望）。&quot;They looked not earnestly after deliverance,&quot;（他们不曾切切寻求拯救）&quot;they hoped not for it;&quot;（他们不曾盼望得着）也就是说，他们并不看重这拯救。武加大译本作 &quot;non suscipientes redemptionem.&quot;（不接受赎回）。&quot;Not accepting redemption;&quot;（不接受赎回）即不接受释放；&quot;liberationem.&quot;（释放）</p>
 
-<p class="ow-sm">Ἳνα κρείττονος ἀναστάσεως τύχωσιν（为要得着更美的复活）。叙利亚译本作 הֶּהְוֵא מְיַתַיְתָא דָּקְיָמְתָא לְהוּן,&quot;that there might be to them a more excellent resurrection&quot;（使他们得有更美的复活）。武加大译本作 &quot;ut meliorem invenirent resurrectionem&quot;（使他们寻得更美的复活）。兰斯译本（Rhem.）作 &quot;that they might find a better resurrection&quot;（使他们可以寻得更美的复活）。&quot;Invenio&quot; 一词往往用以表&quot;得着&quot;或&quot;获得&quot;之意。另有译作 &quot;ut consequerentur&quot;、&quot;nanciscerentur&quot;，即&quot;使他们可以得着&quot;。</p>
+<p class="ow-sm">Ἳνα κρείττονος ἀναστάσεως τύχωσιν（为要得着更美的复活）。叙利亚译本作 הֶּהְוֵא מְיַתַיְתָא דָּקְיָמְתָא לְהוּן,&quot;that there might be to them a more excellent resurrection&quot;（使他们得有更美的复活）。武加大译本作 &quot;ut meliorem invenirent resurrectionem&quot;（使他们寻得更美的复活）。兰斯译本作 &quot;that they might find a better resurrection&quot;（使他们可以寻得更美的复活）。&quot;Invenio&quot; 一词往往用以表&quot;得着&quot;或&quot;获得&quot;之意。另有译作 &quot;ut consequerentur&quot;、&quot;nanciscerentur&quot;，即&quot;使他们可以得着&quot;。</p>
 
 <p class="ow-ver"><em>第35节</em>——又有人受了严刑，不肯苟且得释放，为要得着更美的复活。</p>
 

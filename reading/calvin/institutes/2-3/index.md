@@ -155,7 +155,7 @@ b他又说：恩典并不排除人的意志，反而将择恶的意志更新为�
 <div class="inst-fn">⑧ Plato, Cratylus 393 f. (LCL Plato VI 38–45).</div>
 <div class="inst-fn">⑨ Bernard, Concerning Grace and Free Will 6.16 (MPL 182.1040; tr. W. W. Williams, p. 32).</div>
 <div class="inst-fn">⑩ 路德和伊拉斯谟辩论时也用同样的区分：“我说的必然发生，不是出于神对人的强迫，乃是出于他不变的旨意。”他解释恶人虽然自由地行恶，但却无力停止行恶。De servo arbitrio (Werke WA XVII 634; tr. H. Cole, The Bondage of the Will, p. 72)。卡斯特罗（De Castro）将二者画上等号。Adversus omnes haereses IX (1543, fo. 123 D)。</div>
-<div class="inst-fn">⑪ 加尔文在Defensio doctrinae de servitute humani arbitrii contra A. Pighium (1543)，严厉地攻击皮修斯（Pighius）的这个观念（CR VI 333 f.）。阿尔伯特·皮修斯（Albert Pighius）是一位来自鲁汶（Louvain）的学者，他在罗马服侍阿德里安六世（Adrian VI）和在他之后的几位教皇，他也写了几本反对宗教改革的书。加尔文在此的论述是他对皮修斯的De libero hominis arbitrio et divina gratia的批判（Cologne, 1542）。也请参阅Augustine, On Nature and Grace 46.54 (MPL 44.273; tr. NPNF V.139)。</div>
+<div class="inst-fn">⑪ 加尔文在Defensio doctrinae de servitute humani arbitrii contra A. Pighium (1543)，严厉地攻击皮修斯的这个观念（CR VI 333 f.）。阿尔伯特·皮修斯（Albert Pighius）是一位来自鲁汶（Louvain）的学者，他在罗马服侍阿德里安六世（Adrian VI）和在他之后的几位教皇，他也写了几本反对宗教改革的书。加尔文在此的论述是他对皮修斯的De libero hominis arbitrio et divina gratia的批判（Cologne, 1542）。也请参阅Augustine, On Nature and Grace 46.54 (MPL 44.273; tr. NPNF V.139)。</div>
 <div class="inst-fn">⑫ Augustine, On Man’s Perfection in Righteousness 4.9 (MPL 44.295, tr. NPNF V.261); On Nature and Grace 66.79，引用 Psalm 25:17 (Vg. Ps. 24:17)：“de miseratibus meis” (MPL 44.186; tr. NPNF V.149).</div>
 <div class="inst-fn">⑬ Lombard, Sentences II.24: 5; II.25: 16 (MPL 192.702, 709); Erasmus, De libero arbitrio, ed. J. von Walter, p. 6.</div>
 <div class="inst-fn">⑭ 参阅加尔文以下对意志的教导：第七、十、十二、十三、十四节中他讨论神重生人时，是给人新的意志取代旧的意志，或只是更新人原有的意志。</div>

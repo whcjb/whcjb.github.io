@@ -24,7 +24,7 @@ print: true
 
 <p class="ow-sm">Ὤμοσε καθʼ ἑυτοῦ（他指着自己起誓）,&quot;juravit per semet ipsum.&quot; 叙利亚译本作 בּנַפְשֵׁהּ  מָא,&quot;他指着自己的魂起誓&quot;；这虽可算作一种希伯来语法，然而我们必要看见，神有时在其誓言中确曾题及他的魂。</p>
 
-<p class="ow-sm">Ἦ μὴν εὐλογῶν。叙利亚译本略去 ἦ μήν 二字，然此二字实为本句中惟一表明力言确断之词。武加大拉丁译本（Vulg. Lat.）译之为 &quot;nisi&quot;（除非），伊拉斯谟（Erasmus）亦沿用之；其意何在，容后详考。阿拉伯译本作 &quot;Certe&quot;（确然），即"我确然起誓"；&quot;benedicens&quot;，或作 &quot;benedicendo benedicam&quot;（我赐福必赐福与你）。</p>
+<p class="ow-sm">Ἦ μὴν εὐλογῶν。叙利亚译本略去 ἦ μήν 二字，然此二字实为本句中惟一表明力言确断之词。武加大拉丁译本（Vulg. Lat.）译之为 &quot;nisi&quot;（除非），伊拉斯谟亦沿用之；其意何在，容后详考。阿拉伯译本作 &quot;Certe&quot;（确然），即"我确然起誓"；&quot;benedicens&quot;，或作 &quot;benedicendo benedicam&quot;（我赐福必赐福与你）。</p>
 
 <p class="ow-sm">Μακροθυμήσας（既恒忍）。叙利亚文作 רוּחֵהּ אֲגָר,&quot;他约束了自己的灵&quot;；即凭信心自守，不致急躁，不致仓促行事。</p>
 

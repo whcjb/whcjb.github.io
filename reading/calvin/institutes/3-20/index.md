@@ -729,7 +729,7 @@ b有人猜测主在此指的是抽象的饮食(76)（太 6：11，Vg.），我�
 <div class="inst-fn">㊻ 上文第二十节。</div>
 <div class="inst-fn">㊼ 上文第二十一节。</div>
 <div class="inst-fn">㊽ Aquinas, Summa Theol. III. Suppl. 82. 2, Eck, op. cit., fo. 50b; De Castro, Adversus haereses, fo. 197 E.</div>
-<div class="inst-fn">㊾ 卡帕多西亚的乔治（George of Cappadocia）于303年殉道。跟随他的人在理查德·莱恩赫特（Richard Lionheart）的布道会之后分散在英国。第三世纪里有两位名叫希波律陀（Hippolytus）的圣徒。这里所指的是一位在罗马教会中知名的学者和有争议性的人物。他曾被放逐，后来和解，于236年殉道。</div>
+<div class="inst-fn">㊾ 卡帕多西亚的乔治（George of Cappadocia）于303年殉道。跟随他的人在理查德·莱恩赫特（Richard Lionheart）的布道会之后分散在英国。第三世纪里有两位名叫希波律陀的圣徒。这里所指的是一位在罗马教会中知名的学者和有争议性的人物。他曾被放逐，后来和解，于236年殉道。</div>
 <div class="inst-fn">㊿ “In die necessitatis”，显然出自《便西拉智训》6：10。</div>
 <div class="inst-fn">(51) 上文第一节。</div>
 <div class="inst-fn">(52) 上文第一节。</div>

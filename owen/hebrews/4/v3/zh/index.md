@@ -31,7 +31,7 @@ print: true
 
 <p class="ow-sm">关于以下的字句，参看第三章 11、18 节。</p>
 
-<p class="ow-sm">Καίτοι（虽然如此）,&quot;et quidem&quot;（而且实在）,&quot;and truly&quot;（诚然）；贝扎（Beza）作 &quot;quamvis&quot;（虽然）,&quot;although&quot;（虽然）；伊拉斯谟（Eras.）作 &quot;quanquam&quot;（虽然）；叙利亚译本亦同。</p>
+<p class="ow-sm">Καίτοι（虽然如此）,&quot;et quidem&quot;（而且实在）,&quot;and truly&quot;（诚然）；贝扎（Beza）作 &quot;quamvis&quot;（虽然）,&quot;although&quot;（虽然）；伊拉斯谟作 &quot;quanquam&quot;（虽然）；叙利亚译本亦同。</p>
 
 <p class="ow-sm">Απὸ καταβολῆς κόσμου（从创世以来）。Ar.（阿拉伯译本）作 &quot;a fundatione mundi&quot;（从世界的奠基），即 &quot;from the foundation of the world&quot;（从创立世界的时候）;Syr.（叙利亚译本）作 &quot;from the beginning of the world&quot;（从世界之始）;Beza（伯撒）作 &quot;a jacto mundi fundamento&quot;（自世界的根基奠定之时），此为确译；而此语我们除译作 &quot;from the foundation of the world&quot;（从创立世界的时候）外，别无他法可译。</p>
 
