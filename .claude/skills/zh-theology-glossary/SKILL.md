@@ -50,6 +50,9 @@ description: 历代解经各书中译的译名规范与本站定译词表。新�
 | Pelagians / Semipelagians | 柏拉糾派 / 半柏拉糾派 | — | 达文南特提示词 |
 | Jeremiah Burroughs（Burroughes，1600–1646） | 耶利米·巴罗夫 | 巴罗斯、宝罗斯、巴勒斯 | 2026-11-26 用户（何西阿书注释开工时定）；格林希尔、霍尔生平页同改 |
 | Substitute / our great Substitute（基督代替罪人受罚） | 替代者 / 我们伟大的替代者 | 替身（今义多指替身演员、民间挡灾纸人，口气轻俗） | 2026-12-04 用户（司布真诗篇 40:6）；司布真诗篇、马太福音提示词已加，已译诗篇 14 处、马太福音 1 处同改 |
+| 罗伯森《诗篇的脉络》五卷主题词 Confrontation / Communication / Devastation / Maturation / Consummation | 对抗 / 交流 / 荒毁 / 成熟 / 成全 | 传扬（Communication 是与列国双向往来，不是单向宣讲）；摧毁、毁灭（Devastation） | 2026-12-16 用户。改革宗出版社繁体本《詩篇的脈動》（黃馨瑱译，2025）目录作 对抗/交流/摧毁/成熟/成全，用户取「交流」，Devastation 仍用「荒毁」；第 1 章「communications with the nations」同译「交流」 |
+| 罗伯森 *The Flow of the Psalms* 书名 / flow | 《诗篇的脉络》/ 脉络 | 脉动（改革宗出版社 2025 繁体本书名） | 2026-12-16 用户 |
+| redemptive-historical framework（罗伯森第 3 章题） | 救赎历史框架 | 架构（同上繁体本） | 2026-12-16 用户 |
 | 称神、基督、圣灵的代词 | 他 | 祂 | 犹大书/提多书/腓利门书提示词；⚠️ 达文南特各篇用了「祂」，**待用户定是否统一** |
 
 ## 四、定了一个新译名之后要改哪几处（缺一处就会回退）
