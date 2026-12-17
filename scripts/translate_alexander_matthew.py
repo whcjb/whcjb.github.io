@@ -174,6 +174,9 @@ def is_english(w: str) -> bool:
     return False
 
 
+QUOTED_TERM_OK = True     # 回归时可关掉比对新旧判据
+
+
 def stray_english(zh: str, en: str):
     """光溜溜落在中文句子里的英文词。斜体内、括注里、原文里本就有的拉丁词都不算。"""
     # 先统一成 NFC：原文的拉丁省略号常是「o + 组合长音符 U+0304」，模型输出预组合的 ō（U+014D），
@@ -224,6 +227,15 @@ def stray_english(zh: str, en: str):
         if ('-' in w0 or (w0.isupper() and len(w0) >= 3)) and re.search(r'(?<![A-Za-z])' + re.escape(w0) + r'(?![A-Za-z])', en) \
                 and not any(x.lower() in EN_COMMON for x in re.findall(r'[A-Za-z]+', w0)):
             continue
+        # 原文把一个词加引号当词来讨论（亨德里克森导论注 66：the phrase “on [or “in”] me”），译文照录、也带引号 → 不是漏译。
+        # 2026-12-17 首遍照录 ‘in’ 被判漏译，重译版把介词抹成「信在我里面」。只认两边都带引号、原文同词也带引号
+        if QUOTED_TERM_OK:
+            qw = w0.strip("'’")
+            qe = s + len(w0.rstrip("'’"))
+            # 引号须紧贴词：原文 `…" and "…`（两段引文之间的连词）不是加引号讨论的词（司布真注入回归查出，2026-12-17）
+            if re.search(r'[‘“"\']$', zh[max(0, s - 1):s]) and re.match(r"[’”\"']", zh[qe:qe + 1]) \
+                    and re.search(r'[‘“"\']' + re.escape(qw) + r"[’”\"']", en, re.I):
+                continue
         # 拉丁缩写被模型展开（probationē → probationem）：原文有 ≥6 字母的同词干、只是词尾多一两个字母
         wl = m.group(0).lower()
         if any(len(x) >= 6 and wl.startswith(x) and len(wl) - len(x) <= 2 for x in en_words):
