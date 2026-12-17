@@ -43,6 +43,9 @@ SHELL = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <title>__TITLE__ · 需访问码</title>
+<meta property="og:title" content="__TITLE__">
+<meta property="og:image" content="https://whcjb.github.io/img/share-thumb.jpg">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
 <style>
 :root{--bg:#fdfcf8;--fg:#2b2f36;--mute:#8a8f99;--line:#d9d4c7;--acc:#34495e}
 @media (prefers-color-scheme:dark){:root{--bg:#1d1f23;--fg:#e4e1d8;--mute:#9a9ea6;--line:#3a3d44;--acc:#8fa9c4}}

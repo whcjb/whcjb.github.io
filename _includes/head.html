@@ -22,12 +22,14 @@
             中英靠 book_id 是否带 -en 分流，否则标题会剩个「罗马书 · 」。 {%- endcomment -%}
         {%- if page.title -%}
             {%- capture seo_title -%}{{ page.book_name }} · {{ page.title }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}, {{ page.title }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
         {%- elsif page.book_id contains '-en' -%}
             {%- capture seo_title -%}{{ page.book_name }} · Chapter {{ page.chapter }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}, Chapter {{ page.chapter }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
         {%- else -%}
             {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+            {%- capture seo_description -%}加尔文{{ page.book_name }}注释第{{ page.chapter }}章 - 约翰·加尔文(John Calvin)圣经注释中文全文在线阅读。改革宗经典释经著作。{%- endcapture -%}
         {%- endif -%}
-        {%- capture seo_description -%}{{ page.book_name }}, {{ page.title }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
         {%- capture seo_keywords -%}{{ page.book_name }}, Calvin {{ page.book_id }} commentary, John Calvin commentary, Calvin's Commentaries, Reformed Bible commentary{%- endcapture -%}
     {%- elsif page.layout == 'calvin-en-book' -%}
         {%- capture seo_title -%}{{ page.book_name }}{%- endcapture -%}
@@ -94,21 +96,43 @@
             {%- capture seo_keywords -%}{{ page.book_name }}, Charles Hodge {{ page.book_id }} commentary, Charles Hodge commentary, Princeton theology, Reformed Bible commentary{%- endcapture -%}
         {%- endif -%}
     {%- elsif page.title -%}
-        {%- assign seo_title = page.title -%}
-        {%- if page.subtitle -%}
-            {%- capture seo_description -%}{{ page.subtitle }} - {{ page.title }} - 南山圣約归正教会博客文章。{%- endcapture -%}
+        {%- comment -%} 各家注释的章节页多半落在这里（只有 title + book_name）：标题带上书名，
+            描述用「书名 · 本章」，别落回全站那段「加尔文圣经注释中文……」—— 分享卡片第二行就是它。
+            马太亨利英文版只有 book_name_en，title 只是「Chapter 1」。什么都没有时描述就用标题本身。 {%- endcomment -%}
+        {%- if page.layout == 'mhenry-en-chapter' -%}
+            {%- capture _bk -%}Matthew Henry on {{ page.book_name_en }}{%- endcapture -%}
+        {%- elsif page.layout == 'murray-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '慕理《罗马书注释》' -%}{%- else -%}{%- assign _bk = 'John Murray, The Epistle to the Romans' -%}{%- endif -%}
+        {%- elsif page.layout == 'young-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '杨《以赛亚书注释》' -%}{%- else -%}{%- assign _bk = 'E. J. Young, The Book of Isaiah' -%}{%- endif -%}
+        {%- elsif page.layout == 'robertson-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '罗伯森《诗篇的脉络》' -%}{%- else -%}{%- assign _bk = 'O. Palmer Robertson, The Flow of the Psalms' -%}{%- endif -%}
         {%- else -%}
-            {%- assign seo_description = page.description | default: site.description -%}
+            {%- assign _bk = page.book_name -%}
+        {%- endif -%}
+        {%- if _bk == nil or _bk == '' or page.title contains _bk -%}
+            {%- assign seo_title = page.title -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.title }} - {{ _bk }}{%- endcapture -%}
+        {%- endif -%}
+        {%- if page.description and page.description != '' -%}
+            {%- assign seo_description = page.description -%}
+        {%- elsif page.subtitle -%}
+            {%- capture seo_description -%}{{ page.subtitle }} - {{ page.title }} - 南山圣約归正教会博客文章。{%- endcapture -%}
+        {%- elsif _bk != nil and _bk != '' -%}
+            {%- capture seo_description -%}{{ _bk }} · {{ page.title }}{% if page.chapter_title %}：{{ page.chapter_title }}{% endif %}{%- endcapture -%}
+        {%- else -%}
+            {%- assign seo_description = page.title -%}
         {%- endif -%}
         {%- assign seo_keywords = page.keywords | default: site.keyword -%}
     {%- elsif page.book_name -%}
         {%- comment -%} 各书卷首页大多只有 book_name，没有专门分支时至少用书名，别落回站名。 {%- endcomment -%}
         {%- assign seo_title = page.book_name -%}
-        {%- assign seo_description = page.description | default: site.description -%}
+        {%- assign seo_description = page.description | default: page.book_name -%}
         {%- assign seo_keywords = page.keywords | default: site.keyword -%}
     {%- elsif page.layout == 'mhenry-en-book' -%}
         {%- capture seo_title -%}Matthew Henry on {{ page.book_name_en }}{%- endcapture -%}
-        {%- assign seo_description = page.description | default: site.description -%}
+        {%- capture seo_description -%}Matthew Henry's Commentary on {{ page.book_name_en }}（{{ page.book_name_zh }}）{%- endcapture -%}
         {%- assign seo_keywords = page.keywords | default: site.keyword -%}
     {%- else -%}
         {%- assign seo_title = site.SEOTitle -%}
