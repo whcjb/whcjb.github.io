@@ -1,0 +1,129 @@
+# 增量构建并发布 GitHub Pages。
+#
+# 经典 Pages 构建每次全量 25–31 分钟；这里缓存上次的 _site 与 .jekyll-metadata，
+# 用 jekyll build --incremental 只重建改过的页面及依赖它们的页面。
+#
+# Jekyll 增量靠「源文件 mtime 是否等于上次记录」判断改动，而 checkout 出来的文件
+# mtime 全是当下时刻 —— 不处理就等于全量。做法：每次把所有文件 mtime 设成同一个
+# 固定时刻，再把本次推送改过的文件 touch 成现在。
+#
+# 增量会漏更新引用全站数据的页面（首页分页、书卷目录取 site.pages 等），所以：
+#   - 改了 _config.yml / _data / _plugins / Gemfile* / _posts，或有文件新增、删除、改名 → 全量
+#   - 拿不到上次构建的缓存、或上次推送的 commit 不在历史里 → 全量
+#   - 手动 Run workflow 勾 full → 全量
+name: pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 强制全量构建
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  FIXED_MTIME: "200001010000"   # touch -t 格式
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: 取上次构建缓存
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            _site
+            .jekyll-metadata
+            .last-built-sha
+          key: jekyll-site-${{ github.sha }}
+          restore-keys: jekyll-site-
+
+      - name: 判定全量还是增量
+        id: mode
+        run: |
+          full=no
+          reason=""
+          if [ "${{ github.event.inputs.full }}" = "true" ]; then
+            full=yes; reason="手动指定全量"
+          elif [ ! -f .jekyll-metadata ] || [ ! -f .last-built-sha ]; then
+            full=yes; reason="没有上次构建缓存"
+          else
+            base=$(cat .last-built-sha)
+            if ! git fetch --depth=1 origin "$base" 2>/dev/null; then
+              full=yes; reason="上次构建的 commit $base 取不到"
+            else
+              git diff --name-status --no-renames "$base" HEAD > changed.txt
+              echo "本次改动 $(wc -l < changed.txt) 个文件（相对 $base）"
+              if grep -qE '^[AD]' changed.txt; then
+                full=yes; reason="有文件新增或删除"
+              elif cut -f2 changed.txt | grep -qE '^(_config\.yml|_data/|_plugins/|_posts/|Gemfile)'; then
+                full=yes; reason="改了配置、数据、插件或博文"
+              fi
+            fi
+          fi
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+          echo "构建方式：$([ $full = yes ] && echo "全量（$reason）" || echo 增量)"
+
+      - name: 统一 mtime，只把改过的文件标成新
+        if: steps.mode.outputs.full == 'no'
+        run: |
+          git ls-files -z | xargs -0 touch -h -t "$FIXED_MTIME"
+          cut -f2 changed.txt | while IFS= read -r f; do
+            [ -e "$f" ] && touch -h "$f"
+          done
+
+      - name: 全量前清空
+        if: steps.mode.outputs.full == 'yes'
+        run: |
+          rm -rf _site .jekyll-metadata
+          git ls-files -z | xargs -0 touch -h -t "$FIXED_MTIME"
+
+      - name: 构建
+        run: bundle exec jekyll build --incremental --trace
+        env:
+          JEKYLL_ENV: production
+
+      - name: 存构建缓存
+        run: echo "${{ github.sha }}" > .last-built-sha
+
+      - uses: actions/cache/save@v4
+        with:
+          path: |
+            _site
+            .jekyll-metadata
+            .last-built-sha
+          key: jekyll-site-${{ github.sha }}
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
