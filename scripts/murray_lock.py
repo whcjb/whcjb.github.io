@@ -2,7 +2,7 @@
 """版权期内书卷加密上站：_site/<书>/**/index.html → <书>-lock/**/index.html
 
 慕理《罗马书注释》（Eerdmans 1959/1965）用户 2026-12-15 定：上站，但要访问码；
-杨《以赛亚书注释》三卷（Eerdmans 1965–1972）、罗伯森《诗篇的脉络》（P&R 2015）12-16 同样上站。**所有版权期内的书共用一个访问码与盐**，
+杨《以赛亚书注释》三卷（Eerdmans 1965–1972）、罗伯森《诗篇的脉络》（P&R 2015）12-16 同样上站；亨德里克森《马太福音注释》（Baker 1973）12-17 同样上站。**所有版权期内的书共用一个访问码与盐**，
 localStorage 键名也共用（沿用最早的 murray-lock-key）：读者输过一次，各书都免输。
 - 明文只在本地：murray/、young/、robertson/（md）、*_raw/、各书 layout 照旧 gitignore；
 - 仓库里只有密文壳页：整页 HTML 用 AES-256-GCM 加密，密钥 = PBKDF2-SHA256(访问码, 全书共用盐, ITER)；
@@ -23,7 +23,8 @@ SITE = Path(__file__).resolve().parent.parent
 # 书卷：(键, 明文目录, 壳页标题, 明文残留自检正则)
 BOOKS = [('murray', 'murray/romans', '慕理罗马书注释', r'Paul|保罗|罗马书第'),
          ('young', 'young/isaiah', '杨以赛亚书注释', r'Isaiah|Hezekiah|Sennacherib|prophet'),
-         ('robertson', 'robertson/psalms', '罗伯森《诗篇的脉络》', r'Psalter|Messiah|弥赛亚|大卫')]
+         ('robertson', 'robertson/psalms', '罗伯森《诗篇的脉络》', r'Psalter|Messiah|弥赛亚|大卫'),
+         ('hendriksen', 'hendriksen/matthew', '亨德里克森马太福音注释', r'Jesus|Pharisee|耶稣|法利赛')]
 CODE = SITE / 'murray_raw' / 'lock_code.txt'
 SALT_F = SITE / 'murray_raw' / 'lock_salt.txt'   # 盐固定下来：重出时密钥不变，读者 localStorage 里的密钥继续有效
 ITER = 600_000
