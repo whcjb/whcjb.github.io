@@ -72,11 +72,11 @@ jobs:
             if ! git fetch --depth=1 origin "$base" 2>/dev/null; then
               full=yes; reason="上次构建的 commit $base 取不到"
             else
-              git diff --name-status --no-renames "$base" HEAD > changed.txt
-              echo "本次改动 $(wc -l < changed.txt) 个文件（相对 $base）"
-              if grep -qE '^[AD]' changed.txt; then
+              git diff --name-status --no-renames "$base" HEAD > "$RUNNER_TEMP/changed.txt"
+              echo "本次改动 $(wc -l < "$RUNNER_TEMP/changed.txt") 个文件（相对 $base）"
+              if grep -qE '^[AD]' "$RUNNER_TEMP/changed.txt"; then
                 full=yes; reason="有文件新增或删除"
-              elif cut -f2 changed.txt | grep -qE '^(_config\.yml|_data/|_plugins/|_posts/|Gemfile)'; then
+              elif cut -f2 "$RUNNER_TEMP/changed.txt" | grep -qE '^(_config\.yml|_data/|_plugins/|_posts/|Gemfile)'; then
                 full=yes; reason="改了配置、数据、插件或博文"
               fi
             fi
@@ -88,7 +88,7 @@ jobs:
         if: steps.mode.outputs.full == 'no'
         run: |
           git ls-files -z | xargs -0 touch -h -t "$FIXED_MTIME"
-          cut -f2 changed.txt | while IFS= read -r f; do
+          cut -f2 "$RUNNER_TEMP/changed.txt" | while IFS= read -r f; do
             [ -e "$f" ] && touch -h "$f"
           done
 

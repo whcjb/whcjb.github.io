@@ -31,6 +31,7 @@ incremental: true
 exclude:
   - less
   - node_modules
+  - vendor          # Actions 里 setup-ruby 把 gem 装在 vendor/bundle；自定义 exclude 会盖掉 Jekyll 的默认排除
   - Gruntfile.js
   - package.json
   - README.md
