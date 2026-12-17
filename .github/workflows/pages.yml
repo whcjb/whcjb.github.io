@@ -8,7 +8,7 @@
 # 固定时刻，再把本次推送改过的文件 touch 成现在。
 #
 # 增量会漏更新引用全站数据的页面（首页分页、书卷目录取 site.pages 等），所以：
-#   - 改了 _config.yml / _data / _plugins / Gemfile* / _posts，或有文件新增、删除、改名 → 全量
+#   - 改了 _config.yml / _data / _plugins / _includes / Gemfile* / _posts，或有文件新增、删除、改名 → 全量
 #   - 拿不到上次构建的缓存、或上次推送的 commit 不在历史里 → 全量
 #   - 手动 Run workflow 勾 full → 全量
 name: pages
@@ -76,8 +76,8 @@ jobs:
               echo "本次改动 $(wc -l < "$RUNNER_TEMP/changed.txt") 个文件（相对 $base）"
               if grep -qE '^[AD]' "$RUNNER_TEMP/changed.txt"; then
                 full=yes; reason="有文件新增或删除"
-              elif cut -f2 "$RUNNER_TEMP/changed.txt" | grep -qE '^(_config\.yml|_data/|_plugins/|_posts/|Gemfile)'; then
-                full=yes; reason="改了配置、数据、插件或博文"
+              elif cut -f2 "$RUNNER_TEMP/changed.txt" | grep -qE '^(_config\.yml|_data/|_plugins/|_posts/|_includes/|Gemfile)'; then
+                full=yes; reason="改了配置、数据、插件、博文或公共片段 _includes"
               fi
             fi
           fi

@@ -70,7 +70,7 @@ Comments use **Gitalk** (GitHub Issues–backed). Config is in `_config.yml` und
 Push to `master` → `.github/workflows/pages.yml`（GitHub Actions）构建并发布；仓库 Pages 来源已设为「GitHub Actions」，不再走经典分支构建。
 
 - 默认**增量**：缓存上次的 `_site` 与 `.jekyll-metadata`，只重建改过的页面（只改几章约 3 分钟上线，其中 Jekyll 本身几秒）。
-- 自动**全量**（约 10 分钟）：改了 `_config.yml` / `_data` / `_plugins` / `_posts` / `Gemfile*`，有文件新增、删除、改名，或缓存失效（7 天没构建）。
+- 自动**全量**（约 10 分钟）：改了 `_config.yml` / `_data` / `_plugins` / `_includes` / `_posts` / `Gemfile*`（`_includes` 多是全站共用，增量逐页追依赖反而比全量慢：实测改 head.html 增量 12 分钟、全量 7 分钟），有文件新增、删除、改名，或缓存失效（7 天没构建）。
 - 改了模板但增量漏更新（列表页、书卷目录取 `site.pages` 的数据等）→ Actions 页面手动 Run workflow 勾「强制全量」，或 `gh workflow run pages.yml -f full=true`。
 - `_config.yml` 的 `exclude` 必须保留 `vendor`：Actions 把 gem 装在 `vendor/bundle`，不排除会把 Jekyll 自带模板当页面读，构建直接失败。
 
