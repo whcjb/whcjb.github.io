@@ -130,15 +130,13 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
     <meta property="og:site_name" content="{{ site.title }}">
-    {%- comment -%} 必须写 page['header-img']：assign + filter 上下文里 page.header-img
-        的连字符会被当成减号，静默取不到值 —— 结果全站分享缩略图都回落成默认图。 {%- endcomment -%}
-    {%- assign og_img = page['header-img'] | default: 'home-galilee-ancient.jpg' -%}
-    {%- unless og_img contains 'img/' -%}{%- assign og_img = og_img | prepend: 'img/' -%}{%- endunless -%}
-    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ og_img }}">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/{{ og_img }}">
+    {%- comment -%} 微信分享卡片的缩略图读 og:image，显示成小方块：横幅题图会被裁、缩成一团，
+        所以全站统一用红底荆棘的正方形图，不再取各页 header-img。 {%- endcomment -%}
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/img/share-thumb.jpg">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/img/share-thumb.jpg">
 
     <!-- Web App Manifest -->
     <link rel="manifest" href="{{ site.baseurl }}/pwa/manifest.json">
