@@ -6,7 +6,11 @@
 
     {%- comment -%} SEO: compute per-layout title/description/keywords once {%- endcomment -%}
     {%- if page.layout == 'calvin-chapter' -%}
-        {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+        {%- if page.section_title and page.chapter == 0 -%}
+            {%- capture seo_title -%}{{ page.book_name }}{{ page.section_title }} - 加尔文圣经注释{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+        {%- endif -%}
         {%- capture seo_description -%}加尔文{{ page.book_name }}注释第{{ page.chapter }}章 - 约翰·加尔文(John Calvin)圣经注释中文全文在线阅读。改革宗经典释经著作。{%- endcapture -%}
         {%- capture seo_keywords -%}加尔文{{ page.book_name }}注释, 加尔文注释第{{ page.chapter }}章, {{ page.book_name }}注释, Calvin {{ page.book_id }} commentary, 加尔文圣经注释, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
     {%- elsif page.layout == 'calvin-book' or page.layout == 'calvin-zh-book' or page.layout == 'calvin-book-modern' -%}
@@ -14,7 +18,15 @@
         {%- capture seo_description -%}加尔文{{ page.book_name }}注释全文 - 约翰·加尔文(John Calvin){{ page.book_name }}圣经注释中文在线阅读，共{{ page.chapters }}章。改革宗经典释经著作免费阅读。{%- endcapture -%}
         {%- capture seo_keywords -%}加尔文{{ page.book_name }}注释, Calvin {{ page.book_id }} commentary, {{ page.book_name }}注释, 加尔文圣经注释, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
     {%- elsif page.layout == 'calvin-en' -%}
-        {%- capture seo_title -%}{{ page.book_name }} · {{ page.title }}{%- endcapture -%}
+        {%- comment -%} 中文章节页也用这个 layout，且多数不写 title：没 title 时按 chapter 拼，
+            中英靠 book_id 是否带 -en 分流，否则标题会剩个「罗马书 · 」。 {%- endcomment -%}
+        {%- if page.title -%}
+            {%- capture seo_title -%}{{ page.book_name }} · {{ page.title }}{%- endcapture -%}
+        {%- elsif page.book_id contains '-en' -%}
+            {%- capture seo_title -%}{{ page.book_name }} · Chapter {{ page.chapter }}{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+        {%- endif -%}
         {%- capture seo_description -%}{{ page.book_name }}, {{ page.title }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
         {%- capture seo_keywords -%}{{ page.book_name }}, Calvin {{ page.book_id }} commentary, John Calvin commentary, Calvin's Commentaries, Reformed Bible commentary{%- endcapture -%}
     {%- elsif page.layout == 'calvin-en-book' -%}
@@ -89,6 +101,15 @@
             {%- assign seo_description = page.description | default: site.description -%}
         {%- endif -%}
         {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- elsif page.book_name -%}
+        {%- comment -%} 各书卷首页大多只有 book_name，没有专门分支时至少用书名，别落回站名。 {%- endcomment -%}
+        {%- assign seo_title = page.book_name -%}
+        {%- assign seo_description = page.description | default: site.description -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- elsif page.layout == 'mhenry-en-book' -%}
+        {%- capture seo_title -%}Matthew Henry on {{ page.book_name_en }}{%- endcapture -%}
+        {%- assign seo_description = page.description | default: site.description -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
     {%- else -%}
         {%- assign seo_title = site.SEOTitle -%}
         {%- assign seo_description = page.description | default: site.description -%}
@@ -99,11 +120,9 @@
     <meta name="keywords" content="{{ seo_keywords }}">
     <meta name="theme-color" content="{{ site.chrome-tab-theme-color }}">
 
-    {% if seo_title == site.SEOTitle %}
-    <title>{{ site.SEOTitle }}</title>
-    {% else %}
-    <title>{{ seo_title }} - {{ site.SEOTitle }}</title>
-    {% endif %}
+    {%- comment -%} 不加全站后缀：微信分享卡片只读 <title>，后缀一长就挤到第二行，
+        每个链接看着都是同一句「… - 南山聖約歸正教會」。 {%- endcomment -%}
+    <title>{{ seo_title }}</title>
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:title" content="{{ seo_title }}">
