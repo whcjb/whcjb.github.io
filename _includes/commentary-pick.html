@@ -74,8 +74,8 @@
         {%- for l in site.data.locked_links[include.book] -%}
         {%- if local_here -%}{%- assign dup = local_here | where: "name", l.name | size -%}{%- if dup > 0 -%}{%- continue -%}{%- endif -%}{%- endif -%}
         <a class="cxp-card" href="{{ site.baseurl }}{{ l.path }}" style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
-           title="{{ l.name }} · 《{{ l.title_cn }}》 · {{ l.title_en }} · 凭访问码阅读">
-          <span class="cxp-au">🔒 {{ l.name }}</span>
+           title="{{ l.name }} · 《{{ l.title_cn }}》 · {{ l.title_en }}">
+          <span class="cxp-au">{{ l.name }}</span>
           <span class="cxp-au-en">{{ l.en }}</span>
           <span class="cxp-work">《{{ l.title_cn }}》</span>
         </a>

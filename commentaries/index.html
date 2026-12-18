@@ -347,6 +347,22 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
             <span class="cx-book-name-en">{{ b.en }}</span>
             <span class="cx-book-meta cx-book-meta-au cx-book-meta--pick">{{ pk_names }}</span>
           </a>
+          {%- elsif b.links.size > 0 and site.data.local_links[b.id] -%}
+          {%- comment -%}
+            只有一家上站、本地另有版权书（_data/local_links.yml，gitignore）的书卷：本地把单家卡片换成选择页入口，
+            选择页 commentaries/<书>/index.html 也只在本地（gitignore）。线上没有 local_links，仍走下面的单家卡片。
+          {%- endcomment -%}
+          {%- assign l = b.links | first -%}
+          {%- assign au = author_map | where: "id", l.author | first -%}
+          {%- assign lk = site.data.local_links[b.id] | first -%}
+          <a href="{{ site.baseurl }}/commentaries/{{ b.id }}/"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+             title="{{ b.name }} · {{ au.short }} / {{ lk.name }}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au cx-book-meta--pick">{{ au.short }}<span class="cx-sep">/</span>{{ lk.name }}</span>
+          </a>
           {%- elsif b.links.size > 0 -%}
           {%- assign l = b.links | first -%}
           {%- assign au = author_map | where: "id", l.author | first -%}

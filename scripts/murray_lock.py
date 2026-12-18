@@ -61,8 +61,8 @@ button:disabled{opacity:.6}
 .err{color:#b4443c;min-height:1.4em;margin-top:.8em;font-size:.9em}
 </style></head><body>
 <div class="box">
-<h1>🔒 __TITLE__</h1>
-<p>本书在版权期内，凭访问码阅读</p>
+<h1>__TITLE__</h1>
+<p>请输入访问码</p>
 <form id="f"><input id="c" type="password" inputmode="numeric" autocomplete="current-password" placeholder="访问码" autofocus>
 <button id="b" type="submit">进入</button></form>
 <div class="err" id="e"></div>
@@ -115,7 +115,9 @@ def lock(key, aes, salt, rel, title, leak_re):
         h = page_of(m, MD, SRC).read_text()
         h = re.sub(r'https?://(localhost|127\.0\.0\.1):\d+', ORIGIN, h)
         h = h.replace(f'/{top}/', f'/{top}-lock/')
-        h = h.replace('本地阅读 · 不上站', '🔒 凭访问码阅读')        # 本地 layout 的标签，上站版换掉
+        # 12-18 用户令：本地页不显示「本地阅读 · 不上站」，上站版也不再加「🔒 凭访问码阅读」
+        if '本地阅读' in h or '凭访问码阅读' in h:
+            sys.exit(f'⛔ {m.relative_to(SITE)} 的 _site 渲染页还带旧标签（layout 改过，先让本地 jekyll 重建）')
         if re.search(rf'["\'(]/{top}/', h):
             sys.exit(f'⛔ {m.relative_to(SITE)} 仍有指向本地明文 /{top}/ 的链接')
         iv = secrets.token_bytes(12)
