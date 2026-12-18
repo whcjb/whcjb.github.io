@@ -170,3 +170,16 @@ _layouts/young-chapter.html
 robertson_raw/
 robertson/
 _layouts/robertson-chapter.html
+
+# 亨德里克森马太福音（Baker 1973，版权期内）：仅本地
+hendriksen_raw/
+hendriksen/
+_layouts/hendriksen-chapter.html
+
+# book_pdf 渲染端依赖
+scripts/book_pdf/node_modules/
+# 杜吉德《以西结书》（NIVAC, Zondervan 1999）：版权期内，只在本地
+duguid_raw/
+duguid/
+_layouts/duguid-chapter.html
+commentaries/ezekiel/
