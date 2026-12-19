@@ -14,3 +14,6 @@ matthew:
 # 杨但以理书注释：版权期内（Eerdmans 1949），2026-12-19 用户定照以赛亚书加访问码上站（共用一个码）
 daniel:
   - {name: "杨", en: "Edward J. Young", path: "/young-lock/daniel/", title_cn: "但以理书注释（英文）", title_en: "The Prophecy of Daniel", c0: "#4a3d28", c1: "#6b5a3e"}
+# 杜吉德《以西结书》：版权期内（NIVAC, Zondervan 1999），2026-12-19 用户定加访问码上站（共用一个码）；线上以西结书改走选择页（格林希尔 / 杜吉德）
+ezekiel:
+  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/ezekiel/", title_cn: "以西结书（英文）", title_en: "Ezekiel (NIV Application Commentary)", c0: "#3e3a5c", c1: "#5b5680"}

@@ -26,7 +26,9 @@ BOOKS = [('murray', 'murray/romans', '慕理罗马书注释', r'Paul|保罗|罗�
          ('robertson', 'robertson/psalms', '罗伯森《诗篇的脉络》', r'Psalter|Messiah|弥赛亚|大卫'),
          ('hendriksen', 'hendriksen/matthew', '亨德里克森马太福音注释', r'Jesus|Pharisee|耶稣|法利赛'),
          # 杨《但以理书注释》（Eerdmans 1949）：2026-12-19 用户定同法上站，壳页在 young-lock/daniel/
-         ('young-daniel', 'young/daniel', '杨但以理书注释', r'Daniel|Nebuchadnezzar|Babylon|prophecy')]
+         ('young-daniel', 'young/daniel', '杨但以理书注释', r'Daniel|Nebuchadnezzar|Babylon|prophecy'),
+         # 杜吉德《以西结书》（NIVAC, Zondervan 1999）：2026-12-19 用户定同法上站，壳页在 duguid-lock/ezekiel/
+         ('duguid', 'duguid/ezekiel', '杜吉德以西结书注释', r'Ezekiel|exile|Jerusalem|Israel')]
 CODE = SITE / 'murray_raw' / 'lock_code.txt'
 SALT_F = SITE / 'murray_raw' / 'lock_salt.txt'   # 盐固定下来：重出时密钥不变，读者 localStorage 里的密钥继续有效
 ITER = 600_000

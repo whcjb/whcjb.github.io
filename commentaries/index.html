@@ -347,14 +347,14 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
             <span class="cx-book-name-en">{{ b.en }}</span>
             <span class="cx-book-meta cx-book-meta-au cx-book-meta--pick">{{ pk_names }}</span>
           </a>
-          {%- elsif b.links.size > 0 and site.data.local_links[b.id] -%}
+          {%- elsif b.links.size > 0 and site.data.local_links[b.id] or b.links.size > 0 and site.data.locked_links[b.id] -%}
           {%- comment -%}
-            只有一家上站、本地另有版权书（_data/local_links.yml，gitignore）的书卷：本地把单家卡片换成选择页入口，
-            选择页 commentaries/<书>/index.html 也只在本地（gitignore）。线上没有 local_links，仍走下面的单家卡片。
+            只有一家上站、另有版权书的书卷：本地（_data/local_links.yml，gitignore）或线上凭访问码（_data/locked_links.yml）
+            都把单家卡片换成选择页入口 commentaries/<书>/。只有本地书的，选择页也只在本地（gitignore）；有加密上站的（以西结书），选择页要提交。
           {%- endcomment -%}
           {%- assign l = b.links | first -%}
           {%- assign au = author_map | where: "id", l.author | first -%}
-          {%- assign lk = site.data.local_links[b.id] | first -%}
+          {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
           <a href="{{ site.baseurl }}/commentaries/{{ b.id }}/"
              class="cx-book-btn cx-book-btn--has"
              style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
