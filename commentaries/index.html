@@ -374,6 +374,17 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
             <span class="cx-book-name-en">{{ b.en }}</span>
             <span class="cx-book-meta cx-book-meta-au">{{ au.name }}</span>
           </a>
+          {%- elsif site.data.local_links[b.id] or site.data.locked_links[b.id] -%}
+          {%- comment -%} 线上一家都没有、只有版权书（杨但以理书）：本地链明文（local_links），线上链凭访问码阅读的壳页（locked_links）。 {%- endcomment -%}
+          {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
+          <a href="{{ site.baseurl }}{{ lk.path }}"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ lk.c0 }}; --c1: {{ lk.c1 }};"
+             title="{{ lk.title_cn }} · {{ lk.title_en }}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au">{{ lk.name }}</span>
+          </a>
           {%- else -%}
           <span class="cx-book-btn cx-book-btn--none">
             <span class="cx-book-name">{{ b.name }}</span>

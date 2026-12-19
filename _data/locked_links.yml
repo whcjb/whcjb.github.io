@@ -11,3 +11,6 @@ psalms:
 # 亨德里克森马太福音注释：版权期内（Baker 1973），2026-12-17 用户定加访问码上站（共用一个码）；入口指中文首页
 matthew:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/matthew/zh/", title_cn: "马太福音注释", title_en: "Exposition of the Gospel According to Matthew (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 杨但以理书注释：版权期内（Eerdmans 1949），2026-12-19 用户定照以赛亚书加访问码上站（共用一个码）
+daniel:
+  - {name: "杨", en: "Edward J. Young", path: "/young-lock/daniel/", title_cn: "但以理书注释（英文）", title_en: "The Prophecy of Daniel", c0: "#4a3d28", c1: "#6b5a3e"}
