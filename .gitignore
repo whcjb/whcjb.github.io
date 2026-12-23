@@ -384,3 +384,14 @@ scripts/
 !/young-lock/isaiah/**
 !/commentaries/isaiah/
 !/commentaries/isaiah/**
+!/greenhill/
+/greenhill/*
+!/greenhill/ezekiel/
+!/greenhill/ezekiel/**
+!/commentaries/authors/greenhill.md
+!/duguid-lock/
+/duguid-lock/*
+!/duguid-lock/ezekiel/
+!/duguid-lock/ezekiel/**
+!/commentaries/ezekiel/
+!/commentaries/ezekiel/**
