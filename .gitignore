@@ -424,3 +424,8 @@ scripts/
 !/hodge/1corinthians/**
 !/hodge/2corinthians/
 !/hodge/2corinthians/**
+!/perkins/
+/perkins/*
+!/perkins/galatians/
+!/perkins/galatians/**
+!/commentaries/authors/perkins.md
