@@ -1,0 +1,229 @@
+---
+layout: default
+title: 马太亨利圣经注释
+description: 马太亨利（Matthew Henry）圣经注释全集
+header-img: img/mhenry-land-55.jpg
+---
+
+<!-- Page Header -->
+<header class="intro-header" style="background-image: url('{{ site.baseurl }}/img/mhenry-land-55.jpg')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading">
+                    <h1>马太亨利圣经注释</h1>
+                    <span class="subheading">马太亨利（Matthew Henry）著</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="row">
+        <div class="col-lg-10 col-lg-offset-1 col-md-12">
+
+            <p class="text-muted" style="margin-bottom:30px;">
+                马太亨利（1662–1714）是英国非国教派牧师，其《圣经注释》覆盖圣经全卷，以深入的经文解析、丰富的实用应用和敬虔的属灵洞见著称，数百年来深受信徒喜爱。点击任意书卷查看章节列表。
+            </p>
+
+            {% assign all_mhenry_pages = site.pages | where: "layout", "mhenry-chapter" %}
+            {% assign books_with_content = all_mhenry_pages | map: "book_id" | uniq %}
+
+            <!-- 旧约 -->
+            <h3 class="mhenry-section-heading">❧ 旧　约</h3>
+            <div class="mhenry-book-grid" style="margin-bottom:36px;">
+                {% for book in site.data.mhenry_books.old_testament %}
+                {% if books_with_content contains book.id %}
+                <a href="{{ site.baseurl }}/mhenry/{{ book.id }}/" class="mhenry-book-btn mhenry-book-btn--has-content{% if book.name.size > 5 %} mhenry-book-btn--long{% endif %}">{{ book.name }}<small>（{{ book.chapters }}章）</small></a>
+                {% else %}
+                <a href="{{ site.baseurl }}/mhenry/{{ book.id }}/" class="mhenry-book-btn{% if book.name.size > 5 %} mhenry-book-btn--long{% endif %}">{{ book.name }}<small>（{{ book.chapters }}章）</small></a>
+                {% endif %}
+                {% endfor %}
+            </div>
+
+            <!-- 新约 -->
+            <h3 class="mhenry-section-heading">❧ 新　约</h3>
+            <div class="mhenry-book-grid">
+                {% for book in site.data.mhenry_books.new_testament %}
+                {% if books_with_content contains book.id %}
+                <a href="{{ site.baseurl }}/mhenry/{{ book.id }}/" class="mhenry-book-btn mhenry-book-btn--has-content{% if book.name.size > 5 %} mhenry-book-btn--long{% endif %}">{{ book.name }}<small>（{{ book.chapters }}章）</small></a>
+                {% else %}
+                <a href="{{ site.baseurl }}/mhenry/{{ book.id }}/" class="mhenry-book-btn{% if book.name.size > 5 %} mhenry-book-btn--long{% endif %}">{{ book.name }}<small>（{{ book.chapters }}章）</small></a>
+                {% endif %}
+                {% endfor %}
+            </div>
+
+            <!-- 英文版（English）：中文原缺、由 CCEL Vol.6 提取的 14 卷续写书信 -->
+            {% assign en_pages = site.pages | where: "layout", "mhenry-en-book" %}
+            {% assign en_ids = en_pages | map: "book_id" %}
+            {% if en_pages.size > 0 %}
+            <h3 class="mhenry-section-heading mhenry-section-heading--en mhenry-en-toggle" id="mhenryEnToggle"
+                onclick="toggleMhenryEn()" role="button" tabindex="0"
+                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMhenryEn();}">
+                <span class="mhenry-en-caret">▸</span> 英文版（English）
+            </h3>
+            <div class="mhenry-en-panel" id="mhenryEnPanel" hidden>
+                <p class="mhenry-en-note">中文版未收录、由亨利同工续写的 14 卷（Galatians–Jude），据 CCEL Vol.6 英文原文提取。</p>
+                <div class="mhenry-book-grid">
+                    {% for book in site.data.mhenry_books.new_testament %}
+                    {% assign en_id = book.id | append: '-en' %}
+                    {% if en_ids contains en_id %}
+                    <a href="{{ site.baseurl }}/mhenry/{{ en_id }}/" class="mhenry-book-btn mhenry-book-btn--en{% if book.name.size > 5 %} mhenry-book-btn--long{% endif %}">{{ book.name }}<small>（{{ book.chapters }} ch.）</small></a>
+                    {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+            <script>
+            function toggleMhenryEn() {
+                var panel = document.getElementById('mhenryEnPanel');
+                var toggle = document.getElementById('mhenryEnToggle');
+                var open = panel.hasAttribute('hidden');
+                if (open) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
+                toggle.classList.toggle('is-open', open);
+            }
+            </script>
+            {% endif %}
+
+        </div>
+    </div>
+</div>
+
+<style>
+/* ── Section headings ──────────────────────────────── */
+.mhenry-section-heading {
+    border-bottom: 2px solid #C9922A;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    color: #5D3A1A;
+    letter-spacing: .05em;
+}
+
+/* ── Book buttons：古书羊皮纸风(暖米黄渐变卡+青铜左竖条+宋体, 区别于加尔文墨绿白卡) ── */
+.mhenry-book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(146px, 1fr));
+    gap: 8px;
+}
+.mhenry-book-btn {
+    position: relative;
+    display: block;
+    padding: 9px 12px 9px 17px;
+    background: linear-gradient(158deg, #f6ecd6 0%, #efe0c1 100%);
+    border: 1px solid #ddc9a2;
+    border-radius: 5px;
+    box-shadow: 0 1px 2px rgba(120,80,40,0.07);
+    font-family: 'Source Han Serif SC','Noto Serif SC','Songti SC','STSong','宋体',serif;
+    font-size: 15px;
+    letter-spacing: .02em;
+    line-height: 1.35;
+    color: #a99268 !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: default;
+    pointer-events: none;
+    transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.mhenry-book-btn::before {
+    content: '';
+    position: absolute; left: 0; top: 7px; bottom: 7px;
+    width: 3px; border-radius: 0 3px 3px 0;
+    background: #cbb27a;
+}
+.mhenry-book-btn small {
+    display: block;
+    margin-top: 1px;
+    font-family: 'Georgia', serif;
+    font-size: 11px;
+    font-weight: normal;
+    letter-spacing: 0;
+    color: #bda676;
+    opacity: .85;
+}
+/* 可用书卷 */
+.mhenry-book-btn--has-content {
+    background: linear-gradient(158deg, #fdf7e8 0%, #f7ead0 100%);
+    border-color: #d6a854;
+    color: #5b3a1c !important;
+    font-weight: 600;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 2px 6px rgba(139,94,58,0.12);
+}
+.mhenry-book-btn--has-content::before { background: #b9791f; }
+.mhenry-book-btn--has-content small { color: #a9772a; opacity: 1; }
+.mhenry-book-btn--has-content:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(139,94,58,0.24);
+    border-color: #b9791f;
+}
+
+/* ── English section: cold blue ────────────────────── */
+.mhenry-section-heading--en {
+    border-bottom-color: #4A6D8C;
+    color: #1F3A52;
+    margin-top: 44px;
+}
+.mhenry-en-toggle { cursor: pointer; user-select: none; outline: none; }
+.mhenry-en-toggle:hover { color: #4A6D8C; }
+.mhenry-en-caret { display: inline-block; transition: transform 0.2s; font-size: 0.85em; }
+.mhenry-en-toggle.is-open .mhenry-en-caret { transform: rotate(90deg); }
+.mhenry-en-note {
+    color: #4A6D8C;
+    font-size: 13px;
+    margin: -8px 0 18px;
+}
+.mhenry-book-btn--en {
+    background: linear-gradient(158deg, #eef3f7 0%, #dfe9f1 100%);
+    border-color: #7c9bb5;
+    color: #21384c !important;
+    font-weight: 600;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 2px 6px rgba(31,58,82,0.10);
+}
+.mhenry-book-btn--en::before { background: #3d6486; }
+.mhenry-book-btn--en small { color: #4A6D8C; opacity: 1; }
+.mhenry-book-btn--en:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(31,58,82,0.20);
+    border-color: #3d6486;
+}
+
+/* ── 触屏：悬浮上浮只给有鼠标的设备，触屏改为按下反馈 ── */
+@media (hover: none) {
+    .mhenry-book-btn--has-content:hover,
+    .mhenry-book-btn--en:hover { transform: none; }
+    .mhenry-book-btn--has-content:active,
+    .mhenry-book-btn--en:active { transform: scale(.97); filter: brightness(.97); }
+}
+
+/* ── 手机：紧凑书卷格，每行 3 个（窄屏自动退 2 个），名称居中、章数在下 ── */
+@media (max-width: 767px) {
+    .mhenry-book-grid {
+        grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+        gap: 6px;
+    }
+    .mhenry-book-btn {
+        min-height: 48px;
+        padding: 7px 4px 6px 6px;
+        text-align: center;
+        font-size: 14px;
+        letter-spacing: 0;
+        line-height: 1.25;
+        box-shadow: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+    .mhenry-book-btn::before { top: 9px; bottom: 9px; width: 2px; }
+    .mhenry-book-btn small { margin-top: 2px; font-size: 10.5px; }
+    .mhenry-section-heading { margin-bottom: 14px; font-size: 20px; }
+    .mhenry-book-btn--long { font-size: 12px; }
+}
+@media (max-width: 359px) {
+    .mhenry-book-btn { font-size: 13px; }
+    .mhenry-book-btn--long { font-size: 11px; }
+}
+
+</style>
