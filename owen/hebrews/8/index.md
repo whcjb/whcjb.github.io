@@ -1,0 +1,29 @@
+---
+layout: owen-chapter
+book_id: hebrews
+book_name: "希伯来书·约翰欧文注释"
+chapter: 8
+title: "第八章"
+date: 2026-07-15 16:32
+prev_url: "/owen/hebrews/7/"
+prev_label: "第七章"
+next_url: "/owen/hebrews/9/"
+next_label: "第九章"
+zh_url: "/owen/hebrews/8/zh/"
+print: true
+---
+
+<h1 class="ow-ch">CHAPTER VIII.</h1>
+
+<div class="ow-vgrid">
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v1/" title="Hebrews 8:1"><span>Ver</span>1</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v2/" title="Hebrews 8:2"><span>Ver</span>2</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v4/" title="Hebrews 8:4"><span>Ver</span>4</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v5/" title="Hebrews 8:5"><span>Ver</span>5</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v6/" title="Hebrews 8:6"><span>Ver</span>6</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v7/" title="Hebrews 8:7"><span>Ver</span>7</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v8/" title="Hebrews 8:8"><span>Ver</span>8</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v9/" title="Hebrews 8:9"><span>Ver</span>9</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v10-12/" title="Hebrews 8:10–12"><span>Ver</span>10–12</a>
+<a class="ow-vtile" href="{{ site.baseurl }}/owen/hebrews/8/v13/" title="Hebrews 8:13"><span>Ver</span>13</a>
+</div>
