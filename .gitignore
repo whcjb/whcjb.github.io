@@ -500,3 +500,8 @@ scripts/
 !/commentaries/authors/jones.md
 !/jones/3john/
 !/jones/3john/**
+!/jenkyn/
+/jenkyn/*
+!/jenkyn/jude/
+!/jenkyn/jude/**
+!/commentaries/authors/jenkyn.md
