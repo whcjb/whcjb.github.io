@@ -453,3 +453,15 @@ scripts/
 !/fairbairn/1timothy/
 !/fairbairn/1timothy/**
 !/commentaries/authors/fairbairn.md
+!/barlow/
+/barlow/*
+!/barlow/2timothy/
+!/barlow/2timothy/**
+!/commentaries/authors/barlow.md
+!/fairbairn/2timothy/
+!/fairbairn/2timothy/**
+!/hall/
+/hall/*
+!/hall/2timothy/
+!/hall/2timothy/**
+!/commentaries/authors/hall.md
