@@ -360,3 +360,12 @@ scripts/
 !/young-lock/studies/**
 !/commentaries/genesis/
 !/commentaries/genesis/**
+!/hutcheson/job/
+!/hutcheson/job/**
+!/caryl/
+/caryl/*
+!/caryl/job/
+!/caryl/job/**
+!/commentaries/authors/caryl.md
+!/commentaries/job/
+!/commentaries/job/**
