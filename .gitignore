@@ -441,3 +441,8 @@ scripts/
 !/davenant/colossians/
 !/davenant/colossians/**
 !/commentaries/authors/davenant.md
+!/rollock/
+/rollock/*
+!/rollock/1thessalonians/
+!/rollock/1thessalonians/**
+!/commentaries/authors/rollock.md
