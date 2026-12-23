@@ -469,3 +469,8 @@ scripts/
 !/taylor/titus/**
 !/fairbairn/titus/
 !/fairbairn/titus/**
+!/attersoll/
+/attersoll/*
+!/attersoll/philemon/
+!/attersoll/philemon/**
+!/commentaries/authors/attersoll.md
