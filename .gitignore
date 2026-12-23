@@ -488,3 +488,8 @@ scripts/
 !/adams/2peter/
 !/adams/2peter/**
 !/commentaries/authors/adams.md
+!/candlish/
+/candlish/*
+!/candlish/1john/
+!/candlish/1john/**
+!/commentaries/authors/candlish.md
