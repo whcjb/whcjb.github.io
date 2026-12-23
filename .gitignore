@@ -397,3 +397,8 @@ scripts/
 !/commentaries/ezekiel/**
 !/young-lock/daniel/
 !/young-lock/daniel/**
+!/burroughs/
+/burroughs/*
+!/burroughs/hosea/
+!/burroughs/hosea/**
+!/commentaries/authors/burroughs.md
