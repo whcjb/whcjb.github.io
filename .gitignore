@@ -331,3 +331,13 @@ scripts/
 !/petter/mark/
 !/petter/mark/**
 !/commentaries/authors/petter.md
+!/foote/
+/foote/*
+!/foote/luke/
+!/foote/luke/**
+!/stonehouse-lock/
+/stonehouse-lock/*
+!/stonehouse-lock/luke/
+!/stonehouse-lock/luke/**
+!/commentaries/luke/
+!/commentaries/luke/**
