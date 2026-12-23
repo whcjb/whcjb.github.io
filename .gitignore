@@ -350,3 +350,13 @@ scripts/
 !/hendriksen-lock/john/**
 !/commentaries/john/
 !/commentaries/john/**
+!/young-lock/
+/young-lock/*
+!/young-lock/genesis3/
+!/young-lock/genesis3/**
+!/young-lock/beginning/
+!/young-lock/beginning/**
+!/young-lock/studies/
+!/young-lock/studies/**
+!/commentaries/genesis/
+!/commentaries/genesis/**
