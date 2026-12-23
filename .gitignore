@@ -313,3 +313,16 @@ scripts/
 /vos/*
 !/vos/psalter/
 # img 只跟踪诗篇用到的图（已跟踪的不受忽略影响）；新图要 git add -f
+!/spurgeon/matthew/
+!/dickson/
+/dickson/*
+!/dickson/matthew/
+!/alexander/matthew/
+!/hendriksen-lock/
+/hendriksen-lock/*
+!/hendriksen-lock/matthew/
+!/commentaries/matthew/
+!/commentaries/authors/dickson.md
+!/robertson-lock/
+/robertson-lock/*
+!/robertson-lock/psalms/
