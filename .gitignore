@@ -483,3 +483,8 @@ scripts/
 !/leighton/1peter/
 !/leighton/1peter/**
 !/commentaries/authors/leighton.md
+!/adams/
+/adams/*
+!/adams/2peter/
+!/adams/2peter/**
+!/commentaries/authors/adams.md
