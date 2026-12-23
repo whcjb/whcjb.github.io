@@ -436,3 +436,8 @@ scripts/
 !/johnstone/philippians/
 !/johnstone/philippians/**
 !/commentaries/authors/johnstone.md
+!/davenant/
+/davenant/*
+!/davenant/colossians/
+!/davenant/colossians/**
+!/commentaries/authors/davenant.md
