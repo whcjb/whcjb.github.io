@@ -326,3 +326,8 @@ scripts/
 !/robertson-lock/
 /robertson-lock/*
 !/robertson-lock/psalms/
+!/petter/
+/petter/*
+!/petter/mark/
+!/petter/mark/**
+!/commentaries/authors/petter.md
