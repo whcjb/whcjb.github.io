@@ -493,3 +493,8 @@ scripts/
 !/candlish/1john/
 !/candlish/1john/**
 !/commentaries/authors/candlish.md
+!/jones/
+/jones/*
+!/jones/2john/
+!/jones/2john/**
+!/commentaries/authors/jones.md
