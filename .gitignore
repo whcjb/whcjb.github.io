@@ -373,3 +373,8 @@ scripts/
 !/bridges/proverbs/**
 !/bridges/ecclesiastes/
 !/bridges/ecclesiastes/**
+!/durham/
+/durham/*
+!/durham/songofsolomon/
+!/durham/songofsolomon/**
+!/commentaries/authors/durham.md
