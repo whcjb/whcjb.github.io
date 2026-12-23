@@ -448,3 +448,8 @@ scripts/
 !/commentaries/authors/rollock.md
 !/rollock/2thessalonians/
 !/rollock/2thessalonians/**
+!/fairbairn/
+/fairbairn/*
+!/fairbairn/1timothy/
+!/fairbairn/1timothy/**
+!/commentaries/authors/fairbairn.md
