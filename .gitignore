@@ -478,3 +478,8 @@ scripts/
 !/owen/hebrews/**
 !/manton/james/
 !/manton/james/**
+!/leighton/
+/leighton/*
+!/leighton/1peter/
+!/leighton/1peter/**
+!/commentaries/authors/leighton.md
