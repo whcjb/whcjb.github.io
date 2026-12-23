@@ -341,3 +341,12 @@ scripts/
 !/stonehouse-lock/luke/**
 !/commentaries/luke/
 !/commentaries/luke/**
+!/hutcheson/
+/hutcheson/*
+!/hutcheson/john/
+!/hutcheson/john/**
+!/commentaries/authors/hutcheson.md
+!/hendriksen-lock/john/
+!/hendriksen-lock/john/**
+!/commentaries/john/
+!/commentaries/john/**
