@@ -431,3 +431,8 @@ scripts/
 !/commentaries/authors/perkins.md
 !/hodge/ephesians/
 !/hodge/ephesians/**
+!/johnstone/
+/johnstone/*
+!/johnstone/philippians/
+!/johnstone/philippians/**
+!/commentaries/authors/johnstone.md
