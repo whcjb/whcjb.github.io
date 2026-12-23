@@ -1,0 +1,538 @@
+{%- comment -%}
+  贺智《哥林多后书注释》英文章节页照 1862 印本排（.hodge-print，2026-12-15）。
+  底本影像：~/Documents/论文/hodge/hodge_2cor_1862.pdf（Google Books 扫描，New York: Carter 1862；pdf 页 = 原书页 + 5 左右，以 OCR 书眉为准）。
+  md 不动：translate_hodge.py 读 hodge/2corinthians/<章>.md（AGES 本），版式全在本文件的 CSS/JS 里。
+  原书分页：scripts/hodge_print_pages.py 由 OCR（hodge_raw/2cor/print1862_ocr/）算出每页起首词与书眉，写 _data/hodge_2cor_pages.json；
+    layout 只在该章有分页表时才套本版式。
+  全书 13 章都已有分页表（2026-12-16，OCR pdf 6–316）。
+  序言（preface）是 AGES 从哥林多前书合订本借来的导言，1862 哥后本没有，照哥林多前书 1860 本（同一家 Carter、同一副正文字，
+    栏宽 1065px / 每行约 60 字，与哥后 1056px / 58 字相同，参数照用）的 INTRODUCTION 排，原书 iii–xxi，书眉一律 INTRODUCTION.、罗马页码。
+    看过的影像：1cor pdf 10（iii 首页）、pdf 22 一小条（Thirdly / Fourthly 是正体不加粗）。
+    首页：上半页留白 → INTRODUCTION.（大号宽字距）→ 小花饰 → § 1. Corinth.（小型大写）→ 首段顶格、首词小型大写；
+    其余 § 节题前空一行，节后首段照常缩进。没做：印本里 Thirdly、Fourthly 同在一段，AGES 拆成两段，段落照 md 不并。
+
+  看过的影像（别再读）：pdf 85（原书 80，CHAPTER IV. 起）、87（原书 82，第 2 节经文）。其余尺寸都由 OCR 词框量得（300dpi）：
+    栏宽 ≈ 1056px，正文行距 39.6，每行约 58 字符 → Old Standard TT 26.6em 栏、行高 1.0（几乎密排；按截图逐行对过字数）；
+    被讲解的经文：正体（不是 AGES 的斜体）、大一号（每行约 52 字符 → 1.18em，行距 50），节号不加粗，首行缩 ≈ 1.75em（正文 em）；
+    注释段：段首缩 ≈ 1.35em，段间无空行；词条斜体、希腊文正体，全黑（AGES 的红/蓝/绿是电子版加的）；
+    章首：◆◆◆ 花饰细线 → CHAPTER IV.（正文大小的大写）→ 提要小一号（每行约 73 字符 → .79em，行距 33）悬挂缩进 → 首段顶格；
+    书眉：页码在外缘（偶数页左、奇数页右），II. CORINTHIANS 章, 节. 大写宽字距居中，下空约一行。
+  颜色：AGES 的着色全保留（2026-12-16 用户要）——经文引语暗红、希腊文蓝、章题绿、节题蓝；章题节题重排时把里层 span 的颜色挂到新元素上。
+  中文页（.hp-zh，2026-12-16）：栏宽、字号、缩进、章首、经文段全照英文页；汉字用 GH Han（正体朱雀仿宋、斜体文鼎楷体），
+    拉丁字母仍 Old Standard。英文行距 1.0 近乎密排，汉字照搬会上下相碰，中文行距放到 1.5（唯一不照英文页的参数）。
+    书眉不加（2026-12-16 试过按段对位插入，位置只能大致对上，段中断开像缺下文、放段界又会挤出只剩一行的页，用户定去掉）。
+    题作「哥林多后书　4:12、13」，导论作「导论」，页码写「第 5 页」（免得与节号连读成「1:4 5」），左右位置同英文页。
+  哥林多前书（2026-12-16）：照 1860 本（hodge_1cor_1860.pdf，同一家 Carter、同一副版式，pdf 页 = 原书页 + 29），参数全同；
+    OCR hodge_raw/1cor/print1860_ocr/（pdf 1–403），分页表 _data/hodge_1cor_pages.json（hodge_print_pages.py --book 1cor），
+    书眉 I. CORINTHIANS；看过的影像：1cor pdf 30（章首一小条）。layout 传 rh / zhname / ch / secs 参数。
+  两本共有（据 1cor pdf 30，2cor OCR 印证）：第一章章首花饰之上有书题「I. CORINTHIANS.」（.hp-book）、正文第 1 页不印书眉（nohead）；
+    节题是斜体、句首与专名大写、「Vs. 1-9.」正体（.hp-st），大小写由 scripts/hodge_print_secs.py 从 OCR 抄进 _data/hodge_<书>_secs.json；
+    节题下首段顶格、首词小型大写。提要可能是居中段或两段，到节题 / 锚点 / PAGE 注释为止。
+  以弗所书（2026-12-16，.hp-eph）：照 1856 初版（~/Documents/论文/hodge/hodge_ephesians_1856.pdf，archive.org commentaryon00hodg，
+    Princeton 藏本，New York: Carter；pdf 页 = 原书页 + 6）。OCR hodge_raw/eph/print1856_ocr/（pdf 1–410，tesseract eng+grc，300dpi），
+    分页表 _data/hodge_eph_pages.json（hodge_print_pages.py --book eph）。版式和哥前后不是一副：
+    栏宽 1022px，注释正文每行约 52 字、行距 59.5px（较疏）→ 栏 23.85em、行高 1.39；段首缩 1.47em；
+    经文不逐节插在注释里，而是每段（SECTION）开头整段排出：小一号（每行约 61 字 → .84em，行距 51.5），正体，各节连排，
+    节号挂在左边 1.45em 的空当里、对着该节起头的那一行（AGES 一节一段，JS 并成一段，节号绝对定位只给 left，纵向取原位）；
+    段题「SECTION II.—Vs. 3-14.」正体大写；「THE SALUTATION.」「ANALYSIS.」「COMMENTARY.」小型大写；章题下提要是粗小型大写悬挂缩进；
+    第一章章首：书题 EPISTLE TO THE EPHESIANS.（窄长大写）→ ◆◆◆ 花饰 → CHAPTER I.；第二章起只有 CHAPTER，无花饰（pdf 99 影像）。
+    导论（原书自带，v–xx）：字小一号（每行约 60 字 → .867em，行距 48.5），题 INTRODUCTION.（窄长大写）→ 细短线 → 「§ I. 斜体题」，
+    首段照常缩进、首词小型大写。书眉跨页连读：左页「EPHESIANS,」，右页「CHAP. I. VER. 1.」，存在分页表的 t 里。
+    看过的影像：pdf 27（第一章章首）、31/32 各一小条（段题、经文节号、ANALYSIS）、11 顶部（导论首页）、7 底部（书名页社址）、99 顶部。
+    中文页同英文页参数（行距放宽），不加书眉。AGES 的 PAGE 注释、经文着色照 md 不动。
+    经文里的 KJV 补字照原书排斜体（其余正体）：补字表 _data/hodge_eph_kjv_add.json（scripts/hodge_eph_kjv_add.py 取自 eBible KJV USFM 的 \add），
+    只英文页。2026-12-16 照原书改过 md 经文段的 AGES 录错（3:12 节号、2:17「I 7.」、2:16 enemy→enmity、4:4/4:23 by→in 等），
+    5 章补回 AGES 漏掉的原书一行（p323 首行）；-or/-our、fellow citizens 之类拼法差异没改。
+  原书无木刻首字。没做：书帖号；AGES 与 1862 本的个别拼法（endeavored / endeavoured）与经文引用写法（Romans 15:15 / Rom. 15, 15）照 md 不改。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.hodge-print { --hp-ink: #1c1b19; --hp-w: 26.6em; --hp-fs: clamp(14px, calc((100vw - 34px) / 26.6), 20px); }
+/* 网站自加的页题不印 */
+.hodge-print .hodge-title { display: none; }
+.hodge-print .hodge-content.hp-on {
+  font-family: "Old Standard TT", "GFS Didot", "Times New Roman", serif; font-size: var(--hp-fs); line-height: 1;
+  color: var(--hp-ink); max-width: var(--hp-w); margin: 0 auto;  /* 对照容器是 flex:1 1 100%，width 不起作用，只能用 max-width */ font-variant-ligatures: common-ligatures;
+}
+.hodge-print .hodge-content.hp-on p { margin: 0; text-indent: 1.35em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.hodge-print .hodge-content.hp-on em { font-style: italic; }
+/* 希腊文：GFS Didot（Old Standard 网络字体不带希腊字母），正体 */
+.hodge-print .hodge-content.hp-on .hp-gk { font-family: "GFS Didot", "Old Standard TT", serif; font-style: normal; }
+
+/* 章首：花饰细线、章题、提要（悬挂缩进小一号）、首段顶格 */
+.hodge-print .hp-orn { display: block; width: 5.9em; height: .55em; margin: 1.2em auto 2.4em; color: var(--hp-ink); }
+.hodge-print .hodge-content.hp-on h2.hp-ch { font: inherit; font-size: 1.2em; letter-spacing: .1em; color: inherit; text-align: center;
+  margin: 0 0 1.25em; line-height: 1; }
+.hodge-print .hodge-content.hp-on p.hp-arg { font-size: .79em; line-height: 1.05; padding-left: 1.38em; text-indent: -1.38em; margin-bottom: 1.25em; }
+.hodge-print .hodge-content.hp-on p.hp-noind { text-indent: 0; }
+
+/* 被讲解的经文：大一号正体，节号不加粗 */
+.hodge-print .hodge-content.hp-on p.hp-verse { font-size: 1.16em; line-height: 1.09; text-indent: 1.5em; margin: .93em 0 .5em; }
+.hodge-print .hodge-content.hp-on p.hp-verse em { font-style: normal; }
+.hodge-print .hodge-content.hp-on p.hp-verse strong { font-weight: normal; }
+
+/* 书眉（原书分页处）：页码在外缘，题居中宽字距 */
+.hodge-print .hodge-content.hp-on .hp-ph { display: flex; align-items: baseline; text-indent: 0; font-style: normal; font-weight: normal;
+  font-size: 1rem; font-size: var(--hp-fs); line-height: 1; margin: 1.1em 0 .9em; padding-top: .75em; border-top: 1px dashed #d9d3c6;
+  scroll-margin-top: 80px; }
+.hodge-print .hodge-content.hp-on .hp-ph.hp-first { border-top: 0; padding-top: 0; margin-top: .2em; }
+.hodge-print .hp-ph .hp-pno { width: 2.2em; flex: none; }
+.hodge-print .hp-ph .hp-rt { flex: 1; text-align: center; font-size: 1.08em; letter-spacing: .2em; white-space: nowrap; }
+.hodge-print .hp-ph.hp-recto .hp-pno { order: 2; text-align: right; }
+.hodge-print .hp-ph.hp-verso .hp-pno { text-align: left; }
+/* 补一个与页码等宽的空格位，使题真正居中 */
+.hodge-print .hp-ph::after { content: ""; width: 2.2em; flex: none; }
+.hodge-print .hp-ph.hp-recto::after { order: -1; }
+
+/* 第一章章首书题、节题（斜体居中，「Vs. 1-9.」正体） */
+.hodge-print .hodge-content.hp-on .hp-book { font-size: 1.84em; letter-spacing: .14em; padding-left: .14em; text-align: center; line-height: 1; margin: 2.6em 0 0; }
+.hodge-print .hp-book + .hp-orn { margin-top: 1.5em; }
+.hodge-print .hodge-content.hp-on p.hp-st { text-indent: 0; text-align: center; margin: 1em 0 .35em; }
+.hodge-print .hodge-content.hp-on p.hp-st em { font-style: italic; }
+.hodge-print .hodge-content.hp-on p.hp-st + p.hp-st { margin-top: 0; }
+.hodge-print .hodge-content.hp-on p.hp-st .hp-vs { font-style: normal; }
+.hodge-print.hp-zh .hodge-content.hp-on .hp-book { letter-spacing: .5em; padding-left: .5em; }
+
+/* 导言（preface）：哥前 1860 本 INTRODUCTION 首页 */
+.hodge-print .hodge-content.hp-on p.hp-ednote { font-size: .72em; line-height: 1.3; text-indent: 0; color: #6b665c; margin: 0 0 2em;
+  font-style: italic; }
+.hodge-print .hodge-content.hp-on h2.hp-intro { font: inherit; font-size: 1.55em; letter-spacing: .28em; text-align: center; color: inherit;
+  margin: 3.2em 0 0; padding-left: .28em; line-height: 1; }
+.hodge-print .hp-intro + .hp-orn { width: 3.6em; margin: 1.3em auto 1.9em; }
+.hodge-print .hodge-content.hp-on p.hp-sec { text-indent: 0; text-align: center; font-variant: small-caps; letter-spacing: .02em;
+  margin: 1em 0 .9em; }
+.hodge-print .hodge-content.hp-on .hp-orn + p.hp-sec { margin-top: 0; }
+.hodge-print .hodge-content.hp-on .hp-sc { font-variant: small-caps; }
+.hodge-print .hodge-content.hp-on.hp-introbox strong { font-weight: normal; }
+
+/* 中文页：汉字 GH Han，行距放宽；章题、导论题、节题改疏排 */
+.hodge-print.hp-zh .hodge-content.hp-on {
+  font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif;
+  font-synthesis-style: none; line-height: 1.5; text-align: justify; }
+.hodge-print.hp-zh .hodge-content.hp-on p { text-indent: 2em; }
+.hodge-print.hp-zh .hodge-content.hp-on p.hp-noind, .hodge-print.hp-zh .hodge-content.hp-on p.hp-sec,
+.hodge-print.hp-zh .hodge-content.hp-on p.hp-ednote { text-indent: 0; }
+.hodge-print.hp-zh .hodge-content.hp-on p.hp-arg { padding-left: 2em; text-indent: -2em; line-height: 1.5; }
+.hodge-print.hp-zh .hodge-content.hp-on p.hp-verse { line-height: 1.45; text-indent: 2em; }
+.hodge-print.hp-zh .hodge-content.hp-on h2.hp-ch { letter-spacing: .4em; padding-left: .4em; }
+.hodge-print.hp-zh .hodge-content.hp-on h2.hp-intro { letter-spacing: 1em; padding-left: 1em; }
+.hodge-print.hp-zh .hodge-content.hp-on p.hp-sec { letter-spacing: .15em; }
+
+/* ── 以弗所书 1856 本（.hp-eph）── */
+.hodge-print.hp-eph { --hp-w: 23.85em; --hp-fs: clamp(14px, calc((100vw - 34px) / 23.85), 20px); }
+.hp-eph .hodge-content.hp-on { line-height: 1.39; }
+.hp-eph .hodge-content.hp-on p { text-indent: 1.47em; }
+.hp-eph .hodge-content.hp-on .hp-fitbox { text-indent: 0; text-align: center; white-space: nowrap; line-height: 1; }
+.hp-eph .hp-fit { display: inline-block; transform-origin: 50% 50%; }
+.hp-eph .hodge-content.hp-on .hp-book { font-size: 1.6em; letter-spacing: 0; padding-left: 0; margin: 3em 0 0; }
+.hp-eph .hp-book + .hp-orn { margin: 1.35em auto 1.7em; }
+.hp-eph .hodge-content.hp-on h2.hp-ch { font-size: 1.3em; letter-spacing: 0; margin: 5em 0 1.05em; }
+.hp-eph .hodge-content.hp-on .hp-orn + h2.hp-ch { margin-top: 0; }
+.hp-eph .hodge-content.hp-on p.hp-arg { font-size: .71em; line-height: 1.41; font-weight: 700; text-transform: lowercase; font-variant: small-caps;
+  letter-spacing: .02em; padding-left: 1.65em; text-indent: -1.65em; margin: 0 0 1.2em; }
+.hp-eph .hodge-content.hp-on p.hp-sh, .hp-eph .hodge-content.hp-on p.hp-sk { text-indent: 0; text-align: center; line-height: 1;
+  margin: calc(var(--hp-fs) * 1.75) 0 calc(var(--hp-fs) * .62); }
+.hp-eph .hodge-content.hp-on p.hp-sh { font-size: .93em; letter-spacing: .02em; }
+.hp-eph .hodge-content.hp-on p.hp-sk { font-size: .9em; text-transform: lowercase; font-variant: small-caps; letter-spacing: .08em; }
+.hp-eph .hodge-content.hp-on p.hp-arg + p.hp-sh, .hp-eph .hodge-content.hp-on p.hp-arg + p.hp-sk { margin-top: calc(var(--hp-fs) * .9); }
+/* 经文：小一号正体连排，节号挂在左空当 */
+.hp-eph .hodge-content.hp-on p.hp-text { position: relative; font-size: .83em; line-height: 1.43; text-indent: 0; padding-left: 1.73em; margin: 0; }
+.hp-eph .hodge-content.hp-on p.hp-text em { font-style: normal; }
+.hp-eph .hp-text .hp-vw { white-space: nowrap; }
+.hp-eph .hp-text i.hp-add { font-style: italic; }
+.hp-eph .hp-text .hp-vn { position: absolute; left: 0; text-indent: 0; width: 1.4em; text-align: right; color: var(--hp-ink); font-style: normal; }
+/* 导论 */
+.hp-eph .hodge-content.hp-on.hp-introbox p { font-size: .867em; line-height: 1.306; text-indent: 1.62em; }
+.hp-eph .hodge-content.hp-on h2.hp-intro { font-size: 1.6em; letter-spacing: 0; padding-left: 0; margin: 3em 0 0; }
+.hp-eph .hp-intro + .hp-orn { width: 2.9em; height: .2em; margin: 1.6em auto 2.25em; }
+.hp-eph .hodge-content.hp-on.hp-introbox p.hp-sec { font-size: 1em; font-variant: normal; letter-spacing: 0; text-indent: 0; line-height: 1.2;
+  margin: calc(var(--hp-fs) * 1.6) 0 calc(var(--hp-fs) * .85); }
+.hp-eph .hodge-content.hp-on.hp-introbox .hp-orn + p.hp-sec { margin-top: 0; }
+.hp-eph .hp-hide { display: none; }
+.hp-eph .hp-ph .hp-rt { font-size: .8em; letter-spacing: .18em; }
+/* 以弗所中文页 */
+.hp-eph.hp-zh .hodge-content.hp-on { line-height: 1.75; }
+.hp-eph.hp-zh .hodge-content.hp-on p { text-indent: 2em; }
+.hp-eph.hp-zh .hodge-content.hp-on p.hp-arg { font-weight: normal; font-size: .84em; line-height: 1.6; padding-left: 2em; text-indent: -2em; }
+.hp-eph.hp-zh .hodge-content.hp-on p.hp-sh, .hp-eph.hp-zh .hodge-content.hp-on p.hp-sk { letter-spacing: .3em; padding-left: .3em; }
+.hp-eph.hp-zh .hodge-content.hp-on p.hp-text { line-height: 1.7; padding-left: 2.1em; text-indent: 0; }
+.hp-eph.hp-zh .hp-text .hp-vn { width: 1.6em; }
+.hp-eph.hp-zh .hodge-content.hp-on.hp-introbox p { line-height: 1.75; text-indent: 2em; }
+.hp-eph.hp-zh .hodge-content.hp-on.hp-introbox p.hp-sec { text-indent: 0; letter-spacing: .1em; }
+.hp-eph.hp-zh .hodge-content.hp-on h2.hp-ch, .hp-eph.hp-zh .hodge-content.hp-on h2.hp-intro { letter-spacing: .5em; padding-left: .5em; }
+.hp-eph.hp-zh .hodge-content.hp-on .hp-book { letter-spacing: .5em; padding-left: .5em; }
+
+/* 经文弹层：保持原色 */
+.hodge-print .hodge-content.hp-on [class*="scripture"] { color: inherit; }
+@media (max-width: 480px) { .hodge-print .hp-ph .hp-rt { letter-spacing: .08em; } }
+</style>
+<script>
+(function () {
+  var wrap = document.querySelector('.hodge-print');
+  var box = wrap && wrap.querySelector('.hodge-content');
+  if (!box) return;
+  var PAGES = {{ include.pages | jsonify }};
+  var ZH = wrap.classList.contains('hp-zh');
+  var BOOK_RH = '{{ include.rh | default: "II. CORINTHIANS" }} ';
+  var ZHNAME = '{{ include.zhname | default: "哥林多后书" }}';
+  var CH = '{{ include.ch }}';
+  var SECS = {{ include.secs | jsonify }} || [];
+  var BLOCK = /^(P|DIV|H\d|LI|BLOCKQUOTE)$/;
+  var EPH = '{{ include.book }}' === 'eph';
+  var ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+  var ADDS = EPH && !ZH ? ({{ include.adds | jsonify }} || {}) : {};   // KJV 补字（scripts/hodge_eph_kjv_add.py）
+  box.classList.add('hp-on');
+
+  // AGES 着色保留；希腊文记个类，换希腊字体
+  Array.prototype.slice.call(box.querySelectorAll('span[style*="color"]')).forEach(function (s) {
+    if (/[Ͱ-Ͽἀ-῿]/.test(s.textContent) && !/[A-Za-z\u3400-\u9fff]/.test(s.textContent)) s.classList.add('hp-gk');
+  });
+
+  // 章首（以弗所的章题没有 title-block-h2，是首个「CHAPTER I」「第一章」居中段）
+  var title = box.querySelector('p.title-block-h2');
+  if (!title && EPH) title = Array.prototype.filter.call(box.querySelectorAll('p[style*="center"]'), function (p) {
+    return /^\s*(CHAPTER\s+[IVXl]+|第.+章)\s*$/.test(p.textContent);
+  })[0];
+  // 以弗所：书题、章题、导论题按原书行宽撑开或压窄（data-w：原书宽，以正文 em 计；hp-cond 用 scaleX，否则调字距）
+  function fitBox(el, text, w, cond) {
+    el.textContent = '';
+    var f = document.createElement('span'); f.className = 'hp-fit'; f.textContent = text;
+    el.appendChild(f); el.classList.add('hp-fitbox');
+    if (!ZH) { f.dataset.w = w; if (cond) f.dataset.cond = 1; }
+  }
+  // 标题重排时只取文字，AGES 的颜色在里层 span 上（章题绿、节题蓝），取出来挂到新元素上
+  function inkOf(el) { var c = el.querySelector('span[style*="color"]'); return c ? c.style.color : ''; }
+  // 首词小型大写（导言首段、节题下首段）
+  function scFirst(p) {
+    var tn = p.firstChild;
+    if (ZH || !tn || tn.nodeType !== 3) return;
+    var mm = tn.data.match(/^(\s*)(\S+)/);
+    if (!mm) return;
+    tn.splitText(mm[0].length);
+    var sc = document.createElement('span'); sc.className = 'hp-sc'; sc.textContent = mm[2];
+    tn.replaceWith(document.createTextNode(mm[1]), sc);
+  }
+  var intro = title && /^\s*(INTRODUCTION\.?|导论)\s*$/.test(title.textContent);
+  if (intro) {
+    // 导言（AGES 从哥前合订本借来，照哥前 1860 本排）：编者按是 AGES 加的，作小字附注
+    box.classList.add('hp-introbox');
+    var ed = box.querySelector('p');
+    if (ed && ed !== title && /^\s*\[(Editor|编者)/.test(ed.textContent)) ed.classList.add('hp-ednote');
+    var hi = document.createElement('h2'); hi.className = 'hp-intro'; hi.textContent = ZH ? '导论' : 'INTRODUCTION.'; hi.style.color = inkOf(title);
+    var orn0 = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    orn0.setAttribute('class', 'hp-orn'); orn0.setAttribute('viewBox', '0 0 106 10'); orn0.setAttribute('aria-hidden', 'true');
+    orn0.innerHTML = '<path d="M0 5H42M64 5H106" stroke="currentColor" stroke-width=".9"/>' +
+      [46.5, 53, 59.5].map(function (x) { return '<path d="M' + x + ' 2.2L' + (x + 2.6) + ' 5L' + x + ' 7.8L' + (x - 2.6) + ' 5Z" fill="currentColor"/>'; }).join('');
+    if (EPH) {
+      // 1856 本导论首页：窄长大写 INTRODUCTION. → 一道细短线；AGES 加的书题页（An Exposition of EPHESIANS / by / Charles Hodge）
+      // 与导论末尾的「EPISTLE TO THE EPHESIANS」（原书在第一章章首）不印
+      if (!ZH) fitBox(hi, 'INTRODUCTION.', 9.57, true);
+      orn0.setAttribute('viewBox', '0 0 106 4'); orn0.innerHTML = '<path d="M0 2H106" stroke="currentColor" stroke-width="1.6"/>';
+      var h1 = box.querySelector('p.title-block-h1');
+      for (var x = h1; x && x !== title; x = x.nextElementSibling) x.classList.add('hp-hide');
+      var cps = box.querySelectorAll('p[style*="center"]'), lastp = cps[cps.length - 1];
+      if (lastp && /^\s*(EPISTLE TO THE EPHESIANS|以弗所书注释)\s*$/.test(lastp.textContent)) lastp.classList.add('hp-hide');
+    }
+    title.replaceWith(hi); hi.after(orn0);
+    // 节题「1. CORINTH.」→「§ 1. Corinth.」小型大写，实词首字母大写
+    var SMALL = /^(of|the|in|to|and|a|an|on|for)$/;
+    var CN = { '一': 1, '二': 2, '三': 3, '四': 4, '五': 5 };
+    // 以弗所：「III    THE DATE OF THIS EPISTLE **AND THE PLACE WHENCE IT WAS SENT**」→「§ III. The date of this Epistle and …」，
+    // 题斜体，大小写照原书（句首与 City、Ephesus、Epistle、Paul’s、Colossians、Genuineness 大写）
+    var EPH_CAP = /^(city|ephesus|epistle|paul’s|paul's|colossians|genuineness)$/;
+    Array.prototype.slice.call(box.querySelectorAll('p[style*="center"]')).forEach(function (p) {
+      if (EPH) {
+        if (p.classList.contains('hp-hide')) return;
+        var t = p.textContent.replace(/\s+/g, ' ').trim();
+        var e = ZH ? t.match(/^([一二三四五六七八])\s*(.+)$/) : t.match(/^([IVX]+)\s+(.+)$/);
+        if (!e) return;
+        var c0 = inkOf(p);
+        var body = ZH ? e[2].replace(/\s+/g, '') : e[2].toLowerCase().split(' ').map(function (w, i) {
+          return (!i || EPH_CAP.test(w)) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+        }).join(' ').replace(/\.?$/, '.');
+        p.textContent = '§ ' + e[1] + (ZH ? '　' : '. ');
+        var em0 = document.createElement('em'); em0.textContent = body; p.appendChild(em0);
+        p.removeAttribute('style'); p.className = 'hp-sec'; p.style.color = c0;
+        return;
+      }
+      if (ZH) {   // 中文：「一、哥林多城」「2. 保罗在哥林多的工作。」→「§ 1. 哥林多城」
+        var z = p.textContent.trim().match(/^([一二三四五]|\d+)[、.．]\s*(.+?)。?$/);
+        if (!z) return;
+        var c1 = inkOf(p);
+        p.textContent = '§ ' + (CN[z[1]] || z[1]) + '. ' + z[2];
+        p.removeAttribute('style'); p.className = 'hp-sec'; p.style.color = c1;
+        return;
+      }
+      var m = p.textContent.trim().match(/^(\d+)\.\s*(.+)$/);
+      if (!m) return;
+      var c2 = inkOf(p);
+      var words = m[2].toLowerCase().split(/(\s+|—)/), k = 0;
+      p.textContent = '§ ' + m[1] + '. ' + words.map(function (w) {
+        if (!/[a-z]/.test(w)) return w;
+        var out = (k && SMALL.test(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1);
+        k++; return out;
+      }).join('').replace(/\s*—\s*/g, '—');
+      p.removeAttribute('style'); p.className = 'hp-sec'; p.style.color = c2;
+    });
+    // 首段顶格，首词小型大写
+    var sec1 = orn0.nextElementSibling, p1 = sec1 && sec1.nextElementSibling;
+    if (p1 && p1.tagName === 'P') {
+      if (!EPH) p1.classList.add('hp-noind');   // 以弗所导论首段照常缩进
+      scFirst(p1);
+    }
+  } else if (title) {
+    var h = document.createElement('h2'); h.className = 'hp-ch'; h.textContent = title.textContent.trim(); h.style.color = inkOf(title);
+    if (EPH && !ZH) fitBox(h, 'CHAPTER ' + ROMAN[+CH] + '.', 8.47);   // AGES 作「CHAPTER Vl」等，照原书重写
+    var orn = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    orn.setAttribute('class', 'hp-orn'); orn.setAttribute('viewBox', '0 0 106 10'); orn.setAttribute('aria-hidden', 'true');
+    orn.innerHTML = '<path d="M0 5H42M64 5H106" stroke="currentColor" stroke-width=".9"/>' +
+      [46.5, 53, 59.5].map(function (x) { return '<path d="M' + x + ' 2.2L' + (x + 2.6) + ' 5L' + x + ' 7.8L' + (x - 2.6) + ' 5Z" fill="currentColor"/>'; }).join('');
+    title.replaceWith(h); h.before(orn);
+    // 第一章章首：书题「I. CORINTHIANS.」在花饰之上（原书 1cor pdf 30、2cor pdf 6）
+    if (CH === '1') {
+      var bt = document.createElement('div'); bt.className = 'hp-book'; bt.textContent = ZH ? ZHNAME : BOOK_RH.trim() + '.';
+      if (EPH && !ZH) fitBox(bt, 'EPISTLE TO THE EPHESIANS.', 17.1, true);
+      orn.before(bt);
+      if (EPH) h.before(orn);       // 1856 本：书题 → 花饰 → CHAPTER I.
+    } else if (EPH) orn.remove();   // 第二章起章首只有下沉留白（pdf 99）
+    // 提要：AGES 有时排成居中段（2cor 6、11 章），也有分两段的（2cor 8、12，1cor 7）——到节题、经文锚点或
+    // 原书分页注释（<!-- PAGE -->，2cor 4 章提要后直接是正文）为止都算
+    function commentBetween(a, b) { for (var x = a.nextSibling; x && x !== b; x = x.nextSibling) if (x.nodeType === 8) return true; return false; }
+    var arg = h.nextElementSibling;
+    while (arg && arg.tagName === 'P' && !arg.querySelector('strong')) {
+      arg.classList.add('hp-arg'); arg.removeAttribute('style');
+      var first = arg.nextElementSibling;
+      if (first && first.tagName === 'P' && !first.querySelector('strong') && !commentBetween(arg, first)) { arg = first; continue; }
+      if (first && first.tagName === 'P' && !first.querySelector('strong')) first.classList.add('hp-noind');
+      break;
+    }
+  }
+
+  // 节题：AGES 粗体全大写居中 → 原书斜体、句首大写（专名大写取自 OCR：_data/hodge_<书>_secs.json），「Vs. 1-9.」正体；
+  // 节题下首段顶格、首词小型大写（1cor pdf 30 影像）
+  if (!intro && !EPH) {
+    var si = 0;
+    function wds(t) { return t.toLowerCase().replace(/[’']/g, '').split(/[^a-z0-9]+/).filter(Boolean).join(' '); }
+    function sentence(t) {
+      return t.toLowerCase().replace(/^[^a-z]*[a-z]/, function (c) { return c.toUpperCase(); })
+        .replace(/\b(god|christ|paul|corinth\w*|lord|jesus|holy|spirit|ghost|apostle|epistle|israel|jews?|gentiles?|greeks?|macedonia\w*|asia|titus|timothy|apollos|peter|moses|satan|i|vs)\b/g,
+          function (w) { return w.charAt(0).toUpperCase() + w.slice(1); });
+    }
+    // 节题 = 居中的粗体段；另有几处 AGES 没居中（1cor 9、2cor 2、3）：整段只有粗体字、英文全大写的也算
+    function isSec(p) {
+      if (p.classList.contains('hp-arg') || p.classList.contains('hp-verse') || !p.querySelector('strong')) return false;
+      if (/center/.test(p.getAttribute('style') || '')) return true;
+      var t = p.textContent.replace(/\s+/g, ''), b = '';
+      p.querySelectorAll('strong').forEach(function (x) { b += x.textContent.replace(/\s+/g, ''); });
+      return t.length > 8 && t === b && (ZH || t === t.toUpperCase()) && !/^\d+\.$/.test(t);
+    }
+    Array.prototype.slice.call(box.querySelectorAll('p')).forEach(function (p) {
+      if (p.parentElement !== box || !isSec(p)) return;
+      var c3 = inkOf(p), t = p.textContent.replace(/\s+/g, ' ').trim(), s = SECS[si];
+      if (!ZH) {
+        if (s && wds(s) === wds(t)) { t = s; si++; } else t = sentence(t);
+      }
+      var mv = ZH ? null : t.match(/^(.*?)\s*(Vs?\.?,?\s*[\d][\d\s,.\-–]*\.?)$/);
+      p.textContent = '';
+      var em = document.createElement('em'); em.textContent = mv ? mv[1] : t; p.appendChild(em);
+      if (mv) { var vs = document.createElement('span'); vs.className = 'hp-vs'; vs.textContent = mv[2]; p.append(' ', vs); }
+      p.removeAttribute('style'); p.className = 'hp-st'; p.style.color = c3;
+      var nx = p.nextElementSibling;
+      while (nx && nx.tagName === 'DIV' && nx.classList.contains('commentary-anchor')) nx = nx.nextElementSibling;
+      if (nx && nx.tagName === 'P' && !nx.querySelector(':scope > strong:first-child')) { nx.classList.add('hp-noind'); scFirst(nx); }
+    });
+  }
+
+  // ── 以弗所段题与经文 ──
+  if (EPH && !intro) {
+    Array.prototype.slice.call(box.querySelectorAll('p[style*="center"]')).forEach(function (p) {
+      if (p.parentElement !== box || !p.querySelector('strong') || !p.isConnected) return;
+      var c4 = inkOf(p), t = p.textContent.replace(/\s+/g, ' ').trim().replace(/\.$/, '');
+      var m4 = t.match(/^SECTION ([IVX]+)\s*(?:—\s*)?(?:VERSES|VS)?\.?\s*([\d\-–]+)?$/i);
+      var cls = 'hp-sh';
+      if (m4) {
+        t = 'SECTION ' + m4[1] + '.' + (m4[2] ? '—Vs. ' + m4[2] + '.' : '');
+        // 4 章「SECTION II」下一段「VERSES 17-32 — CHAPTER V 1-2」：原书同一行「SECTION II.—Vs. 17-32.—Ch. V. 1-2.」
+        var nx4 = p.nextElementSibling, m5 = nx4 && nx4.textContent.trim().match(/^VERSES\s+([\d\-]+)\s*—\s*CHAPTER\s+([IVX]+)\s+([\d\-]+)$/i);
+        if (!m4[2] && m5) { t += '—Vs. ' + m5[1] + '.—Ch. ' + m5[2] + '. ' + m5[3] + '.'; nx4.remove(); }
+      } else if (ZH && /^第.+(段|节)/.test(t) && !/^第.+章\s*$/.test(t)) {
+        var nx6 = p.nextElementSibling;
+        if (/^第二节$/.test(t) && nx6 && /^第17-32节/.test(nx6.textContent.trim())) { t = '第二段　' + nx6.textContent.trim(); nx6.remove(); }
+        t = t.replace(/\s*—+\s*|\s+/g, '　');
+      } else if (/^(ANALYSIS|COMMENTARY|THE SALUTATION|THE END|分析|注释|问 ?安|全书完)$/.test(t)) {
+        cls = 'hp-sk'; t = ZH ? t.replace(/\s+/g, '') : t + '.';
+      } else return;
+      p.textContent = t; p.removeAttribute('style'); p.className = cls; p.style.color = c4;
+    });
+    // 经文：AGES 一节一段（红色斜体），并成一段连排；节号挂在左空当
+    function verseOnly(p) {
+      if (!p || p.tagName !== 'P' || p.className) return false;
+      // 零碎标点（3:2 AGES 把句点落在 span 外）不算
+      var kids = Array.prototype.filter.call(p.childNodes, function (n) { return n.nodeType === 1 || (n.nodeType === 3 && /[^\s.,;:]/.test(n.data)); });
+      return kids.length && kids.every(function (n) { return n.nodeType === 1 && n.tagName === 'SPAN' && /color/.test(n.getAttribute('style') || ''); });
+    }
+    // KJV 补字排斜体（原书照 KJV；AGES 整节斜体分不出）：按「前一词 + 补字」在该节文字里依次找，找不到就不标
+    function markAdds(sp, c, v) {
+      var list = (ADDS[c] || {})[v];
+      if (!list) return;
+      var cur = 0;   // 在整节文字上依次找（节首词已绑进节号外壳，会跨文本节点）
+      list.forEach(function (a) {
+        var tns = [], txt = '', w = document.createTreeWalker(sp, NodeFilter.SHOW_TEXT), n;
+        while ((n = w.nextNode())) if (!n.parentElement.closest('.hp-vn')) { tns.push({ n: n, at: txt.length }); txt += n.data; }
+        var esc = a[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+');
+        var re = new RegExp((a[0] ? '\\b' + a[0] + '[^A-Za-z]+' : '^\\W*') + '(' + esc + ')\\b', 'gi');
+        re.lastIndex = a[0] ? cur : 0;
+        var m = re.exec(txt);
+        if (!m) return;
+        var st = m.index + m[0].length - m[1].length, en = st + m[1].length;
+        // 补字可能跨文本节点（节首词绑在节号外壳里，如 4:4「There is」），逐节点包
+        tns.forEach(function (x) {
+          var a0 = Math.max(st, x.at) - x.at, a1 = Math.min(en, x.at + x.n.data.length) - x.at;
+          if (a1 <= a0) return;
+          var mid = a0 ? x.n.splitText(a0) : x.n;
+          if (a1 - a0 < mid.data.length) mid.splitText(a1 - a0);
+          var i = document.createElement('i'); i.className = 'hp-add'; mid.replaceWith(i); i.appendChild(mid);
+        });
+        cur = en;
+      });
+    }
+    var vch = +CH;
+    Array.prototype.slice.call(box.querySelectorAll('p.hp-sh, p.hp-sk')).forEach(function (sh) {
+      var q = sh.nextElementSibling;
+      if (!verseOnly(q) || !/^\s*\d+\.?\s/.test(q.textContent)) return;
+      var blk = document.createElement('p'); blk.className = 'hp-text';
+      q.before(blk);
+      // AGES 的 <!-- PAGE --> 有时单独成一个空段，夹在两节之间，跳过
+      function blank(x) { return x && x.tagName === 'P' && !x.className && !x.textContent.trim() && !x.querySelector('*'); }
+      while (verseOnly(q) || (blank(q) && verseOnly(q.nextElementSibling))) {
+        var nx = q.nextElementSibling;
+        Array.prototype.slice.call(q.querySelectorAll('span[style*="color"]')).forEach(function (sp) {
+          var tn = document.createTreeWalker(sp, NodeFilter.SHOW_TEXT).nextNode();
+          // 「Ch. V. 1.」「第五章 1.」（4 章末接第五章）章号留在正文里，节号照挂
+          var mv = tn && tn.data.match(/^\s*((?:Ch\.\s*[IVX]+\.|第.章)\s*)?(\d+)\.?\s*/);
+          if (blk.childNodes.length) blk.appendChild(document.createTextNode(' '));
+          if (mv) {
+            // 节号和该节首词绑在一起（不可断行）：绝对定位元素的纵向原位落在断行处时会挂到上一行末
+            tn.data = (mv[1] || '') + tn.data.slice(mv[0].length);
+            if (mv[1]) vch = +CH + 1;
+            var fw = tn.data.match(ZH ? /^[\s\S]/ : /^\S+/);
+            var vw = document.createElement('span'); vw.className = 'hp-vw';
+            var vn = document.createElement('span'); vn.className = 'hp-vn'; vn.textContent = mv[2] + '.';
+            vw.appendChild(vn);
+            if (fw) { tn.splitText(fw[0].length); vw.appendChild(document.createTextNode(fw[0])); tn.replaceWith(vw); }
+            else sp.prepend(vw);
+            markAdds(sp, vch, mv[2]);
+          }
+          blk.appendChild(sp);
+        });
+        q.remove(); q = nx;
+      }
+    });
+  }
+
+  // 被讲解的经文段：锚点后、以「N.」粗体起头
+  Array.prototype.slice.call(box.querySelectorAll('.commentary-anchor + p')).forEach(function (p) {
+    var s = p.firstElementChild;
+    if (s && s.tagName === 'STRONG' && /^\s*\d+\.\s*$/.test(s.textContent) && p.firstChild === s) p.classList.add('hp-verse');
+  });
+
+  if (EPH) {
+    var fs0 = function () { return parseFloat(getComputedStyle(box).fontSize); };
+    var layoutEph = function () {
+      box.querySelectorAll('.hp-fit[data-w]').forEach(function (f) {
+        f.style.letterSpacing = ''; f.style.transform = ''; f.style.marginRight = '';
+        var target = Math.min(parseFloat(f.dataset.w) * fs0(), box.clientWidth), w = f.getBoundingClientRect().width, n = f.textContent.length;
+        if (f.dataset.cond || w > target) f.style.transform = 'scaleX(' + (target / w).toFixed(4) + ')';
+        else if (n > 1) { var ls = (target - w) / (n - 1); f.style.letterSpacing = ls + 'px'; f.style.marginRight = -ls + 'px'; }
+      });
+      // 两节在同一行起头时，后一个节号挪到下一行（原书做法），免得叠在一起
+      box.querySelectorAll('p.hp-text').forEach(function (b) {
+        var lh = parseFloat(getComputedStyle(b).lineHeight), last = -1e9;
+        var bt = b.getBoundingClientRect().top;
+        b.querySelectorAll('.hp-vn').forEach(function (v) {
+          // 纵向按该节首词实际所在行定（节号原位在断行处会落到上一行末），首词与节号同字号，顶对顶即同一基线
+          v.style.top = '0px';
+          var w1 = v.nextSibling, top = 0;
+          if (w1) {
+            var r = document.createRange(); r.selectNodeContents(w1);
+            var rs = r.getClientRects(), rr = rs[rs.length ? rs.length - 1 : 0];
+            var rv = document.createRange(); rv.selectNodeContents(v);
+            if (rr) top = rr.top - rv.getBoundingClientRect().top;
+          }
+          if (top < last + lh * .5) top = last + lh;
+          v.style.top = top + 'px';
+          last = top;
+        });
+      });
+    };
+    layoutEph();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutEph);
+    window.addEventListener('resize', layoutEph);
+  }
+
+  // ── 书眉：照分页表插入（只英文页；中文没法逐词对原书分页，用户定不加）──
+  if (ZH || !PAGES || !PAGES.length) return;
+  function head(pg, isFirst) {
+    var d = document.createElement('span');
+    d.className = 'hp-ph ' + (('r' in pg ? pg.r : pg.p % 2) ? 'hp-recto' : 'hp-verso') + (isFirst ? ' hp-first' : '');
+    d.id = 'p' + pg.p;
+    d.innerHTML = '<span class="hp-pno">' + pg.p + '</span><span class="hp-rt">' + (pg.t || BOOK_RH + pg.rh) + '</span>';
+    d.setAttribute('aria-hidden', 'true');
+    return d;
+  }
+  if (!PAGES[0].nohead) box.insertBefore(head(PAGES[0], true), box.firstElementChild);
+
+
+  // 正文文本节点连成一串，按空白切词，规整（同 hodge_print_pages.py 的 norm）
+  var nodes = [], text = '';
+  var tw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (n) { return n.parentElement.closest('.hp-ph, script, style, .commentary-anchor') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+  });
+  for (var n; (n = tw.nextNode());) { nodes.push({ n: n, at: text.length }); text += n.data + ' '; }
+  var toks = [], re = /\S+/g, m;
+  while ((m = re.exec(text))) {
+    var w = m[0].toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (/[a-z]/.test(w)) toks.push({ w: w, at: m.index });
+  }
+  function locate(at) {
+    for (var i = nodes.length - 1; i >= 0; i--) if (nodes[i].at <= at) return { n: nodes[i].n, off: at - nodes[i].at };
+  }
+  var pos = 0, cuts = [];
+  for (var k = 1; k < PAGES.length; k++) {
+    var want = PAGES[k].w, best = -1, bi = -1;
+    for (var j = pos; j <= toks.length - want.length; j++) {
+      var sc = 0;
+      for (var q = 0; q < want.length; q++) if (toks[j + q].w === want[q]) sc++;
+      if (sc > best) { best = sc; bi = j; }
+      if (sc === want.length) break;
+    }
+    if (best < want.length - 1) { console.warn('hodge-print: p' + PAGES[k].p + ' 对不上'); continue; }
+    cuts.push({ pg: PAGES[k], loc: locate(toks[bi].at) });
+    pos = bi + 1;
+  }
+  // 从后往前插，前面的文本偏移不受影响
+  cuts.reverse().forEach(function (c) {
+    var t = c.loc.n, el = head(c.pg);
+    // 落在段首：整页从新段起，书眉放到段前（连同前面的节锚点）
+    var blk = t.parentElement.closest('p, h2, div');
+    if (blk && (blk === box || !box.contains(blk))) blk = null;
+    var lead = '';
+    if (blk) {
+      var r = document.createRange(); r.setStart(blk, 0); r.setEnd(t, c.loc.off); lead = r.toString();
+    }
+    if (blk && !/[A-Za-z]/.test(lead)) {   // 段首（经文段前只有「2.」也算）
+      var at = blk;
+      while (at.previousElementSibling && at.previousElementSibling.classList.contains('commentary-anchor')) at = at.previousElementSibling;
+      at.before(el);
+      return;
+    }
+    // 段中：从该词起断开，书眉作块插入；若该词正在一个行内元素开头，就插到那个元素之前
+    var tail = c.loc.off ? t.splitText(c.loc.off) : t;
+    var ref = tail;
+    while (ref.parentElement && !BLOCK.test(ref.parentElement.tagName) && ref.parentElement.firstChild === ref) ref = ref.parentElement;
+    ref.parentNode.insertBefore(el, ref);
+  });
+})();
+</script>

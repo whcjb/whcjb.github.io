@@ -1,0 +1,83 @@
+{%- comment -%}
+  达拉谟《雅歌之钥》首页书名页（中英）：照 1669 伦敦本书名页（IA bim_early-english-books-1641-1700_clavis-cantici-_durham-james_1669
+  叶 0，2026-12-14、12-22 两次读过，别再读）排成 SVG。坐标单位 = 原图 5456px 高缩到 1500px；各行基线、左右界、字高由墨迹投影量得，
+  双线外框与四道横线（不碰内框）也照原位。原书框线、纸面的歪斜不仿；长 ſ 作 s。
+  中文页同一套框线与行位，只居中不撑宽；引文行距 32→41、末三行 32→40（汉字满格，照原行距会相碰），其下各行与外框顺移。
+  字体 GH Han（正体朱雀仿宋、斜体文鼎楷体），原书斜体处中文用楷体，经文用和合本。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}
+{%- comment -%}
+  两行书名的铅字残损，与何西阿书注释（_layouts/burroughs-chapter.html 的 #jb-worn）同一副滤镜：略加粗 → 毛边 → 挖少量缺墨点。
+  幅度随 SVG 一起缩放，手机上自动减弱；其余各行与目录不加（用户 2026-12-22：小字加了手机看不清）。
+{%- endcomment -%}
+<svg class="stp stp-zh" viewBox="169 126 793 1308" role="img" aria-label="《雅歌之钥》书名页">
+  <filter id="stp-worn" x="-5%" y="-5%" width="110%" height="110%">
+    <feMorphology in="SourceGraphic" operator="dilate" radius="0.9" result="ink"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="4" result="warp"/>
+    <feDisplacementMap in="ink" in2="warp" scale="3" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.25" numOctaves="2" seed="9" result="speck"/>
+    <feColorMatrix in="speck" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  16 0 0 0 -11.6" result="holes"/>
+    <feComposite in="rough" in2="holes" operator="out"/>
+  </filter>
+  <g class="stp-lines">
+    <rect x="173.5" y="130" width="784" height="1300"/><rect x="214" y="174" width="704.5" height="1216"/>
+    <path d="M229 582.5L909 582.5"/><path d="M233 767L905 767"/><path d="M219 1101.5L911 1101.5"/><path d="M219 1190.5L911 1190.5"/>
+  </g>
+    <text class="m stp-title" x="582.5" y="275.8" font-size="100" style="letter-spacing:34px">雅歌之钥：</text>
+    <text class="m" x="573.5" y="338.6" font-size="34" style="letter-spacing:16px">又名</text>
+    <text class="m stp-title" x="594.5" y="424.3" font-size="86" style="letter-spacing:58px">所罗门之歌</text>
+    <text class="m" x="587.5" y="526.5" font-size="54" style="letter-spacing:44px">讲解</text>
+    <text class="m" x="565.5" y="631.8" font-size="31">著</text>
+    <text class="m i" x="575.5" y="687.6" font-size="51" style="letter-spacing:20px">詹姆斯·达拉谟</text>
+    <text class="m" x="567" y="728.6" font-size="34" style="letter-spacing:3px">生前任<tspan class="i">格拉斯哥</tspan>福音传道人</text>
+    <text x="218" y="820" font-size="31" textLength="694">歌罗西书 3:16　<tspan class="i">当用各样的智慧，把基督的道理</tspan></text>
+    <text x="247" y="861" font-size="31" textLength="665"><tspan class="i">丰丰富富地存在心里，用诗章、颂词、</tspan></text>
+    <text x="247" y="902" font-size="31" textLength="665"><tspan class="i">灵歌，彼此教导，互相劝戒，心被恩感，</tspan></text>
+    <text x="247" y="943" font-size="31"><tspan class="i">歌颂神。</tspan></text>
+    <text x="218" y="984" font-size="31" textLength="690" lengthAdjust="spacingAndGlyphs">以弗所书 5:2　<tspan class="i">也要凭爱心行事，正如基督爱我们</tspan>——</text>
+    <text x="218" y="1025" font-size="31" textLength="694">哥林多前书 13:13　<tspan class="i">如今常存的有信，有望，有爱这</tspan></text>
+    <text x="247" y="1066" font-size="31"><tspan class="i">三样，其中最大的是爱。</tspan></text>
+    <text class="m" x="567" y="1153.0" font-size="34" style="letter-spacing:3px">卷首有<tspan class="i">欧文</tspan>博士所撰序言。</text>
+    <text class="m i" x="573.5" y="1245.1" font-size="34" style="letter-spacing:16px">伦敦</text>
+    <text class="m" x="566.5" y="1289.8" font-size="32" style="letter-spacing:2px"><tspan class="i">J. W.</tspan> 印行，由<tspan class="i">多尔曼·纽曼</tspan>发售，</text>
+    <text class="m" x="566.5" y="1329.8" font-size="32" style="letter-spacing:2px">店在<tspan class="i">小不列颠街</tspan>外科医师纹章招牌下，</text>
+    <text class="m" x="566.5" y="1369.8" font-size="32" style="letter-spacing:2px"><tspan class="i">主后</tspan> 1669 年。</text>
+</svg>
+{% else %}
+<svg class="stp" viewBox="169 126 793 1238" role="img" aria-label="Title page of Clavis Cantici, 1669">
+  <g class="stp-lines">
+    <rect x="173.5" y="130" width="784" height="1230"/><rect x="214" y="174" width="704.5" height="1146"/>
+    <path d="M229 582.5L909 582.5"/><path d="M233 767L905 767"/><path d="M219 1047.5L911 1047.5"/><path d="M219 1136.5L911 1136.5"/>
+  </g>
+    <text x="224.8" y="282.8" font-size="115.9" textLength="688.2">Clavis Cantici:</text>
+    <text x="487" y="339.9" font-size="39.8" textLength="159.0">OR, AN</text>
+    <text x="222" y="430.3" font-size="101" textLength="694.0">EXPOSITION</text>
+    <text x="487.5" y="470.2" font-size="39" textLength="156.3">OF THE</text>
+    <text x="247" y="530.3" font-size="60.5" textLength="638.0">SONG <tspan font-size="56">of</tspan> SOLOMON.</text>
+    <text x="538.3" y="634" font-size="33.3" textLength="47.3">BY</text>
+    <text x="273" y="691.2" font-size="59.5" textLength="572.0"><tspan class="i">JAMES DURHAM,</tspan></text>
+    <text x="331" y="730.7" font-size="31.4" textLength="469.0">Late Minister of the Gospel in <tspan class="i">Glasgow.</tspan></text>
+    <text x="218" y="820.8" font-size="32.3" textLength="694.0">Col. 3. 16, <tspan class="i">Let the word of Christ dwell in you richly in all</tspan></text>
+    <text x="246" y="852.6" font-size="32.3" textLength="666.0"><tspan class="i">wisdom, teaching and admonishing one another in Psalms</tspan></text>
+    <text x="246" y="883.6" font-size="32.3" textLength="666.0"><tspan class="i">and Hymns, and spiritual Songs, singing with grace in your</tspan></text>
+    <text x="246" y="915.1" font-size="32.3" textLength="205.0"><tspan class="i">hearts to the Lord.</tspan></text>
+    <text x="218" y="948.1" font-size="32.3" textLength="693.0">Ephes. 5. 2, <tspan class="i">And walk in love, as Christ also hath loved us</tspan>—</text>
+    <text x="221" y="980.2" font-size="32.3" textLength="690.0">1 Cor. 13. 13, <tspan class="i">And now abideth faith, hope, love, these three,</tspan></text>
+    <text x="247" y="1011.1" font-size="32.3" textLength="351.0"><tspan class="i">but the greatest of these is love.</tspan></text>
+    <text x="309" y="1101.4" font-size="31.4" textLength="506.0">With a Preface prefixed by Dr. <tspan class="i">OWEN.</tspan></text>
+    <text x="460" y="1193.5" font-size="31.7" textLength="207.0"><tspan class="i">LONDON,</tspan></text>
+    <text x="218" y="1236.9" font-size="31.4" textLength="693.0">Printed by <tspan class="i">J. W.</tspan> and are to be sold by <tspan class="i">Dorman Newman</tspan></text>
+    <text x="247" y="1268.9" font-size="31.4" textLength="633.0">at his Shop in little <tspan class="i">Brittain</tspan> at the Chirurgeons Arms,</text>
+    <text x="459" y="1299.6" font-size="31.4" textLength="213.0"><tspan class="i">Anno Dom.</tspan> 1669.</text>
+</svg>
+{% endif %}
+<style>
+  .stp { display: block; width: 100%; max-width: 640px; height: auto; margin: 6px auto 40px; fill: #1b1a17;
+    font-family: "IM Fell English", Georgia, "Times New Roman", serif; }
+  .stp-lines { fill: none; stroke: #1b1a17; stroke-width: 3; }
+  .stp .i { font-style: italic; }
+  .stp-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+  .stp-zh .m { text-anchor: middle; }
+  .stp-title { filter: url(#stp-worn); }
+</style>

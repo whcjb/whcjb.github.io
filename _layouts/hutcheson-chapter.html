@@ -1,0 +1,409 @@
+---
+layout: default
+---
+{%- comment -%}
+  赫奇森《约翰福音释义》(1657) 章节页（中英共用，靠 page.zh 切换）。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩）。骨架取自 perkins-chapter，
+  只换前缀、配色与本书特有的版式。
+
+  配色苏格兰绿 #2f8f46：与「历代解经」已登记十二色及加尔文酒红、马太亨利金、
+  站点 Hux 蓝相比，最小 ΔE 27.4（最近的是达文南特橄榄绿 #556b2f），次近欧文绿
+  39.3；与站上先例同档（约翰斯通 26.8 / 曼顿 27.3 / 珀金斯 27.1）。
+  同批算过的 #2e7d4f(21.2) / #2b7a45(20.1) 离达文南特太近，弃用。深端 #24753a。
+
+  本书版式要点（底本 EEBO-TCP A45241 的 TEI 结构，见 hutcheson_raw/john/PROVENANCE.md）：
+  - 逐节讲解。每段讲解前先排出经文（TEI <epigraph>，可连列几节）→ `.hc-text`，
+    一节一行、节号加粗；其后紧跟 commentary-anchor（verse-nav 与经文索引的跳转目标）。
+  - 原书把一节拆两半分讲时两半都印节号（8:6 等）→ 后一半 `.hc-v-cont`，不出锚点。
+  - 页边旁注（只在卷首 Calamy 序）：底本里是 `.hc-margin`，发布时改排成文中注号 `.hc-fn` + 页底注 `.hc-notes`（2026-12-03）。
+  - 1657 印本页码 → `.hc-pb` 空锚点，`#p123` 可直达。
+  - TCP 判不出、语料也证不出的缺字 → `.hc-gap`，留在明面上。
+  - 章顶 verse-nav（跳到某节）已按用户要求去掉（2026-10-16）；_data/hutcheson_john*.json 仍生成，脚本无导航条时自动跳过。
+{%- endcomment -%}
+
+{%- assign hc_ch = page.chapter | append: "" -%}
+{%- comment -%} 英文页照 1841 翻印本字体样式（.hc-print，见文末样式注释）；扉页（照 1657 手排）、勘误表不套。
+  中英两版都整章一页、同一套样式（2026-12-03）。 {%- endcomment -%}
+{%- assign hc_print = true -%}
+{%- if page.url contains '/title/' or page.url contains '/errata/' -%}{%- assign hc_print = false -%}{%- endif -%}
+{%- if page.chapter and page.verse_from == nil -%}{%- assign hc_print = false -%}{%- endif -%}
+{%- if page.zh -%}{%- assign hc_nav = site.data.hutcheson_john_zh[hc_ch] -%}
+{%- else -%}{%- assign hc_nav = site.data.hutcheson_john[hc_ch] -%}{%- endif -%}
+
+<div class="container hutcheson-wrap{% if page.zh %} hc-zh{% endif %}{% if hc_print %} hc-print{% if page.verse_from %} hc-vpage{% endif %}{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
+
+      <div class="hc-chrome">
+        <a href="{{ site.baseurl }}/hutcheson/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
+        {% if page.zh %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
+        {% else %}{% if page.zh_url %}<a class="hc-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+
+      <h1 class="hc-title">{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="hc-subtitle">{{ page.subtitle }}</p>{% endif %}
+
+
+      <div class="hc-nav">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+      {%- comment -%}
+        对比注释抽屉（点章顶空白热区 → 对照其他注释）：只给正文章节页（有 page.chapter）。
+        self 把本书自己排除，中英两版 key 不同；数据来自 _data/compare_sources.yml。
+      {%- endcomment -%}
+      {% if page.chapter %}
+      {% assign cc_self = "hutcheson-en" %}{% if page.zh %}{% assign cc_self = "hutcheson" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="hc-content" self_label="赫奇森" %}
+      {% endif %}
+      <div class="hc-content">
+        {{ content }}
+      </div>
+      {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
+
+      {% if page.date %}
+      <div class="hc-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>
+      {% endif %}
+
+      <div class="hc-nav hc-nav-foot">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// 章顶导航：本页自己的节号胶囊改成页内锚点（不重新加载），并标出本页范围。
+// 点被讲解的经文段（.hc-text）→ 展开胶囊、高亮该节、滚回导航条。
+// 注：此处刻意不写出锚点的完整标签字面量（审计 grep 会把注释也数进去）。
+(function () {
+  var content = document.querySelector('.hc-content');
+  var pills = document.getElementById('verse-nav-pills');
+  if (!content || !pills) return;
+  var here = location.pathname.replace(/\/$/, '').split('/').pop();
+  pills.querySelectorAll('.verse-pill').forEach(function (p) {
+    if (p.dataset.slug === here) {
+      p.classList.add('verse-pill--here');
+      p.setAttribute('href', p.getAttribute('href').replace(/^.*#/, '#'));
+      p.addEventListener('click', function () { setTimeout(closeHutchesonVerseNav, 200); });
+    }
+  });
+  content.querySelectorAll('.hc-text').forEach(function (box) {
+    var el = box.nextElementSibling;
+    if (!el || !el.classList.contains('commentary-anchor')) return;
+    box.classList.add('verse-anchor');      // scripture-popup 的 skip 列表
+    box.dataset.anchor = el.id;
+    box.addEventListener('click', function (ev) {
+      if (ev.target.closest('a, .hc-margin')) return;
+      var arrow = document.getElementById('verse-nav-arrow');
+      pills.style.display = 'flex';
+      if (arrow) arrow.classList.add('open');
+      var want = '#' + this.dataset.anchor;
+      pills.querySelectorAll('.verse-pill').forEach(function (p) {
+        p.classList.toggle('verse-pill--active', p.getAttribute('href') === want);
+      });
+      document.getElementById('verse-nav').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+function toggleHutchesonVerseNav() {
+  var pills = document.getElementById('verse-nav-pills');
+  var arrow = document.getElementById('verse-nav-arrow');
+  var open = pills.style.display !== 'none';
+  pills.style.display = open ? 'none' : 'flex';
+  arrow.classList.toggle('open', !open);
+}
+function closeHutchesonVerseNav() {
+  document.getElementById('verse-nav-pills').style.display = 'none';
+  document.getElementById('verse-nav-arrow').classList.remove('open');
+}
+</script>
+
+{%- comment -%}
+  经文引用弹层：只给中文页（模块认的是中文书卷名）。accent/vnum 必须写字面量
+  （Jekyll 3 的 include 参数不接受变量）——与下方 CSS 的 --hc-ink 两处同值，改色要一起改。
+{%- endcomment -%}
+{% if page.zh %}
+{% include scripture-popup.html container_selector=".hc-content" accent="#2f8f46" vnum="#24753a" slide="down" %}
+{% endif %}
+
+<style>
+.hutcheson-wrap {
+  --hc-ink: #2f8f46;
+  --hc-ink-dark: #24753a;
+  --hc-ink-light: #6fb382;
+  --hc-rule: #d3e6d8;
+  --hc-paper: #f9fcfa;
+  --hc-body: #2a2f2b;
+}
+.hutcheson-wrap .hc-chrome,
+.hutcheson-wrap .hc-nav {
+  font-size: 13px; display: flex; justify-content: space-between; gap: 12px;
+  align-items: center; font-family: Georgia, "Times New Roman", serif;
+}
+.hutcheson-wrap .hc-chrome { margin: 18px 0 22px; }
+.hutcheson-wrap .hc-chrome a,
+.hutcheson-wrap .hc-nav a { color: var(--hc-ink); text-decoration: none; }
+.hutcheson-wrap .hc-chrome a:hover,
+.hutcheson-wrap .hc-nav a:hover { color: var(--hc-ink-dark); text-decoration: underline; }
+.hutcheson-wrap .hc-lang { border: 1px solid var(--hc-rule); border-radius: 4px; padding: 4px 10px; }
+.hutcheson-wrap .hc-lang:hover { background: var(--hc-ink); color: #fff !important; text-decoration: none; }
+.hutcheson-wrap .hc-title {
+  font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: normal;
+  color: var(--hc-ink-dark); text-align: center; margin: 10px 0 4px; line-height: 1.3;
+}
+.hutcheson-wrap .hc-subtitle {
+  text-align: center; font-size: 14px; color: #89958c; margin: 0 0 18px;
+  font-family: Georgia, "Times New Roman", serif; font-style: italic;
+}
+.hutcheson-wrap .hc-nav { margin: 14px 0 26px; }
+.hutcheson-wrap .hc-nav-foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--hc-rule); }
+
+/* 章顶节号导航 */
+#verse-nav { margin: 0 0 18px; position: relative; z-index: 2; scroll-margin-top: 80px; }
+#verse-nav-toggle { display: flex; align-items: center; gap: 8px; width: fit-content; margin: 0 auto;
+  padding: 5px 14px; border: 1px solid var(--hc-rule); border-radius: 16px; cursor: pointer;
+  font-size: 13px; color: var(--hc-ink-dark); font-family: Georgia, "Times New Roman", serif;
+  background: var(--hc-paper); user-select: none; }
+#verse-nav-toggle:hover { background: #eaf5ed; }
+#verse-nav-arrow { font-size: 10px; transition: transform .2s; }
+#verse-nav-arrow.open { transform: rotate(180deg); }
+#verse-nav-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; padding: 12px 14px;
+  border: 1px solid var(--hc-rule); border-radius: 6px; background: var(--hc-paper); justify-content: center; }
+.hutcheson-wrap .verse-pill { display: inline-block; padding: 3px 9px; border-radius: 12px; min-width: 30px;
+  text-align: center; border: 1px solid var(--hc-rule); font-size: 13px; color: var(--hc-ink-dark);
+  text-decoration: none; background: #fff; font-family: Georgia, serif; }
+.hutcheson-wrap .verse-pill:hover { background: var(--hc-ink); border-color: var(--hc-ink); color: #fff; text-decoration: none; }
+.hutcheson-wrap .verse-pill--here { border-color: var(--hc-ink-light); }
+.hutcheson-wrap .verse-pill--active { background: var(--hc-ink-dark); border-color: var(--hc-ink-dark); color: #fff; font-weight: bold; }
+
+/* 正文 */
+.hutcheson-wrap .hc-content {
+  font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 17px; line-height: 1.85; color: var(--hc-body);
+}
+.hutcheson-wrap .hc-content p { margin: 0 0 16px; text-align: justify; }
+.hutcheson-wrap .hc-content h2 {
+  font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: normal;
+  text-align: center; color: var(--hc-ink-dark); margin: 10px 0 22px; line-height: 1.5;
+}
+.hutcheson-wrap .hc-content a { color: var(--hc-ink); }
+
+/* 章目录页（/hutcheson/john/<章>/）：本章各讲解段 */
+.hutcheson-wrap .hc-chtoc { list-style: none; padding: 0; margin: 10px 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
+.hutcheson-wrap .hc-chtoc a { display: block; padding: 9px 13px; border: 1px solid var(--hc-rule);
+  border-radius: 4px; background: var(--hc-paper); text-decoration: none; color: #2a2f2b; }
+.hutcheson-wrap .hc-chtoc a:hover { border-color: var(--hc-ink); color: var(--hc-ink-dark); }
+
+/* 每段讲解前排出的经文：一节一行，节号加粗（TEI <epigraph>）。 */
+.hutcheson-wrap .hc-text {
+  background: var(--hc-paper); border-left: 3px solid var(--hc-ink);
+  padding: 12px 18px; margin: 6px 0 20px; color: #3e4d42; cursor: pointer;
+}
+.hutcheson-wrap .hc-text p { margin: 0; text-align: left; }
+.hutcheson-wrap .hc-text p + p { margin-top: 8px; }
+.hutcheson-wrap .hc-text .hc-v strong { color: var(--hc-ink-dark); margin-right: 4px; font-weight: bold; }
+.hutcheson-wrap .hc-v { scroll-margin-top: 80px; }
+/* 献辞、序言开头的称呼（`Right Honourable,`） */
+.hutcheson-wrap .hc-salute { font-style: italic; color: #525d55; margin-bottom: 10px !important; }
+.hutcheson-wrap .commentary-anchor {
+  display: block; height: 0; line-height: 0; margin: 0; padding: 0;
+  overflow: hidden; visibility: hidden; scroll-margin-top: 80px;
+}
+
+/* 每章开头的「论旨」(The Argument) */
+.hutcheson-wrap .hc-argument {
+  border-top: 1px solid var(--hc-rule); border-bottom: 1px solid var(--hc-rule);
+  padding: 14px 4px 2px; margin: 0 0 26px; font-size: 16px; color: #444d46;
+}
+.hutcheson-wrap .hc-argument h2 { font-size: 16px; letter-spacing: .12em; margin: 0 0 10px; }
+
+/* 页边旁注 */
+.hutcheson-wrap .hc-margin {
+  display: block; margin: 2px 0 8px; padding-left: 10px; border-left: 2px solid var(--hc-rule);
+  font-size: 13px; line-height: 1.55; color: #7a8a7e; font-style: normal; text-align: left;
+}
+.hutcheson-wrap .hc-margin b { color: var(--hc-ink); font-weight: normal; font-style: italic; }
+@media (min-width: 1200px) {
+  .hutcheson-wrap .hc-margin {
+    float: right; clear: right; width: 150px; margin: 4px -182px 8px 16px;
+    padding-left: 8px; text-indent: 0;
+  }
+}
+
+/* 页底注（原书页边旁注，只在卡拉米序；publish 的 margin_to_notes 改排成文中注号 + 页底注，2026-12-03） */
+.hutcheson-wrap .hc-content sup.hc-fn { font-size: .62em; line-height: 0; margin-left: 1px; }
+.hutcheson-wrap .hc-content sup.hc-fn a, .hutcheson-wrap .hc-notes a.hc-nsym { color: inherit; text-decoration: none; }
+.hutcheson-wrap .hc-notes { margin-top: 2em; padding-top: .6em; font-size: .8em; line-height: 1.5; position: relative; }
+.hutcheson-wrap .hc-notes::before { content: ""; position: absolute; top: 0; left: 0; width: 6em; border-top: 1px solid currentColor; }
+.hutcheson-wrap .hc-content .hc-notes p,
+.hutcheson-wrap.hc-print .hc-content .hc-notes p,
+.hutcheson-wrap.hc-print.hc-zh .hc-content .hc-notes p { margin: 0 0 .3em; padding-left: 1.4em; text-indent: -1.4em; text-align: left; }
+.hutcheson-wrap .hc-notes a.hc-nsym { display: inline-block; min-width: 1.4em; text-indent: 0; }
+.hutcheson-wrap .hc-notes a.hc-nsym:target, .hutcheson-wrap sup.hc-fn a:target { background: #fff6cc; }
+.hutcheson-wrap [id^="fn-m"], .hutcheson-wrap [id^="fnref-m"] { scroll-margin-top: 80px; }
+
+/* 1657 印本页码：空锚点，页边显示小号码 */
+.hutcheson-wrap .hc-pb { scroll-margin-top: 80px; }
+.hutcheson-wrap .hc-pb::before {
+  content: "[" attr(data-p) "]"; font-size: 11px; color: #a9b8ad; font-style: normal;
+  font-family: Georgia, serif; vertical-align: super; line-height: 0; margin: 0 2px;
+}
+
+/* 花饰首字 */
+.hutcheson-wrap .hc-dropcap {
+  float: left; font-family: Georgia, "Times New Roman", serif; font-size: 3.1em;
+  line-height: .84; margin: 4px 7px 0 0; color: var(--hc-ink-dark);
+}
+
+/* 底本里读不出的字 */
+.hutcheson-wrap .hc-gap { color: #c0392b; background: #fdecea; border-radius: 2px; padding: 0 2px; cursor: help; }
+
+/* 卷首：书名页、献辞落款、勘误表 */
+.hutcheson-wrap .hc-title-page { text-align: center; margin: 0 0 30px; padding-bottom: 22px;
+  border-bottom: 1px solid var(--hc-rule); letter-spacing: .03em; }
+.hutcheson-wrap .hc-title-page p { text-align: center; font-size: 16px; }
+.hutcheson-wrap .hc-center { text-align: center !important; font-size: 13px; color: #7a8a7e; letter-spacing: .1em; }
+.hutcheson-wrap .hc-closer { text-align: right !important; font-style: italic; color: #525d55; }
+.hutcheson-wrap .hc-errata { margin: 8px auto 20px; border-collapse: collapse; font-size: 14px; }
+.hutcheson-wrap .hc-errata th, .hutcheson-wrap .hc-errata td { border-bottom: 1px solid var(--hc-rule); padding: 3px 12px; text-align: left; }
+
+.hutcheson-wrap .hc-stamp {
+  margin-top: 32px; font-size: 12px; color: #9ca99f; text-align: right;
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .03em;
+}
+.hutcheson-wrap :target { background: #fff6cc; transition: background .4s; }
+
+/* 中文页 */
+.hutcheson-wrap.hc-zh .hc-content {
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+}
+.hutcheson-wrap.hc-zh .hc-title { font-family: "Songti SC", STSong, Georgia, serif; }
+.hutcheson-wrap.hc-zh .hc-text { font-family: "Kaiti SC", STKaiti, KaiTi, "Songti SC", serif; }
+
+@media (max-width: 767px) {
+  .hutcheson-wrap .hc-title { font-size: 24px; }
+  .hutcheson-wrap .hc-content { font-size: 16px; line-height: 1.8; }
+}
+/* 编者推补（1657 原书此处缺损，据上下文补出）：方括号 + 另色，与原文区分 */
+.hutcheson-wrap .hc-conj, .hutcheson-book .hc-conj { color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; cursor: help; font-style: normal; }
+/* 扉页：照 1657 原书版式手排——双线框、逐行居中、字号悬殊、大字距、分隔线、花饰（裁自 Google Books 1657 本）。 */
+.hutcheson-wrap .hc-tp { max-width: 480px; margin: 10px auto 30px; padding: 22px 26px 18px;
+  border: 1px solid #22241f; outline: 1px solid #22241f; outline-offset: 5px; background: #fff;
+  text-align: center; font-family: Georgia, "Times New Roman", serif; color: #1f1f1c; line-height: 1.12; }
+.hutcheson-wrap .hc-tp-l { margin: 0 0 6px; text-align: center !important; }
+.hutcheson-wrap .hc-tp .sJ { font-size: 68px; }
+.hutcheson-wrap .hc-tp .s0 { font-size: 46px; }
+.hutcheson-wrap .hc-tp .s1 { font-size: 34px; }
+.hutcheson-wrap .hc-tp .s2 { font-size: 26px; }
+.hutcheson-wrap .hc-tp .s3 { font-size: 18px; }
+.hutcheson-wrap .hc-tp .s4 { font-size: 15px; line-height: 1.45; }
+.hutcheson-wrap .hc-tp .s5 { font-size: 13px; }
+.hutcheson-wrap .hc-tp .ls { letter-spacing: .1em; }
+.hutcheson-wrap .hc-tp .ls2 { letter-spacing: .3em; }
+.hutcheson-wrap .hc-tp i { font-style: italic; }
+.hutcheson-wrap .hc-tp .sc { font-size: .82em; letter-spacing: .08em; }
+.hutcheson-wrap .hc-tp-rule { border: 0; border-top: 1.5px solid #22241f; margin: 10px 0; }
+.hutcheson-wrap .hc-tp-orn img { width: 44%; max-width: 210px; height: auto; display: inline-block; margin: 4px 0; }
+.hutcheson-wrap.hc-zh .hc-tp { font-family: Georgia, "Songti SC", STSong, "Noto Serif CJK SC", serif; }
+.hutcheson-wrap.hc-zh .hc-tp i { font-style: normal; }
+@media (max-width: 600px) {
+  .hutcheson-wrap .hc-tp { padding: 14px 8px; }
+  .hutcheson-wrap .hc-tp .sJ { font-size: 44px; }
+  .hutcheson-wrap .hc-tp .s0 { font-size: 30px; }
+  .hutcheson-wrap .hc-tp .s1 { font-size: 24px; }
+  .hutcheson-wrap .hc-tp .s2 { font-size: 18px; }
+  .hutcheson-wrap .hc-tp .s3, .hutcheson-wrap .hc-tp .s4 { font-size: 13px; }
+}
+/* ── 英文页（.hc-print）：字体样式照 1841 年 T. Ward 翻印本（Google Books PXRjAAAAcAAJ，看图第 10、32 页）──
+   1657 原版无扫描可据；用户 2026-12-03 定「只借 1841 字体样式」：文字、分段一律照 1657 不动，不加 DOCTRINES 小标题，
+   不排双栏、书眉。md 也不动（translate_hutcheson.py 读的是英文页）。
+   量法（显示图上正文行距 24px ≈ 字号 21.5px）：段首缩进 ≈ 1em、无段距；经文段与正文同字号，首节「VER. 1.」
+   （Ver. 小型大写）首行缩进 .95em、续行 2.65em，同段后续节号「2.」起于 2.3em，上空约一行、下空半行；
+   章首：居中短线（≈4.2em）→「CHAPTER II.」大写加字距 → 论旨段首词小型大写、不缩进（1841 本没有花饰首字）。
+   印本行距近 solid，屏幕放到 1.3。字体 Old Standard TT（与福特、欧文英文页同一套）。 */
+.hutcheson-wrap.hc-print.hc-vpage .hc-title, .hutcheson-wrap.hc-print.hc-vpage .hc-subtitle { display: none; }
+.hutcheson-wrap.hc-print .hc-content {
+  font-family: "Old Standard TT", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: #1d1b18; max-width: 28.5em; margin: 0 auto;
+}
+.hutcheson-wrap.hc-print .hc-content p { margin: 0; text-indent: 1em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.hutcheson-wrap.hc-print .hc-content a { color: inherit; }
+.hutcheson-wrap.hc-print .hc-content h2 {
+  font-family: inherit; font-weight: normal; color: inherit; text-transform: uppercase;
+  font-size: 1.15em; letter-spacing: .14em; line-height: 1.3; margin: 1.2em 0 .9em;
+}
+.hutcheson-wrap.hc-print .hc-content h2::before {
+  content: ""; display: block; width: 4.2em; margin: 0 auto 1.9em; border-top: 1px solid currentColor;
+}
+.hutcheson-wrap.hc-print .hc-dropcap {
+  float: none; font: inherit; color: inherit; margin: 0; line-height: inherit;
+}
+.hutcheson-wrap.hc-print .hc-content p.hc-first { text-indent: 0; }
+.hutcheson-wrap.hc-print .hc-content .hc-sc { font-variant: small-caps; letter-spacing: .04em; }
+.hutcheson-wrap.hc-print .hc-text {
+  background: none; border: 0; color: inherit; padding: 0; margin: 1.1em 0 .55em;
+}
+.hutcheson-wrap.hc-print .hc-text p.hc-v { padding-left: 2.65em; text-indent: -.35em; text-align: justify; }
+.hutcheson-wrap.hc-print .hc-text p.hc-v:first-child { text-indent: -1.7em; }
+.hutcheson-wrap.hc-print .hc-text p + p { margin-top: 0; }
+.hutcheson-wrap.hc-print .hc-text .hc-v strong { font-weight: normal; color: inherit; margin: 0; }
+.hutcheson-wrap.hc-print .hc-text .hc-v strong::after { content: "."; }
+.hutcheson-wrap.hc-print .hc-text .hc-v:first-child strong::before { content: "Ver.\00a0"; font-variant: small-caps; letter-spacing: .04em; }
+.hutcheson-wrap.hc-print .hc-text + .commentary-anchor + p,
+.hutcheson-wrap.hc-print .hc-salute { text-indent: 1em; }
+.hutcheson-wrap.hc-print .hc-salute { font-style: italic; color: inherit; margin: 0 0 .4em !important; }
+.hutcheson-wrap.hc-print .hc-closer { color: inherit; margin-top: .6em !important; }
+/* 中文页：结构、字号、经文段悬挂缩进同英文页；经文首节不加「Ver.」，只排「1.」。
+   字体补宋体回退（经文段也用宋体，不用原来的楷体）；汉字段首缩进两字、行距放到 1.65（1em 缩进、1.3 行距排中文太挤）。 */
+.hutcheson-wrap.hc-print.hc-zh .hc-content, .hutcheson-wrap.hc-print.hc-zh .hc-text {
+  font-family: "Old Standard TT", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+}
+.hutcheson-wrap.hc-print.hc-zh .hc-content { line-height: 1.65; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content p { text-indent: 2em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content p.hc-first { text-indent: 0; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text p.hc-v { text-indent: -.35em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text p.hc-v:first-child { text-indent: -1.7em; }
+.hutcheson-wrap.hc-print.hc-zh .hc-text .hc-v:first-child strong::before { content: none; }
+.hutcheson-wrap.hc-print.hc-zh .hc-content h2 { letter-spacing: .3em; }
+.hutcheson-wrap.hc-print .hc-stamp { max-width: 527px; margin-left: auto; margin-right: auto; }
+@media (max-width: 767px) {
+  .hutcheson-wrap.hc-print .hc-content { font-size: 16.5px; line-height: 1.35; }
+}
+</style>
+{% if hc_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<script>
+// 1841 本：章首论旨（原花饰首字处）首词小型大写、不缩进
+(function () {
+  document.querySelectorAll('.hutcheson-wrap.hc-print .hc-dropcap').forEach(function (d) {
+    var p = d.closest('p');
+    if (!p) return;
+    p.classList.add('hc-first');
+    var nx = d.nextSibling, rest = '';
+    if (nx && nx.nodeType === 3) {
+      var m = nx.nodeValue.match(/^[A-Za-z']*/);
+      rest = m[0];
+      nx.nodeValue = nx.nodeValue.slice(rest.length);
+    } else if (nx && nx.nodeType === 1 && /^(EM|I)$/.test(nx.tagName)) {   // *OHN* 这类斜体紧跟
+      d.classList.add('hc-sc');
+      nx.classList.add('hc-sc');
+      return;
+    }
+    var w = (d.textContent + rest);
+    var sp = document.createElement('span');
+    sp.className = 'hc-sc';
+    sp.textContent = w.charAt(0) + w.slice(1).toLowerCase();
+    d.replaceWith(sp);
+  });
+})();
+</script>
+{% endif %}

@@ -1,0 +1,985 @@
+---
+layout: default
+---
+
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
+
+<!-- Page Header -->
+<header class="intro-header" style="background-image: url('{{ site.baseurl }}/img/{% if page.header-img %}{{ page.header-img }}{% else %}psalm-bg-mountain.jpg{% endif %}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading">
+                    <h1>{{ page.book_name }} 第{{ page.chapter }}章</h1>
+                    <span class="subheading">马太亨利圣经注释</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div id="mhenry-outer" class="container">
+    <div class="row" id="mhenry-row">
+        <div id="mhenry-col" class="col-xs-12 col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 post-container">
+
+            <div class="mh-nav-bar" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; padding-left:16px; padding-right:16px;">
+                <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/">&larr; 返回{{ page.book_name }}章节列表</a>
+            </div>
+
+            {{ content }}
+
+            <div class="mh-footer" style="padding-left:16px; padding-right:16px;">
+            <div style="text-align:center; color:#C9922A; font-size:20px; margin:24px 0 8px;">❧</div>
+            <hr style="border-color:#D7C4A3; margin-top:0;">
+            {% assign next_ch = page.chapter | plus: 1 %}
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                <div style="flex:1; text-align:left;">
+                    {% if page.chapter > 1 %}
+                    <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/{{ page.chapter | minus: 1 }}/"
+                       style="display:inline-block; padding:6px 14px; background:#FEFAF3; border:1px solid #C9922A; border-radius:3px; color:#7B5E3A !important; text-decoration:none; font-size:13px;">
+                        &larr; 第{{ page.chapter | minus: 1 }}章
+                    </a>
+                    {% endif %}
+                </div>
+                <div style="flex:1; text-align:center;">
+                    <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/"
+                       style="display:inline-block; padding:6px 14px; background:#C9922A; border:1px solid #C9922A; border-radius:3px; color:#fff !important; text-decoration:none; font-size:13px;">
+                        返回{{ page.book_name }}目录
+                    </a>
+                </div>
+                <div style="flex:1; text-align:right;">
+                    {% if next_ch <= page.total_chapters %}
+                    <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/{{ next_ch }}/"
+                       style="display:inline-block; padding:6px 14px; background:#FEFAF3; border:1px solid #C9922A; border-radius:3px; color:#7B5E3A !important; text-decoration:none; font-size:13px;">
+                        第{{ next_ch }}章 &rarr;
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+
+            {% if page.date %}
+            <p style="text-align:center; color:#A0856A; font-size:13px; margin-top:20px; font-style:italic;">
+                发布于 {{ page.date | date: "%Y年%-m月%-d日 %H:%M" }}
+            </p>
+            {% endif %}
+            </div><!-- /.mh-footer -->
+
+        </div>
+    </div>
+</div>
+
+<style>
+/* ── Background color control ─────────────────────── */
+#mhenry-col {
+    background: var(--reading-bg-color, #fff);
+    border-radius: 6px;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+#mhenry-col > .mh-nav-bar,
+#mhenry-col > .tts-bar,
+#mhenry-col > .mh-footer,
+#mhenry-col > p {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+.mh-unit > .mh-verse { border-radius: 0; }
+.mh-unit > .mh-unit-body { border-radius: 0; }
+@media (max-width: 767px) {
+    #mhenry-outer { padding-left: 0 !important; padding-right: 0 !important; }
+    #mhenry-row { margin-left: 0 !important; margin-right: 0 !important; }
+    #mhenry-col { padding-left: 0 !important; padding-right: 0 !important; border-radius: 0 !important; width: 100% !important; float: none !important; margin-left: 0 !important; }
+}
+.bg-color-ctrl { display:inline-flex; gap:5px; align-items:center; }
+.bg-swatch {
+    width:22px; height:22px; border:2px solid transparent; border-radius:50%;
+    cursor:pointer; padding:0; outline:none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.12);
+}
+.bg-swatch:hover { box-shadow:0 0 0 2px #C9922A; }
+.bg-swatch.active { border-color:#7B5E3A; box-shadow:0 0 0 2px #C9922A; }
+.bg-swatch--white { box-shadow:0 0 0 1px rgba(0,0,0,0.25); }
+
+/* ── TTS bar ──────────────────────────────────────── */
+.tts-bar {
+    display:flex; flex-direction:column; gap:8px;
+    margin-bottom:20px; padding:8px 14px;
+    background:rgba(201,146,42,0.08); border:1px solid rgba(201,146,42,0.25); border-radius:4px;
+}
+.tts-controls { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.tts-btn {
+    background:#C9922A; color:#fff; border:none; border-radius:3px;
+    padding:5px 14px; font-size:13px; cursor:pointer; font-weight:bold;
+    transition:background 0.15s;
+}
+.tts-btn:hover { background:#7B5E3A; }
+.tts-speed { display:flex; align-items:center; gap:6px; font-size:12px; color:#7B5E3A; margin-left:auto; }
+.tts-speed input[type="range"] { width:80px; accent-color:#C9922A; }
+.tts-progress {
+    position:relative; width:100%; height:0;
+    background:#e8dcc8; border-radius:10px; overflow:hidden;
+    cursor:pointer; opacity:0; transition:height 0.3s ease, opacity 0.3s ease;
+}
+.tts-progress.visible { height:20px; opacity:1; }
+.tts-progress-fill {
+    height:100%; width:0%; background:#C9922A;
+    border-radius:10px; transition:width 0.3s ease;
+}
+.tts-progress-text {
+    position:absolute; top:0; left:0; right:0; bottom:0;
+    display:flex; align-items:center; justify-content:center;
+    font-size:11px; font-weight:bold; color:#fff;
+    text-shadow:0 0 3px rgba(0,0,0,0.4); pointer-events:none;
+}
+.tts-highlight { background:rgba(201,146,42,0.15); border-radius:2px; }
+
+/* ── Chapter overview/summary ──────────────────────── */
+.mh-overview {
+    margin: 0 0 28px 0;
+    padding: 20px 0;
+    background: #f8f5ef;
+    border: 1px solid #d8cfbf;
+    border-top: 4px solid #C9922A;
+    border-radius: 0 0 8px 8px;
+    color: #5a4a35;
+    line-height: 2;
+    font-size: 0.95em;
+    position: relative;
+}
+.mh-overview::before {
+    content: '本章综述';
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #C9922A;
+    letter-spacing: 0.15em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* ── Section date heading ──────────────────────────── */
+.mh-date-heading {
+    margin: 28px 0 8px 0;
+    padding: 10px 0;
+    background: #4A3728;
+    color: #f5ead8;
+    font-size: 1.05em;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    border-radius: 4px;
+    line-height: 1.6;
+}
+
+/* ── Verse+Commentary unit ─────────────────────────── */
+.mh-unit {
+    margin: 12px 0;
+    border: 1px solid #e0d5c5;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    position: relative;
+}
+.mh-unit > .mh-verse {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #E8DBC6;
+    border-left: 4px solid #C9922A;
+    border-radius: 6px 6px 0 0;
+    padding: 0;
+    padding-right: calc(5% + 2px);  /* leave room for expand tab */
+    margin: 0;
+    color: #4A3728;
+    line-height: 1.9;
+    font-size: 0.97em;
+    font-family: "STHeiti", "SimHei", "微软雅黑", "黑体", sans-serif;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    cursor: pointer;
+    user-select: none;
+    overflow: hidden;
+    transition: max-height 0.25s ease;
+}
+.mh-unit > .mh-verse.mh-folded {
+    max-height: 4.2em;
+}
+.mh-verse {
+    background: #E8DBC6;
+    border-left: 4px solid #C9922A;
+    padding: 0;
+    margin: 20px 0;
+    border-radius: 2px;
+    color: #4A3728;
+    line-height: 1.9;
+    font-size: 0.97em;
+    font-family: "STHeiti", "SimHei", "微软雅黑", "黑体", sans-serif;
+    font-weight: bold;
+}
+.mh-unit-body {
+    display: none;
+    padding: 16px 0;
+    border-left: none;
+    background: #fff;
+    line-height: 1.9;
+    border-radius: 0 0 6px 6px;
+}
+/* ── Commentary expand tab (right strip) ──────────────── */
+.mh-expand-tab {
+    position: absolute;
+    top: 0;
+    bottom: 0;              /* stretch full verse height; clipped by overflow:hidden when folded */
+    right: 0;
+    width: 5%;
+    min-width: 28px;
+    max-width: 46px;
+    background: #0a7abf;    /* vivid blue — high contrast against warm beige */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 0.72em;
+    font-weight: bold;
+    letter-spacing: 0.3em;
+    cursor: pointer;
+    user-select: none;
+    border-left: 1px solid rgba(255,255,255,0.25);
+    transition: none;   /* 点击后立即变色，不做淡入渐变 */
+}
+.mh-expand-tab:hover {
+    background: #0860a0;
+}
+.mh-unit.mh-expanded .mh-expand-tab {
+    /* 展开后淡化（折叠浓重、展开淡，不可反） */
+    background: rgba(10,122,191,0.28);
+}
+
+/* ── Outline I. II. III. (blue heading) ────────────── */
+.mh-l1 {
+    margin: 28px 0 12px 0;
+    padding: 0 0 8px 0;
+    border-bottom: 2px solid #0085a1;
+    line-height: 1.9;
+}
+.mh-l1 > .mh-label {
+    display: inline-block;
+    font-weight: bold;
+    color: #fff;
+    background: #0085a1;
+    padding: 2px 10px;
+    border-radius: 3px;
+    font-size: 0.95em;
+    margin-right: 8px;
+}
+
+/* ── Outline 1. 2. 3. (teal tinted) ───────────────── */
+.mh-l2 {
+    margin: 14px 0 8px 1.2em;
+    padding: 8px 0;
+    background: rgba(0,133,161,0.04);
+    border-radius: 4px;
+    line-height: 1.9;
+}
+.mh-l2 > .mh-label {
+    display: inline-block;
+    font-weight: bold;
+    color: #0085a1;
+    min-width: 1.8em;
+}
+
+/* ── Outline （1）（2）（3）(dashed indent) ──────── */
+.mh-l3 {
+    margin: 8px 0 6px 2.5em;
+    padding: 6px 0;
+    line-height: 1.9;
+    border-left: 2px dashed #b0c4d8;
+}
+.mh-l3 > .mh-label {
+    font-weight: bold;
+    color: #5a8aab;
+    margin-right: 4px;
+}
+
+/* ── Footnotes ──────────────────────────────────────── */
+.mhenry-footnotes {
+    margin-top: 40px;
+    border-top: 1px solid #D7C4A3;
+    padding-top: 14px;
+    font-size: 0.82em;
+    color: #7B5E3A;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+}
+.mhenry-footnotes sup {
+    font-weight: bold;
+    color: #C9922A;
+    margin-right: 4px;
+}
+/* inline footnote reference anchor */
+a.fn-ref {
+    color: #C9922A;
+    font-size: 0.75em;
+    font-weight: bold;
+    vertical-align: super;
+    text-decoration: none;
+    line-height: 0;
+}
+a.fn-ref:hover { text-decoration: underline; }
+/* back-reference arrow inside aside */
+a.fn-backref {
+    color: #C9922A;
+    margin-left: 6px;
+    text-decoration: none;
+    font-size: 0.85em;
+}
+a.fn-backref:hover { text-decoration: underline; }
+/* clickable sup number inside aside */
+a.fn-backref-num {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+a.fn-backref-num:hover { text-decoration: underline; }
+/* flash highlight when jumped to */
+.fn-target-flash {
+    animation: fn-flash 1.2s ease-out;
+}
+@keyframes fn-flash {
+    0%   { background: rgba(201,146,42,0.35); }
+    100% { background: transparent; }
+}
+
+/* ── Font size control ───────────────────────────────── */
+#mhenry-col { font-size: var(--reading-font-size, 16px); }
+.font-size-ctrl {
+    display: inline-flex;
+    border: 1px solid #C9922A;
+    border-radius: 3px;
+    overflow: hidden;
+}
+.font-size-ctrl button {
+    background: #FFF8E1;
+    border: none;
+    border-right: 1px solid #C9922A;
+    color: #7B5E3A;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 9px;
+    line-height: 1;
+}
+.font-size-ctrl button:last-child { border-right: none; }
+.font-size-ctrl button:hover { background: #C9922A; color: #fff; }
+
+/* ── Split mode: two independently-scrolling columns ── */
+#mhenry-outer.split-mode {
+    max-width: 100%;
+    width: 100%;
+    padding: 0 12px;
+}
+#mhenry-row.split-mode {
+    position: sticky;
+    top: 54px;                      /* just below the fixed navbar */
+    height: calc(100vh - 54px);
+    display: flex;
+    overflow: hidden;               /* prevents the row itself from scrolling */
+    margin: 0;
+}
+#mhenry-col.split-mode {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+    padding: 16px 20px 40px 0;
+    border-right: 1px solid #e8e0d0;
+    box-sizing: border-box;
+    /* override Bootstrap float/width */
+    float: none !important;
+    width: auto !important;
+    margin-left: 0 !important;
+}
+#calvin-col.split-mode {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+    display: flex !important;
+    flex-direction: column;
+    box-sizing: border-box;
+    float: none !important;
+    width: auto !important;
+}
+/* Calvin panel header sticks inside its own scrolling column */
+.calvin-panel-header {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 10;
+    padding: 10px 0 8px 20px;
+    border-bottom: 2px solid #0085a1;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+}
+.calvin-panel-header h4 {
+    margin: 0;
+    color: #0085a1;
+    font-size: 15px;
+}
+.calvin-close-btn {
+    background: none;
+    border: 1px solid #0085a1;
+    border-radius: 3px;
+    color: #0085a1;
+    cursor: pointer;
+    padding: 2px 10px;
+    font-size: 12px;
+    margin-right: 8px;
+}
+.calvin-close-btn:hover { background: #0085a1; color: #fff; }
+#calvin-col-inner {
+    flex: 1;
+    padding: 16px 8px 40px 20px;
+    border-left: 3px solid #0085a1;
+    min-height: 0;
+}
+/* Mobile: stack vertically, no independent scroll */
+@media (max-width: 767px) {
+    #mhenry-row.split-mode {
+        position: static;
+        height: auto;
+        flex-direction: column;
+        overflow: visible;
+    }
+    #mhenry-col.split-mode, #calvin-col.split-mode {
+        height: auto;
+        overflow-y: visible;
+        width: 100% !important;
+        padding-right: 0;
+        border-right: none;
+    }
+    #calvin-col.split-mode { border-top: 3px solid #0085a1; margin-top: 24px; }
+}
+</style>
+
+<script>
+var _calvinLoaded = false;
+
+async function toggleCalvinCompare() {
+    var btn    = document.getElementById('calvin-compare-btn');
+    var outer  = document.getElementById('mhenry-outer');
+    var row    = document.getElementById('mhenry-row');
+    var col    = document.getElementById('mhenry-col');
+    var calCol = document.getElementById('calvin-col');
+
+    // ── Close split mode ──────────────────────────────────
+    if (outer.classList.contains('split-mode')) {
+        outer.classList.remove('split-mode');
+        row.classList.remove('split-mode');
+        col.classList.remove('split-mode');
+        calCol.classList.remove('split-mode');
+        calCol.style.display = 'none';
+        col.className = col.className
+            .replace('split-mode','')
+            .trim();
+        // restore original bootstrap classes
+        col.className = 'col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 post-container';
+        btn.textContent = '加尔文注释';
+        return;
+    }
+
+    // ── Fetch Calvin content (once) ───────────────────────
+    if (!_calvinLoaded) {
+        btn.textContent = '加载中…';
+        btn.disabled = true;
+        var contentArea = document.getElementById('calvin-content-area');
+
+        try {
+            var calvinUrl = '{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.chapter }}/';
+            var resp = await fetch(calvinUrl);
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            var html = await resp.text();
+            var parser = new DOMParser();
+            var doc = parser.parseFromString(html, 'text/html');
+            var postContainer = doc.querySelector('.post-container');
+
+            if (postContainer) {
+                // Remove the nav buttons row from fetched content
+                var navBar = postContainer.querySelector('div[style*="justify-content:space-between"]');
+                if (navBar) navBar.remove();
+                var backLink = postContainer.querySelector('p[style*="margin-bottom:24px"]');
+                if (backLink) backLink.remove();
+                contentArea.innerHTML = postContainer.innerHTML;
+            } else {
+                contentArea.innerHTML = '<p style="color:#aaa; padding:40px 0; text-align:center;">本章暂无加尔文注释内容。</p>';
+            }
+        } catch(e) {
+            contentArea.innerHTML = '<p style="color:#aaa; padding:40px 0; text-align:center;">加尔文注释暂未收录本章。</p>';
+        }
+
+        // Insert sticky header with close button
+        var header = document.createElement('div');
+        header.className = 'calvin-panel-header';
+        header.innerHTML = '<h4>加尔文注释 · {{ page.book_name }}第{{ page.chapter }}章</h4>'
+            + '<button class="calvin-close-btn" onclick="toggleCalvinCompare()">关闭对比 ×</button>';
+        document.getElementById('calvin-col-inner').prepend(header);
+
+        _calvinLoaded = true;
+        btn.disabled = false;
+    }
+
+    // ── Activate split mode ───────────────────────────────
+    outer.classList.add('split-mode');
+    row.classList.add('split-mode');
+    col.className = 'post-container split-mode';
+    calCol.classList.add('split-mode');
+    btn.textContent = '关闭对比';
+
+    // Scroll page so the sticky row aligns to the top of the viewport
+    var navH = 54;
+    var outerTop = outer.getBoundingClientRect().top + window.pageYOffset - navH;
+    window.scrollTo({ top: outerTop, behavior: 'smooth' });
+}
+
+// ── Font size control ─────────────────────────────────
+var FONT_KEY = 'reading-font-size';
+var FONT_DEFAULT = 16;
+var FONT_MIN = 12;
+var FONT_MAX = 32;
+
+function applyFontSize(size) {
+    document.documentElement.style.setProperty('--reading-font-size', size + 'px');
+}
+function adjustFontSize(delta) {
+    var current = parseInt(localStorage.getItem(FONT_KEY) || FONT_DEFAULT);
+    var next = Math.min(FONT_MAX, Math.max(FONT_MIN, current + delta));
+    localStorage.setItem(FONT_KEY, next);
+    applyFontSize(next);
+}
+function resetFontSize() {
+    localStorage.setItem(FONT_KEY, FONT_DEFAULT);
+    applyFontSize(FONT_DEFAULT);
+}
+
+// ── Verse click to fold/unfold verse text ────────────
+(function initVerseFold() {
+    document.querySelectorAll('.mh-unit > .mh-verse').forEach(function(v) {
+        v.classList.add('mh-folded');
+        v.addEventListener('click', function() {
+            this.classList.toggle('mh-folded');
+        });
+    });
+})();
+
+// ── Commentary expand button (default collapsed) ──────
+(function initCommentaryToggle() {
+    document.querySelectorAll('.mh-unit').forEach(function(unit) {
+        var verse = unit.querySelector('.mh-verse');
+        var body  = unit.querySelector('.mh-unit-body');
+        if (!verse || !body) return;
+
+        var tab = document.createElement('div');
+        tab.className = 'mh-expand-tab';
+        tab.textContent = '注释';
+        tab.title = '展开注释';
+
+        tab.addEventListener('click', function(e) {
+            e.stopPropagation();
+            var expanded = unit.classList.toggle('mh-expanded');
+            body.style.display = expanded ? 'block' : 'none';
+            tab.title = expanded ? '收起注释' : '展开注释';
+        });
+
+        // Append into verse (absolute-positioned to top-right)
+        verse.appendChild(tab);
+    });
+})();
+
+// Merge adjacent .mh-verse divs into one (Jekyll may insert <p> between them)
+(function mhMergeVerses() {
+    var verses = document.querySelectorAll('.mh-verse');
+    for (var i = verses.length - 1; i > 0; i--) {
+        var cur = verses[i];
+        var prev = verses[i - 1];
+        // Check if they are adjacent (only empty text/p nodes between them)
+        var node = prev.nextSibling;
+        var adjacent = true;
+        while (node && node !== cur) {
+            if (node.nodeType === 1) {
+                // Element node: only allow empty <p> tags
+                if (node.tagName === 'P' && node.textContent.trim() === '') {
+                    node = node.nextSibling;
+                    continue;
+                }
+                adjacent = false;
+                break;
+            } else if (node.nodeType === 3 && node.textContent.trim() !== '') {
+                adjacent = false;
+                break;
+            }
+            node = node.nextSibling;
+        }
+        if (adjacent) {
+            // Merge: append cur's content to prev, remove empty nodes and cur
+            prev.innerHTML = prev.innerHTML.trimEnd() + ' ' + cur.innerHTML.trimStart();
+            // Remove nodes between prev and cur
+            node = prev.nextSibling;
+            while (node && node !== cur) {
+                var next = node.nextSibling;
+                node.parentNode.removeChild(node);
+                node = next;
+            }
+            cur.parentNode.removeChild(cur);
+        }
+    }
+})();
+
+// ── Background color ─────────────────────────────────
+var BG_KEY = 'reading-bg-color';
+var BG_DEFAULT = '#FFFFFF';
+function applyBgColor(color) {
+    document.documentElement.style.setProperty('--reading-bg-color', color);
+    var swatches = document.querySelectorAll('.bg-swatch');
+    for (var i = 0; i < swatches.length; i++) {
+        if (rgbToHex(swatches[i].style.backgroundColor) === color.toUpperCase()) {
+            swatches[i].classList.add('active');
+        } else {
+            swatches[i].classList.remove('active');
+        }
+    }
+}
+function setBgColor(color) {
+    localStorage.setItem(BG_KEY, color);
+    applyBgColor(color);
+}
+function rgbToHex(rgb) {
+    if (rgb.charAt(0) === '#') return rgb.toUpperCase();
+    var m = rgb.match(/(\d+)/g);
+    if (!m) return '';
+    return '#' + ((1 << 24) + (+m[0] << 16) + (+m[1] << 8) + +m[2]).toString(16).slice(1).toUpperCase();
+}
+(function() {
+    var saved = localStorage.getItem(BG_KEY);
+    if (saved) applyBgColor(saved);
+})();
+
+// ── TTS 语音朗读 ─────────────────────────────────────
+var TTS_SPEED_KEY = 'reading-tts-speed';
+var ttsChunks = [];
+var ttsIndex = 0;
+var ttsPlaying = false;
+var ttsPaused = false;
+var ttsKeepAlive = null;
+var ttsGeneration = 0;
+
+function ttsGetSpeed() { return parseFloat(localStorage.getItem(TTS_SPEED_KEY) || '1'); }
+function ttsSetSpeed(val) {
+    val = parseFloat(val);
+    localStorage.setItem(TTS_SPEED_KEY, val);
+    document.getElementById('ttsSpeedVal').textContent = val.toFixed(1) + 'x';
+    if (ttsPlaying) { var idx = ttsIndex; ttsStop(); ttsPlayFrom(idx); }
+}
+function ttsBuildChunks() {
+    var el = document.getElementById('mhenry-col');
+    if (!el) return [];
+    var nodes = el.querySelectorAll('p, .mh-verse, .mh-l1, .mh-l2, .mh-overview, h3, li');
+    var chunks = [];
+    for (var i = 0; i < nodes.length; i++) {
+        var text = nodes[i].innerText.trim();
+        if (text.length > 0) chunks.push({ text: text, el: nodes[i] });
+    }
+    return chunks;
+}
+function ttsHighlight(el) {
+    var old = document.querySelectorAll('.tts-highlight');
+    for (var i = 0; i < old.length; i++) old[i].classList.remove('tts-highlight');
+    if (el) { el.classList.add('tts-highlight'); el.scrollIntoView({ behavior:'smooth', block:'center' }); }
+}
+function ttsUpdateProgress(index, total) {
+    var bar = document.getElementById('ttsProgress');
+    var fill = document.getElementById('ttsProgressFill');
+    var text = document.getElementById('ttsProgressText');
+    if (!bar) return;
+    if (total <= 0) { bar.classList.remove('visible'); return; }
+    bar.classList.add('visible');
+    fill.style.width = Math.round(((index+1)/total)*100) + '%';
+    text.textContent = (index+1) + ' / ' + total;
+}
+function ttsClickProgress(e) {
+    if (!ttsPlaying && !ttsPaused) return;
+    if (ttsChunks.length === 0) return;
+    var bar = document.getElementById('ttsProgress');
+    var rect = bar.getBoundingClientRect();
+    var idx = Math.floor(((e.clientX - rect.left) / rect.width) * ttsChunks.length);
+    idx = Math.max(0, Math.min(idx, ttsChunks.length - 1));
+    ttsPlayFrom(idx);
+}
+function ttsStartKeepAlive() {
+    ttsStopKeepAlive();
+    ttsKeepAlive = setInterval(function() {
+        if (speechSynthesis.speaking && !speechSynthesis.paused) { speechSynthesis.pause(); speechSynthesis.resume(); }
+    }, 10000);
+}
+function ttsStopKeepAlive() { if (ttsKeepAlive) { clearInterval(ttsKeepAlive); ttsKeepAlive = null; } }
+function ttsSpeakChunk(index) {
+    if (index >= ttsChunks.length) { ttsStop(); return; }
+    ttsIndex = index;
+    ttsUpdateProgress(index, ttsChunks.length);
+    var chunk = ttsChunks[index];
+    var gen = ttsGeneration;
+    var u = new SpeechSynthesisUtterance(chunk.text);
+    u.lang = 'zh-CN'; u.rate = ttsGetSpeed();
+    u.onstart = function() { if (gen !== ttsGeneration) return; ttsHighlight(chunk.el); };
+    u.onend = function() { if (gen !== ttsGeneration) return; ttsHighlight(null); if (ttsPlaying && !ttsPaused) ttsSpeakChunk(index+1); };
+    u.onerror = function() { if (gen !== ttsGeneration) return; ttsHighlight(null); if (ttsPlaying && !ttsPaused) ttsSpeakChunk(index+1); };
+    speechSynthesis.speak(u);
+}
+function ttsPlayFrom(index) {
+    if (!window.speechSynthesis) { alert('您的浏览器不支持语音朗读'); return; }
+    ttsGeneration++;
+    speechSynthesis.cancel();
+    ttsChunks = ttsBuildChunks();
+    if (ttsChunks.length === 0) return;
+    if (index >= ttsChunks.length) index = 0;
+    ttsIndex = index; ttsPlaying = true; ttsPaused = false;
+    ttsUpdateUI('playing'); ttsStartKeepAlive(); ttsSpeakChunk(index);
+}
+function ttsPlay() {
+    if (ttsPaused) { speechSynthesis.resume(); ttsPaused = false; ttsPlaying = true; ttsUpdateUI('playing'); ttsStartKeepAlive(); return; }
+    ttsPlayFrom(0);
+}
+function ttsPause() {
+    if (ttsPlaying && !ttsPaused) { speechSynthesis.pause(); ttsPaused = true; ttsUpdateUI('paused'); ttsStopKeepAlive(); }
+}
+function ttsStop() {
+    ttsGeneration++; speechSynthesis.cancel();
+    ttsPlaying = false; ttsPaused = false; ttsIndex = 0;
+    ttsHighlight(null); ttsUpdateUI('stopped'); ttsStopKeepAlive();
+    var bar = document.getElementById('ttsProgress'); if (bar) bar.classList.remove('visible');
+}
+function ttsJumpTo(el) {
+    if (!ttsPlaying && !ttsPaused) return;
+    for (var i = 0; i < ttsChunks.length; i++) {
+        if (ttsChunks[i].el === el || ttsChunks[i].el.contains(el) || el.contains(ttsChunks[i].el)) { ttsPlayFrom(i); return; }
+    }
+}
+function ttsUpdateUI(state) {
+    var playBtn = document.getElementById('ttsPlayBtn');
+    var pauseBtn = document.getElementById('ttsPauseBtn');
+    var stopBtn = document.getElementById('ttsStopBtn');
+    var progressBar = document.getElementById('ttsProgress');
+    if (state === 'playing') {
+        playBtn.style.display = 'none'; pauseBtn.style.display = ''; stopBtn.style.display = '';
+        if (progressBar) progressBar.classList.add('visible');
+    } else if (state === 'paused') {
+        playBtn.style.display = ''; playBtn.innerHTML = '&#9654; 继续'; pauseBtn.style.display = 'none'; stopBtn.style.display = '';
+        if (progressBar) progressBar.classList.add('visible');
+    } else {
+        playBtn.style.display = ''; playBtn.innerHTML = '&#9654; 朗读'; pauseBtn.style.display = 'none'; stopBtn.style.display = 'none';
+        if (progressBar) progressBar.classList.remove('visible');
+    }
+}
+(function ttsInit() {
+    if (window.speechSynthesis) { speechSynthesis.cancel(); }
+    var speed = ttsGetSpeed();
+    var range = document.getElementById('ttsSpeedRange');
+    if (range) range.value = speed;
+    var label = document.getElementById('ttsSpeedVal');
+    if (label) label.textContent = speed.toFixed(1) + 'x';
+    if (!window.speechSynthesis) { var bar = document.getElementById('ttsBar'); if (bar) bar.style.display = 'none'; return; }
+    window.addEventListener('beforeunload', function() { speechSynthesis.cancel(); });
+    window.addEventListener('pagehide', function() { speechSynthesis.cancel(); });
+
+// ── Footnote bidirectional links ─────────────────────
+(function mhInitFootnoteLinks() {
+    var aside = document.querySelector('.mhenry-footnotes');
+    if (!aside) return;
+
+    var fnPs = Array.from(aside.querySelectorAll('p'));
+    var total = fnPs.length;
+    if (total === 0) return;
+
+    // Step 1: give each aside entry an id, make its <sup> number clickable, append ↩
+    fnPs.forEach(function(p, i) {
+        var num = i + 1;
+        p.id = 'fn-' + num;
+
+        function jumpToRef(e) {
+            e.preventDefault();
+            var target = document.getElementById('fnref-' + num);
+            if (target) { target.scrollIntoView({behavior:'smooth', block:'center'}); flashEl(target); }
+        }
+
+        // Wrap the <sup> number in a back-link
+        var sup = p.querySelector('sup');
+        if (sup) {
+            var supA = document.createElement('a');
+            supA.href = '#fnref-' + num;
+            supA.className = 'fn-backref-num';
+            supA.title = '返回引用位置';
+            supA.addEventListener('click', jumpToRef);
+            while (sup.firstChild) supA.appendChild(sup.firstChild);
+            sup.appendChild(supA);
+        }
+
+        // Append ↩ arrow at the end
+        var a = document.createElement('a');
+        a.href = '#fnref-' + num;
+        a.className = 'fn-backref';
+        a.textContent = '↩';
+        a.title = '返回引用位置';
+        a.addEventListener('click', jumpToRef);
+        p.appendChild(a);
+    });
+
+    // Step 2: walk body text nodes and wrap inline markers with anchor links
+    var col = document.getElementById('mhenry-col');
+    if (!col) return;
+
+    // Explicit markers: body <sup>N</sup> (outside aside / verse boxes) wins over the digit heuristic
+    var bodySups = Array.from(col.querySelectorAll('sup')).filter(function(s) {
+        return /^\d+$/.test(s.textContent.trim()) && !s.closest('aside');
+    });
+    if (bodySups.length) {
+        bodySups.forEach(function(s, i) {
+            var n = i + 1;
+            if (n > total) return;
+            var a = document.createElement('a');
+            a.id = 'fnref-' + n;
+            a.href = '#fn-' + n;
+            a.className = 'fn-ref';
+            a.title = '查看脚注 ' + n;
+            a.textContent = s.textContent.trim();
+            a.addEventListener('click', function(e) {
+                e.preventDefault();
+                var target = document.getElementById('fn-' + n);
+                if (target) { target.scrollIntoView({behavior:'smooth', block:'center'}); flashEl(target); }
+            });
+            s.replaceWith(a);
+        });
+        return;
+    }
+
+    var markerIdx = 0;
+
+    function isChinese(code) { return code >= 0x4e00 && code <= 0x9fff; }
+    function isChinesePunct(code) {
+        return code === 0xff0c || code === 0x3002 || code === 0xff1b ||
+               code === 0xff01 || code === 0xff1f || code === 0xff08;
+    }
+    function escHtml(s) {
+        return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    function processNode(textNode) {
+        if (markerIdx >= total) return;
+        var text = textNode.textContent;
+        if (!text) return;
+
+        var html = '';
+        var last = 0;
+        var touched = false;
+
+        for (var i = 0; i < text.length && markerIdx < total; i++) {
+            var c = text.charCodeAt(i);
+            if (c < 48 || c > 57) continue;          // not digit
+            var prev = text.charCodeAt(i - 1);
+            if (!isChinese(prev)) continue;           // prev must be Chinese
+            if (text[i - 1] === '第') continue;       // ordinal prefix → skip
+
+            // collect full number
+            var j = i;
+            while (j < text.length && text.charCodeAt(j) >= 48 && text.charCodeAt(j) <= 57) j++;
+            var numStr = text.substring(i, j);
+
+            var nextCode = j < text.length ? text.charCodeAt(j) : 0;
+            var nextChar = j < text.length ? text[j] : '';
+
+            if (!isChinese(nextCode) && !isChinesePunct(nextCode)) { i = j - 1; continue; }
+            if (nextChar === '节' || nextChar === '章') { i = j - 1; continue; }
+
+            // confirmed marker
+            markerIdx++;
+            html += escHtml(text.substring(last, i));
+            html += '<a id="fnref-' + markerIdx + '" href="#fn-' + markerIdx +
+                    '" class="fn-ref" title="查看脚注 ' + markerIdx + '">' + numStr + '</a>';
+            last = j;
+            i = j - 1;
+            touched = true;
+        }
+
+        if (!touched) return;
+        html += escHtml(text.substring(last));
+
+        var span = document.createElement('span');
+        span.innerHTML = html;
+        // attach click handlers so forward links also flash the target
+        Array.from(span.querySelectorAll('a.fn-ref')).forEach(function(a) {
+            var n = parseInt(a.getAttribute('href').replace('#fn-',''));
+            a.addEventListener('click', function(e) {
+                e.preventDefault();
+                var target = document.getElementById('fn-' + n);
+                if (target) { target.scrollIntoView({behavior:'smooth', block:'center'}); flashEl(target); }
+            });
+        });
+        textNode.parentNode.replaceChild(span, textNode);
+    }
+
+    // Collect text nodes first (can't modify during walk)
+    var walker = document.createTreeWalker(col, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    var node;
+    while ((node = walker.nextNode())) {
+        var el = node.parentElement;
+        var skip = false;
+        while (el && el !== col) {
+            if (el.classList &&
+                (el.classList.contains('mh-verse') || el.tagName === 'ASIDE')) {
+                skip = true; break;
+            }
+            el = el.parentElement;
+        }
+        if (!skip) nodes.push(node);
+    }
+    nodes.forEach(processNode);
+})();
+
+function flashEl(el) {
+    if (!el) return;
+    el.classList.remove('fn-target-flash');
+    void el.offsetWidth; // reflow
+    el.classList.add('fn-target-flash');
+    el.addEventListener('animationend', function() { el.classList.remove('fn-target-flash'); }, {once:true});
+}
+    var content = document.getElementById('mhenry-col');
+    if (content) {
+        content.addEventListener('click', function(e) {
+            if (!ttsPlaying && !ttsPaused) return;
+            var target = e.target;
+            while (target && target !== content) {
+                if (target.matches('p, .mh-verse, .mh-l1, .mh-l2, h3, li')) { ttsJumpTo(target); return; }
+                target = target.parentElement;
+            }
+        });
+    }
+})();
+
+</script>
+
+{% assign mh_theme = site.data.mhenry_theme[page.book_id] %}
+{% if mh_theme %}<style>
+:root {
+    --sp-accent: {{ mh_theme.accent }};
+    --sp-vnum: {{ mh_theme.vnum }};
+    --sp-bg: {{ mh_theme.bg }};
+    --sp-border: {{ mh_theme.border }};
+}
+</style>{% endif %}
+{% include scripture-popup.html container_selector="#mhenry-col" crystal=true %}
+{% include mhenry-share.html %}
+
+
+{% comment %} 钻石风格：叙事/福音书/较大书信统一银蓝；14 卷补译书信改用各自 inline 水晶风，不含于此表 {% endcomment %}
+{% assign diamond_books = "matthew,mark,luke,john,acts,romans,1corinthians,2corinthians,philemon,hebrews,1peter,2peter,revelation" | split: "," %}
+{% if diamond_books contains page.book_id %}{% include mhenry-diamond.html %}{% endif %}

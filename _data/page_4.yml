@@ -1,0 +1,50 @@
+- type: hodge
+  title: "贺智《哥林多前书注释》导论"
+  subtitle: "查尔斯·贺智"
+  url: "/hodge/1corinthians/zh/preface/"
+  date: "2026-09-01 16:43"
+- type: calvin
+  title: "诗篇（卷一） 前言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/psalms-1/preface/"
+  date: "2026-08-27 18:29"
+- type: calvin
+  title: "约书亚记 前言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/joshua/preface/"
+  date: "2026-08-27 18:29"
+- type: calvin
+  title: "摩西五经合参（卷二） 序言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/harmony-law-2/preface/"
+  date: "2026-08-27 18:27"
+- type: calvin
+  title: "摩西五经合参（卷四） 序言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/harmony-law-4/preface/"
+  date: "2026-08-27 18:27"
+- type: calvin
+  title: "摩西五经合参（卷三） 序言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/harmony-law-3/preface/"
+  date: "2026-08-27 18:27"
+- type: calvin
+  title: "摩西五经合参（卷一） 序言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/harmony-law-1/preface/"
+  date: "2026-08-27 18:24"
+- type: calvin
+  title: "西番雅书 前言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/zephaniah/preface/"
+  date: "2026-08-27 18:22"
+- type: calvin
+  title: "哈该书 前言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/haggai/preface/"
+  date: "2026-08-27 18:22"
+- type: calvin
+  title: "约珥书 前言"
+  subtitle: "加尔文圣经注释"
+  url: "/calvin/joel/preface/"
+  date: "2026-08-27 18:22"

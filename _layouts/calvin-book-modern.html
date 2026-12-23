@@ -1,0 +1,196 @@
+---
+layout: default
+---
+
+<div class="container" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1 col-md-12">
+
+      <div style="margin: 32px 0 24px; display:flex; justify-content:space-between; align-items:center;">
+        <a href="{{ site.baseurl }}/calvin/">&larr; 返回书卷列表</a>
+        {% assign en_id = page.book_id | append: "-en" %}
+        {% assign en_idx = site.pages | where: "book_id", en_id | first %}
+        {% if en_idx %}<a href="{{ site.baseurl }}/calvin/{{ en_id }}/" class="lang-switch">English &rarr;</a>{% endif %}
+      </div>
+
+      <h2 style="border-bottom: 2px solid #0085a1; padding-bottom:8px; margin-bottom:24px;">
+        {{ page.book_name }}
+      </h2>
+
+      {% assign nt_intro_ids = "1corinthians,1john,1peter,1thessalonians,1timothy,2corinthians,2peter,2thessalonians,2timothy,acts,colossians,ephesians,galatians,hebrews,james,john,jude,philemon,philippians,romans,titus" | split: "," %}
+      {%- comment -%}
+        先 capture 再输出：下面的经文索引入口要靠「这份 intro 里有没有
+        自带按钮」来决定自己是否渲染，否则两个按钮并排（2corinthians 等
+        7 卷都自带按钮，实测重复）。
+      {%- endcomment -%}
+      {% capture calvin_intro_html %}{% if nt_intro_ids contains page.book_id %}{% include calvin_intros/{{ page.book_id }}.html %}{% endif %}{% endcapture %}
+      {{ calvin_intro_html }}
+
+      {%- comment -%}
+        经文索引入口（pdf-pipeline Step 7）。新约有 7 卷把按钮写在各自的
+        calvin_intros/<book>.html 里（各自带一套样式，按「每本书独立样式」
+        的规矩保留），其余卷没有 intro 文件，所以这里按「verse-index 页
+        是否存在」自动判断——加一本书就不用再改名单，也不会给还没建索引
+        的书显示死链。
+
+        ⚠️ intro 自带按钮的卷必须跳过，否则两个按钮并排。判据是 intro
+        的渲染结果里有没有 `verse-index-link`，不再维护书名白名单
+        （原先只硬编码排除了 acts，另外 6 卷全在重复）。
+      {%- endcomment -%}
+      {% assign vi_path = "calvin/" | append: page.book_id | append: "/verse-index/index.html" %}
+      {% assign vi_page = site.pages | where: "path", vi_path | first %}
+      {% unless calvin_intro_html contains "verse-index-link" %}
+      {% if vi_page %}
+      <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/verse-index/" class="calvin-verse-index-link">
+        📖 经文索引 <span>按章逐节检索 Calvin 注释</span>
+      </a>
+      <style>
+      .calvin-verse-index-link {
+        display: inline-flex; align-items: baseline; gap: 8px;
+        padding: 8px 14px; margin-bottom: 24px;
+        background: #fff3e0; border: 1px solid #ffb74d; border-radius: 4px;
+        color: #e65100; font-size: 14px; text-decoration: none !important;
+        transition: background 0.15s;
+      }
+      .calvin-verse-index-link:hover {
+        background: #ffe0b2; border-color: #f57c00; color: #bf360c;
+      }
+      .calvin-verse-index-link span { font-size: 12px; color: #8a4a1a; opacity: 0.8; }
+      </style>
+      {% endif %}
+      {% endunless %}
+
+      {% if page.has_preface %}
+      <div style="margin-bottom: 16px;">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/preface/" class="preface-link">序言 &rarr;</a>
+      </div>
+      {% endif %}
+
+      {% comment %} 摩西五经合参(harmony-law-1..4)：经文索引入口, 与对观福音合参一致。 {% endcomment %}
+      {% if page.book_id contains "harmony-law" %}
+      <a href="{{ site.baseurl }}/calvin/harmony-law-index/" class="harmony-index-link">
+        📖 经文索引 <span>按出埃及记/利未记/民数记/申命记逐节检索</span>
+      </a>
+      {% endif %}
+
+      {% comment %} 该书是否使用「带标题的章节」(如律法合参)：任一章节页带 chapter 字段即是。
+         这类书只渲染实际存在的章节，避免 chapters 声明大于已发布数时露出「第 N 章」占位；
+         无 chapter 字段的书(如罗马书)保持按 1..chapters 回退渲染。 {% endcomment %}
+      {% comment %} 只取 calvin/ 下的页面：mhenry/owen 可能共用同一 book_id(如 joshua)，
+         不过滤会让 where|first 撞到别的注释集(标题为空→回退「第 N 章」)。 {% endcomment %}
+      {% comment %} 判定「带标题章节」时必须排除 chapter: 0 —— introduction.md 这类
+         前置页带的是 chapter: 0，只凭「有 chapter 字段」判定会把哥林多前书、提摩太前书、
+         提摩太后书、提多书、希伯来书误判成带标题的书，而它们的正文各章并无 chapter 字段，
+         于是每一章都被 continue 掉，目录页整个空掉。 {% endcomment %}
+      {% assign calvinpages = site.pages | where: "book_id", page.book_id | where_exp: "p", "p.path contains 'calvin/'" %}
+      {% assign titled_book = calvinpages | where_exp: "p", "p.chapter > 0" | first %}
+      {% assign lastsection = "___start___" %}
+      {% assign pills_open = false %}
+      {% for i in (1..page.chapters) %}
+        {% assign chpage = calvinpages | where: "chapter", i | first %}
+        {% if titled_book and chpage == nil %}{% continue %}{% endif %}
+        {% comment %} 该章文件不存在就不挂链接（中译未补齐的章会留空档，如诗篇卷一 33-37）{% endcomment %}
+        {% assign churl = "/calvin/" | append: page.book_id | append: "/" | append: i | append: "/" %}
+        {% assign realpage = calvinpages | where: "url", churl | first %}
+        {% if realpage == nil %}{% continue %}{% endif %}
+        {% assign sec = chpage.section | default: "" %}
+        {% if sec != lastsection %}
+          {% if pills_open %}</div>{% endif %}
+          {% if sec != "" %}<h3 class="ch-section">{{ sec }}</h3>{% endif %}
+          <div class="ch-pills">
+          {% assign pills_open = true %}
+          {% assign lastsection = sec %}
+        {% endif %}
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ i }}/" class="ch-pill">{% if chpage.title %}{{ chpage.title }}{% else %}第 {{ i }} 章{% endif %}</a>
+      {% endfor %}
+      {% if pills_open %}</div>{% endif %}
+
+    </div>
+  </div>
+</div>
+
+<style>
+.lang-switch {
+  display: inline-block;
+  padding: 6px 16px;
+  background: #0085a1;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: Georgia, serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lang-switch:hover { background: #006680; color: #fff; text-decoration: none; }
+.preface-link {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  color: #0085a1;
+}
+.preface-link:hover {
+  text-decoration: underline;
+}
+.ch-pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 10px 0 24px;
+}
+.ch-section {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  color: #0085a1;
+  margin: 30px 0 6px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.ch-pill {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  background: #f5faf5;
+  border: 1px solid #d3e7d4;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.35;
+  font-family: Georgia, serif;
+  color: #2e7d32;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+.ch-pill:hover {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  color: #1b5e20;
+  text-decoration: none;
+}
+.harmony-index-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 14px;
+  margin-bottom: 24px;
+  background: #fff3e0;
+  border: 1px solid #ffb74d;
+  border-radius: 4px;
+  color: #e65100;
+  font-size: 14px;
+  text-decoration: none !important;
+  transition: background 0.15s;
+}
+.harmony-index-link:hover {
+  background: #ffe0b2;
+  border-color: #f57c00;
+  color: #bf360c;
+}
+.harmony-index-link span {
+  font-size: 12px;
+  color: #8a4a1a;
+  opacity: 0.8;
+}
+</style>
+
+{% include calvin_intros/_styles.html %}

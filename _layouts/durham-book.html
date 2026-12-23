@@ -1,0 +1,363 @@
+---
+layout: default
+---
+{%- comment -%}
+  达拉谟某一卷的首页：章节目录。字段来自 publish_calvin_en.py 写的
+  book_id / book_name / chapters / has_preface。样式与 durham-chapter 同源。
+{%- endcomment -%}
+
+{%- comment -%}
+  达拉谟全部书卷共用一个主题色（按注释家一色，用户 2026-08-31 指定；曾按卷
+  分色，已撤回）。取值与 _data/commentaries.yml 的 c0/c1 一致，见
+  build_commentaries_index.py 的 AUTHOR_COLORS —— 改色两处要一起改，
+  否则「历代解经」页与书卷页会对不上。
+{%- endcomment -%}
+{%- assign durham_ink = '#674c8e' -%}
+{%- assign durham_ink_dark = '#16293f' -%}
+{%- assign durham_rule = '#cfd8e4' -%}
+
+<div class="container durham-wrap" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <div class="durham-chrome durham-bar" style="margin: 18px 0 22px;">
+        <a href="{{ site.baseurl }}/durham/">&larr; 詹姆斯·达拉谟</a>
+        {%- comment -%}
+          中英切换。中文版按「该章的 zh 页是否已生成」判断——翻译是逐章推进的，
+          没译到的章不给链接，免得点进 404。
+        {%- endcomment -%}
+        {%- assign zh_idx = site.pages | where_exp: "p", "p.path contains 'durham/' " -%}
+        {%- comment -%} 没有中文目录页（如雅歌之钥尚未翻译）就不给「中文版 →」，免得死链 {%- endcomment -%}
+        {%- assign zh_index_path = 'durham/' | append: page.book_id | append: '/zh/index.html' -%}
+        {%- assign all_paths = site.pages | map: "path" | join: "," -%}
+        {% if page.zh %}<a class="durham-lang" href="{{ site.baseurl }}/durham/{{ page.book_id }}/">English &rarr;</a>
+        {% elsif all_paths contains zh_index_path %}<a class="durham-lang" href="{{ site.baseurl }}/durham/{{ page.book_id }}/zh/">中文版 &rarr;</a>{% endif %}
+      </div>
+
+      {% if page.book_id == 'revelation' and page.zh != true %}
+      {%- comment -%} 英文首页照 1658 初版书名页（用户 2026-12-11「严格按照 pdf」） {%- endcomment -%}
+      {% include durham-rev-titlepage.html %}
+      {% elsif page.book_id == 'songofsolomon' %}
+      {%- comment -%} 英文首页照 1669 伦敦本书名页（用户 2026-12-14「与印刷本保持一致」），正文章节页也照这一版排 {%- endcomment -%}
+      {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+      {% include durham-song-titlepage.html %}
+      {% else %}
+      <h1 class="durham-title">{{ page.book_name }}</h1>
+      <div class="durham-sub">James Durham · 1622–1658 · Glasgow</div>
+      {% endif %}
+
+      {%- assign zh_seg = '' -%}{% if page.zh %}{% assign zh_seg = 'zh/' %}{% endif %}
+
+      {%- comment -%}
+        启示录英文首页（用户 2026-12-11「按钮也去了，改成类似传道书注释首页」）：书名页下接点线目录，
+        不用格子按钮与浮框——致读者序居中；每章「CHAP. N.」一行，下面逐讲「Lecture I. …… 1:1–4」直达讲论页；末行经文索引。
+        数据同浮框：_data/durham_revelation_lectures.json。中文首页仍是格子 + 浮框。
+      {%- endcomment -%}
+      {% assign rev_en = false %}{% if page.book_id == 'revelation' and page.zh != true %}{% assign rev_en = true %}{% endif %}
+      {% assign song_en = false %}{% if page.book_id == 'songofsolomon' %}{% assign song_en = true %}{% endif %}
+      {% if song_en %}
+      {%- comment -%}
+        雅歌英文首页（用户 2026-12-14「改成目录点线」，同启示录首页 .rtoc）：书名页下接点线目录。
+        页码是 1669 本原书页码（扫描 OCR 的 pageNumber 与章首叶：总论叶 10＝p.1，结论起首句叶 29＝p.20，
+        各章 CHAP. 叶 52/123/159/202/253/342/380/423）；两篇序原书不编页码，居中无页码。
+        欧文序原题与致读者序同为 TO THE CHRISTIAN READER，为免两行同名，照书名页「With a Preface prefixed by Dr. OWEN」称之。
+        各章下逐段经文（用户 2026-12-14「细化到每一讲」→ 选「雅歌细到每段经文」）：数据 _data/durham_song_toc.json，
+        scripts/durham_song_toc.py 从章页 md 的 <!-- PAGE N -->（1669 页码）算出，md 改了要重跑。
+        格子与经文索引入口在英文首页不出。
+      {%- endcomment -%}
+      {%- comment -%} 中文首页（2026-12-14「中文也改成一致」）：同一套点线与页码，标签中文、锚点取中文章页（data 的 zl / zid） {%- endcomment -%}
+      {%- assign rom8 = "I,II,III,IV,V,VI,VII,VIII" | split: "," -%}
+      {%- assign han8 = "一,二,三,四,五,六,七,八" | split: "," -%}
+      {%- assign sb = site.baseurl | append: '/durham/songofsolomon/' -%}{% if page.zh %}{% assign sb = sb | append: 'zh/' %}{% endif %}
+      <ul class="rtoc stoc{% if page.zh %} stoc-zh{% endif %}">
+        {% if page.zh %}
+        <li class="rtoc-c"><a href="{{ sb }}preface/#致基督徒读者约翰欧文">欧文博士序</a></li>
+        <li class="rtoc-c"><a href="{{ sb }}preface/#致基督徒读者">致基督徒读者</a></li>
+        <li class="stoc-gap"><a href="{{ sb }}key/"><span class="rtoc-no"><i>雅歌之钥</i>：开启此歌的钥匙</span><span class="rtoc-v">1</span></a></li>
+        <li><a href="{{ sb }}conclusions/"><span class="rtoc-no">从这些命题引出的结论</span><span class="rtoc-v">20</span></a></li>
+        {% else %}
+        <li class="rtoc-c"><a href="{{ sb }}preface/#to-the-christian-reader--john-owen">The Preface by Dr. Owen</a></li>
+        <li class="rtoc-c"><a href="{{ sb }}preface/#to-the-christian-reader">To the Christian Reader</a></li>
+        <li class="stoc-gap"><a href="{{ sb }}key/"><span class="rtoc-no"><i>Clavis Cantici:</i> or, A Key of the Song.</span><span class="rtoc-v">1</span></a></li>
+        <li><a href="{{ sb }}conclusions/"><span class="rtoc-no">Conclusions drawn from these Propositions.</span><span class="rtoc-v">20</span></a></li>
+        {% endif %}
+        {% for n in (1..page.chapters) %}{% assign key = n | append: '' %}
+        <li class="rtoc-ch stoc-ch"><a href="{{ sb }}{{ n }}/">{% if page.zh %}第{{ han8[forloop.index0] }}章{% else %}Chap. {{ rom8[forloop.index0] }}{% endif %}</a></li>
+        {% for v in site.data.durham_song_toc[key] %}
+        <li><a href="{{ sb }}{{ n }}/#{% if page.zh %}{{ v.zid }}{% else %}{{ v.id }}{% endif %}"><span class="rtoc-no">{% if page.zh %}{{ v.zl }}{% else %}{{ v.l }}{% endif %}</span><span class="rtoc-v">{{ v.p }}</span></a></li>
+        {% endfor %}
+        {% endfor %}
+      </ul>
+      {% elsif rev_en %}
+      {%- assign lecs = site.data.durham_revelation_lectures -%}
+      {%- assign rom = "I,II,III,IIII,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIIII,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII" | split: "," -%}
+      <ul class="rtoc">
+        <li class="rtoc-c"><a href="{{ site.baseurl }}/durham/revelation/preface/">To the Reader</a></li>
+        {% for n in (1..page.chapters) %}{% assign key = n | append: '' %}
+        <li class="rtoc-ch">Chap. {{ rom[forloop.index0] }}</li>
+        {% for l in lecs[key] %}
+        <li><a href="{{ site.baseurl }}/durham/revelation/{{ n }}/lecture-{{ forloop.index }}/"><span class="rtoc-no">Lecture {{ rom[forloop.index0] }}</span><span class="rtoc-v">{{ l.v | replace: '–', '—' }}</span></a></li>
+        {% endfor %}
+        {% endfor %}
+        <li class="rtoc-c rtoc-end"><a href="{{ site.baseurl }}/durham/revelation/verse-index/">Index of Verses</a></li>
+      </ul>
+      {% endif %}
+      {% if song_en or rev_en %}
+      <style>
+        .rtoc { list-style: none; max-width: 26em; margin: 2em auto 34px; padding: 0; font-size: 17px; line-height: 1.35;
+          font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; }
+        .rtoc li { margin: 0; }
+        .rtoc a { display: flex; align-items: baseline; padding: .14em 0; color: #1b1a17 !important; text-decoration: none !important; }
+        .rtoc a:hover { color: var(--durham-ink) !important; }
+        .rtoc a::before { content: ""; order: -1; flex: 1; margin: 0 .4em; border-bottom: 1px dotted #6b645e; transform: translateY(-.25em); }
+        .rtoc .rtoc-no { order: -2; padding-left: 1.2em; }
+        .rtoc .rtoc-no::after { content: "."; }
+        .rtoc-ch { text-align: center; letter-spacing: .14em; text-transform: uppercase; margin: .9em 0 .2em !important; }
+        .rtoc-ch::after { content: "."; }
+        .rtoc-c a { justify-content: center; letter-spacing: .12em; text-transform: uppercase; }
+        .rtoc-c a::before { display: none; }
+        .rtoc-c a::after { content: "."; }
+        .rtoc-end { margin-top: 1.1em !important; }
+        @media (max-width: 767px) { .rtoc { font-size: 16px; } }
+        .stoc .rtoc-no { padding-left: 0; }
+        .stoc .rtoc-no::after { content: ""; }
+        .stoc .stoc-gap { margin-top: 1em !important; }
+        .stoc .rtoc-ch a { justify-content: center; }
+        .stoc .rtoc-ch a::before { display: none; }
+        .stoc .rtoc-ch::after { content: ""; }
+        .stoc .rtoc-ch a::after { content: "."; }
+        .stoc .stoc-ch ~ li .rtoc-no { padding-left: 1.2em; }
+        .stoc-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+        .stoc-zh .rtoc-c a, .stoc-zh .rtoc-ch { letter-spacing: .3em; }
+        .stoc-zh .rtoc-c a::after, .stoc-zh .rtoc-ch a::after { content: ""; }
+      </style>
+      {% else %}
+      {%- comment -%}
+        经文索引入口。索引页由 scripts/build_durham_verse_index.py 生成，
+        中英各一份；页面不存在时（还没跑过生成器）不显示按钮，免得死链。
+      {%- endcomment -%}
+      {%- assign vi_path = 'durham/' | append: page.book_id | append: '/' | append: zh_seg | append: 'verse-index/index.html' -%}
+      {%- assign vi_all = site.pages | map: "path" | join: "," -%}
+      {% if vi_all contains vi_path %}
+      <a class="durham-verse-index-link" href="{{ site.baseurl }}/durham/{{ page.book_id }}/{{ zh_seg }}verse-index/">
+        📖 {% if page.zh %}经文索引 <span>按章逐节检索达拉谟注释</span>{% else %}Verse Index <span>jump to any verse&rsquo;s comment</span>{% endif %}
+      </a>
+      {% endif %}
+      {%- comment -%} 已生成的中文页清单，用来决定中文版里哪些章可点 {%- endcomment -%}
+      {%- assign zh_pages = site.pages | where_exp: "p", "p.path contains 'durham/'" | map: "path" | join: "," -%}
+
+      <div class="durham-front">{%- comment -%} 卷首入口排成一行 {%- endcomment -%}
+      {% if page.has_preface %}
+      {%- assign kp = 'durham/' | append: page.book_id | append: '/zh/preface.md' -%}
+      {%- assign pre_zh = false -%}
+      {%- if zh_pages contains kp %}{% assign pre_zh = true %}{% endif -%}
+      {% if page.zh != true or pre_zh %}
+      <a class="durham-tile durham-tile-wide" href="{{ site.baseurl }}/durham/{{ page.book_id }}/{{ zh_seg }}preface/">
+        {%- assign pre_en = page.preface_en | default: 'Introduction' -%}
+        {%- assign pre_zh_label = page.preface_zh | default: '导论' -%}
+        <span>{{ pre_en }}</span>{{ pre_zh_label }}
+      </a>
+      {% endif %}
+      {% endif %}
+
+      {%- comment -%}
+        卷首拆成多页时（雅歌之钥：序 / 总论 / 结论）的其余入口，由
+        publish_durham_en.py 按正文里的 SECTION 哨兵写进 front_extra。
+      {%- endcomment -%}
+      {% for fx in page.front_extra %}
+      {%- assign kx = 'durham/' | append: page.book_id | append: '/zh/' | append: fx.key | append: '.md' -%}
+      {% if fx.after != true %}{% if page.zh != true or zh_pages contains kx %}
+      <a class="durham-tile durham-tile-wide" href="{{ site.baseurl }}/durham/{{ page.book_id }}/{{ zh_seg }}{{ fx.key }}/">
+        <span>{{ fx.en }}</span>{{ fx.zh }}
+      </a>
+      {% endif %}{% endif %}
+      {% endfor %}
+      </div>
+
+      <div class="durham-grid">
+        {% for n in (1..page.chapters) %}
+        {%- comment -%}
+          ⚠️ Liquid 没有 `contains X == false` 这种写法（会被解析成别的东西，
+          实测算出「可点 10 / 虚线 7」这种与实际不符的数）。必须先 assign
+          成布尔量，再用 if/else。
+        {%- endcomment -%}
+        {%- assign k = 'durham/' | append: page.book_id | append: '/zh/' | append: n | append: '.md' -%}
+        {%- assign has_zh = false -%}
+        {%- if zh_pages contains k %}{% assign has_zh = true %}{% endif -%}
+        {% if page.zh and has_zh == false %}
+        <span class="durham-tile durham-tile-pending" title="尚未翻译"><span>Chapter</span>{{ n }}</span>
+        {% else %}
+        <a class="durham-tile" href="{{ site.baseurl }}/durham/{{ page.book_id }}/{{ zh_seg }}{{ n }}/" data-ch="{{ n }}">
+          <span>Chapter</span>{{ n }}
+        </a>
+        {% endif %}
+        {% endfor %}
+      </div>
+
+      {%- comment -%} 排在章号格子下面的卷首页（front_extra 里 after: true，如雅歌之钥的结论） {%- endcomment -%}
+      {%- assign fx_after = page.front_extra | where: "after", true -%}
+      {% if fx_after.size > 0 %}
+      <div class="durham-front durham-front-after">
+      {% for fx in page.front_extra %}
+      {%- assign kx = 'durham/' | append: page.book_id | append: '/zh/' | append: fx.key | append: '.md' -%}
+      {% if fx.after %}{% if page.zh != true or zh_pages contains kx %}
+      <a class="durham-tile durham-tile-wide" href="{{ site.baseurl }}/durham/{{ page.book_id }}/{{ zh_seg }}{{ fx.key }}/">
+        <span>{{ fx.en }}</span>{{ fx.zh }}
+      </a>
+      {% endif %}{% endif %}
+      {% endfor %}
+      </div>
+      {% endif %}
+
+      {%- comment -%}
+        启示录按讲拆页后（2026-12-11），点章号格子不再进章页，而是弹出浮框列本章各讲按钮
+        （数据 _data/durham_revelation_lectures.json，scripts/durham_rev_tcp.py 生成）。章页 /<章>/ 仍在，作兜底目录。
+      {%- endcomment -%}
+      {% if page.book_id == 'revelation' %}
+      {%- assign lecs = site.data.durham_revelation_lectures -%}
+      {%- assign dl_han = "一,二,三,四,五,六,七,八,九,十" | split: "," -%}
+      {%- assign dl_rom = "I,II,III,IIII,V,VI,VII,VIII,IX,X" | split: "," -%}
+      <div class="dl-pop" id="dlPop" hidden>
+        <div class="dl-box" role="dialog" aria-modal="true">
+          <button class="dl-x" type="button" aria-label="close">&times;</button>
+          <div class="dl-h"></div>
+          {% for n in (1..page.chapters) %}{% assign key = n | append: '' %}
+          <div class="dl-grid" data-ch="{{ n }}" hidden>
+            {% for l in lecs[key] %}
+            <a class="dl-btn" href="{{ site.baseurl }}/durham/revelation/{{ zh_seg }}{{ n }}/lecture-{{ forloop.index }}/">
+              <span class="dl-no">{% if page.zh %}第{{ dl_han[forloop.index0] }}讲{% else %}Lecture {{ dl_rom[forloop.index0] }}{% endif %}</span>
+              <span class="dl-v">{{ l.v }}</span>
+              {% if page.zh %}{% for d in l.d_zh %}<span class="dl-d">{{ d }}</span>{% endfor %}{% else %}{% for d in l.d_en %}<span class="dl-d">{{ d }}</span>{% endfor %}{% endif %}
+            </a>
+            {% endfor %}
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      <script>
+      (function () {
+        var pop = document.getElementById('dlPop'); if (!pop) return;
+        var head = pop.querySelector('.dl-h'), zh = {{ page.zh | default: false }};
+        function close() { pop.hidden = true; document.body.style.overflow = ''; }
+        document.querySelectorAll('.durham-grid a.durham-tile[data-ch]').forEach(function (t) {
+          t.addEventListener('click', function (e) {
+            var c = t.getAttribute('data-ch'), g = pop.querySelector('.dl-grid[data-ch="' + c + '"]');
+            if (!g || !g.children.length) return;          // 没有讲论数据就照旧进章页
+            e.preventDefault();
+            pop.querySelectorAll('.dl-grid').forEach(function (x) { x.hidden = x !== g; });
+            head.textContent = zh ? '启示录第 ' + c + ' 章' : 'Revelation ' + c;
+            pop.hidden = false; document.body.style.overflow = 'hidden';
+          });
+        });
+        pop.addEventListener('click', function (e) { if (e.target === pop || e.target.closest('.dl-x')) close(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+      })();
+      </script>
+      {% endif %}
+
+      {% endif %}
+
+      {%- comment -%} 书卷说明（index.html 正文，如启示录「据初版补入」），没有就不出 {%- endcomment -%}
+      {% assign dbn = content | strip %}
+      {% if dbn != '' %}<div class="durham-book-note">{{ content }}</div>{% endif %}
+
+    </div>
+  </div>
+</div>
+
+<style>
+  .dl-pop { position: fixed; inset: 0; z-index: 2000; background: rgba(27,26,23,.42);
+    display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .dl-pop[hidden] { display: none; }
+  .dl-box { position: relative; background: #fbfaf7; border: 1px solid var(--durham-rule); border-radius: 6px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); width: min(720px, 100%); max-height: 86vh; overflow-y: auto; padding: 22px 22px 18px; }
+  .dl-h { font-size: 20px; color: var(--durham-ink); letter-spacing: .04em; margin: 0 30px 14px 0;
+    padding-bottom: 8px; border-bottom: 2px solid var(--durham-ink); }
+  .dl-x { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 26px; line-height: 1;
+    color: #8a8275; cursor: pointer; }
+  .dl-x:hover { color: var(--durham-ink); }
+  .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+  .dl-grid[hidden] { display: none; }
+  .dl-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 3px;
+    padding: 12px 10px; border: 1px solid var(--durham-rule); border-radius: 4px; background: #fff;
+    color: var(--durham-ink) !important; text-decoration: none !important; line-height: 1.25;
+    transition: background .15s ease, border-color .15s ease, transform .15s ease; }
+  .dl-btn:hover { background: var(--durham-ink); border-color: var(--durham-ink); color: #f4f1e8 !important; transform: translateY(-1px); }
+  .dl-no { font-size: 17px; letter-spacing: .06em; }
+  .dl-v { font-size: 12.5px; opacity: .7; }
+  .dl-d { font-size: 11.5px; font-style: italic; opacity: .75; }
+  @media (max-width: 640px) { .dl-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .dl-box { padding: 18px 14px 14px; } }
+  .durham-book-note { margin: 0 0 40px; padding-top: 16px; border-top: 1px solid var(--durham-rule);
+    font-size: 14px; line-height: 1.75; color: #55504a; }
+  .durham-book-note p { margin: 0 0 .8em; }
+  .durham-book-note ul { margin: 0 0 .8em; padding-left: 1.3em; }
+  .durham-book-note li { margin: 0 0 .35em; }
+  .durham-book-note a { color: var(--durham-ink); }
+  .durham-verse-index-link {
+    display: inline-flex; align-items: baseline; gap: 8px;
+    padding: 8px 14px; margin: 0 0 22px;
+    background: #f7f3ea; border: 1px solid #d8c9a4; border-radius: 4px;
+    color: #8a6d3b; font-size: 14px; text-decoration: none !important;
+    font-family: 'Georgia', serif;
+  }
+  .durham-verse-index-link:hover { background: #f0e9d8; border-color: #b99a5e; color: #6f5529; }
+  .durham-verse-index-link span { font-size: 12px; color: #8a6d3b; opacity: .85; }
+
+  .durham-wrap { --durham-ink: {{ durham_ink }}; --durham-rule: {{ durham_rule }}; }
+  body:has(.durham-wrap) { background: #fbfaf7; }
+  .durham-wrap { font-family: 'Georgia', 'Times New Roman', serif; color: #2c2c2c; }
+  .durham-chrome a { color: var(--durham-ink); text-decoration: none; font-size: 13.5px; }
+  .durham-chrome a:hover { text-decoration: underline; }
+  .durham-title {
+    font-size: 27px; color: var(--durham-ink); font-weight: 600; letter-spacing: .03em;
+    border-bottom: 2px solid var(--durham-ink); padding-bottom: 9px; margin: 0 0 8px;
+  }
+  .durham-sub { font-style: italic; font-size: 13px; color: #8a8275; margin-bottom: 28px; }
+  .durham-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+    gap: 10px; margin-bottom: 40px;
+  }
+  .durham-tile {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    height: 68px; border: 1px solid var(--durham-rule); border-radius: 4px;
+    background: #fff; color: var(--durham-ink) !important; font-size: 21px;
+    text-decoration: none !important; line-height: 1;
+    transition: background .15s ease, border-color .15s ease, transform .15s ease;
+  }
+  .durham-tile span {
+    font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase;
+    opacity: .6; margin-bottom: 4px;
+  }
+  .durham-tile:hover {
+    background: var(--durham-ink); border-color: var(--durham-ink);
+    color: #f4f1e8 !important; transform: translateY(-1px);
+  }
+  .durham-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .durham-lang {
+    border: 1px solid var(--durham-rule); border-radius: 3px;
+    padding: 3px 11px; font-size: 12.5px; background: #fff; text-decoration: none !important;
+    color: var(--durham-ink);
+  }
+  .durham-lang:hover { background: var(--durham-ink); color: #f4f1e8 !important; }
+  /* 尚未翻译的章：虚线、不可点 */
+  .durham-tile-pending {
+    border-style: dashed; color: #a8b2bd !important; cursor: default; background: transparent;
+  }
+  .durham-tile-wide {
+    height: auto; min-height: 58px; font-size: 16px; letter-spacing: .08em;
+    background: #f5f2ea; text-align: center; padding: 8px 6px;
+  }
+  /* 卷首入口一行排开，窄屏也不折行 */
+  .durham-front { display: flex; gap: 10px; margin-bottom: 18px; }
+  .durham-front .durham-tile-wide { flex: 1 1 0; min-width: 0; }
+  .durham-front-after { margin: -28px 0 40px; }
+  @media (max-width: 640px) {
+    .durham-front { gap: 6px; }
+    .durham-tile-wide { font-size: 14px; letter-spacing: .02em; }
+  }
+  @media (max-width: 640px) {
+    .durham-grid { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; }
+    .durham-tile { height: 58px; font-size: 18px; }
+  }
+</style>

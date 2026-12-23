@@ -1,0 +1,261 @@
+---
+layout: default
+---
+{%- comment -%}
+  威廉·格林希尔《以西结书释义》(1645–1662，五卷) 的书卷首页（中英共用，靠 page.zh 切换）。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩）。骨架取自 dickson-book。
+  按 2026-10-16 起的新书规矩：章顶不放「跳到某节」下拉，副标题作者写英文原名。
+
+  配色琥珀铜（见 greenhill-chapter.html）：文字 #935d1a，深端 #6e4513。
+
+  底本 EEBO-TCP 五卷（A85666 A85667 A42015 A85668 A42016），见 scripts/extract_greenhill.py。
+{%- endcomment -%}
+
+<div class="container greenhill-book{% if page.zh %} gh-zh{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
+
+      <div class="gh-booklang">
+        {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
+        {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+      {%- if page.book_id == 'ezekiel' and page.zh != true -%}
+      {%- comment -%}
+        英文首页照原书（2026-12-14）：原书五卷都没有章目录（卷首书名页、献辞、致读者，卷末主题索引与经文索引；查过胶片 v1/v3/v4/v5 OCR），
+        所以不仿造目录，导航全用原书印在各处的原文与原样式：
+        - 页头：第一卷书名页（vol1-title 同一段 .gh-tp 连同说明）；第二至五卷以各卷书名页开头几行（至 EZEKIEL）为分卷题，链到该卷书名页；
+        - 卷首各篇：用原书篇题／书眉原文（The Epistle Dedicatory. 等）；
+        - 各章：用原书章首原文（录入本 head：CHAP. VI. / CHAPTER XIV. / CHAP. 15. / Ezekiel, CHAP. 17. …）；
+          第一卷章首无章题（只有经文框），用书眉「Chap. N.」；花饰带照各卷章首（第一卷章首无、第四卷无）。
+        下方原有的按钮格子由 JS 改排后隐藏。样式脚本见 _includes/greenhill-tp.html 与本文件末尾。
+      {%- endcomment -%}
+      {%- assign gh_tpp = site.pages | where: "url", "/greenhill/ezekiel/vol1-title/" | first -%}
+      {%- assign gh_tp = gh_tpp.content | split: '<div class="gh-tp">' | last -%}
+      <div class="greenhill-wrap gh-print gh-tpage gh-v1 gh-f-vol1-title gh-btp"><div class="gh-content"><div class="gh-tp">{{ gh_tp }}</div></div>
+      {%- for gh_v in (2..5) -%}
+      {%- assign gh_u = "/greenhill/ezekiel/vol" | append: gh_v | append: "-title/" -%}
+      {%- assign gh_vp = site.pages | where: "url", gh_u | first -%}
+      {%- assign gh_vt = gh_vp.content | split: '<div class="gh-tp">' | last | split: 'EZEKIEL,' | first -%}
+      <template class="gh-vtp" data-vol="{{ gh_v }}" data-href="{{ site.baseurl }}{{ gh_u }}">{{ gh_vt }}EZEKIEL,</div></template>
+      {%- endfor %}
+      <div class="gh-ptoc-src">
+      {{ content }}
+      </div>
+      {%- else -%}
+      <div class="gh-hero">
+        <h1>{{ page.book_name }}</h1>
+        <p class="gh-hero-author">{{ page.author }}</p>
+        <p class="gh-hero-meta">{{ page.edition }}</p>
+        {% if page.author2 %}<p class="gh-hero-author gh-hero-author2"><a href="{{ site.baseurl }}{{ page.author2_url }}">{{ page.author2 }}</a></p>
+        <p class="gh-hero-meta">{{ page.edition2 }}</p>{% endif %}
+      </div>
+
+      {{ content }}
+      {%- endif %}
+
+    </div>
+  </div>
+</div>
+
+<style>
+.greenhill-book { --gh-ink: #935d1a; --gh-ink-dark: #6e4513; --gh-rule: #f0e4d2; --gh-paper: #fbf6ee; }
+.greenhill-book .gh-booklang { text-align: right; margin: 0 0 10px; font-size: 13px; font-family: Georgia, serif; }
+.greenhill-book .gh-booklang a { color: var(--gh-ink); border: 1px solid var(--gh-rule);
+  border-radius: 4px; padding: 4px 10px; text-decoration: none; }
+.greenhill-book .gh-booklang a:hover { background: var(--gh-ink); color: #fff; }
+/* 书首：不用大色块横幅（用户 2026-10-22），书名 + 作者 + 版本一行起，下接细线 */
+.greenhill-book .gh-hero {
+  margin: 4px 0 22px; padding: 0 0 12px; border-bottom: 2px solid var(--gh-ink);
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+}
+.greenhill-book .gh-hero h1 { font-family: Georgia, "Times New Roman", "Songti SC", serif; margin: 0 0 4px; font-size: 26px; font-weight: normal; line-height: 1.3; color: var(--gh-ink-dark); }
+.greenhill-book .gh-hero-author { margin: 0; font-size: 14.5px; color: #3d3226; }
+.greenhill-book .gh-hero-meta { margin: 2px 0 0; font-size: 13px; color: #857868; font-style: italic; }
+.greenhill-book .gh-group {
+  font-family: Georgia, "Times New Roman", "Songti SC", serif; margin: 30px 0 12px;
+  font-size: 15px; color: var(--gh-ink-dark); letter-spacing: .05em;
+  padding-bottom: 6px; border-bottom: 1px solid var(--gh-rule);
+}
+.greenhill-book .gh-toc { list-style: none; padding: 0; margin: 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.greenhill-book .gh-toc li { margin: 0; }
+.greenhill-book .gh-toc a { display: block; padding: 9px 13px; border: 1px solid var(--gh-rule);
+  border-radius: 4px; background: var(--gh-paper); text-decoration: none;
+  font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 15px; color: #2a2118; line-height: 1.45; }
+.greenhill-book .gh-toc a:hover { border-color: var(--gh-ink); background: #fff; color: var(--gh-ink-dark); }
+.greenhill-book .gh-toc small { display: block; color: #857868; font-size: 12.5px; }
+.greenhill-book .gh-chgrid { list-style: none; padding: 0; margin: 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.greenhill-book .gh-chgrid a { display: block; text-align: center; padding: 10px 6px; border: 1px solid var(--gh-rule);
+  border-radius: 4px; background: var(--gh-paper); text-decoration: none; color: #2a2118;
+  font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 15px; }
+.greenhill-book .gh-chgrid a:hover { border-color: var(--gh-ink); background: #fff; color: var(--gh-ink-dark); }
+.greenhill-book .gh-note { font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 13.5px;
+  color: #6f6252; line-height: 1.8; margin: 34px 0 0; padding-top: 16px; border-top: 1px solid var(--gh-rule); }
+.greenhill-book .gh-note p { margin: 0 0 12px; }
+.greenhill-book .gh-note-zh { font-family: "Songti SC", STSong, serif; }
+.greenhill-book .gh-conj { color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; font-style: normal; font-family: "Helvetica Neue", Arial, "PingFang SC", sans-serif; font-size: .92em; text-decoration: underline dotted #c08a2a; text-underline-offset: 2px; }
+.greenhill-book .gh-gap { color: #c0392b; background: #fdecea; border-radius: 2px; padding: 0 2px; }
+.greenhill-book .gh-conjhead { font-family: "Songti SC", STSong, Georgia, serif; font-size: 16px; color: var(--gh-ink-dark); margin: 26px 0 10px; }
+.greenhill-book .gh-conjtab { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.6; margin: 10px 0 20px; }
+.greenhill-book .gh-conjtab th, .greenhill-book .gh-conjtab td { border-bottom: 1px solid var(--gh-rule); padding: 6px 6px; vertical-align: top; text-align: left; }
+.greenhill-book .gh-conjtab th { background: var(--gh-paper); color: var(--gh-ink-dark); white-space: nowrap; }
+.greenhill-book .gh-chgrid small { display: block; font-size: 11.5px; color: #998b7a; font-style: italic; }
+.greenhill-book .gh-chgrid .gh-other { border-style: dashed; }
+.greenhill-book .gh-chgrid .gh-none { display: block; text-align: center; padding: 10px 6px; border: 1px dashed var(--gh-rule);
+  border-radius: 4px; color: #bdb1a2; font-family: Georgia, "Times New Roman", "Songti SC", serif; font-size: 15px; }
+.greenhill-book .gh-companion { margin: 10px 0 0; font-size: 13.5px; color: #6f6252; }
+.greenhill-book .gh-hero-author2 { margin-top: 8px; }
+.greenhill-book .gh-hero-author2 a { color: inherit; text-decoration: none; border-bottom: 1px dotted #9aa; }
+.greenhill-book .gh-hero-author2 a:hover { color: var(--gh-ink-dark); }
+@media (max-width: 767px) {
+  .greenhill-book .gh-hero h1 { font-size: 22px; }
+  .greenhill-book .gh-toc { grid-template-columns: 1fr; }
+  .greenhill-book .gh-conjtab { display: block; overflow-x: auto; }
+}
+/* 中文首页照福特路加中文首页（用户 2026-12-07）：现代无衬线、一章一行、行首章号、小方块格子（上节号、下小字）。
+   只作用于 .gh-zh，英文首页不动。 */
+.greenhill-book.gh-zh {
+  --gh-text: #262019; --gh-muted: #7a6f62; --gh-soft: #f7ecdc;
+  --gh-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --gh-shadow: 0 1px 2px rgba(30,20,8,.05), 0 1px 3px rgba(30,20,8,.04);
+  --gh-shadow-hi: 0 10px 24px -8px rgba(110,69,19,.24), 0 2px 6px rgba(30,20,8,.06);
+  font-family: var(--gh-sans); color: var(--gh-text); -webkit-font-smoothing: antialiased;
+}
+.greenhill-book.gh-zh .gh-booklang { margin: 0 0 18px; font-family: var(--gh-sans); }
+.greenhill-book.gh-zh .gh-booklang a { display: inline-flex; align-items: center; gap: 4px; color: var(--gh-ink-dark);
+  background: var(--gh-soft); border: 0; border-radius: 999px; padding: 6px 14px; font-weight: 500; transition: background .2s, color .2s; }
+.greenhill-book.gh-zh .gh-booklang a:hover { background: var(--gh-ink); color: #fff; }
+.greenhill-book.gh-zh .gh-hero { margin: 0 0 36px; padding: 0 0 26px; border-bottom: 1px solid var(--gh-rule); font-family: var(--gh-sans); }
+.greenhill-book.gh-zh .gh-hero h1 { font-family: var(--gh-sans); margin: 0 0 12px; font-weight: 700; line-height: 1.25;
+  letter-spacing: -.01em; color: var(--gh-text); }
+.greenhill-book.gh-zh .gh-hero-author { font-size: 16px; color: #4a4033; font-weight: 500; }
+.greenhill-book.gh-zh .gh-hero-meta { margin: 6px 0 0; font-size: 13.5px; color: var(--gh-muted); font-style: normal; line-height: 1.6; }
+.greenhill-book .gh-bych { display: flex; flex-direction: column; gap: 6px; }
+.greenhill-book .gh-chrow { display: flex; align-items: flex-start; gap: 10px; scroll-margin-top: 80px; }
+.greenhill-book .gh-chno { flex: none; width: 46px; padding-top: 10px; text-align: right; white-space: nowrap;
+  font-size: 12.5px; font-weight: 600; color: var(--gh-muted); line-height: 1.5; }
+.greenhill-book .gh-chrow#front { margin-bottom: 10px; }
+.greenhill-book .gh-chap { flex: 1; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.greenhill-book .gh-chap li { margin: 0; }
+.greenhill-book .gh-chap a { display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 60px; height: 40px; padding: 3px 2px; border: 1px solid var(--gh-rule); border-radius: 7px; background: #fff;
+  box-shadow: var(--gh-shadow); text-decoration: none; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums;
+  transition: box-shadow .2s, border-color .2s, background .2s; }
+.greenhill-book .gh-chap b { font-size: 14px; font-weight: 700; color: var(--gh-ink-dark); }
+.greenhill-book .gh-chap small { font-size: 10px; color: var(--gh-muted); letter-spacing: -.01em; }
+.greenhill-book .gh-chap a:hover { box-shadow: var(--gh-shadow-hi); border-color: var(--gh-ink); background: var(--gh-ink); }
+.greenhill-book .gh-chap a:hover b { color: #fff; }
+.greenhill-book .gh-chap a:hover small { color: rgba(255,255,255,.85); }
+.greenhill-book .gh-chap a.gh-other { border-style: dashed; box-shadow: none; }
+.greenhill-book .gh-chap a.gh-other b, .greenhill-book .gh-chap a.gh-other small { color: #b3a694; }
+.greenhill-book .gh-chap a.gh-other:hover b, .greenhill-book .gh-chap a.gh-other:hover small { color: #fff; }
+.greenhill-book.gh-zh .row > div > .gh-note-zh { margin: 36px 0 0; padding: 16px 20px; border-radius: 12px; background: var(--gh-paper);
+  box-shadow: inset 3px 0 0 var(--gh-ink); font-family: var(--gh-sans); font-size: 13.5px; color: #5a4f42; line-height: 1.85; }
+.greenhill-book.gh-zh .gh-note-zh a { color: var(--gh-ink-dark); text-decoration: none; border-bottom: 1px solid #e8cfa8; }
+.greenhill-book.gh-zh .gh-note-zh a:hover { border-color: var(--gh-ink); }
+@media (max-width: 767px) {
+  /* 手机上一章一行不换行，格子多的左右滑（用户 2026-12-07） */
+  .greenhill-book .gh-chap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    padding: 2px 2px 4px; margin: -2px -2px -4px; overscroll-behavior-x: contain; }
+  .greenhill-book .gh-chap::-webkit-scrollbar { display: none; }
+  .greenhill-book .gh-chap li { flex: none; }
+  .greenhill-book .gh-chrow { gap: 8px; }
+  .greenhill-book .gh-chno { width: 40px; padding-top: 6px; font-size: 12px; }
+  .greenhill-book .gh-chap { gap: 3px; }
+  .greenhill-book .gh-chap a { width: 54px; height: 38px; }
+  .greenhill-book .gh-chap b { font-size: 13.5px; }
+}
+@media (prefers-reduced-motion: reduce) { .greenhill-book .gh-chap a { transition: none; } }
+</style>
+{% if page.book_id == 'ezekiel' and page.zh != true %}
+{% include greenhill-tp.html %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
+<style>
+.greenhill-book .gh-btp .gh-content,
+.greenhill-book .gh-ptoc { font-family: "IM Fell English", Georgia, "Times New Roman", serif; color: #1b1a17; font-size: 18.5px; }
+.greenhill-book .gh-btp .gh-tp { margin-top: 6px; }
+.greenhill-book .gh-btp .gh-tp-note { line-height: 1.6; }
+.greenhill-book .gh-ptoc-src.gh-done > h2.gh-group,
+.greenhill-book .gh-ptoc-src.gh-done > ul.gh-toc,
+.greenhill-book .gh-ptoc-src.gh-done > ul.gh-chgrid { display: none; }
+.greenhill-book .gh-ptoc { max-width: 600px; margin: 0 auto; text-align: center; line-height: 1.2; }
+.greenhill-book .gh-ptoc a { color: inherit; text-decoration: none; }
+.greenhill-book .gh-ptoc a:hover { color: var(--gh-ink); }
+/* 分卷：该卷书名页开头几行，外框同原书书名页（第四卷单线） */
+.greenhill-book .gh-ptoc .gh-pv { margin: 2.6em 0 1.2em; }
+.greenhill-book .gh-ptoc .gh-pv .gh-content { font-size: 12px; }
+.greenhill-book .gh-ptoc .gh-pv .gh-tp { margin: 0 auto; max-width: 420px; padding-bottom: 10px; }
+.greenhill-book .gh-ptoc .gh-pv a { display: block; }
+.greenhill-book .gh-ptoc .gh-pv a:hover .gh-tp { color: var(--gh-ink); }
+/* 卷首各篇：原书篇题，正体居中 */
+.greenhill-book .gh-ptoc .gh-pf { display: block; font-size: 1.15em; margin: .35em auto; max-width: 26em; }
+.greenhill-book .gh-ptoc .gh-pf .gh-up { font-style: italic; }
+/* 各章：原书章首；有花饰带的卷照章页 h2.gh-h-c::before */
+.greenhill-book .gh-ptoc .gh-pc { display: block; font-size: 1.45em; letter-spacing: .2em; margin: .9em 0 .2em; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-band::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center; letter-spacing: .35em;
+  font-size: .6em; line-height: 1; margin: 0 0 .7em; color: #3a3833; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-v4 { font-size: 1.2em; letter-spacing: .08em; margin: .5em 0; }
+.greenhill-book .gh-ptoc .gh-pc.gh-pc-v1 { font-size: 1.2em; font-style: italic; letter-spacing: 0; margin: .4em 0; }
+.greenhill-book .gh-ptoc .gh-pc-first { margin-top: 1.3em; }
+.greenhill-book .gh-ptoc-src .gh-note { margin-top: 3em; }
+@media (max-width: 767px) {
+  .greenhill-book .gh-btp .gh-content, .greenhill-book .gh-ptoc { font-size: 15px; }
+  .greenhill-book .gh-ptoc .gh-pv .gh-content { font-size: 10px; }
+}
+</style>
+<script>
+(function () {
+  var tp = document.querySelector('.greenhill-book .gh-btp');
+  if (tp) greenhillFitTp(tp);
+  var src = document.querySelector('.greenhill-book .gh-ptoc-src');
+  if (!src) return;
+  // 原书章首原文（录入本 head；第一卷用书眉）
+  var HEAD = { 1: 'Chap. 1.', 2: 'Chap. 2.', 3: 'Chap. 3.', 4: 'Chap. 4.', 5: 'Chap. 5.', 10: 'CHAP. X', 14: 'CHAPTER XIV.', 15: 'CHAP. 15.',
+    16: 'CHAP. 16.', 17: 'Ezekiel, CHAP. 17.', 18: 'Ezekiel, CHAP. 18.', 19: 'Ezekiel, CHAP. 19.' };
+  function rom(n) { var r = ''; [[40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; }
+  // 卷首各篇：原书篇题／书眉
+  var FRONT = { 'vol1-dedication': 'The Epistle Dedicatory.', 'vol1-well-willers': 'To all Wel-willers of <span class="gh-up">TRUTH</span>.',
+    'vol1-introduction': 'The Introduction to the Work.',
+    'prolegomena': 'The Antiquity, Scope and Occasion of Writing, Nature, Benefit and Parts of this Prophecie handled in the Title.',
+    'vol2-dedication': 'The Epistle Dedicatory.', 'vol3-dedication': 'The Epistle Dedicatory.', 'vol4-dedication': 'The Epistle Dedicatory.',
+    'vol5-to-the-reader': 'To the Christian Reader.' };
+  var VOL = [[1, 5], [6, 13], [14, 19], [20, 29], [30, 48]];
+  var front = [[], [], [], [], []], cur = 0;
+  src.querySelectorAll(':scope > ul.gh-toc a').forEach(function (a) {
+    var href = a.getAttribute('href'), slug = href.replace(/\/$/, '').split('/').pop(), m = /^vol(\d)/.exec(slug);
+    if (m) cur = +m[1] - 1;
+    if (FRONT[slug]) front[cur].push([href, FRONT[slug]]);
+  });
+  var chaps = {};
+  src.querySelectorAll(':scope > ul.gh-chgrid a').forEach(function (a) { var m = /(\d+)/.exec(a.textContent); if (m) chaps[+m[1]] = a.getAttribute('href'); });
+  var box = document.createElement('div'); box.className = 'gh-ptoc';
+  VOL.forEach(function (v, i) {
+    var vn = i + 1;
+    if (vn > 1) {
+      var t = document.querySelector('template.gh-vtp[data-vol="' + vn + '"]');
+      if (t) {
+        var w = document.createElement('div');
+        w.className = 'greenhill-wrap gh-print gh-tpage gh-pv gh-v' + vn + ' gh-f-vol' + vn + '-title';
+        w.innerHTML = '<a href="' + t.dataset.href + '"><div class="gh-content"><div class="gh-tp">' + t.innerHTML + '</div></div></a>';
+        box.appendChild(w);
+      }
+    }
+    front[i].forEach(function (f) { var a = document.createElement('a'); a.className = 'gh-pf'; a.href = f[0]; a.innerHTML = f[1]; box.appendChild(a); });
+    for (var n = v[0]; n <= v[1]; n++) {
+      if (!chaps[n]) continue;
+      var a = document.createElement('a'); a.href = chaps[n];
+      a.className = 'gh-pc ' + (vn === 1 ? 'gh-pc-v1' : vn === 4 ? 'gh-pc-v4' : 'gh-pc-band') + (n === v[0] ? ' gh-pc-first' : '');
+      a.textContent = HEAD[n] || 'CHAP. ' + rom(n) + '.';
+      box.appendChild(a);
+    }
+  });
+  src.insertBefore(box, src.firstChild);
+  src.classList.add('gh-done');
+  box.querySelectorAll('.gh-pv').forEach(function (w) { greenhillFitTp(w); });
+})();
+</script>
+{% endif %}

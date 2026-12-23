@@ -1,0 +1,888 @@
+---
+layout: default
+---
+
+<div class="container" style="padding-top: 70px;">
+  <div class="row">
+    <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <div class="cmp-topbar">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/">&larr; {{ page.book_name }}</a>
+      </div>
+
+      {% if page.prev_section %}
+      <div class="cmp-nav" style="display:flex; justify-content:space-between; margin-bottom:32px; font-size:13px;">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>
+        {% if page.next_section %}
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>
+        {% endif %}
+      </div>
+      {% elsif page.next_section %}
+      <div class="cmp-nav" style="text-align:right; margin-bottom:32px; font-size:13px;">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>
+      </div>
+      {% endif %}
+
+      <!-- Verse navigation bar -->
+      <div id="verse-nav" style="display:none; margin-bottom:24px;">
+        <div id="verse-nav-toggle" onclick="toggleVerseNav()" title="Click to expand verse list">
+          <span id="verse-nav-label">Jump to verse</span>
+          <span id="verse-nav-arrow">&#9660;</span>
+        </div>
+        <div id="verse-nav-pills" style="display:none;">
+          <!-- populated by JS -->
+        </div>
+      </div>
+
+      {% assign cc_self = "calvin" %}{% if page.book_id contains "-en" %}{% assign cc_self = "calvin-en" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="calvin-en-content" self_label="加尔文" %}
+          {{ content }}
+      {% include compare-commentary-foot.html %}
+
+      {% if page.date %}
+      <div style="margin-top:32px; font-size:12px; color:#aaa; text-align:right;">
+        Published {{ page.date | date: "%Y-%m-%d %H:%M" }}
+      </div>
+      {% endif %}
+
+      <div style="display:flex; justify-content:space-between; margin-top:48px; padding-top:16px; border-top:1px solid #eee; font-size:13px;">
+        {% if page.prev_section %}
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_section %}
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+/* commentary 锚点：harmony-index 链接 `#slug-comm` 跳转目标。
+   inline 隐形（不占视觉空间），但保留 scroll-margin-top 让锚点对齐到
+   注释段顶部、避开 navbar 遮挡。 */
+a.commentary-anchor {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  scroll-margin-top: 80px;
+}
+
+/* footnote sup: 反向 backref 跳回时 landing 位置留出 navbar 空间, 
+   避免 sup 被 fixed navbar 遮挡看不到, 用户以为跳转失效 (skill 02a §11.2 补充) */
+.calvin-en-content sup[id^="fnref:"] {
+  scroll-margin-top: 80px;
+}
+
+.calvin-en-content {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #222;
+}
+.calvin-en-content h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 36px 0 16px;
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+.calvin-en-content h2 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 28px 0 12px;
+  text-align: center;
+}
+.calvin-en-content p {
+  margin: 0 0 14px;
+  text-align: justify;
+}
+.calvin-en-content blockquote {
+  margin: 12px 0 12px 2em;
+  padding: 0;
+  border-left: none;
+  font-size: inherit;
+  color: inherit;
+}
+.calvin-en-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 20px;
+  font-size: 14px;
+}
+.calvin-en-content table th,
+.calvin-en-content table td {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  vertical-align: top;
+}
+.calvin-en-content table th {
+  background: #f5f5f5;
+  font-weight: bold;
+}
+/* scripture tables: horizontal scroll, each verse on one unwrapped line */
+.calvin-en-content table.calvin-scripture {
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.calvin-en-content table.calvin-scripture th[colspan] {
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+}
+.calvin-en-content table.calvin-scripture td,
+.calvin-en-content table.calvin-scripture th:not([colspan]) {
+  min-width: 280px;
+  white-space: nowrap;
+  vertical-align: top;
+}
+.calvin-en-content hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 32px 0;
+}
+/* AGES Digital Library 圣经引用编码（如 <19B001>）—— 在 commentary 正文里
+   原本是红色普通字号 inline，视觉太抢；统一缩成小号上标暗红，与 scripture-box
+   里 .ages-code 样式呼应。scripture-box 内有更高优先级的 per-book 规则覆盖。 */
+.calvin-en-content .ages-code {
+  color: #7a1d1d;
+  font-size: 0.62em;
+  vertical-align: super;
+  margin-right: 1px;
+  font-weight: normal;
+  font-variant: normal;
+  letter-spacing: 0;
+}
+/* footnotes */
+.calvin-en-content .footnotes {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  color: #555;
+}
+.calvin-en-content .footnotes ol {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+.calvin-en-content .footnotes li {
+  display: flex;
+  gap: 0.5em;
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+.fn-backref-num {
+  flex-shrink: 0;
+  min-width: 1.8em;
+  text-align: right;
+  color: #0085a1;
+  font-weight: bold;
+  font-size: 0.9em;
+  text-decoration: none;
+  padding-top: 0.05em;
+}
+.fn-backref-num:hover {
+  text-decoration: underline;
+}
+.calvin-en-content .footnotes li > p {
+  margin: 0;
+  flex: 1;
+}
+.calvin-en-content .footnotes .reversefootnote {
+  margin-left: 0.3em;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 0.85em;
+}
+.calvin-en-content .footnotes .reversefootnote:hover {
+  color: #0085a1;
+}
+
+/* ── Verse navigation bar ─────────────────────────── */
+#verse-nav-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  background: #f0f7f0;
+  border: 1px solid #b2dfb2;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #2e7d32;
+  font-family: Georgia, serif;
+  user-select: none;
+  width: fit-content;
+}
+#verse-nav-toggle:hover {
+  background: #e0f0e0;
+}
+#verse-nav-arrow {
+  font-size: 10px;
+  transition: transform 0.2s;
+}
+#verse-nav-arrow.open {
+  transform: rotate(180deg);
+}
+#verse-nav-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 12px 14px;
+  background: #fafffa;
+  border: 1px solid #c8e6c9;
+  border-radius: 4px;
+}
+.verse-pill {
+  display: inline-block;
+  padding: 3px 9px;
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #2e7d32;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  transition: background 0.15s;
+}
+.verse-pill:hover {
+  background: #4caf50;
+  border-color: #4caf50;
+  color: #fff;
+  text-decoration: none;
+}
+.verse-pill--active {
+  background: #0085a1;
+  border-color: #0085a1;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ── Scripture box (PDF-style bordered block) ────── */
+.calvin-en-content .scripture-box {
+  border: 1px solid #888;
+  padding: 10px 14px;
+  margin: 0 0 20px;
+}
+.calvin-en-content .scripture-box p {
+  margin: 0;
+  text-align: justify;
+}
+.calvin-en-content .scripture-box .scripture-ref {
+  color: #0085a1;
+  margin-bottom: 8px;
+}
+
+/* 双语 2 列经文表 (1cor 等 Ages 双语 PDF) — 左英文 / 右拉丁文 */
+.calvin-en-content .scripture-bilingual {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 0;
+}
+.calvin-en-content .scripture-bilingual td {
+  vertical-align: top;
+  padding: 6px 12px 6px 0;
+  width: 50%;
+}
+.calvin-en-content .scripture-bilingual td.scripture-la {
+  padding: 6px 0 6px 12px;
+  border-left: 1px dotted #888;
+  font-style: italic;
+}
+@media (max-width: 640px) {
+  .calvin-en-content .scripture-bilingual,
+  .calvin-en-content .scripture-bilingual tbody,
+  .calvin-en-content .scripture-bilingual tr,
+  .calvin-en-content .scripture-bilingual td {
+    display: block;
+    width: 100%;
+    border: none;
+    padding: 4px 0;
+  }
+  .calvin-en-content .scripture-bilingual td.scripture-la {
+    border-left: none;
+    border-top: 1px dotted #888;
+    padding-top: 6px;
+  }
+}
+
+/* ── Ages 单语英文版 PDF-faithful scripture-box (john / romans / galatians 同款) ──
+   双蓝边框 + 浅黄底 + 灰色 ref banner + 暗红 Ages 代码 + 小型大写卷名
+   适用 book_id: john-en / romans-en / galatians-en
+   通过 [data-book*="-en"] + body class 兜底；新增同款书直接在
+   _data/calvin_books.yml 添加 entry 即可（无需改 CSS）。 */
+.calvin-en-content[data-book="john-en"] .scripture-box,
+.calvin-en-content[data-book="romans-en"] .scripture-box,
+.calvin-en-content[data-book="galatians-en"] .scripture-box,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box,
+.calvin-en-content[data-book="colossians-en"] .scripture-box,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box,
+.calvin-en-content[data-book="1timothy"] .scripture-box,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box,
+.calvin-en-content[data-book="2timothy"] .scripture-box,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box,
+.calvin-en-content[data-book="hebrews"] .scripture-box,
+.calvin-en-content[data-book="1john-en"] .scripture-box,
+.calvin-en-content[data-book="1john"] .scripture-box,
+.calvin-en-content[data-book="jude-en"] .scripture-box,
+.calvin-en-content[data-book="jude"] .scripture-box,
+.calvin-en-content[data-book="philemon"] .scripture-box,
+.calvin-en-content[data-book="philemon-en"] .scripture-box {
+  border: 3px double #1d28e0;
+  background: #fffce8;
+  padding: 0;
+  margin: 24px 0;
+  font-family: "Times New Roman", Times, "Noto Serif", serif;
+  border-radius: 0;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="romans-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="galatians-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="colossians-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1timothy"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="2timothy"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="hebrews"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1john-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="1john"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="jude-en"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="jude"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="philemon"] .scripture-box .scripture-ref,
+.calvin-en-content[data-book="philemon-en"] .scripture-box .scripture-ref {
+  background: #dcdcdc;
+  border-bottom: 1px solid #999;
+  margin: 0;
+  padding: 10px 16px;
+  text-align: center;
+  color: #000;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 0;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="romans-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="galatians-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="colossians-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1timothy"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="2timothy"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="hebrews"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1john-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="1john"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="jude-en"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="jude"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="philemon"] .scripture-box .scripture-ref .ages-code,
+.calvin-en-content[data-book="philemon-en"] .scripture-box .scripture-ref .ages-code {
+  color: #7a1d1d;
+  font-size: 0.55em;
+  vertical-align: super;
+  margin-right: 2px;
+  font-weight: normal;
+  font-variant: normal;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="romans-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="galatians-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="colossians-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1timothy"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="2timothy"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="hebrews"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1john-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="1john"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="jude-en"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="jude"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="philemon"] .scripture-box .scripture-ref .book-name,
+.calvin-en-content[data-book="philemon-en"] .scripture-box .scripture-ref .book-name {
+  font-variant: small-caps;
+  font-weight: bold;
+  font-size: 1.15em;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="romans-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="galatians-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="colossians-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1timothy"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="2timothy"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="hebrews"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1john-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="1john"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="jude-en"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="jude"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="philemon"] .scripture-box .scripture-ref .verse-range,
+.calvin-en-content[data-book="philemon-en"] .scripture-box .scripture-ref .verse-range {
+  font-weight: bold;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="romans-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="galatians-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="ephesians-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="colossians-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1thessalonians"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="2thessalonians"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1timothy-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1timothy"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="2timothy-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="2timothy"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="hebrews-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="hebrews"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1john-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="1john"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="jude-en"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="jude"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="philemon"] .scripture-box > p:not(.scripture-ref),
+.calvin-en-content[data-book="philemon-en"] .scripture-box > p:not(.scripture-ref) {
+  padding: 12px 18px;
+  margin: 0;
+  font-size: 16px;
+  color: #000;
+  line-height: 1.7;
+  text-align: left;
+}
+.calvin-en-content[data-book="john-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="romans-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="galatians-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="ephesians-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="colossians-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1thessalonians-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="2thessalonians-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1thessalonians"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="2thessalonians"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1timothy-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1timothy"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="2timothy-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="2timothy"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="hebrews-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="hebrews"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1john-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="1john"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="jude-en"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="jude"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="philemon"] .scripture-box > p:not(.scripture-ref) strong,
+.calvin-en-content[data-book="philemon-en"] .scripture-box > p:not(.scripture-ref) strong {
+  font-weight: bold;
+  color: #000;
+}
+/* 多列章首经文（共观福音平行表）—— 强制等宽 + 长词软断行，
+   保证窄屏下也是多列同时显示而非横向滑动 */
+.calvin-en-content .scripture-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 0;
+}
+.calvin-en-content .scripture-table th,
+.calvin-en-content .scripture-table td {
+  border: 1px solid #888;
+  padding: 8px 12px;
+  vertical-align: top;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+/* Ages-format parallel English+Latin table (used by Jude, 1John, etc.):
+   has visible cell borders (matches PDF grid layout), Latin column
+   italicized + gray for visual distinction from English. */
+.calvin-en-content .scripture-table.calvin-parallel td {
+  padding: 8px 12px;
+  font-size: 15px;
+  vertical-align: top;
+}
+.calvin-en-content .scripture-table.calvin-parallel td:nth-child(2) {
+  font-style: italic;
+  color: #555;
+}
+/* ── Harmony of the Law：忠实 AGES PDF 的双语经文框 ──
+   蓝色双线外框 + 引用头行 + 英文列浅黄 / 拉丁列浅青，对齐 CAL_HAL 版式。
+   仅 harmony-law-* 生效，不影响其它书（每本书样式隔离）。 */
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel {
+  border: 3px double #1a1ac8;
+  background: #fff;
+}
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel thead th {
+  background: #f2f2e6;
+  color: #1a1a1a;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-variant: small-caps;
+  font-weight: normal;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  border: 1px solid #9a9ab0;
+  border-bottom: 2px solid #1a1ac8;
+  padding: 5px 8px;
+}
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel thead th .ages-code {
+  color: #7a1d1d;
+}
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel td {
+  border: 1px solid #b7b7c8;
+  font-size: 15px;
+}
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel td:first-child {
+  background: #ffffcc;          /* 英文列 — 浅黄 */
+  color: #1a1a28;
+  font-style: normal;
+}
+.calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel td:nth-child(2) {
+  background: #d6f0ff;          /* 拉丁列 — 浅青 */
+  color: #17222f;
+  font-style: normal;
+}
+@media (max-width: 640px) {
+  .calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel thead {
+    display: table-header-group;
+  }
+  .calvin-en-content[data-book^="harmony-law"] .scripture-table.calvin-parallel thead th {
+    display: block; font-size: 16px;
+  }
+}
+/* 窄屏（≤640px）：3 列经文表横向太挤会出现内容重叠。改为纵向堆叠 —
+   thead 隐藏，每个 td 作为一个独立块占满整行，前面用 data-label 显示
+   原列标题（如「马太福音 10:1-8」）。 */
+@media (max-width: 640px) {
+  .calvin-en-content .scripture-table,
+  .calvin-en-content .scripture-table thead,
+  .calvin-en-content .scripture-table tbody,
+  .calvin-en-content .scripture-table tr,
+  .calvin-en-content .scripture-table th,
+  .calvin-en-content .scripture-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .calvin-en-content .scripture-table thead {
+    display: none;  /* 标题改成 data-label 注入 td 前面 */
+  }
+  .calvin-en-content .scripture-table tr {
+    margin-bottom: 0;
+    border: 1px solid #888;
+    border-bottom: none;
+  }
+  .calvin-en-content .scripture-table tr:last-child {
+    border-bottom: 1px solid #888;
+  }
+  .calvin-en-content .scripture-table td {
+    border: none;
+    border-top: 1px solid #ddd;
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+  .calvin-en-content .scripture-table td:first-child {
+    border-top: none;
+  }
+  .calvin-en-content .scripture-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: #0085a1;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    margin-bottom: 4px;
+    padding-bottom: 3px;
+    border-bottom: 1px dashed rgba(0,133,161,0.3);
+  }
+}
+.calvin-en-content .scripture-table th {
+  color: #0085a1;
+  font-weight: normal;
+  background: rgba(0,133,161,0.05);
+}
+.calvin-en-content .scripture-table td p {
+  margin: 0 0 8px;
+}
+.calvin-en-content .scripture-table td p:last-child {
+  margin-bottom: 0;
+}
+.calvin-en-content .scripture-box--multi {
+  padding: 10px 14px 0;
+}
+/* 隐藏的 Kramdown 脚注占位段：让 Kramdown 仍能为 scripture-box 内
+   的 [^N] 引用生成 <li id="fn:N"> 列表项，本段本身不显示 */
+.calvin-en-content .scripture-fnref-stub {
+  display: none;
+}
+
+/* ── Verse number anchors in commentary ───────────── */
+/* 注释头虽可点击(跳章顶 verse-nav), 但光标保持正文的 I 型文本光标, 不变手型
+   (用户要求: 注释头点击时光标不要动)。 */
+.calvin-en-content .verse-anchor {
+  cursor: text;
+}
+/* 经文索引(harmony-index / harmony-law-index)插在注释头前的隐形逐节锚点
+   <a class="verse-anchor" id="书卷-章-节">: 0 尺寸, scroll-margin 让跳转落在固定
+   导航栏下方(对观福音合参 + 摩西五经合参共用)。 */
+.calvin-en-content a.verse-anchor {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  scroll-margin-top: 80px;
+}
+/* Hidden anchors (h2 with .verse-anchor or .scripture-anchor) — 占 0 高度但保留 layout
+   位置，让 #romans-N-M 类锚点能 scroll-into-view 到注释段顶部。 */
+.calvin-en-content h2.verse-anchor,
+.calvin-en-content h2.scripture-anchor {
+  display: block;
+  height: 0;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  visibility: hidden;
+  scroll-margin-top: 80px;
+}
+/* Commentary anchor — 经文块之后、注释段之前的零高度跳转目标，
+   让 verse-index 胶囊点击落在注释开头而非经文块。 */
+.calvin-en-content .commentary-anchor {
+  display: block;
+  height: 0;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  visibility: hidden;
+  scroll-margin-top: 80px;
+}
+
+</style>
+
+<script>
+// ── Mobile responsive scripture-table: inject data-label from <th> ──
+// On ≤640px screens the table stacks vertically; each <td> needs to
+// know which column header it corresponded to so the CSS pseudo-element
+// can show the per-cell label (e.g. "马太福音 10:1-8").
+(function() {
+  document.querySelectorAll('.calvin-en-content .scripture-table').forEach(function(table) {
+    var headers = Array.from(table.querySelectorAll('thead th')).map(function(th) {
+      return th.textContent.trim();
+    });
+    // Only per-column headers (≥2) make stacked labels meaningful; skip the
+    // single colspan header used by the Harmony bilingual boxes.
+    if (headers.length < 2) return;
+    table.querySelectorAll('tbody tr').forEach(function(tr) {
+      tr.querySelectorAll('td').forEach(function(td, idx) {
+        if (idx < headers.length) td.setAttribute('data-label', headers[idx]);
+      });
+    });
+  });
+})();
+
+// ── Footnote labels (正文 sup + 底部 backref 都用 fn 原始 label) ───
+// kramdown 默认把 [^f35] 渲染成 <sup id="fnref:f35"><a>2</a></sup>，
+// 用顺序计数当显示文字，与 PDF 原版用的 fNN 标签不一致。
+// 这段 JS 把：
+//   1. 正文 <sup> 内 <a> 文字改成 fnref 后面的 label（f35/f36/...）
+//   2. 底部 <li> 行首加一个同样 label 的 backref 锚
+(function() {
+  // 1. 正文 sup 链接：用 id="fnref:XXX" 的 XXX 替换显示文字
+  document.querySelectorAll('.calvin-en-content sup[id^="fnref:"] > a.footnote').forEach(function(a) {
+    var sup = a.parentElement;
+    var label = sup.id.replace(/^fnref:/, '');
+    a.textContent = label;
+  });
+  // 2. 底部 fn 列表：每条前插一个 label backref 锚
+  var lists = document.querySelectorAll('.calvin-en-content .footnotes ol');
+  lists.forEach(function(ol) {
+    var items = ol.querySelectorAll('li[id]');
+    items.forEach(function(li) {
+      var label = li.id.replace(/^fn:/, '');
+      var refId = 'fnref:' + label;
+      var a = document.createElement('a');
+      a.href = '#' + refId;
+      a.className = 'fn-backref-num';
+      a.textContent = label;
+      a.title = '返回引用位置';
+      li.insertBefore(a, li.firstChild);
+    });
+  });
+})();
+
+// ── Verse navigation ───────────────────────────────
+(function() {
+  var content = document.querySelector('.calvin-en-content');
+  if (!content) return;
+  var paras = content.querySelectorAll('p');
+  var entries = [];   // [{anchorId, pillLabel}, ...]
+
+  paras.forEach(function(p) {
+    // 经文盒子 <td><p>…</p></td> 里的 <strong>N.</strong> 是经文节号，
+    // 不是注释段起首；这些 verse 已经由 scripture-box 上方的卷名 th 表头
+    // / Format A 段头表征。跳过避免泄漏成裸数字 pill（如 17/18/42）。
+    if (p.closest('td') || p.closest('.scripture-table')) return;
+    var first = p.firstElementChild;
+    if (!first || first.tagName !== 'STRONG') return;
+    var t = first.textContent.trim();
+
+    var anchorId, pillLabel;
+
+    // Collect consecutive leading <strong> refs (trailing period optional, so
+    // harmony-law full refs "Exodus 1:1" match as well as gospel "Matthew 11:26.").
+    // >=2 refs → multi-passage heading; exactly 1 → Format A single ref.
+    var refs = [], cur = first;
+    while (cur && cur.tagName === 'STRONG') {
+      var mr = cur.textContent.trim().match(/^([A-Z][a-z]+) (\d+):(\d+)\.?$/);
+      if (!mr) break;
+      refs.push({book: mr[1], ch: mr[2], v: mr[3]});
+      cur = cur.nextElementSibling;
+    }
+    // Format A-multi: 多卷并列起首 "**Mark 1:22**; **Luke 4:32.**"，锚点用第一段，pill 显示前两段
+    var mMulti = refs.length >= 2 ? refs : null;
+    // Format A: single "Book Ch:N" (period optional)
+    var mFull  = (!mMulti && refs.length === 1) ? [t, refs[0].book, refs[0].ch, refs[0].v] : null;
+    // Format A-zh: "书卷名 Ch:N" / "书卷名 Ch:N。"（句号可省），中文版观福音 / 律法合参节标
+    var mZh    = (!mMulti && !mFull) ? t.match(/^([一-鿿]+) (\d+):(\d+)[.。]?$/) : null;
+    if (mFull) {
+      anchorId  = 'v-' + mFull[1].slice(0,4).toLowerCase() + '-' + mFull[2] + '-' + mFull[3];
+      pillLabel = mFull[1].slice(0,4) + ' ' + mFull[2] + ':' + mFull[3];   // "Matt 11:26"
+    } else if (mMulti) {
+      var r0 = mMulti[0];
+      anchorId  = 'v-' + r0.book.slice(0,4).toLowerCase() + '-' + r0.ch + '-' + r0.v;
+      pillLabel = mMulti.slice(0,2).map(function(r) {
+        return r.book.slice(0,4) + ' ' + r.ch + ':' + r.v;
+      }).join(' / ');
+    } else if (mZh) {
+      // 中文书卷取前两个汉字作 anchor 短名（路加福音→路加，马太福音→马太）
+      var shortName = mZh[1].slice(0, 2);
+      anchorId  = 'v-' + encodeURIComponent(shortName) + '-' + mZh[2] + '-' + mZh[3];
+      pillLabel = shortName + ' ' + mZh[2] + ':' + mZh[3];   // "路加 1:9"
+    } else if (/^\d+\.$/.test(t)) {
+      // Format B: bare "N." — check it's a single verse marker (not scripture table)
+      var verseCount = 0;
+      p.querySelectorAll('strong').forEach(function(s) {
+        if (/^\d+\.$/.test(s.textContent.trim())) verseCount++;
+      });
+      if (verseCount > 1) return;
+      var num = t.slice(0, -1);
+      anchorId  = 'v-' + num;
+      pillLabel = num;
+    } else {
+      return;
+    }
+
+    // Calvin sometimes comments on the same verse in multiple paragraphs
+    // (e.g. v6 first focus on greeting, then v6 again on different phrase).
+    // Only generate ONE pill per unique anchorId; subsequent occurrences
+    // still get a unique DOM id (with -2, -3 suffix) so the verse marker
+    // still acts as a clickable anchor, but the pill bar stays clean.
+    if (window.__verseAnchorsSeen && window.__verseAnchorsSeen[anchorId]) {
+      window.__verseAnchorsSeen[anchorId]++;
+      p.id = anchorId + '-' + window.__verseAnchorsSeen[anchorId];
+    } else {
+      window.__verseAnchorsSeen = window.__verseAnchorsSeen || {};
+      window.__verseAnchorsSeen[anchorId] = 1;
+      p.id = anchorId;
+      entries.push({anchorId: anchorId, pillLabel: pillLabel});
+    }
+
+    // ★ 点击注释头 → 滚到章顶 verse-nav 导航条并展开胶囊、高亮当前节(跳到顶部的 verse)。
+    //   注意: 注释头文本"书卷 章:节"会被 scripture-popup 的 linkifier 误当经文引用、
+    //   点击弹出经文卡片(用户所说"经文框跳出来了")。已在 _includes/scripture-popup.html
+    //   的 skip 列表加入 .verse-anchor, 故注释头不再被 linkify、点它不弹经文框。
+    first.classList.add('verse-anchor');
+    first.title = '跳到经文导航';
+    first.dataset.anchor = anchorId;
+    first.addEventListener('click', function(e) {
+      e.preventDefault();
+      var nav = document.getElementById('verse-nav');
+      var pills = document.getElementById('verse-nav-pills');
+      var arrow = document.getElementById('verse-nav-arrow');
+      if (pills && pills.style.display === 'none') {
+        pills.style.display = 'flex';
+        if (arrow) arrow.classList.add('open');
+      }
+      // 高亮当前节对应的胶囊
+      var anchor = this.dataset.anchor;
+      pills && pills.querySelectorAll('.verse-pill').forEach(function(pill) {
+        pill.classList.toggle('verse-pill--active',
+                              pill.getAttribute('href') === '#' + anchor);
+      });
+      // 滚到章顶 verse-nav 导航条
+      if (nav) nav.scrollIntoView({behavior: 'smooth', block: 'start'});
+      else window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  });
+
+  if (entries.length === 0) return;
+
+  // Build pills
+  var pillsContainer = document.getElementById('verse-nav-pills');
+  entries.forEach(function(entry) {
+    var a = document.createElement('a');
+    a.href = '#' + entry.anchorId;
+    a.className = 'verse-pill';
+    a.textContent = entry.pillLabel;
+    a.addEventListener('click', function() { setTimeout(closeVerseNav, 200); });
+    pillsContainer.appendChild(a);
+  });
+
+  // Update toggle label
+  // Format A pills already contain book name ("Matt 11:1"), so no "v" prefix needed.
+  // Format B pills are bare numbers, keep "v" prefix.
+  var label = document.getElementById('verse-nav-label');
+  var prefix = /^[A-Z]/.test(entries[0].pillLabel) ? '' : 'v';
+  if (entries.length > 1) {
+    label.textContent = prefix + entries[0].pillLabel + '–' + entries[entries.length-1].pillLabel;
+  } else {
+    label.textContent = prefix + entries[0].pillLabel;
+  }
+
+  document.getElementById('verse-nav').style.display = 'block';
+})();
+
+function toggleVerseNav() {
+  var pills = document.getElementById('verse-nav-pills');
+  var arrow = document.getElementById('verse-nav-arrow');
+  var open = pills.style.display !== 'none';
+  pills.style.display = open ? 'none' : 'flex';
+  arrow.classList.toggle('open', !open);
+}
+
+function closeVerseNav() {
+  var pills = document.getElementById('verse-nav-pills');
+  var arrow = document.getElementById('verse-nav-arrow');
+  pills.style.display = 'none';
+  arrow.classList.remove('open');
+}
+
+</script>
+
+{% include scripture-popup.html container_selector=".calvin-en-content" %}

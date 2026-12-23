@@ -1,0 +1,369 @@
+---
+layout: default
+---
+{%- comment -%}
+  福特《路加福音讲义》(Lectures on the Gospel according to Luke，第 2 版三卷) 讲次页 / 章目录页。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩）。骨架取自 candlish-chapter，类名前缀 ft-。
+
+  配色覃红 #d14457：L 28–55、C 20–60 网格里与既有二十五色及站点 Hux 蓝最小 ΔE 27.3
+  （詹金赤陶 #cd5f37），与先例同档；非红系候选最好的只有 22.7。深端 #a13140。
+
+  版式（底本 IA 扫描本 ABBYY，见 foote_raw/luke/PROVENANCE.md）：
+  - 一讲一页（lecture-N）。经文出处 → `.ft-head`；整段钦定本经文 → `.ft-text`，其后 commentary-anchor。
+  - 页脚脚注排在讲末 `.ft-notes`，标号 `.ft-fn`。
+  - 讲次页（page.lecture）照第 2 版印本排（.ft-print，见文末样式注释）：讲题、出处由本模板按
+    title / subtitle 生成，md 正文不动（translate_foote.py 读的就是英文讲次页，改正文会动翻译缓存键）。
+    中文讲次页（2026-12-11 起）同套参数，只换汉字字体（.ft-print.ft-zh）。
+{%- endcomment -%}
+{%- assign ft_print = false -%}
+{%- if page.lecture or page.preface -%}{%- assign ft_print = true -%}{%- endif -%}
+
+<div class="container foote-wrap{% if page.zh %} ft-zh{% endif %}{% if ft_print %} ft-print{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
+
+      <div class="ft-chrome">
+        <a href="{{ site.baseurl }}/foote/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
+        {% if page.zh %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
+        {% else %}{% if page.zh_url %}<a class="ft-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+
+      <h1 class="ft-title">{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="ft-subtitle">{{ page.subtitle }}</p>{% endif %}
+
+      <div class="ft-nav">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+      {%- comment -%}
+        对比注释抽屉：只给正文页（有 page.chapter）。self 把本书自己排除，中英两版 key 不同。
+      {%- endcomment -%}
+      {% if page.chapter %}
+      {% assign cc_self = "foote-en" %}{% if page.zh %}{% assign cc_self = "foote" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="ft-content" self_label="福特" %}
+      {% endif %}
+      <div class="ft-content">
+        {%- if ft_print and page.preface -%}
+        {%- comment -%} 序言页（卷一 pp. iii、v）：标题居中，下面一道波纹线，与卷首讲书题同一饰线 {%- endcomment -%}
+        <h2 class="ft-lect ft-pref">{{ page.print_title }}</h2>
+        <p class="bt-orn ft-pref-orn" aria-hidden="true"></p>
+        {%- elsif ft_print -%}
+        {%- comment -%} 讲题：每卷首讲（I、XLI、XCI）上方印书题；出处「Luke 15:11–32」→「LUKE XV. 11-32.」 {%- endcomment -%}
+        {%- assign ft_ro = "I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV" | split: "," -%}
+        {%- if page.zh -%}
+        {%- assign ft_cn = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二,二十三,二十四" | split: "," -%}
+        {%- assign ft_ref = page.subtitle | split: "路加福音 " | last | split: ":" -%}
+        {%- else -%}
+        {%- assign ft_ref = page.subtitle | split: "Luke " | last | split: ":" -%}
+        {%- endif -%}
+        {%- assign ft_ci = ft_ref[0] | minus: 1 -%}
+        {%- if page.lecture == 1 or page.lecture == 41 or page.lecture == 91 -%}
+        {%- if page.zh -%}
+        <div class="ft-booktitle"><p class="bt1">讲义</p><p class="bt2">论</p><p class="bt3">路加福音</p><p class="bt-orn" aria-hidden="true"></p></div>
+        {%- else -%}
+        <div class="ft-booktitle"><p class="bt1">LECTURES</p><p class="bt2">ON</p><p class="bt3">THE GOSPEL ACCORDING TO LUKE.</p><p class="bt-orn" aria-hidden="true"></p></div>
+        {%- endif -%}
+        {%- endif %}
+        {% if page.zh -%}
+        <h2 class="ft-lect">{{ page.title }}</h2>
+        <p class="ft-ref">路加福音第{{ ft_cn[ft_ci] }}章 {{ ft_ref[1] }} 节</p>
+        {%- else -%}
+        <h2 class="ft-lect">{{ page.title | upcase }}.</h2>
+        <p class="ft-ref">LUKE {{ ft_ro[ft_ci] }}. {{ ft_ref[1] | replace: "–", "-" }}.</p>
+        {%- endif %}
+        {% endif %}
+        {{ content }}
+      </div>
+      {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
+
+      {% if page.date %}
+      <div class="ft-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>
+      {% endif %}
+
+      <div class="ft-nav ft-nav-foot">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// 题记经文框（.ft-text）不是脚注、不是链接：给 scripture-popup 的 skip 列表打上 verse-anchor。
+(function () {
+  document.querySelectorAll('.foote-wrap .ft-text').forEach(function (box) {
+    box.classList.add('verse-anchor');
+  });
+})();
+</script>
+
+{%- comment -%}
+  经文引用弹层：只给中文页（模块认的是中文书卷名）。accent/vnum 必须写字面量
+  （Jekyll 3 的 include 参数不接受变量）——与下方 CSS 的 --ft-ink 两处同值，改色要一起改。
+{%- endcomment -%}
+{% if page.zh %}
+{% include scripture-popup.html container_selector=".ft-content" accent="#d14457" vnum="#a13140" slide="down" %}
+{% endif %}
+
+<style>
+.foote-wrap {
+  --ft-ink: #d14457;
+  --ft-ink-dark: #a13140;
+  --ft-rule: #f9e3e3;
+  --ft-paper: #fdf5f4;
+  --ft-body: #2a2a33;
+}
+.foote-wrap .ft-chrome,
+.foote-wrap .ft-nav {
+  font-size: 13px; display: flex; justify-content: space-between; gap: 12px;
+  align-items: center; font-family: Georgia, "Times New Roman", serif;
+}
+.foote-wrap .ft-chrome { margin: 18px 0 22px; }
+.foote-wrap .ft-chrome a,
+.foote-wrap .ft-nav a { color: var(--ft-ink-dark); text-decoration: none; }
+.foote-wrap .ft-chrome a:hover,
+.foote-wrap .ft-nav a:hover { color: var(--ft-ink-dark); text-decoration: underline; }
+.foote-wrap .ft-lang { border: 1px solid var(--ft-rule); border-radius: 4px; padding: 4px 10px; }
+.foote-wrap .ft-lang:hover { background: var(--ft-ink); color: #fff !important; text-decoration: none; }
+.foote-wrap .ft-title {
+  font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: normal;
+  color: var(--ft-ink-dark); text-align: center; margin: 10px 0 4px; line-height: 1.3;
+}
+.foote-wrap .ft-subtitle {
+  text-align: center; font-size: 14px; color: #8a8a99; margin: 0 0 18px;
+  font-family: Georgia, "Times New Roman", serif; font-style: italic;
+}
+.foote-wrap .ft-nav { margin: 14px 0 26px; }
+.foote-wrap .ft-nav-foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--ft-rule); }
+
+/* 正文 */
+.foote-wrap .ft-content {
+  font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 17px; line-height: 1.85; color: var(--ft-body);
+}
+.foote-wrap .ft-content p { margin: 0 0 16px; text-align: justify; }
+.foote-wrap .ft-content a { color: var(--ft-ink-dark); }
+
+/* 部分标题（每部分第一讲前） */
+.foote-wrap .ft-part {
+  text-align: center; margin: 0 0 26px; padding: 10px 0 12px;
+  border-top: 1px solid var(--ft-rule); border-bottom: 1px solid var(--ft-rule);
+  font-family: Georgia, "Times New Roman", serif; color: var(--ft-ink-dark);
+  font-size: 13.5px; letter-spacing: .12em; line-height: 1.6;
+}
+.foote-wrap .ft-part small { display: block; letter-spacing: .04em; color: #8a8a99; font-size: 12.5px; }
+/* 讲题：原书全大写，排小一号、加字距 */
+.foote-wrap .ft-content h2.ft-head {
+  font-family: Georgia, "Times New Roman", serif; font-size: 16px; font-weight: normal;
+  text-align: center; color: var(--ft-ink-dark); margin: 4px 0 22px; line-height: 1.6;
+  letter-spacing: .08em;
+}
+/* 题记经文 */
+.foote-wrap .ft-text {
+  background: var(--ft-paper); border-left: 3px solid var(--ft-ink);
+  padding: 12px 18px; margin: 6px 0 22px; color: #3e3e55; font-size: 16px; line-height: 1.75;
+}
+.foote-wrap .ft-text p { margin: 0; text-align: left; }
+.foote-wrap .ft-text p + p { margin-top: 8px; }
+.foote-wrap .commentary-anchor {
+  display: block; height: 0; line-height: 0; margin: 0; padding: 0;
+  overflow: hidden; visibility: hidden; scroll-margin-top: 80px;
+}
+
+/* 作者脚注：kramdown 的 sup.footnote + div.footnotes */
+.foote-wrap .ft-content sup { line-height: 0; }
+.foote-wrap .ft-content a.footnote { text-decoration: none; padding: 0 1px; font-size: 12px; }
+.foote-wrap .ft-content .footnotes {
+  margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--ft-rule);
+  font-size: 14.5px; line-height: 1.7; color: #44444f;
+}
+.foote-wrap .ft-content .footnotes ol { padding-left: 1.6em; margin: 0; }
+.foote-wrap .ft-content .footnotes li { margin: 0 0 10px; }
+.foote-wrap .ft-content .footnotes p { margin: 0 0 8px; }
+.foote-wrap .ft-content .footnotes a.reversefootnote { text-decoration: none; }
+.foote-wrap .ft-notehead { font-variant: small-caps; letter-spacing: .05em; color: var(--ft-ink-dark); }
+/* 两份录入本都缺的字（经文出处被导出程序吃掉、脚注正文缺失） */
+.foote-wrap .ft-lost { color: #8a8a99; border-bottom: 1px dotted #b8b8c4; cursor: help; font-style: italic; }
+.foote-wrap .ft-edit { color: #8a8a99; font-style: italic; }
+/* 编者补出的经文出处（两份录入本都被吃掉）：方括号 + 另色 */
+.foote-wrap .ft-ed { color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; cursor: help; font-style: normal; }
+
+/* 章目录页、目录页 */
+.foote-wrap .ft-chtoc { list-style: none; padding: 0; margin: 10px 0; }
+.foote-wrap .ft-chtoc li { margin: 0 0 8px; }
+.foote-wrap .ft-chtoc a { display: block; padding: 9px 13px; border: 1px solid var(--ft-rule);
+  border-radius: 4px; background: var(--ft-paper); text-decoration: none; color: #2a2a33; line-height: 1.5; }
+.foote-wrap .ft-chtoc a:hover { border-color: var(--ft-ink); color: var(--ft-ink-dark); }
+.foote-wrap .ft-chtoc .ft-ref { display: block; font-size: 13px; color: #8a8a99; }
+.foote-wrap .ft-content h2.ft-group { font-size: 14px; text-align: left; letter-spacing: .08em;
+  margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--ft-rule);
+  font-family: Georgia, "Times New Roman", serif; font-weight: normal; color: var(--ft-ink-dark); }
+.foote-wrap .ft-contents p { margin: 0 0 10px; text-align: left; padding-left: 2.6em; text-indent: -2.6em; }
+
+/* 扉页（照原书影像手排，foote_raw/luke/manual_pages/title-N.html） */
+.foote-wrap .ft-tp { text-align: center; font-family: "Times New Roman", Georgia, serif; color: #1f1f26;
+  padding: 26px 8px 34px; border: 1px solid var(--ft-rule); background: #fff; max-width: 460px; margin: 0 auto 10px; }
+.foote-wrap .ft-tp-l { line-height: 1.35; margin: 2px 0; }
+.foote-wrap .ft-tp-l.gap { margin-top: 26px; }
+.foote-wrap .ft-tp .s0 { font-size: 23px; font-weight: bold; }
+.foote-wrap .ft-tp .s1 { font-size: 27px; font-weight: bold; }
+.foote-wrap .ft-tp .s2 { font-size: 17px; font-weight: bold; }
+.foote-wrap .ft-tp .s3 { font-size: 15px; }
+.foote-wrap .ft-tp .s4 { font-size: 12.5px; }
+.foote-wrap .ft-tp .s5 { font-size: 9.5px; letter-spacing: .06em; }
+.foote-wrap .ft-tp .ls { letter-spacing: .32em; }
+.foote-wrap .ft-tp .ls1 { letter-spacing: .08em; }
+.foote-wrap .ft-tp-rule { width: 54px; margin: 6px auto; border: 0; border-top: 1px solid #1f1f26; }
+@media (max-width: 767px) { .foote-wrap .ft-tp .s0 { font-size: 18px; } .foote-wrap .ft-tp .s1 { font-size: 22px; } }
+
+/* 经文段节号、续讲小标题、页脚脚注（按原书排在讲末；注号与注条个数相等的讲双向链接，符号照印本 * † ‡ §） */
+.foote-wrap .ft-text sup.ft-vn { font-size: 11px; color: var(--ft-ink-dark); margin: 0 2px 0 1px; }
+.foote-wrap .ft-sub { text-align: center; font-size: 13.5px; letter-spacing: .1em; color: #8a8a99; margin: -10px 0 22px !important; }
+.foote-wrap .ft-content sup.ft-fn { font-size: 11px; color: var(--ft-ink-dark); line-height: 0; }
+.foote-wrap .ft-content sup.ft-fn a, .foote-wrap .ft-notes a.ft-nsym { color: var(--ft-ink); text-decoration: none; padding: 0 1px; }
+.foote-wrap .ft-notes a.ft-nsym { font-weight: 600; }
+.foote-wrap .ft-notes a.ft-nsym:target, .foote-wrap .ft-content sup.ft-fn a:target { background: #fbeef1; border-radius: 2px; }
+.foote-wrap [id^="fn-"], .foote-wrap [id^="fnref-"] { scroll-margin-top: 80px; }
+.foote-wrap .ft-notes { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--ft-rule);
+  font-size: 14.5px; line-height: 1.7; color: #44444f; }
+.foote-wrap .ft-notes p { margin: 0 0 8px; text-align: left; }
+
+.foote-wrap .ft-stamp {
+  margin-top: 32px; font-size: 12px; color: #9c9cb0; text-align: right;
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .03em;
+}
+.foote-wrap :target { background: #fff6cc; transition: background .4s; }
+
+/* 中文页 */
+.foote-wrap.ft-zh .ft-content {
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+}
+.foote-wrap.ft-zh .ft-title { font-family: "Songti SC", STSong, Georgia, serif; }
+.foote-wrap.ft-zh .ft-text { font-family: "Kaiti SC", STKaiti, KaiTi, "Songti SC", serif; }
+
+@media (max-width: 767px) {
+  .foote-wrap .ft-title { font-size: 24px; }
+  .foote-wrap .ft-content { font-size: 16px; line-height: 1.8; }
+  .foote-wrap .ft-contents p { padding-left: 0; text-indent: 0; }
+}
+/* 中文页：音译专名后的原名对照，小一号灰字（publish_foote_zh 的 ORIG_NAME / sect_names 产出） */
+.foote-wrap.ft-zh .ft-orig { font-size: .82em; color: #8a7f84; margin: 0 1px;
+  font-family: Georgia, "Times New Roman", serif; white-space: nowrap; }
+/* ── 英文讲次页（.ft-print）：照第 2 版印本（Edinburgh: John Johnstone，IA lecturesongospe0{3,2,0}footgoog）排 ──
+   ABBYY 600dpi 坐标量的比例（卷一 pp. 7–8、50，卷二 p. 572；看图：卷一扫描第 12、13、33、55 页、卷二第 577 页）：
+   正文行距 79.5px、段首缩进 78px ≈ 1em、版心 1880px ≈ 每行 55 字 → 版心 28.5em；经文段行距 58.5 → 正文的 .74、
+   每行字数是正文的 1.28 倍 → 字号 .82em、行距收紧，悬挂缩进 120px（开引号顶格）；讲题大写约 1.35em、出处 1em、书题三行 1.8 / .58 / 1.35em；续讲小标题小号粗体大写。
+   印本是 solid 排（行距≈字号），屏幕上放到 1.25 免得上下行笔画相碰。正文首词小型大写、首段不缩进；页脚注小号，
+   短注居中（印本同页短注并排一行居中）、无分隔线。书眉页码不排。字体用 Old Standard TT（同为 19 世纪 modern 体，
+   与欧文两书英文页同一套）。 */
+.foote-wrap.ft-print .ft-title, .foote-wrap.ft-print .ft-subtitle { display: none; }
+.foote-wrap.ft-print .ft-content {
+  font-family: "Old Standard TT", Georgia, "Times New Roman", serif;
+  font-size: 19px; line-height: 1.25; color: #1b1a18; max-width: 28.5em; margin: 0 auto;
+}
+.foote-wrap.ft-print .ft-content p { margin: 0; text-indent: 1em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.foote-wrap.ft-print .ft-content p.ft-p1 { text-indent: 0; }
+.foote-wrap.ft-print .ft-content .ft-sc { font-variant: small-caps; letter-spacing: .04em; }
+.foote-wrap.ft-print .ft-content a { color: inherit; }
+.foote-wrap.ft-print .ft-content h2.ft-head { display: none; }
+.foote-wrap.ft-print .ft-booktitle { text-align: center; margin: 1.2em 0 0; }
+.foote-wrap.ft-print .ft-booktitle p { text-indent: 0; text-align: center; margin: 0; line-height: 1.1; }
+.foote-wrap.ft-print .ft-booktitle .bt1 { font-size: 1.8em; letter-spacing: .3em; padding-left: .3em; }
+.foote-wrap.ft-print .ft-booktitle .bt2 { font-size: .58em; letter-spacing: .1em; margin-top: 1.9em; }
+.foote-wrap.ft-print .ft-booktitle .bt3 { font-size: 1.35em; letter-spacing: .05em; margin-top: 1.4em; }
+.foote-wrap.ft-print .ft-booktitle .bt-orn { height: .6em; width: 2.6em; margin: 1.3em auto 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 8'%3E%3Cpath d='M0 4q3.25-4 6.5 0t6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0' fill='none' stroke='%231b1a18' stroke-width='1.3'/%3E%3C/svg%3E") center / contain no-repeat; }
+.foote-wrap.ft-print .ft-content h2.ft-lect {
+  font-family: inherit; font-weight: normal; color: inherit; text-align: center;
+  font-size: 1.35em; letter-spacing: .06em; line-height: 1.2; margin: 1.6em 0 .55em;
+}
+.foote-wrap.ft-print .ft-content p.ft-ref { text-align: center; text-indent: 0; letter-spacing: .05em; margin: 0 0 .35em; }
+.foote-wrap.ft-print .ft-content p.ft-sub {
+  font-size: .66em; font-weight: bold; letter-spacing: .1em; color: inherit; text-indent: 0;
+  text-align: center; margin: .9em 0 1.3em !important;
+}
+.foote-wrap.ft-print .ft-text {
+  background: none; border: 0; color: inherit; padding: 0 0 0 2.4em; margin: 0 0 .65em;
+  font-size: .82em; line-height: 1.15;
+}
+.foote-wrap.ft-print .ft-text p { text-indent: -2.4em; text-align: justify; }
+.foote-wrap.ft-print .ft-text p:first-child::before { content: "\201C\2009"; }
+.foote-wrap.ft-print .ft-text sup.ft-vn {
+  font-size: inherit; vertical-align: baseline; line-height: inherit; color: inherit; margin: 0; top: 0;
+}
+.foote-wrap.ft-print .ft-text sup.ft-vn::after { content: ".\00a0"; }
+.foote-wrap.ft-print .ft-content sup.ft-fn { font-size: .62em; color: inherit; }
+.foote-wrap.ft-print .ft-content sup.ft-fn a, .foote-wrap.ft-print .ft-notes a.ft-nsym { color: inherit; font-weight: normal; }
+.foote-wrap.ft-print .ft-notes {
+  border-top: 0; margin-top: 1.6em; padding-top: 0; font-size: .74em; line-height: 1.25; color: inherit;
+}
+.foote-wrap.ft-print .ft-notes p { margin: 0; text-indent: 1em; text-align: justify; }
+.foote-wrap.ft-print .ft-notes p.ft-short { text-align: center; text-indent: 0; }
+.foote-wrap.ft-print .ft-stamp { max-width: 541px; margin-left: auto; margin-right: auto; }
+/* 序言页：标题（印本为窄体大写，约正文 1.15 倍）下一道波纹饰线，空较大；署名靠右大写；日期行左缩、地名小型大写、月份斜体 */
+.foote-wrap.ft-print .ft-content h2.ft-pref { font-size: 1.15em; letter-spacing: .04em; margin: 1.4em 0 0; }
+.foote-wrap.ft-print .ft-content p.ft-pref-orn { height: .6em; width: 6em; margin: 1.6em auto 2.4em; text-indent: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 8'%3E%3Cpath d='M0 4q3.25-4 6.5 0t6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0 6.5 0' fill='none' stroke='%231b1a18' stroke-width='1.3'/%3E%3C/svg%3E") center / contain repeat-x; }
+.foote-wrap.ft-print .ft-content p.ft-sig { text-align: right; text-indent: 0; letter-spacing: .04em; margin-top: .9em; }
+.foote-wrap.ft-print .ft-content p.ft-date { text-indent: 1em; text-align: left; margin-top: 1.4em; }
+.foote-wrap.ft-print .ft-content p.ft-date .ft-sc { font-variant: small-caps; letter-spacing: .04em; }
+.foote-wrap.ft-print.ft-zh .ft-content p.ft-sig { letter-spacing: .2em; }
+/* 中文讲次页：字号、行距、版心、缩进、经文悬挂、讲题全照英文页；汉字用格林希尔中文页那套 GH Han
+   （正体朱雀仿宋、斜体文鼎楷体）+ 霞鹜新致宋补字，拉丁字母仍是 Old Standard TT。首段不缩进（无小型大写）。 */
+.foote-wrap.ft-print.ft-zh .ft-content:not(.cmp-calvin) {
+  font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.foote-wrap.ft-print.ft-zh .ft-text { font-family: inherit; }
+.foote-wrap.ft-print.ft-zh .ft-content h2.ft-lect { letter-spacing: .3em; padding-left: .3em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt1 { letter-spacing: .6em; padding-left: .6em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt2 { font-size: .8em; }
+.foote-wrap.ft-print.ft-zh .ft-booktitle .bt3 { letter-spacing: .3em; padding-left: .3em; }
+.foote-wrap.ft-print.ft-zh .ft-orig { font-family: inherit; }
+.foote-wrap.ft-print.ft-zh .ft-text sup.ft-vn::after { content: "\00a0"; }
+@media (max-width: 767px) {
+  .foote-wrap.ft-print .ft-content { font-size: 17px; line-height: 1.3; }
+  .foote-wrap.ft-print .ft-booktitle .bt3 { font-size: 1.1em; }
+}
+</style>
+{% if ft_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<script>
+// 印本：讲首正文首段不缩进、首词小型大写；短注居中
+(function () {
+  var h = document.querySelector('.foote-wrap.ft-print .ft-lect');   // 对比抽屉外面还套一层 .ft-content，取讲题所在那层
+  if (!h) return;
+  var c = h.parentNode;
+  var p = Array.prototype.find.call(c.children, function (e) {
+    return e.tagName === 'P' && !/\bft-(ref|sub|pref-orn)\b/.test(e.className) && e.textContent.trim();
+  });
+  if (p) {
+    p.classList.add('ft-p1');
+    if (document.querySelector('.foote-wrap.ft-zh')) p = null;   // 中文页：首段不缩进即可，不做小型大写
+  }
+  if (p) {
+    var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t;
+    while ((t = w.nextNode()) && !/[A-Za-z]/.test(t.nodeValue)) {}
+    var m = t && t.nodeValue.match(/^([^A-Za-z]*)([A-Za-z][A-Za-z'’]*)/);
+    if (m) {
+      var rest = t.splitText(m[1].length);
+      rest.splitText(m[2].length);
+      var sp = document.createElement('span');
+      sp.className = 'ft-sc';
+      rest.parentNode.replaceChild(sp, rest);
+      sp.appendChild(rest);
+    }
+  }
+  c.querySelectorAll('.ft-notes p').forEach(function (n) {
+    if (n.textContent.trim().length < 60) n.classList.add('ft-short');
+  });
+})();
+</script>
+{% endif %}

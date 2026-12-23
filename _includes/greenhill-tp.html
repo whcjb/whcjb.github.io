@@ -1,0 +1,92 @@
+{%- comment -%}
+  格林希尔五卷书名页（.gh-tp）的样式与撑宽脚本，章节页（volN-title）与书卷首页共用。
+  外层须是 .greenhill-wrap；印本版式另加 .gh-print.gh-tpage.gh-vN.gh-f-volN-title（中文另加 .gh-zh）。调用 greenhillFitTp(root)。
+{%- endcomment -%}
+<style>
+/* 扉页手排样式（greenhill_raw/ezekiel/manual_pages/，有才用） */
+.greenhill-wrap .gh-tp { max-width: 540px; margin: 10px auto 30px; padding: 24px 28px 20px;
+  border: 1px solid #2a2a2a; outline: 1px solid #2a2a2a; outline-offset: 4px;
+  text-align: center; font-family: Georgia, "Times New Roman", serif; color: #1f1f1f; line-height: 1.2; }
+.greenhill-wrap .gh-tp-l { margin: 0 0 6px; text-align: center !important; text-indent: 0 !important; }
+.greenhill-wrap .gh-tp .s00 { font-size: 58px; letter-spacing: .16em; line-height: 1.05; }
+.greenhill-wrap .gh-tp .s0 { font-size: 46px; font-weight: bold; letter-spacing: .01em; line-height: 1.05; }
+.greenhill-wrap .gh-tp .s1 { font-size: 26px; }
+.greenhill-wrap .gh-tp .s2 { font-size: 20px; }
+.greenhill-wrap .gh-tp .s3 { font-size: 17px; }
+.greenhill-wrap .gh-tp .s4 { font-size: 15px; }
+.greenhill-wrap .gh-tp .s5 { font-size: 13px; line-height: 1.4; }
+.greenhill-wrap .gh-tp .it { font-style: italic; }
+.greenhill-wrap .gh-tp .ls { letter-spacing: .22em; }
+.greenhill-wrap .gh-tp sup { font-size: .45em; vertical-align: .95em; }
+.greenhill-wrap .gh-tp-rule { border: 0; border-top: 1px solid #2a2a2a; margin: 10px 0; }
+.greenhill-wrap .gh-tp-motto { font-size: 12.5px; line-height: 1.45; margin: 2px 0; }
+.greenhill-wrap .gh-tp-motto p { margin: 0 0 3px !important; text-align: justify !important; text-indent: 1.4em !important; }
+.greenhill-wrap .gh-tp-motto.c p { text-align: center !important; text-indent: 0 !important; }
+.greenhill-wrap .gh-tp-note { font-size: 12px; color: #8a8a8a; margin: 14px 0 0 !important; text-align: center !important;
+  text-indent: 0 !important; font-family: "Songti SC", STSong, serif; }
+@media (max-width: 600px) {
+  .greenhill-wrap .gh-tp { padding: 16px 10px 14px; }
+  .greenhill-wrap .gh-tp .s00 { font-size: 34px; letter-spacing: .1em; }
+  .greenhill-wrap .gh-tp .s0 { font-size: 28px; }
+  .greenhill-wrap .gh-tp .s1 { font-size: 20px; }
+  .greenhill-wrap .gh-tp .s2 { font-size: 17px; }
+  .greenhill-wrap .gh-tp-motto p { text-align: left !important; }
+}
+/* —— 书名页（.gh-tpage，2026-12-09 照胶片）：印本字体；外框粗细双线（第四卷单线、框内顶上一线）；
+   字号按原书比例（以小号说明行为 1）；EXPOSITION / EZEKIEL 两行由 JS 撑满框宽（中文字少，改用字距撑满）；
+   第三、四卷题辞经文左齐悬挂。 */
+.greenhill-wrap.gh-print.gh-tpage .gh-tp { font-family: inherit; color: #1b1a17; line-height: 1.12; max-width: 600px;
+  border: 1px solid #1b1a17; outline: 2.5px solid #1b1a17; outline-offset: 5px; padding: 18px 18px 16px; margin: 16px auto 34px; }
+.greenhill-wrap.gh-print.gh-tpage.gh-v4 .gh-tp { border: 0; outline: 1.5px solid #1b1a17; outline-offset: 0; padding-top: 22px;
+  background: linear-gradient(#1b1a17, #1b1a17) 14px 10px / calc(100% - 28px) 1px no-repeat; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp b { font-weight: normal; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp-l { margin: 0 0 .22em; white-space: normal; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s00, .greenhill-wrap.gh-print.gh-tpage .gh-tp .s0 { font-size: 3.2em; font-weight: normal; letter-spacing: .04em; line-height: 1; white-space: nowrap; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s1 { font-size: 2.2em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s2 { font-size: 1.8em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s3 { font-size: 1.6em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s4 { font-size: min(1.3em, 4.6vw); }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .s5 { font-size: 1em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp .ls { letter-spacing: .2em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp-motto { font-size: min(1.15em, 4.2vw); line-height: 1.25; }
+/* 中文：汉字本身宽，原字号已近排满，不随英文放大；长行在顿号处断（word-break: keep-all 不拆数字词） */
+.greenhill-wrap.gh-print.gh-tpage.gh-zh .gh-tp .s1 { font-size: 1.5em; }
+.greenhill-wrap.gh-print.gh-tpage.gh-zh .gh-tp .s2 { font-size: 1.3em; }
+.greenhill-wrap.gh-print.gh-tpage.gh-zh .gh-tp .s3 { font-size: 1.1em; }
+.greenhill-wrap.gh-print.gh-tpage.gh-zh .gh-tp .s4 { font-size: 1em; }
+.greenhill-wrap.gh-print.gh-tpage.gh-zh .gh-tp-motto { font-size: .95em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp-rule { border-top: 1.2px solid #1b1a17; margin: .45em -4px; }
+.greenhill-wrap.gh-print.gh-tpage.gh-f-vol3-title .gh-tp-motto.c p,
+.greenhill-wrap.gh-print.gh-tpage.gh-f-vol4-title .gh-tp-motto.c p { text-align: justify !important; padding-left: 1.2em; text-indent: -1.2em !important; }
+.greenhill-wrap.gh-print.gh-tpage.gh-f-vol5-title .gh-tp-motto p { padding-left: 1.5em; }
+.greenhill-wrap.gh-print.gh-tpage .gh-tp-note { font-family: Georgia, serif; font-size: 12px; }
+</style>
+<script>
+function greenhillFitTp(root) {
+  var fitTp = function () {
+    var big = [].filter.call(root.querySelectorAll('.gh-tp .s1, .gh-tp .s2'), function (l) { return /^USEFUL OBSERVATIONS$/.test(l.textContent.trim()); });
+    // s1–s3 行照原书断行（只在 <br> 处断）：不自动折行，放不下就整行等比缩小
+    root.querySelectorAll('.gh-tp .s1, .gh-tp .s2, .gh-tp .s3').forEach(function (l) {
+      l.style.fontSize = ''; l.style.whiteSpace = 'nowrap';
+      var box = l.parentElement.clientWidth - 36, fs = parseFloat(getComputedStyle(l).fontSize);
+      l.style.display = 'inline-block'; var w = l.getBoundingClientRect().width; l.style.display = '';   // 收缩到内容量整行宽
+      if (box && w > box * .97) l.style.fontSize = (fs * box / w * .95) + 'px';   // 斜体字母出头，留 5%
+    });
+    [].concat([].slice.call(root.querySelectorAll('.gh-tp .s0, .gh-tp .s00')), big).forEach(function (l) {
+      l.style.fontSize = ''; l.style.letterSpacing = '';
+      var tw = function () { var r = document.createRange(); r.selectNodeContents(l); return r.getBoundingClientRect().width; };
+      var box = l.parentElement.clientWidth - 36, w = tw(), fs = parseFloat(getComputedStyle(l).fontSize);
+      if (!box || !w) return;
+      var zh = root.classList.contains('gh-zh');
+      var nfs = Math.min(fs * box / w * .98, zh ? fs * 1.1 : fs * 2.2);
+      l.style.fontSize = nfs + 'px';
+      if (zh) {
+        var n = l.textContent.trim().length, w2 = tw();
+        if (n > 1 && w2 < box) l.style.letterSpacing = Math.min((box - w2) / n, nfs * .9) + 'px';
+      }
+    });
+  };
+  fitTp(); window.addEventListener('resize', fitTp);
+  if (document.fonts) document.fonts.ready.then(fitTp);
+}
+</script>

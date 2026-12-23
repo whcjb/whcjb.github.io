@@ -1,0 +1,263 @@
+---
+layout: default
+---
+{%- comment -%}
+  约翰斯通《腓立比书讲疏》(1875) 章节页。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩），共用会让改一处
+  连带动到别人。
+
+  配色取钴蓝 #106ab2 —— 与「历代解经」已登记的十色加站点 Hux 蓝相比，
+  最小 ΔE 26.8（最近的是达拉谟紫 #674c8e），次近 27.9（贺智靛蓝 #1f3a5f），
+  与站上先例同档（曼顿 27.3 / 亚历山大 26.9 / 达文南特 29.0）。
+  同批算过的 #4f6d8a(22.2) / #1a5f9e(21.4) / #24608f(17.2) 都离贺智靛蓝
+  太近，弃用。深浅两端 #0d5690 / #4f93cf，与首页资源卡一致按 135° 渐变。
+
+  本书版式与其他各卷的不同之处：
+  - **不是逐节注释，是讲章**。30 篇讲章各自对应一段经文，没有节号，
+    所以这里没有 verse-nav，也没有接「历代解经」的逐节对照。
+  - 每篇开头有一段被讲解的经文（题记），渲染为 `.jh-epigraph`。
+  - 书末「希腊文注」四章才是逐节的，节号形如 `Ver. 1.`，
+    渲染为 `.jh-vref`。
+  - 希腊文是 Unicode，用衬线体直接排；原书用的 Porson 体字形本身是斜的，
+    **不要**再加 italic（那是字体不是强调，见 johnstone_common._drop_greek）。
+{%- endcomment -%}
+
+<div class="container johnstone-wrap{% if page.zh %} jh-zh{% endif %}{% if page.book_id == 'philippians' %} jh-print{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <div class="jh-chrome">
+        <a href="{{ site.baseurl }}/johnstone/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
+        {%- comment -%} 首页（/johnstone/philippians/）是中文目录，英文目录在 /en/。中文章节页
+          不放英文入口（英文版只从首页进，用户 2026-10-16 定）；英文页有对应中文版才出 zh_url。{%- endcomment -%}
+        {% if page.zh %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
+        {% else %}{% if page.zh_url %}<a class="jh-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+
+      <h1 class="jh-title">{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="jh-subtitle">{{ page.subtitle }}</p>{% endif %}
+
+      <div class="jh-nav">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+      <div class="jh-content">
+        {{ content }}
+      </div>
+
+      {% if page.date %}
+      <div class="jh-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>
+      {% endif %}
+
+      <div class="jh-nav jh-nav-foot">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+{%- comment -%}
+  经文引用弹层：**只给中文页**——模块认的是中文书卷名（腓立比书 2:5），英文页的
+  `Rom. viii. 28` 挂了也匹配不上。accent/vnum 必须写字面量（Jekyll 3 的 include
+  参数不接受变量），取本书的钴蓝两端。
+{%- endcomment -%}
+{% if page.zh %}
+<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
+{% include scripture-popup.html container_selector=".jh-content" accent="#106ab2" vnum="#0d5690" slide="down" %}
+{% endif %}
+
+{%- comment -%} 中英页照 1875 印本版式，见 _includes/johnstone-print.html（放在本 layout 的 <style> 之后才压得住） {%- endcomment -%}
+<style>
+.johnstone-wrap {
+  --jh-ink: #106ab2;
+  --jh-ink-dark: #0d5690;
+  --jh-rule: #d4dde6;
+  --jh-paper: #fbfcfd;
+  --jh-body: #2d3238;
+}
+.johnstone-wrap .jh-chrome,
+.johnstone-wrap .jh-nav {
+  font-size: 13px; display: flex; justify-content: space-between;
+  align-items: center; font-family: Georgia, "Times New Roman", serif;
+}
+.johnstone-wrap .jh-chrome { margin: 18px 0 22px; }
+.johnstone-wrap .jh-chrome a,
+.johnstone-wrap .jh-nav a { color: var(--jh-ink); text-decoration: none; }
+.johnstone-wrap .jh-chrome a:hover,
+.johnstone-wrap .jh-nav a:hover { color: var(--jh-ink-dark); text-decoration: underline; }
+.johnstone-wrap .jh-lang {
+  border: 1px solid var(--jh-rule); border-radius: 4px; padding: 4px 10px;
+}
+.johnstone-wrap .jh-lang:hover {
+  background: var(--jh-ink); color: var(--jh-paper) !important; text-decoration: none;
+}
+.johnstone-wrap .jh-title {
+  font-family: Georgia, "Times New Roman", serif; font-size: 30px;
+  font-weight: normal; color: var(--jh-ink-dark); text-align: center;
+  margin: 10px 0 4px; line-height: 1.3;
+}
+.johnstone-wrap .jh-subtitle {
+  text-align: center; font-size: 14px; color: #8b949c; margin: 0 0 6px;
+  font-family: Georgia, "Times New Roman", serif; font-style: italic;
+}
+.johnstone-wrap .jh-nav { margin: 14px 0 26px; }
+.johnstone-wrap .jh-nav-foot {
+  margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--jh-rule);
+}
+
+/* 正文。衬线体一路到底 —— 希腊文也走同一族，原书就是一套字排下来的。 */
+.johnstone-wrap .jh-content {
+  font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 17px; line-height: 1.85; color: var(--jh-body);
+}
+.johnstone-wrap .jh-content p { margin: 0 0 16px; text-align: justify; }
+.johnstone-wrap .jh-content em { font-style: italic; }
+.johnstone-wrap .jh-content a { color: var(--jh-ink); }
+
+/* 讲章开头被讲解的那段经文。不是引文块，是题记 —— 原书排在讲题下、
+   正文上，字号小一号，整段缩进。 */
+.johnstone-wrap .jh-epigraph {
+  background: var(--jh-paper);
+  border-left: 3px solid var(--jh-ink);
+  padding: 14px 18px; margin: 0 0 26px; font-size: 15.5px;
+  line-height: 1.7; color: #46525c;
+}
+.johnstone-wrap .jh-epigraph p { margin: 0; text-align: left; }
+.johnstone-wrap .jh-epigraph .jh-ref {
+  display: block; margin-top: 8px; font-size: 13px; letter-spacing: .04em;
+  color: var(--jh-ink); text-align: right; font-variant: small-caps;
+}
+
+/* 发布时间戳。**这一条曾经漏掉**，于是它掉回站点默认的无衬线体，
+   在一整页衬线正文里格外扎眼（用户指出）。 */
+.johnstone-wrap .jh-stamp {
+  margin-top: 32px; font-size: 12px; color: #9aa4ad; text-align: right;
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .03em;
+}
+
+/* 书名页与题献：原书居中排，每行一段。行距收紧，不然一行一段会散开。 */
+.johnstone-wrap .jh-titlepage {
+  text-align: center; margin: 0 0 34px; padding-bottom: 24px;
+  border-bottom: 1px solid var(--jh-rule);
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .04em;
+}
+.johnstone-wrap .jh-titlepage p {
+  margin: 0 0 9px; text-align: center; font-size: 15px; color: #4a5560;
+}
+.johnstone-wrap .jh-titlepage p:first-child {
+  font-size: 23px; letter-spacing: .14em; color: var(--jh-ink-dark);
+  margin-bottom: 14px;
+}
+.johnstone-wrap .jh-titlepage em { color: #6b7681; }
+
+/* 引用的诗。原书排成缩进的一行一句，我们按段出文字会并成一条流水句，
+   行由 ABBYY 的行坐标切回来（extract_johnstone.verse_pars）。 */
+.johnstone-wrap .jh-verse {
+  display: block; text-align: center; margin: 14px 0;
+  font-size: .95em; line-height: 1.6; color: #46525c;
+}
+.johnstone-wrap .jh-notes .jh-verse {
+  margin: 8px 0; text-indent: 0; font-size: 1em;
+}
+
+/* 下沉首字。原书每篇开头那个字母压着下面两行，其余字母仍是大写。 */
+.johnstone-wrap .jh-dropcap {
+  float: left; font-family: Georgia, "Times New Roman", serif;
+  font-size: 3.15em; line-height: .84; margin: 3px 7px 0 0;
+  color: var(--jh-ink-dark);
+}
+
+/* 脚注号。原书印成上标 ¹，OCR 落成正文里一个裸数字（用户问「这里的 1
+   是干啥的」）。 */
+.johnstone-wrap .jh-fn {
+  color: var(--jh-ink); font-size: .68em; vertical-align: super;
+  line-height: 0; margin-left: 1px; font-weight: bold;
+}
+
+/* 脚注。原书印在**页脚**，按页序读出来就落在该页正文之后 —— 而那段正文
+   往往还要接到下一页去，于是脚注横插在一句话中间（用户截图指出）。
+   抽出来排到本篇末尾，字号小一号，上面一道横线隔开。 */
+.johnstone-wrap .jh-notes {
+  margin: 40px 0 0; padding-top: 14px;
+  border-top: 1px solid var(--jh-rule);
+  font-size: 14.5px; line-height: 1.75; color: #5d6771;
+}
+.johnstone-wrap .jh-notes p { margin: 0 0 11px; text-align: justify; }
+.johnstone-wrap .jh-notes p:last-child { margin-bottom: 0; }
+/* 脚注号挂在左侧。**不能用负缩进**（`padding-left:22px; text-indent:-22px`）
+   ——负缩进把首行整体左移，窄屏上容器几乎没有外边距可以接住，号码就被推
+   到视口外裁掉了，手机上一个都看不见（用户反馈）。改成绝对定位：号码待在
+   padding 之内，不依赖容器外边距。 */
+.johnstone-wrap .jh-notes .jh-note {
+  position: relative; padding-left: 24px; text-indent: 0;
+}
+.johnstone-wrap .jh-back {
+  position: absolute; left: 0; top: .12em;
+  color: var(--jh-ink); font-size: 11.5px; font-weight: bold;
+  text-decoration: none; line-height: 1.6;
+}
+.johnstone-wrap a.jh-back:hover { text-decoration: underline; }
+.johnstone-wrap .jh-fn a { color: inherit; text-decoration: none; }
+.johnstone-wrap .jh-fn a:hover { text-decoration: underline; }
+.johnstone-wrap :target { background: #fff6cc; transition: background .4s; }
+.johnstone-wrap .jh-notes::before {
+  content: "NOTES"; display: block; margin-bottom: 10px;
+  font-size: 11.5px; letter-spacing: .14em; color: var(--jh-ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* 书末「希腊文注」的节号：`Ver. 1.` */
+.johnstone-wrap .jh-vref {
+  font-weight: bold; color: var(--jh-ink-dark);
+}
+
+/* 修订译文那一节：原书排成双栏带边码的圣经体例，这里只保留分段。 */
+.johnstone-wrap .jh-content .jh-verse-no {
+  color: var(--jh-ink); font-size: 12px; vertical-align: super;
+  margin-right: 3px; font-weight: bold;
+}
+
+/* 中文页：正文宋体为主（英文页的 Georgia 排中文会落到系统默认字）；
+   脚注区标题换成「注」。希腊文、拉丁文仍走衬线体。 */
+.johnstone-wrap.jh-zh .jh-content {
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC",
+               Georgia, serif;
+  text-align: justify;
+  line-height: 1.65;
+}
+/* 中文不像英文那样需要大行距透气，沿用英文的 1.85 + 16px 段距显得稀疏 */
+.johnstone-wrap.jh-zh .jh-content p { margin-bottom: 10px; }
+.johnstone-wrap.jh-zh .jh-notes { line-height: 1.6; }
+.johnstone-wrap.jh-zh .jh-notes p { margin-bottom: 7px; }
+.johnstone-wrap.jh-zh .jh-title { font-family: "Songti SC", STSong, Georgia, serif; }
+/* 音译专名后的原名对照「布鲁图[Brutus]」：小一号、灰字，不抢正文 */
+.johnstone-wrap.jh-zh .jh-orig {
+  font-size: .82em; color: #8b949c; margin: 0 1px;
+  font-family: Georgia, "Times New Roman", serif; white-space: nowrap;
+}
+/* 引文（经文、诗歌、他人原话）：楷体，字号颜色不变；引文里作者强调的词「楷中用宋」 */
+.johnstone-wrap.jh-zh .jh-q { font-family: "LXGW WenKai", "Kaiti SC", STKaiti, KaiTi, serif; }
+.johnstone-wrap.jh-zh .jh-q em.jh-emph {
+  font-style: normal;
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+}
+/* 带中文说明的原词括注、经文出处括注较长，允许折行 */
+.johnstone-wrap.jh-zh .jh-orig-wrap { white-space: normal; }
+.johnstone-wrap.jh-zh .jh-notes::before { content: "注"; letter-spacing: .3em; }
+.johnstone-wrap.jh-zh .jh-epigraph .jh-ref { font-variant: normal; }
+
+@media (max-width: 767px) {
+  .johnstone-wrap .jh-title { font-size: 24px; }
+  .johnstone-wrap .jh-content { font-size: 16px; line-height: 1.8; }
+  .johnstone-wrap.jh-zh .jh-content { line-height: 1.6; }
+}
+</style>
+{% if page.book_id == 'philippians' %}{% include johnstone-print.html %}{% endif %}

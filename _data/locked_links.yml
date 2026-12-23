@@ -1,0 +1,30 @@
+# 凭访问码阅读的书卷卡片（可提交）。页面是 scripts/murray_lock.py 出的加密壳页，访问码不在仓库里。
+# 慕理罗马书：版权期内（Eerdmans 1959/1965），2026-12-15 用户定加访问码上站
+romans:
+  - {name: "慕理", en: "John Murray", path: "/murray-lock/romans/zh/", title_cn: "罗马书注释", title_en: "The Epistle to the Romans (NICNT)", c0: "#34495e", c1: "#4f6d8a"}
+# 杨以赛亚书三卷：版权期内（Eerdmans 1965–1972），2026-12-16 用户定照慕理加访问码上站（共用一个码）；12-21 中译完成后入口改指中文首页
+isaiah:
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/isaiah/zh/", title_cn: "以赛亚书注释（三卷）", title_en: "The Book of Isaiah (NICOT)", c0: "#4a3d28", c1: "#6b5a3e"}
+# 罗伯森《诗篇的脉络》：版权期内（P&R 2015），2026-12-16 用户定加访问码上站（共用一个码）
+psalms:
+  - {name: "罗伯森", en: "O. Palmer Robertson", path: "/robertson-lock/psalms/zh/", title_cn: "诗篇的脉络", title_en: "The Flow of the Psalms", c0: "#2f4a5a", c1: "#4d6b7d"}
+# 亨德里克森马太福音注释：版权期内（Baker 1973），2026-12-17 用户定加访问码上站（共用一个码）；入口指中文首页
+matthew:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/matthew/zh/", title_cn: "马太福音注释", title_en: "Exposition of the Gospel According to Matthew (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 杨但以理书注释：版权期内（Eerdmans 1949），2026-12-19 用户定照以赛亚书加访问码上站（共用一个码）；12-22 中译完成后入口改指中文首页
+daniel:
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/daniel/zh/", title_cn: "但以理书注释", title_en: "The Prophecy of Daniel", c0: "#4a3d28", c1: "#6b5a3e"}
+# 杜吉德《以西结书》：版权期内（NIVAC, Zondervan 1999），2026-12-19 用户定加访问码上站（共用一个码）；线上以西结书改走选择页（格林希尔 / 杜吉德）
+ezekiel:
+  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/ezekiel/", title_cn: "以西结书（英文）", title_en: "Ezekiel (NIV Application Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
+# 杨创世记三本：版权期内（Banner of Truth 1966 / 1976、P&R 1964），2026-12-22 用户定照但以理书加访问码上站（共用一个码）；线上创世记走选择页
+genesis:
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/genesis3/", title_cn: "创世记第三章（英文）", title_en: "Genesis 3: A Devotional & Expository Study", c0: "#4a3d28", c1: "#6b5a3e"}
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/beginning/", title_cn: "太初：创世记一至三章与圣经的权威（英文）", title_en: "In the Beginning: Genesis Chapters 1 to 3 and the Authority of Scripture", c0: "#4a3d28", c1: "#6b5a3e"}
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/studies/", title_cn: "创世记第一章研究（英文）", title_en: "Studies in Genesis One", c0: "#4a3d28", c1: "#6b5a3e"}
+# 亨德里克森约翰福音注释两卷：版权期内（Baker 1953/1954），2026-12-22 用户定照马太福音加访问码上站（共用一个码）；线上约翰福音走选择页
+john:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/john/", title_cn: "约翰福音注释（两卷，英文）", title_en: "Exposition of the Gospel According to John (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 斯通豪斯《路加对基督的见证》：版权书（Eerdmans 1951），2026-12-23 用户定加访问码上站（共用一个码）；入口指中文首页；线上路加福音走选择页
+luke:
+  - {name: "斯通豪斯", en: "Ned B. Stonehouse", path: "/stonehouse-lock/luke/zh/", title_cn: "路加对基督的见证", title_en: "The Witness of Luke to Christ", c0: "#2f4a5a", c1: "#4d6b7d"}

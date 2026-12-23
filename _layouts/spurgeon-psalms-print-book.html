@@ -1,0 +1,148 @@
+---
+layout: default
+---
+{%- comment -%}
+  司布真《大卫的宝库》书卷首页（中英）。2026-12-22 起照伦敦印本：每卷 = 该卷书名页 + 双栏目录。
+  书名页是 SVG，各行位置、字高、行宽按印本影像量得（scripts/spurgeon_index_print.py 的 TP 表，发布脚本 --index-only 重出）；
+  目录原书没有，仿原书「作者索引」双栏体例（栏间竖线、点线、页码为伦敦本起页）。
+  七卷做成标签页（用户 2026-12-03）：标签栏由页尾脚本按 .td-vol 生成，HTML 不变；没有脚本时七卷照旧全部列出。
+{%- endcomment -%}
+
+<div class="container spurgeonps-wrap spurgeonps-book{% if page.zh %} td-zh{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <h1 class="sr-only">{{ page.book_name }}</h1>
+      <div class="td-booklang">
+        {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
+        {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+
+      {{ content }}
+
+    </div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&family=UnifrakturMaguntia&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.spurgeonps-book { --td-ink: #4a3b22; --td-ink-dark: #3a3018; --td-print: #1b1a17; --td-line: #cfc6b2;
+  --td-face: "Old Standard TT", "Times New Roman", serif; }
+.spurgeonps-book.td-zh { --td-face: "Old Standard TT", "GH Han", "Songti SC", STSong, serif; }
+.spurgeonps-book .td-booklang { text-align: right; margin: 0 0 10px; font-size: 13px; font-family: Georgia, "Times New Roman", serif; }
+.spurgeonps-book .td-booklang a { color: var(--td-ink); border: 1px solid var(--td-line); border-radius: 4px; padding: 4px 10px; text-decoration: none; }
+.spurgeonps-book .td-booklang a:hover { background: var(--td-ink); color: #fff; }
+
+/* 卷次标签 */
+.spurgeonps-book .td-tabs { display: flex; margin: 0 0 34px; border-bottom: 1px solid var(--td-line); font-family: var(--td-face); }
+.spurgeonps-book .td-tab { flex: 1 1 0; min-width: 0; appearance: none; background: none; border: 0; border-bottom: 2px solid transparent;
+  margin-bottom: -1px; padding: 6px 2px 5px; color: #7d7462; line-height: 1.25; cursor: pointer; text-align: center; }
+.spurgeonps-book .td-tab b { display: block; font-weight: normal; font-size: 16px; white-space: nowrap; }
+.spurgeonps-book .td-tab small { display: block; font-size: 12px; }
+.spurgeonps-book .td-tab:hover { color: var(--td-print); }
+.spurgeonps-book .td-tab[aria-selected="true"] { color: var(--td-print); border-bottom-color: var(--td-print); }
+.spurgeonps-book .td-tab:focus-visible { outline: 2px solid var(--td-ink); outline-offset: -2px; }
+.spurgeonps-book .td-tabbed .td-vol { display: none; }
+.spurgeonps-book .td-tabbed .td-vol.is-active { display: block; }
+.spurgeonps-book .td-tabbed .td-vol-no, .spurgeonps-book .td-tabbed .td-vol-range { display: none; }
+.spurgeonps-book .td-vol-no { font-size: 16px; font-weight: normal; }
+
+/* 书名页 */
+.spurgeonps-book .td-tpage { display: block; width: 100%; max-width: 580px; height: auto; margin: 0 auto 56px; overflow: visible;
+  font-family: var(--td-face); fill: var(--td-print); }
+.spurgeonps-book .td-tpage text { word-spacing: .28em; }
+.spurgeonps-book .td-tpage .tp-title { word-spacing: .3em; }
+.spurgeonps-book .td-tpage .tp-pub { word-spacing: .12em; }
+.spurgeonps-book .td-tpage .tp-author { word-spacing: .35em; }
+.spurgeonps-book .td-tpage .tp-ital, .spurgeonps-book .td-tpage .tp-rights { font-style: italic; }
+.spurgeonps-book .td-tpage .tp-black { font-family: "UnifrakturMaguntia", "Old English Text MT", var(--td-face); }
+.spurgeonps-book .td-tpage .tp-year { font-variant-numeric: oldstyle-nums; }
+.spurgeonps-book .td-tpage .s { font-size: .76em; }
+.td-zh .td-tpage text { text-anchor: middle; word-spacing: 0; }
+.td-zh .td-tpage .tp-title { letter-spacing: .12em; }
+.td-zh .td-tpage .tp-author { letter-spacing: .4em; }
+.td-zh .td-tpage .tp-house, .td-zh .td-tpage .tp-black { letter-spacing: .2em; }
+.td-zh .td-tpage .tp-black { font-family: var(--td-face); }
+
+/* 目录：仿印本作者索引，双栏、栏间竖线、点线引到页码 */
+.spurgeonps-book .td-toc { list-style: none; margin: 0 auto; padding: 0; max-width: 640px; columns: 2; column-gap: 2.6em;
+  column-rule: 1px solid var(--td-line); font-family: var(--td-face); font-size: 16.5px; line-height: 1.55; }
+.spurgeonps-book .td-toc li { margin: 0; break-inside: avoid; }
+.spurgeonps-book .td-toc li.td-g { margin-top: .8em; }
+.spurgeonps-book .td-toc li.td-s { padding-left: 1.4em; font-size: .93em; }
+.spurgeonps-book .td-toc a { display: flex; align-items: baseline; color: var(--td-print); text-decoration: none; }
+.spurgeonps-book .td-toc a:hover { color: #8a5a14; }
+.spurgeonps-book .td-toc a.td-en-only { color: #8d8676; }
+.spurgeonps-book .td-toc span { white-space: nowrap; }
+.spurgeonps-book .td-toc small { font-size: .78em; letter-spacing: .03em; }
+.spurgeonps-book .td-toc i { flex: 1; min-width: 1em; margin: 0 .4em; border-bottom: 1.5px dotted currentColor; opacity: .55; transform: translateY(-.22em); }
+.spurgeonps-book .td-toc b { font-weight: normal; font-variant-numeric: lining-nums; }
+.spurgeonps-book .td-he { display: inline-block; width: 1.5em; unicode-bidi: isolate; font-family: "SBL Hebrew", "Times New Roman", serif; }
+
+.spurgeonps-book .td-note { font-family: var(--td-face); font-size: 14px; line-height: 1.6; color: #6d6860;
+  margin: 60px auto 0; padding-top: 16px; border-top: 1px solid var(--td-line); max-width: 640px; }
+.spurgeonps-book .td-note p { margin: 0 0 12px; }
+.spurgeonps-book .td-note b { color: var(--td-ink-dark); }
+.spurgeonps-book .td-note a { color: var(--td-ink); border-bottom: 1px dotted var(--td-ink); text-decoration: none; }
+.spurgeonps-book .td-note-zh { font-family: "Old Standard TT", "Songti SC", STSong, serif; }
+@media (max-width: 767px) {
+  .spurgeonps-book .td-tabs { margin-bottom: 22px; }
+  .spurgeonps-book .td-tab b { font-size: 13px; }
+  .spurgeonps-book .td-tab small { font-size: 10.5px; }
+  .spurgeonps-book .td-toc { column-gap: 1.4em; font-size: 14px; }
+  .spurgeonps-book .td-toc i { margin: 0 .25em; min-width: .4em; }
+  .spurgeonps-book .td-toc li.td-s { padding-left: 0; }
+}
+</style>
+
+<script>
+/* 七卷标签：按 .td-vol 生成标签栏。选中哪卷：网址 #vol-N → 从哪篇返回（referrer 指到的那卷）→ 第一卷 */
+(function () {
+  var box = document.querySelector('.spurgeonps-book .td-vols');
+  if (!box) return;
+  var vols = Array.prototype.slice.call(box.querySelectorAll(':scope > .td-vol'));
+  if (vols.length < 2) return;
+  var bar = document.createElement('div');
+  bar.className = 'td-tabs';
+  bar.setAttribute('role', 'tablist');
+  var tabs = vols.map(function (v, i) {
+    var no = v.querySelector('.td-vol-no'), rg = v.querySelector('.td-vol-range');
+    var m = rg ? rg.textContent.match(/(\d+)\s*[–-]\s*(\d+)/) : null;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'td-tab'; b.id = 'td-tab-' + (i + 1);
+    b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'td-vol-' + (i + 1));
+    b.innerHTML = '<b></b><small></small>';
+    b.firstChild.textContent = no ? no.textContent : String(i + 1);
+    b.lastChild.textContent = m ? m[1] + '–' + m[2] : '';
+    v.id = 'td-vol-' + (i + 1); v.setAttribute('role', 'tabpanel'); v.setAttribute('aria-labelledby', b.id);
+    b.addEventListener('click', function () { show(i, true); });
+    b.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); var j = (i + d + vols.length) % vols.length; show(j, true); tabs[j].focus(); }
+    });
+    bar.appendChild(b);
+    return b;
+  });
+  function show(i, push) {
+    vols.forEach(function (v, k) { v.classList.toggle('is-active', k === i); });
+    tabs.forEach(function (t, k) { t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+    if (push && history.replaceState) history.replaceState(null, '', '#vol-' + (i + 1));
+  }
+  var pick = 0, h = location.hash.match(/^#vol-(\d+)$/);
+  if (h && +h[1] >= 1 && +h[1] <= vols.length) pick = +h[1] - 1;
+  else if (document.referrer) {
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.host === location.host) vols.some(function (v, k) {
+        return Array.prototype.some.call(v.querySelectorAll('a[href]'), function (a) {
+          if (a.pathname === ref.pathname) { pick = k; return true; }
+        });
+      });
+    } catch (e) {}
+  }
+  box.parentNode.insertBefore(bar, box);
+  box.classList.add('td-tabbed');
+  show(pick, false);
+})();
+</script>

@@ -1,0 +1,221 @@
+<head>
+    <meta name="google-site-verification" content="D1NXtpwU51W_i5DQ2U3rlhPP81r5-bjhNhTMeUwl7ik" />
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    {%- comment -%} SEO: compute per-layout title/description/keywords once {%- endcomment -%}
+    {%- if page.layout == 'calvin-chapter' -%}
+        {%- if page.section_title and page.chapter == 0 -%}
+            {%- capture seo_title -%}{{ page.book_name }}{{ page.section_title }} - 加尔文圣经注释{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+        {%- endif -%}
+        {%- capture seo_description -%}加尔文{{ page.book_name }}注释第{{ page.chapter }}章 - 约翰·加尔文(John Calvin)圣经注释中文全文在线阅读。改革宗经典释经著作。{%- endcapture -%}
+        {%- capture seo_keywords -%}加尔文{{ page.book_name }}注释, 加尔文注释第{{ page.chapter }}章, {{ page.book_name }}注释, Calvin {{ page.book_id }} commentary, 加尔文圣经注释, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'calvin-book' or page.layout == 'calvin-zh-book' or page.layout == 'calvin-book-modern' -%}
+        {%- capture seo_title -%}{{ page.book_name }} - 加尔文圣经注释{%- endcapture -%}
+        {%- capture seo_description -%}加尔文{{ page.book_name }}注释全文 - 约翰·加尔文(John Calvin){{ page.book_name }}圣经注释中文在线阅读，共{{ page.chapters }}章。改革宗经典释经著作免费阅读。{%- endcapture -%}
+        {%- capture seo_keywords -%}加尔文{{ page.book_name }}注释, Calvin {{ page.book_id }} commentary, {{ page.book_name }}注释, 加尔文圣经注释, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'calvin-en' -%}
+        {%- comment -%} 中文章节页也用这个 layout，且多数不写 title：没 title 时按 chapter 拼，
+            中英靠 book_id 是否带 -en 分流，否则标题会剩个「罗马书 · 」。 {%- endcomment -%}
+        {%- if page.title -%}
+            {%- capture seo_title -%}{{ page.book_name }} · {{ page.title }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}, {{ page.title }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
+        {%- elsif page.book_id contains '-en' -%}
+            {%- capture seo_title -%}{{ page.book_name }} · Chapter {{ page.chapter }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}, Chapter {{ page.chapter }}. John Calvin's Bible commentary in English, full text online. Reformed classic exegesis by John Calvin (Calvin's Commentaries).{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 加尔文圣经注释{%- endcapture -%}
+            {%- capture seo_description -%}加尔文{{ page.book_name }}注释第{{ page.chapter }}章 - 约翰·加尔文(John Calvin)圣经注释中文全文在线阅读。改革宗经典释经著作。{%- endcapture -%}
+        {%- endif -%}
+        {%- capture seo_keywords -%}{{ page.book_name }}, Calvin {{ page.book_id }} commentary, John Calvin commentary, Calvin's Commentaries, Reformed Bible commentary{%- endcapture -%}
+    {%- elsif page.layout == 'calvin-en-book' -%}
+        {%- capture seo_title -%}{{ page.book_name }}{%- endcapture -%}
+        {%- capture seo_description -%}{{ page.book_name }}: full text of John Calvin's Bible commentary in English, {{ page.chapters }} chapters. Reformed classic exegesis by John Calvin (Calvin's Commentaries) online.{%- endcapture -%}
+        {%- capture seo_keywords -%}{{ page.book_name }}, Calvin {{ page.book_id }} commentary, John Calvin commentary, Calvin's Commentaries English, Reformed Bible commentary{%- endcapture -%}
+    {%- elsif page.layout == 'mhenry-chapter' -%}
+        {%- capture seo_title -%}{{ page.book_name }}第{{ page.chapter }}章 - 马太亨利圣经注释{%- endcapture -%}
+        {%- capture seo_description -%}马太亨利{{ page.book_name }}注释第{{ page.chapter }}章 - Matthew Henry圣经注释中文全文在线阅读。改革宗经典释经著作。{%- endcapture -%}
+        {%- capture seo_keywords -%}马太亨利{{ page.book_name }}注释, 马太亨利注释第{{ page.chapter }}章, Matthew Henry commentary, 马太亨利圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'mhenry-book' -%}
+        {%- capture seo_title -%}{{ page.book_name }} - 马太亨利圣经注释{%- endcapture -%}
+        {%- capture seo_description -%}马太亨利(Matthew Henry){{ page.book_name }}圣经注释中文全文在线阅读，共{{ page.chapters }}章。改革宗经典释经著作免费阅读。{%- endcapture -%}
+        {%- capture seo_keywords -%}马太亨利{{ page.book_name }}注释, Matthew Henry {{ page.book_id }} commentary, {{ page.book_name }}注释, 马太亨利圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'mhenry-preface' -%}
+        {%- capture seo_title -%}{{ page.book_name }} 前言 - 马太亨利圣经注释{%- endcapture -%}
+        {%- capture seo_description -%}马太亨利(Matthew Henry){{ page.book_name }}圣经注释前言。改革宗经典释经著作中文全文在线阅读，介绍本书背景、作者与释经原则。{%- endcapture -%}
+        {%- capture seo_keywords -%}马太亨利{{ page.book_name }}前言, 马太亨利{{ page.book_name }}注释, Matthew Henry {{ page.book_id }} preface, 马太亨利圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'reading-chapter' -%}
+        {%- assign _sec_title = page.section_title | default: page.title -%}
+        {%- capture seo_title -%}{{ _sec_title }} - {{ page.book_title }} - {{ page.author_name }}{%- endcapture -%}
+        {%- capture seo_description -%}{{ page.author_name }}《{{ page.book_title }}》{{ _sec_title }}{% if page.chapter_title %}：{{ page.chapter_title }}{% endif %}。改革宗属灵阅读中文全文在线阅读，南山圣約归正教会读书会推荐。{%- endcapture -%}
+        {%- capture seo_keywords -%}{{ page.author_name }}, {{ page.book_title }}, {{ _sec_title }}, 改革宗属灵阅读, 改革宗读书会, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'wcf-chapter' -%}
+        {%- capture seo_title -%}第{{ page.chapter }}章 {{ page.chapter_title }} - 威斯敏斯特信仰告白{%- endcapture -%}
+        {%- capture seo_description -%}威斯敏斯特信仰告白(Westminster Confession of Faith)第{{ page.chapter }}章《{{ page.chapter_title }}》（{{ page.chapter_title_en }}）中英对照在线阅读。改革宗历史信条全文。{%- endcapture -%}
+        {%- capture seo_keywords -%}威斯敏斯特信仰告白第{{ page.chapter }}章, {{ page.chapter_title }}, Westminster Confession {{ page.chapter }}, {{ page.chapter_title_en }}, 改革宗信条, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'dayaoli-chapter' -%}
+        {%- capture seo_title -%}第{{ page.section }}部分 {{ page.section_title }} - 大要理问答{%- endcapture -%}
+        {%- capture seo_description -%}《大要理问答》第{{ page.section }}部分《{{ page.section_title }}》第{{ page.questions }}问，{{ page.author }}讲解。改革宗教义问答中文在线阅读。{%- endcapture -%}
+        {%- capture seo_keywords -%}大要理问答第{{ page.section }}部分, {{ page.section_title }}, 威斯敏斯特大要理问答, 改革宗教义问答, {{ page.author }}, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'bridges-chapter' -%}
+        {%- capture _bsec -%}{% if page.chapter %}箴言第{{ page.chapter }}章{% elsif page.section == 'preface' %}前言{% else %}总结{% endif %}{%- endcapture -%}
+        {%- capture seo_title -%}{{ _bsec }} - 毕列志箴言书注释{%- endcapture -%}
+        {%- capture seo_description -%}查理·毕列志(Charles Bridges)《箴言书注释》{{ _bsec }} - 逐段解经，先列箴言经文再逐层解说，注重把箴言的智慧应用到信徒的日常生活。{% if page.translation == 'site' %}本站据英文原著新译，{% else %}改革宗翻译社简体中文版，{% endif %}全文在线阅读。{%- endcapture -%}
+        {%- capture seo_keywords -%}毕列志箴言注释, Charles Bridges Proverbs, 箴言书注释, {{ _bsec }}, 箴言解经, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'bridges-book' -%}
+        {%- capture seo_title -%}箴言书注释 - 查理·毕列志{%- endcapture -%}
+        {%- capture seo_description -%}查理·毕列志(Charles Bridges)《箴言书注释》中文全文在线阅读，共{{ page.chapters }}章、571 个解经单元。英文原著 An Exposition of the Book of Proverbs (1846)，逐章免费阅读。{%- endcapture -%}
+        {%- capture seo_keywords -%}毕列志箴言注释, 箴言书注释, Charles Bridges, An Exposition of the Book of Proverbs, 箴言解经, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+    {%- elsif page.layout == 'hodge-chapter' -%}
+        {%- comment -%} 贺智：中英同层同 layout，只能靠 page.zh 分流；book_name 已含
+            「贺智《…》」/「Hodge on …」前缀，别再重复拼作者名。 {%- endcomment -%}
+        {%- if page.zh -%}
+            {%- assign _hbook = page.book_name | replace: '贺智', '' -%}
+            {%- assign _hbare = _hbook | replace: '《', '' | replace: '》', '' -%}
+            {%- capture seo_title -%}{{ page.title }} - {{ page.book_name }}{%- endcapture -%}
+            {%- capture seo_description -%}查尔斯·贺智（Charles Hodge, 1797–1878）{{ _hbook }}{{ page.title }} - 普林斯顿旧派加尔文主义逐节释义，改革宗经典注释中文全文在线阅读。{%- endcapture -%}
+            {%- capture seo_keywords -%}贺智{{ _hbare }}, 查尔斯·贺智, Charles Hodge {{ page.book_id }} commentary, 贺智圣经注释中文, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }} · {{ page.title }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}, {{ page.title }}. Charles Hodge's (1797–1878) verse-by-verse commentary, full text online. Princeton Old School Reformed exegesis.{%- endcapture -%}
+            {%- capture seo_keywords -%}{{ page.book_name }}, Charles Hodge {{ page.book_id }} commentary, Charles Hodge commentary, Princeton theology, Reformed Bible commentary{%- endcapture -%}
+        {%- endif -%}
+    {%- elsif page.layout == 'hodge-book' -%}
+        {%- if page.zh -%}
+            {%- assign _hbook = page.book_name | replace: '贺智', '' -%}
+            {%- assign _hbare = _hbook | replace: '《', '' | replace: '》', '' -%}
+            {%- capture seo_title -%}{{ page.book_name }}{%- endcapture -%}
+            {%- capture seo_description -%}查尔斯·贺智（Charles Hodge, 1797–1878）{{ _hbook }}中文全文在线阅读，共{{ page.chapters }}章。普林斯顿神学院系统神学教授的逐节释义，改革宗经典注释免费阅读。{%- endcapture -%}
+            {%- capture seo_keywords -%}贺智{{ _hbare }}, 查尔斯·贺智, Charles Hodge {{ page.book_id }} commentary, 贺智圣经注释中文, 改革宗圣经注释, {{ site.keyword }}{%- endcapture -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.book_name }}{%- endcapture -%}
+            {%- capture seo_description -%}{{ page.book_name }}: full text of Charles Hodge's (1797–1878) verse-by-verse commentary in English, {{ page.chapters }} chapters. Princeton Old School Reformed exegesis online.{%- endcapture -%}
+            {%- capture seo_keywords -%}{{ page.book_name }}, Charles Hodge {{ page.book_id }} commentary, Charles Hodge commentary, Princeton theology, Reformed Bible commentary{%- endcapture -%}
+        {%- endif -%}
+    {%- elsif page.title -%}
+        {%- comment -%} 各家注释的章节页多半落在这里（只有 title + book_name）：标题带上书名，
+            描述用「书名 · 本章」，别落回全站那段「加尔文圣经注释中文……」—— 分享卡片第二行就是它。
+            马太亨利英文版只有 book_name_en，title 只是「Chapter 1」。什么都没有时描述就用标题本身。 {%- endcomment -%}
+        {%- if page.layout == 'mhenry-en-chapter' -%}
+            {%- capture _bk -%}Matthew Henry on {{ page.book_name_en }}{%- endcapture -%}
+        {%- elsif page.layout == 'murray-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '慕理《罗马书注释》' -%}{%- else -%}{%- assign _bk = 'John Murray, The Epistle to the Romans' -%}{%- endif -%}
+        {%- elsif page.layout == 'young-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '杨《以赛亚书注释》' -%}{%- else -%}{%- assign _bk = 'E. J. Young, The Book of Isaiah' -%}{%- endif -%}
+        {%- elsif page.layout == 'robertson-chapter' -%}
+            {%- if page.zh -%}{%- assign _bk = '罗伯森《诗篇的脉络》' -%}{%- else -%}{%- assign _bk = 'O. Palmer Robertson, The Flow of the Psalms' -%}{%- endif -%}
+        {%- else -%}
+            {%- assign _bk = page.book_name -%}
+        {%- endif -%}
+        {%- if _bk == nil or _bk == '' or page.title contains _bk -%}
+            {%- assign seo_title = page.title -%}
+        {%- else -%}
+            {%- capture seo_title -%}{{ page.title }} - {{ _bk }}{%- endcapture -%}
+        {%- endif -%}
+        {%- if page.description and page.description != '' -%}
+            {%- assign seo_description = page.description -%}
+        {%- elsif page.subtitle -%}
+            {%- capture seo_description -%}{{ page.subtitle }} - {{ page.title }} - 南山圣約归正教会博客文章。{%- endcapture -%}
+        {%- elsif _bk != nil and _bk != '' -%}
+            {%- capture seo_description -%}{{ _bk }} · {{ page.title }}{% if page.chapter_title %}：{{ page.chapter_title }}{% endif %}{%- endcapture -%}
+        {%- else -%}
+            {%- assign seo_description = page.title -%}
+        {%- endif -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- elsif page.book_name -%}
+        {%- comment -%} 各书卷首页大多只有 book_name，没有专门分支时至少用书名，别落回站名。 {%- endcomment -%}
+        {%- assign seo_title = page.book_name -%}
+        {%- assign seo_description = page.description | default: page.book_name -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- elsif page.layout == 'mhenry-en-book' -%}
+        {%- capture seo_title -%}Matthew Henry on {{ page.book_name_en }}{%- endcapture -%}
+        {%- capture seo_description -%}Matthew Henry's Commentary on {{ page.book_name_en }}（{{ page.book_name_zh }}）{%- endcapture -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- else -%}
+        {%- assign seo_title = site.SEOTitle -%}
+        {%- assign seo_description = page.description | default: site.description -%}
+        {%- assign seo_keywords = page.keywords | default: site.keyword -%}
+    {%- endif -%}
+
+    <meta name="description" content="{{ seo_description }}">
+    <meta name="keywords" content="{{ seo_keywords }}">
+    <meta name="theme-color" content="{{ site.chrome-tab-theme-color }}">
+
+    {%- comment -%} 不加全站后缀：微信分享卡片只读 <title>，后缀一长就挤到第二行，
+        每个链接看着都是同一句「… - 南山聖約歸正教會」。 {%- endcomment -%}
+    <title>{{ seo_title }}</title>
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="{{ seo_title }}">
+    <meta property="og:description" content="{{ seo_description }}">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+    <meta property="og:site_name" content="{{ site.title }}">
+    {%- comment -%} 微信分享卡片的缩略图读 og:image，显示成小方块：横幅题图会被裁、缩成一团，
+        所以全站统一用红底荆棘的正方形图，不再取各页 header-img。 {%- endcomment -%}
+    <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/img/share-thumb.jpg">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="600">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/img/share-thumb.jpg">
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="{{ site.baseurl }}/pwa/manifest.json">
+
+    <!-- Favicon (燃烧的荆棘 · Ardens sed virens) -->
+    <link rel="icon" type="image/svg+xml" href="{{ site.baseurl }}/favicon.svg">
+    <link rel="shortcut icon" href="{{ site.baseurl }}/favicon.ico">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ site.baseurl }}/img/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ site.baseurl }}/img/apple-touch-icon.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+
+    <!-- Bootstrap Core CSS -->
+    <link rel="stylesheet" href="{{ "/css/bootstrap.min.css" | prepend: site.baseurl }}">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ "/css/hux-blog.min.css" | prepend: site.baseurl }}">
+
+    <!-- Pygments Github CSS -->
+    <link rel="stylesheet" href="{{ "/css/syntax.css" | prepend: site.baseurl }}">
+
+    <!-- Custom Fonts -->
+    <!-- <link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet" type="text/css"> -->
+    <!-- Hux change font-awesome CDN to qiniu -->
+    <link href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet" type="text/css" media="print" onload="this.media='all'">
+
+
+    <!-- Hux Delete, sad but pending in China
+    <link href='http://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic' rel='stylesheet' type='text/css' media="print" onload="this.media='all'">
+    <link href='http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/
+    css' media="print" onload="this.media='all'">
+    -->
+
+
+    <!-- Unregister any service worker and clear all caches -->
+    <script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(regs) {
+            regs.forEach(function(r) { r.unregister(); });
+        });
+        caches.keys().then(function(keys) {
+            keys.forEach(function(k) { caches.delete(k); });
+        });
+    }
+    </script>
+
+    <!-- Reading font size: apply before render to avoid flash -->
+    <script>
+    (function(){
+        var s=parseInt(localStorage.getItem('reading-font-size'));
+        if(s&&s>=12&&s<=24) document.documentElement.style.setProperty('--reading-font-size',s+'px');
+    })();
+    </script>
+
+    <!-- ga & ba script hoook -->
+    <script></script>
+</head>

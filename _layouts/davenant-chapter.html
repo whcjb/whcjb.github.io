@@ -1,0 +1,306 @@
+---
+layout: default
+---
+{%- comment -%}
+  达文南特《歌罗西书注释》章节页。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩），共用会让改一处
+  连带动到别人。
+
+  配色取橄榄绿 #556b2f —— 与既有六色的 CIELAB ΔE 最小 29.0（最近的是
+  欧文绿 #1f5a4b）。同批算过的 #12525c(16.6) / #2f6b6b(12.2) / #3d5a3d(11.9)
+  都离欧文绿太近，弃用。深浅两端 #3f5122 / #556b2f，与首页资源卡一致按
+  135° 渐变。
+
+  本卷版式与其他各卷的不同之处（底本是 1831 年铅印扫描件，见
+  davenant_raw/colossians/DIAGNOSIS.md §3）：
+  - **没有红色斜体经文引语**。OCR 层不含任何字形信息，斜体不可恢复；
+    按内容猜斜体属于「拿内容猜字形」，不做。
+  - 被注释的词句（lemma）靠结构恢复（原书一律以 `]` 收尾），
+    渲染为 `.dv-lemma`，是本卷唯一的字形还原。
+  - 脚注符是每页重置的 `*` / `†` / `‡`，非全书连号；定义末尾缀原书页码。
+{%- endcomment -%}
+
+<div class="container davenant-wrap{% if page.zh %} dv-zh{% endif %}{% if page.book_id == 'colossians' %} dv-print{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <div class="dv-chrome cmp-nav" style="margin: 18px 0 22px;">
+        <a href="{{ site.baseurl }}/davenant/{{ page.book_id }}/">&larr; {{ page.book_name }}</a>
+        {%- comment -%}
+          ⚠️ 两个方向都要有。中文页的 front matter 给的是 `en_url`，早先这里
+          只认 `zh_url`，于是**中文页根本没有回英文版的链接**（四章全中招）。
+        {%- endcomment -%}
+        {% if page.zh_url %}<a class="dv-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}
+        {%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
+      </div>
+
+      <h1 class="dv-title">{{ page.title }}</h1>
+
+      <div class="dv-nav cmp-nav">
+        {%- comment -%}
+          ⚠️ 两套 front matter 都要认：英文页写 `prev_section`/`next_section`
+          （章号），中文页写 `prev_url`/`next_url`（整条路径，带 /zh/）。
+          早先只认 section，**中文页上下章导航整个是空的**。
+        {%- endcomment -%}
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% elsif page.prev_section %}<a href="{{ site.baseurl }}/davenant/{{ page.book_id }}/{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% elsif page.next_section %}<a href="{{ site.baseurl }}/davenant/{{ page.book_id }}/{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+      {%- comment -%}
+        章顶节号导航：胶囊由 JS 扫正文里的 .dv-anchor 生成
+        （锚点由 publish_davenant_en.py 按节组标题注入）。
+      {%- endcomment -%}
+      <div id="verse-nav" style="display:none;">
+        <div id="verse-nav-toggle" onclick="toggleDavenantVerseNav()">
+          <span id="verse-nav-label"></span>
+          <span id="verse-nav-arrow">&#9660;</span>
+        </div>
+        <div id="verse-nav-pills" style="display:none;"></div>
+      </div>
+
+      {% assign cc_self = "davenant-en" %}{% if page.zh %}{% assign cc_self = "davenant" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="dv-content" self_label="达文南特" %}
+        {{ content }}
+      {% include compare-commentary-foot.html %}
+
+      {% if page.date %}
+      <div class="dv-chrome" style="margin-top:32px; font-size:12px; color:#9a9a92; text-align:right;">
+        Published {{ page.date | date: "%Y-%m-%d %H:%M" }}
+      </div>
+      {% endif %}
+
+      <div class="dv-nav cmp-nav" style="margin-top:44px; padding-top:16px; border-top:1px solid var(--dv-rule);">
+        {%- comment -%}
+          ⚠️ 两套 front matter 都要认：英文页写 `prev_section`/`next_section`
+          （章号），中文页写 `prev_url`/`next_url`（整条路径，带 /zh/）。
+          早先只认 section，**中文页上下章导航整个是空的**。
+        {%- endcomment -%}
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% elsif page.prev_section %}<a href="{{ site.baseurl }}/davenant/{{ page.book_id }}/{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% elsif page.next_section %}<a href="{{ site.baseurl }}/davenant/{{ page.book_id }}/{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+.davenant-wrap {
+  --dv-ink: #556b2f;
+  --dv-ink-dark: #3f5122;
+  --dv-rule: #d7ddc8;
+  --dv-paper: #fbfaf4;
+}
+.dv-chrome, .dv-nav { font-size: 13px; display: flex; justify-content: space-between;
+  align-items: center; gap: 10px; flex-wrap: wrap; }
+.dv-chrome a, .dv-nav a { color: var(--dv-ink); }
+.dv-chrome a:hover, .dv-nav a:hover { color: var(--dv-ink-dark); }
+.dv-lang { border: 1px solid var(--dv-rule); border-radius: 4px; padding: 4px 10px; }
+.dv-lang:hover { background: var(--dv-ink); color: var(--dv-paper) !important;
+  text-decoration: none !important; }
+.dv-title { font-family: Georgia, "Times New Roman", serif; font-size: 30px;
+  font-weight: bold; color: var(--dv-ink-dark); margin: 0 0 6px;
+  padding-bottom: 10px; border-bottom: 2px solid var(--dv-ink); }
+.dv-nav { margin: 14px 0 26px; }
+
+/* ── 正文 ───────────────────────────────────────────────────────── */
+.dv-content { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 16.5px; line-height: 1.85; color: #2b2b26; }
+.dv-content h1 { font-size: 21px; font-weight: bold; text-align: center;
+  letter-spacing: .1em; color: var(--dv-ink-dark); margin: 10px 0 26px; }
+.dv-content h2 { font-size: 16px; font-weight: bold; color: var(--dv-ink);
+  letter-spacing: .04em; margin: 30px 0 12px; text-align: center; }
+.dv-content p { margin: 0 0 15px; text-align: justify; }
+
+/* ── 超长页的渲染内存 ─────────────────────────────────────────────────────
+   本卷一章就是一页：ch1 可见正文 75.8 万字符、1,388 段，390px 窄屏下页高
+   约 53 万 CSS px（1,359 屏）。浏览器要为整页维持排版树、行盒与绘制记录，
+   手机上实测报到 1.1GB —— 与下载量无关（整页含子资源才 1MB），是
+   530,000px × 360px 这个尺度的必然结果。
+
+   content-visibility:auto 让屏外的段落/经文块跳过排版与绘制，只保留盒子占位。
+   contain-intrinsic-size 用 `auto <长度>` 形式：首次渲染后浏览器记住该元素的
+   真实尺寸，来回滚动不会跳；`auto` 缺席时才退回后面那个估值
+   （360px ≈ 平均段 546 字符 ÷ 每行 45 字符 × 行高 30.5px）。
+
+   放在段落级而不是整章级：单段估高的偏差不会累积成大幅滚动跳动。
+   锚点跳转（verse-nav 的 #colossians-1-N）不受影响 —— 片段导航与页内查找
+   属于规范里的「对用户相关」，浏览器会强制渲染目标子树。
+   ⚠️ 只加这一条，不要顺手改 .dv-content 的字号/行高：估值是按 16.5px/1.85 算的。 */
+.dv-content > p,
+.dv-content > .dv-scripture,
+.dv-content > .footnotes {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 360px;
+}
+.dv-content a { color: var(--dv-ink); }
+
+/* 段首编号：原书是普通段落起首的编号，不是悬挂列表。包成 span 只为
+   挡住 kramdown 的 ol/li 转换（不转会重排号），呈现上仍是段落一部分。 */
+.dv-enum { font-weight: bold; color: var(--dv-ink); }
+
+/* 被注释的词句：原书斜体 + `]`，本卷唯一的字形还原 */
+.dv-lemma { font-weight: bold; font-style: italic; color: var(--dv-ink-dark); }
+
+/* 经文块：浅橄榄底 + 左侧粗线，不用红色斜体（底本字形不可恢复） */
+.dv-scripture { background: #f4f6ec; border-left: 3px solid var(--dv-ink);
+  border-radius: 0 4px 4px 0; padding: 12px 16px 4px; margin: 18px 0 20px; }
+.dv-scripture p { margin: 0 0 10px; text-align: left; }
+.dv-scripture-ref { font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--dv-ink-dark); font-weight: bold; }
+
+/* 花括号分析表：原书用一个大 `{` 把一个标签分成几支排版（歌 4:3 的
+   「What is to be sought?」是标本）。OCR 按基线读会把三支拍平成一行一段、
+   标签还切进右栏中间，所以这几处是按页面影像重建的（brace_blocks.json）。
+   这里不去画真的花括号——窄屏上撑不住；改成「标签 + 左侧竖线的分支列表」，
+   语义一样，手机上也读得通。 */
+.dv-brace { margin: 18px 0 20px; }
+.dv-content .dv-brace-label { margin: 0 0 6px; font-weight: bold;
+  color: var(--dv-ink-dark); text-indent: 0; }
+.dv-brace-list, .dv-brace-outline { margin: 0 0 0 4px; padding: 0 0 0 18px;
+  border-left: 2px solid #d8d2be; }
+.dv-brace-outline { border-left: none; padding-left: 22px; }
+.dv-brace-list > li, .dv-brace-outline > li { margin: 4px 0; text-indent: 0; }
+.dv-brace-list { list-style: none; }
+.dv-brace-list > li::before { content: "—"; color: #b3a988; margin-right: .5em; }
+.dv-brace-outline { list-style: decimal; }
+.dv-brace-outline .dv-brace-list { margin-top: 4px; border-left: 2px solid #e3ddca; }
+.dv-brace-outline ol.dv-brace-list { list-style: decimal; padding-left: 24px; }
+.dv-brace-outline ol.dv-brace-list > li::before { content: none; }
+/* ⚠️ 选择器必须带 `.dv-content` 前缀。上面 `.dv-content p` 是 (0,1,1)，
+   光写 `.dv-synopsis` 是 (0,1,0)，居中/靠右/紧贴全被 justify 与 15px
+   段距压掉——页面上这些版式块与普通段落一模一样（用户实测「乱」的那一页
+   就是 v1p126 的 `From the Scriptures.` 没居中）。同理下面 dv-cite /
+   dv-brace-label。 */
+.dv-content .dv-synopsis { text-align: center; text-indent: 0; margin: 10px 0; }
+/* 小鉴题的另一种排法：原书**不居中**，只把这一行整体右移一格
+   （v2p61 `Corollaries.`、v1p126 `The arguments of the Papists.`，
+   400 dpi 影像核过）。同一个元素书里两种排法都有，所以两个类各排各的：
+   居中那一批走 `.dv-synopsis`，缩排这一批走这里，不要合并。
+   网页正文没有首行缩进，所以用左外边距来还原「比正文多缩一格」。 */
+.dv-content .dv-rubric { text-align: left; text-indent: 0;
+  margin: 10px 0 10px 2.2em; }
+/* 引诗、引文之后单排一行的出处（原书靠右排）*/
+.dv-content .dv-attrib { text-align: right; text-indent: 0; margin: 2px 0 12px;
+  color: #55554c; font-size: 14.5px; }
+
+/* 缩进经文清单：原书在一句领起语之后，把几条引文整体右移排成一块
+   （v2p243「To this vigilance of mind Christ calls us in」下面那八行）。
+   抽取器按「缩进＝新段落」判成一行一段，读者看到的是八段散落的引文加两个
+   孤零零的单词段，所以这一块也按页面影像重建（brace_blocks.json）。
+   呈现上要的是「贴在一起、左侧缩进」，不是段落间距。 */
+.dv-cites { margin: 14px 0 18px 1.6em; }
+.dv-content .dv-cite, .dv-content .dv-cite-label {
+  margin: 2px 0; text-indent: -1.2em; padding-left: 1.2em; }
+.dv-content .dv-cite-label { margin: 8px 0 2px 1.4em; text-indent: 0; padding-left: 0;
+  font-weight: bold; color: var(--dv-ink-dark); }
+
+/* 缩进块：原书在一句领起语之后，把各支／清单／引诗整体右移排成一块，
+   行距仍是行距（v2p232「The principal divisions of this Chapter are three:」
+   下面的 Exhortations / Commendations / Salutations 是标本）。抽取器按
+   「缩进＝新段落」读，一条一段，发布出来就成了十几个孤零零的短段。
+   现在由 extract_davenant.outline_items 按几何认出来并成一块，这里
+   一条一行、贴在一起排。`.dv-cites` 是同一形态里按影像手工重建的那几处，
+   两边分开各自为政，改一边不动另一边。 */
+.dv-outline { margin: 12px 0 16px 1.6em; }
+.dv-outline p { margin: 2px 0; text-indent: 0; }
+
+/* ── 中文页：照约翰斯通腓立比书中文版收紧（2026-10-22 用户：「像腓立比书一样
+   紧凑一些」）。中文不像英文那样需要大行距透气，1.85 + 15px 段距显得稀疏。
+   上面 content-visibility 的估高按英文 1.85 算的，中文行高降到 1.65 后同比
+   缩到 320px（360 × 1.65/1.85）。 */
+.dv-zh .dv-content { font-family: "Songti SC", STSong, "Noto Serif CJK SC",
+  "Source Han Serif SC", Georgia, serif; line-height: 1.65; }
+/* 只收无 class 的正文段：带 class 的版式块（dv-cite 2px、dv-outline 2px、
+   dv-attrib 12px…）各有自己的段距，用 .dv-content p 一刀切会把清单撑开。 */
+.dv-zh .dv-content > p:not([class]) { margin-bottom: 10px; }
+.dv-zh .dv-content > p { contain-intrinsic-size: auto 320px; }
+.dv-zh .dv-scripture { padding: 10px 16px 2px; margin: 14px 0 16px; }
+.dv-zh .dv-scripture p { margin-bottom: 8px; }
+.dv-zh .dv-content h2 { margin: 24px 0 10px; }
+.dv-zh .dv-content .footnotes { line-height: 1.6; }
+.dv-zh .dv-content .footnotes li { margin-bottom: 5px; }
+/* 原名/原词/出处括注「署名[subscription]」「Augustine[奥古斯丁]」：小一号、灰字、
+   方括号，不抢正文（publish 时由 translate_davenant.bracket_glosses 换）。 */
+.dv-zh .dv-orig { font-size: .82em; color: #8b8b80; margin: 0 1px; }
+.dv-zh .dv-orig em { color: inherit; }
+
+/* 节号锚点：跳转时避开 fixed navbar */
+.dv-anchor { position: relative; top: -80px; display: block; height: 0; }
+
+/* ── 脚注 ───────────────────────────────────────────────────────── */
+.dv-content .footnotes { margin-top: 36px; padding-top: 14px;
+  border-top: 1px solid var(--dv-rule); font-size: 13.5px; color: #55554c; }
+/* 序号要留够位置。`.footnotes` 上有 content-visibility:auto，它带 paint
+   containment——`<li>` 的序号排在 ol 内容盒之外的话会被**直接裁掉**，
+   页面上就是 `68.` 只剩半个 `8`（用户实测）。1.4em ≈ 19px 只够一位数，
+   本卷第一章有 173 条注，三位数的 `173.` 要 29px。留到 3em。 */
+.dv-content .footnotes ol { padding-left: 3em; }
+.dv-content .footnotes li { margin-bottom: 8px; }
+.dv-fn-page { color: #9a9a8c; font-size: 11.5px; }
+.dv-content sup[id^="fnref:"] { scroll-margin-top: 80px; }
+
+/* ── 章顶节号导航 ────────────────────────────────────────────────── */
+#verse-nav { margin-bottom: 24px; }
+#verse-nav-toggle { display: inline-flex; align-items: baseline; gap: 8px;
+  padding: 8px 14px; background: #f1f4e6; border: 1px solid var(--dv-rule);
+  border-radius: 4px; color: var(--dv-ink-dark); font-size: 14px; cursor: pointer; }
+#verse-nav-toggle:hover { background: #e7ecd6; }
+#verse-nav-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+#verse-nav-pills a { display: inline-block; padding: 3px 9px; font-size: 13px;
+  border: 1px solid var(--dv-rule); border-radius: 3px; color: var(--dv-ink); }
+#verse-nav-pills a:hover { background: var(--dv-ink); color: var(--dv-paper) !important;
+  text-decoration: none !important; }
+</style>
+
+{%- comment -%}
+  经文引用弹层：只给中文页挂——组件认的是**中文书卷名**（「以弗所书 2:12」
+  「箴言 20:9」），英文页挂上去一条也匹配不上，白白多一份 JS。
+  accent/vnum 必须写字面量，Jekyll 3 的 include 参数不接受变量。
+  取本卷的橄榄绿 --dv-ink #556b2f / --dv-rule 一档的浅色 #8a9b6a。
+{%- endcomment -%}
+{%- comment -%} 中英页照 1831 印本版式，见 _includes/davenant-print.html {%- endcomment -%}
+{% if page.book_id == 'colossians' %}{% include davenant-print.html %}{% endif %}
+{% if page.zh %}{% include scripture-popup.html container_selector=".dv-content" accent="#556b2f" vnum="#8a9b6a" slide="down" %}{% endif %}
+
+<script>
+function toggleDavenantVerseNav() {
+  var p = document.getElementById('verse-nav-pills');
+  var a = document.getElementById('verse-nav-arrow');
+  var open = p.style.display !== 'none';
+  p.style.display = open ? 'none' : 'flex';
+  a.innerHTML = open ? '&#9660;' : '&#9650;';
+}
+(function () {
+  var anchors = document.querySelectorAll('.dv-content .dv-anchor');
+  if (!anchors.length) return;
+  var nav = document.getElementById('verse-nav');
+  var pills = document.getElementById('verse-nav-pills');
+  var first = null, last = null;
+  anchors.forEach(function (a) {
+    var m = /^colossians-\d+-(\d+)$/.exec(a.id);
+    if (!m) return;
+    if (first === null) first = m[1];
+    last = m[1];
+    var link = document.createElement('a');
+    link.href = '#' + a.id;
+    link.textContent = m[1];
+    pills.appendChild(link);
+  });
+  if (first === null) return;
+  // 标签按页面语言：中文页印「第 N–N 节」，早先两边都是英文 `Verses N–N`
+  var zh = {% if page.zh %}true{% else %}false{% endif %};
+  document.getElementById('verse-nav-label').textContent =
+    zh ? ('第 ' + first + '–' + last + ' 节')
+       : ('Verses ' + first + '–' + last);
+  nav.style.display = '';
+})();
+</script>

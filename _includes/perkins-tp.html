@@ -1,0 +1,86 @@
+{%- comment -%}
+  帕金斯 1604 书名页（双线框、逐行照原书断行、Cambridge 印章木刻），章节页（献辞页、补编页开头）与书卷首页共用。
+  照叶 0（主书名页）、叶 472（补编扉页）排；中文页按同一分量断行。调用：perkinsTitlePage(root, zh)。
+  外层须是 .perkins-wrap.pk-print（中文另加 .pk-zh）。
+{%- endcomment -%}
+<style>
+.perkins-wrap.pk-print .pp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+/* 书名页：双线框，逐行照原书断行（叶 0/472） */
+.perkins-wrap.pk-print .pk-title-page { border: 1.5px solid var(--pp-ink); outline: 1.5px solid var(--pp-ink); outline-offset: 5px;
+  margin: 12px 5% 2.4em; padding: 1.1em 1em 1.2em; letter-spacing: 0; line-height: 1.18; }
+.perkins-wrap.pk-print .pk-title-page p { text-align: center !important; text-indent: 0; font-size: 1.1em; margin: 0; hyphens: manual; white-space: nowrap; }
+.perkins-wrap.pk-print .pk-title-page p + p { margin-top: .55em; }
+.perkins-wrap.pk-print .pp-tp-a { display: block; font-style: italic; font-size: 1.6em; line-height: 1; }
+.perkins-wrap.pk-print .pp-tp-big { display: block; font-size: 2.15em; letter-spacing: .16em; line-height: 1.12; }
+.perkins-wrap.pk-print .pp-tp-or { display: block; font-style: italic; font-size: .85em; letter-spacing: .1em; }
+.perkins-wrap.pk-print .pp-tp-the { display: block; font-size: .85em; letter-spacing: .1em; }
+.perkins-wrap.pk-print .pp-tp-it { font-style: italic; }
+.perkins-wrap.pk-print .pp-tp-itbig { font-style: italic; font-size: 1.3em; }
+.perkins-wrap.pk-print .pp-tp-sp { letter-spacing: .12em; }
+.perkins-wrap.pk-print .pp-tp-printed { font-size: 1.5em !important; line-height: 1.2; margin-top: .7em !important; }
+.perkins-wrap.pk-print img.pp-device { display: block; width: 42%; height: auto; margin: .9em auto .5em; }
+.perkins-wrap.pk-print.pk-zh .pp-tp-big { letter-spacing: .4em; text-indent: .4em; }
+.perkins-wrap.pk-print.pk-zh .pk-title-page p { white-space: normal; }
+@media (max-width: 767px) {
+  .perkins-wrap.pk-print .pk-title-page { margin: 10px 2% 2em; }
+  .perkins-wrap.pk-print .pk-title-page p { white-space: normal; font-size: .95em; }
+}
+</style>
+<script>
+function perkinsTitlePage(root, ZH) {
+  var IMG = '{{ site.baseurl }}/img/perkins/';
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  root.querySelectorAll('.pk-title-page').forEach(function (tp) {
+    tp.querySelectorAll('p').forEach(function (p) {
+      var h = p.innerHTML;
+      if (p.classList.contains('pk-center')) {
+        var img = el('img', 'pp-device'); img.src = IMG + 'device-1604.png'; img.alt = p.textContent.trim();
+        p.replaceWith(img); return;
+      }
+      if (/^Printed by/.test(p.textContent)) {
+        p.classList.add('pp-tp-printed');
+        p.innerHTML = h.replace(/IOHN LEGAT/, '<span class="pp-tp-sp">I<span class="pp-sc">ohn</span> L<span class="pp-sc">egat</span></span>')
+          .replace(/Printer to the /, 'Printer<br>to the ')
+          .replace(/CAMBRIDGE\./, '<span class="pp-tp-sp">C<span class="pp-sc">am</span>-<br>BRIDGE.</span>');
+        return;
+      }
+      if (/^A COMMENTARIE OR /.test(p.textContent)) {
+        p.innerHTML = h.replace(/^A COMMENTARIE OR /, '<span class="pp-tp-a">A</span><span class="pp-tp-big">COMMENTARIE</span><span class="pp-tp-or">OR</span>')
+          .replace(/Chapters of /, 'Chap-<br>ters of ').replace(/ penned by the /, ' penned by the<br>')
+          .replace(/godly, learned, and Judiciall Diuine,/, '<span class="pp-tp-it">godly, learned, and Judiciall Diuine,</span><br>')
+          .replace(/PERKINS/, '<span class="pp-tp-sp">PERKINS</span>');
+        return;
+      }
+      if (/^Now published/.test(p.textContent)) {
+        p.innerHTML = h.replace(/^Now published for the benefit of the /, '<span class="pp-tp-itbig">Now published for the benefit of the</span><br>')
+          .replace(/ sixt Chapter, by /, ' sixt<br><span class="pp-tp-it">Chapter, by</span> ')
+          .replace(/RAFE CVDWORTH /, '<span class="pp-tp-sp">RAFE CVDWORTH</span><br>');
+        return;
+      }
+      if (ZH) {
+        var tx = p.textContent;
+        if (/^加拉太书前五章注释/.test(tx)) {
+          p.innerHTML = h.replace(/^加拉太书前五章注释（或释义）：/, '<span class="pp-tp-a">加拉太书前五章</span><span class="pp-tp-big">注释</span><span class="pp-tp-or">或释义</span>')
+            .replace(/由敬虔、博学、明断的神学家 /, '<br><span class="pp-tp-it">由敬虔、博学、明断的神学家</span><br>')
+            .replace(/W\. 珀金斯先生/, '<span class="pp-tp-sp">W. 珀金斯先生</span>');
+        } else if (/^今为造益教会付梓刊行/.test(tx)) {
+          p.innerHTML = h.replace(/^今为造益教会付梓刊行，/, '<span class="pp-tp-itbig">今为造益教会付梓刊行，</span>')
+            .replace(/并由神学学士/, '<br><span class="pp-tp-it">并由神学学士</span>');
+        } else if (/^剑桥大学印刷商/.test(tx)) {
+          p.classList.add('pp-tp-printed');
+          p.innerHTML = h.replace(/）印行，/, '）<br>印行，');
+        } else if (/^第六章注释之补遗或续篇/.test(tx)) {
+          p.innerHTML = h.replace(/^第六章注释之补遗或续篇/, '<span class="pp-tp-the">第六章注释之</span><span class="pp-tp-big">补遗</span><span class="pp-tp-or">或</span><span class="pp-tp-itbig">续篇</span>');
+        }
+        return;
+      }
+      if (/^THE SVPPLEMENT/.test(p.textContent)) {
+        p.innerHTML = h.replace(/^THE SVPPLEMENT OR CONTINVATION OF /, '<span class="pp-tp-the">THE</span><span class="pp-tp-big">SVPPLEMENT</span><span class="pp-tp-or">OR</span><span class="pp-tp-itbig pp-tp-sp">CONTINVATION OF</span><br>')
+          .replace(/ sixt Chapter\./, '<br><span class="pp-tp-it">sixt Chapter.</span>');
+        return;
+      }
+    });
+  });
+
+}
+</script>

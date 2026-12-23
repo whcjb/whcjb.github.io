@@ -1,0 +1,701 @@
+---
+layout: default
+---
+
+{% comment %}必须用 page['header-img']：Liquid 里 page.header-img 的连字符
+   会被当成减号，取不到值而静默回落到 default。{% endcomment %}
+{% assign bg = page["header-img"] | default: "bridges-bg-01.jpg" %}
+{%- comment -%}book_url / hero 可选：传道书中文页目录在 /bridges/ecclesiastes/zh/、标题「传道书第 N 章」；箴言不写，照旧。{%- endcomment -%}
+{% capture book_url %}{% if page.book_url %}{{ page.book_url }}{% else %}/bridges/{{ page.book_id }}/{% endif %}{% endcapture %}
+
+<!-- 整屏背景图：固定不动，全部内容悬浮其上（与索引页同一风格） -->
+<div class="bridges-bg" style="background-image:url('{{ site.baseurl }}/img/{{ bg }}')"></div>
+<div class="bridges-bg-veil"></div>
+
+{%- comment -%}传道书中文页照英文页的 1860 印本版式（.ec-print，2026-12-11）：只改字体、字号、缩进、标题；背景图、毛玻璃、折叠交互不动。
+   箴言只本站新译各章（translation: site）套，再加 .ec-pv 照英文页的 Carter 1850 版差异；改革宗翻译社译本各章照旧。{%- endcomment -%}
+{%- assign ec_print = false -%}{%- assign ec_pv = false -%}
+{%- if page.book_id == 'ecclesiastes' -%}{%- assign ec_print = true -%}{%- endif -%}
+{%- if page.book_id == 'proverbs' and page.translation == 'site' -%}{%- assign ec_print = true -%}{%- assign ec_pv = true -%}{%- endif -%}
+<div class="bridges-stage{% if ec_print %} ec-print{% endif %}{% if ec_pv %} ec-pv{% endif %}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+        <div class="bridges-chrome bridges-chrome--float bridges-nav">
+          <a href="{{ site.baseurl }}{{ book_url }}">&larr; {{ page.book_name }}目录</a>
+          <span class="bridges-nav-lr">
+            {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>{% endif %}
+            {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% endif %}
+          </span>
+        </div>
+
+        {% if page.body_font == 'kai' %}<link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">{% endif %}
+        <header class="bridges-hero">
+          <h1>{% if page.hero %}{{ page.hero }}{% elsif page.chapter %}箴言第 {{ page.chapter }} 章{% elsif page.section == 'preface' %}前言{% else %}总结{% endif %}</h1>
+        </header>
+
+        <div class="bridges-glass-page">
+          <div class="bridges-content{% if page.body_font == 'kai' %} bridges-content--kai{% endif %}" data-book="{{ page.book_id }}">
+            {%- if ec_print %}
+            {%- assign ec_cn = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二,二十三,二十四,二十五,二十六,二十七,二十八,二十九,三十,三十一" | split: "," %}
+            {%- if page.chapter == 1 and ec_pv %}<div class="ec-pv-head"><h2 class="ec-book">箴言释义</h2><div class="ec-wavy"></div></div>
+            {%- elsif page.chapter == 1 %}<h2 class="ec-book">传道书释义</h2><hr class="ec-rule">{% endif %}
+            {%- assign ec_i = page.chapter | minus: 1 %}
+            {%- if page.chapter %}<h2 class="ec-chap">第{{ ec_cn[ec_i] }}章</h2>
+            {%- elsif page.section == 'preface' %}<h2 class="ec-chap ec-pref">序言</h2><hr class="ec-rule ec-rule-s">{% endif %}
+            {%- endif %}
+            {{ content }}
+          </div>
+        </div>
+
+        {% if page.date %}
+        <div class="bridges-chrome bridges-chrome--float" style="margin-top:14px; font-size:12px; text-align:right;">
+          发布于 {{ page.date | date: "%Y-%m-%d %H:%M" }}
+        </div>
+        {% endif %}
+
+        <div class="bridges-chrome bridges-chrome--float bridges-nav" style="margin-top:22px">
+          {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
+          <a href="{{ site.baseurl }}{{ book_url }}">目录</a>
+          {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* ─────────────────────────────────────────────────────────────
+   毕列志《箴言书注释》章节页——独立样式，不与 calvin / mhenry 共用。
+   整屏背景图 + 内容悬浮（与索引页同一风格）；经文置顶、点击展开等
+   交互全部保留。忠实还原 PDF：思源宋体正文、楷体经文、首字下沉。
+   ───────────────────────────────────────────────────────────── */
+.bridges-bg{
+  position:fixed; inset:0; z-index:-2;
+  background-position:center; background-size:cover; background-repeat:no-repeat;
+}
+.bridges-bg-veil{
+  position:fixed; inset:0; z-index:-1;
+  background:linear-gradient(165deg,
+      rgba(58,42,26,.44) 0%, rgba(58,42,26,.22) 38%, rgba(40,30,20,.54) 100%);
+}
+/* 白色页脚会把整屏图割断 */
+body:has(.bridges-stage) footer{display:none}
+.bridges-stage{padding:88px 0 60px; position:relative}
+/* ── 入场：文字从最顶部卷下来 ──────────────────────────────────
+   只做一件事：clip-path 把内容从上边缘逐行放出来，起点是 .bridges-stage 的
+   顶端，也就是屏幕 y=0（它上面只有 fixed 的 navbar 和两层背景，都不占位）。
+   不加任何浮层、帘面、光边——周围一切保持静止。
+
+   ⚠️ 动画期间关掉 backdrop-filter：本页三层毛玻璃（正文卡 38px、经文块
+   40px、背景纱），clip-path 每帧改裁剪区就要重算一遍模糊，必掉帧。只关模糊、
+   不动底色，所以落定时只是「变清晰」，亮度没有跳变。
+   ⚠️ clip-path 会成为后代 sticky/fixed 的包含块，动画结束必须清掉，
+   否则经文置顶失灵。 */
+/* ── 入场：只有文字块从天降下，周围文字等它落定再出现 ─────────────
+   下落的只是 .bridges-glass-page（经文 + 注释那一块），章标题和上下导航不跟着
+   一起飞——它们初始 opacity:0，等滑动结束再淡入。
+
+   ⚠️ 动画期间关 backdrop-filter：三层毛玻璃跟着 transform 每帧重算会掉帧。
+   ⚠️ transform 会成为后代 sticky 的包含块，落定后必须清掉，否则经文置顶失灵。 */
+@keyframes bridges-drop{
+  /* 2s 降完 100vh，两端慢、中间快（ease-in-out）。
+     cubic-bezier(.5,.05,.4,1)：起步速度 0 → 中段峰值 109vh/s → 落地速度 0。
+     形状定了，整体快慢只调时长（1.6s → 2s，峰值随之 136 → 109vh/s）。
+     几版调下来的落点，别再往回走：
+       前慢后快（末尾 120vh/s 落地）→ 砸；
+       全程 linear                  → 发死；
+       温和加速 2.6s                → 慢、晕、卡；
+       纯 ease-out 1.1s             → 太快。
+     时长几版的落点：1.1s 太快、2.6s 太慢、1.6s 形状对了但还想再缓些 → 2s。
+     translate3d 而不是 translateY：显式走 GPU 合成，别落到软件绘制上。*/
+  from {transform:translate3d(0,-100vh,0); opacity:0}
+  to   {transform:translate3d(0,0,0);      opacity:1}
+}
+@keyframes bridges-fade{
+  from {opacity:0}
+  to   {opacity:1}
+}
+.bridges-glass-page{
+  animation:bridges-drop 2s cubic-bezier(.5,.05,.4,1) both;
+  will-change:transform, opacity;
+  backface-visibility:hidden;      /* 避免某些机型上回退到软件合成 */
+}
+/* 章标题、上下导航、发布时间：等文字块快归位时才淡入。
+   放在 85% 处，淡入 .35s 收尾，跟落定几乎同一瞬间——50% 处试过，文字块
+   还在半空这几行就亮了，太早。
+   ⚠️ 延迟必须跟着缓动曲线和时长一起重算，不能照搬 0.85×时长：
+   ease-in-out 下 85% 的落点在 0.66×时长（中间快，位移提前完成）；
+   时长 2s 就是 t=1.33s，而 0.85×2s=1.7s 会晚到落定之后。*/
+.bridges-hero, .bridges-chrome{
+  animation:bridges-fade .35s ease 1.33s both;
+}
+.bridges-stage.bridges-drop-done .bridges-glass-page{
+  animation:none; transform:none; opacity:1; will-change:auto;
+}
+.bridges-stage:not(.bridges-drop-done) .bridges-glass-page,
+.bridges-stage:not(.bridges-drop-done) .bridges-scripture{
+  backdrop-filter:none; -webkit-backdrop-filter:none;
+}
+/* ── 顶部导航：改成点击背景切换，不再跟着滚动自己滑下来 ──────────────
+   全站默认行为在 js/hux-blog.js：向上滚加 .is-visible（translate3d(0,100%,0)
+   把 navbar 推下来）、向下滚移除。在这种整屏背景图的版式里，navbar 会在滚动
+   中反复自己冒出来盖住正文，很扰。
+
+   这里用 !important 把位置钉死，让 .is-fixed/.is-visible 失效，改由
+   .bridges-nav-open 控制——JS 那套滚动监听照旧跑，只是不再影响显示。
+   仅限 >1170px：hux 的滚动逻辑本身就只在这个宽度以上启用，移动端保持原样。 */
+@media (min-width: 1171px) {
+  .navbar-custom {
+    position: fixed !important;
+    top: -61px !important;
+    transform: none !important;
+    transition: transform .32s cubic-bezier(.22,.61,.36,1) !important;
+  }
+  .navbar-custom.bridges-nav-open {
+    transform: translate3d(0,100%,0) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  .bridges-glass-page, .bridges-hero, .bridges-chrome{animation:none}
+}
+
+}
+
+/* 图上的章标题 */
+.bridges-hero{text-align:center; margin:0 0 18px}
+.bridges-hero h1{
+  font-family:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,serif;
+  font-size:30px; font-weight:600; letter-spacing:.08em; margin:0; color:#fff;
+  text-shadow:0 2px 18px rgba(30,20,10,.55), 0 1px 3px rgba(30,20,10,.5);
+}
+.bridges-hero h1::after{
+  content:"❧"; display:block; font-size:15px; font-weight:400;
+  color:#EBD9AE; margin-top:11px; letter-spacing:0;
+  text-shadow:0 1px 8px rgba(30,20,10,.5);
+}
+/* 正文毛玻璃卡：正文长，透明度比索引页略高一点保证可读 */
+.bridges-glass-page{
+  background:rgba(251,248,241,.28);
+  backdrop-filter:blur(38px) saturate(126%);
+  -webkit-backdrop-filter:blur(38px) saturate(126%);
+  border:1px solid rgba(255,255,255,.42);
+  border-radius:16px;
+  padding:26px 0 22px;      /* 左右顶到卡边缘，只留上下 */
+  box-shadow:0 18px 50px rgba(30,20,10,.26);
+}
+/* 悬浮在图上的导航/日期：白字 + 阴影 */
+.bridges-chrome--float, .bridges-chrome--float a{
+  color:rgba(255,255,255,.92) !important;
+  text-shadow:0 1px 10px rgba(30,20,10,.6);
+}
+.bridges-chrome--float a:hover{color:#fff !important; text-decoration:underline}
+.bridges-nav-lr{display:flex; gap:16px; align-items:center}
+/* 章标题已移到卡外的 hero，正文里的 H1 不再重复显示 */
+.bridges-content h1{display:none}
+.bridges-content{
+  font-family:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",STSong,serif;
+  font-size:16.5px; line-height:1.95; color:#28221a;
+}
+/* 单元标题「箴言 1:1-4」——PDF 里是 16pt 居中加粗 */
+.bridges-content h2{
+  font-size:17.5px; font-weight:600; text-align:center; color:#6B4E2E;
+  margin:38px 0 18px; letter-spacing:.04em;
+}
+.bridges-content p{margin:0 0 16px; text-align:justify}
+/* 整页楷书（front matter body_font: kai，如传道书中文序言） */
+.bridges-content--kai{font-family:"LXGW WenKai","Kaiti SC",STKaiti,KaiTi,"FangSong",serif; font-size:17.5px}
+/* ── 解经单元：默认只显示经文，注释折叠；经文置顶（sticky）────────── */
+.bridges-unit{position:relative; margin:0 0 12px; scroll-margin-top:64px}
+.bridges-unit-head{
+  position:relative; padding:0; border:none;
+  cursor:pointer; user-select:none;
+}
+/* 单元不再有「箴言 N:a-b」标题（经文自带节号，标题是重复信息）；
+   引用留在 .bridges-unit[data-ref] 上，锚点为 #pv-章-节。 */
+/* 展开后经文钉在单元顶部，滚注释时始终看得见 */
+.bridges-unit.bridges-open{margin-bottom:24px}
+.bridges-unit.bridges-open > .bridges-unit-head{
+  position:sticky; top:0; z-index:5;
+  /* 只当 sticky 容器，本身不铺玻璃：head 与经文块两层 backdrop-filter 嵌套时，
+     head 的 padding 一圈只有外层玻璃，会在经文块上下露出更亮的横带（还有
+     backdrop-filter 的边缘光晕）。玻璃统一由 .bridges-scripture 承担。 */
+  background:transparent; backdrop-filter:none; -webkit-backdrop-filter:none;
+}
+/* 右侧竖排「注释」按钮（同马太亨利的 mh-expand-tab，配色用本书棕金）。
+   不占正文行高——贴在经文块右侧，与经文等高。 */
+.bridges-toggle{
+  position:absolute; right:0; top:0; bottom:0; z-index:6;
+  width:30px; display:flex; align-items:center; justify-content:center;
+  writing-mode:vertical-rl; text-orientation:mixed;
+  font-size:12px; letter-spacing:.24em; font-weight:600;
+  color:#FBF8F1; background:#6B4E2E;
+  border-left:1px solid rgba(251,248,241,.28);
+  cursor:pointer; user-select:none; white-space:nowrap;
+}
+.bridges-toggle:hover{background:#573D22}
+/* 展开后淡化（折叠浓、展开淡，不可反） */
+.bridges-unit.bridges-open .bridges-toggle{background:rgba(107,78,46,.30); color:#FBF8F1}
+.bridges-unit.bridges-open .bridges-toggle:hover{background:rgba(107,78,46,.48)}
+/* 注释默认折叠 */
+.bridges-body{display:none; padding-top:10px}
+.bridges-unit.bridges-open > .bridges-body{display:block}
+/* 经文：楷体（PDF 原为楷体 + 左缩进）；底色按要求改毛玻璃 alpha .39。
+   rgba 取值全部来自现有色板：#FBF8F1 底 / #DCC9A6 描边 / #6B4E2E 投影。 */
+.bridges-scripture{
+  margin:0; padding:7px 44px 7px 0;       /* 左侧顶格与正文对齐；右 44px 让位给竖排按钮 */
+  cursor:pointer;
+  font-family:"Kaiti SC",STKaiti,"LXGW WenKai","FangSong",serif;
+  color:#4a4034;
+  /* 磨砂水玻璃：半透明 + 强模糊 + 一道顶部内高光。
+     不加 border / 外阴影 / 圆角——那些会让它重新变成「凸出来的框」。 */
+  background:rgba(251,248,241,.20);
+  backdrop-filter:blur(40px) saturate(150%);
+  -webkit-backdrop-filter:blur(40px) saturate(150%);
+  border:none; border-radius:0;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.34),
+             inset 0 -1px 0 rgba(255,255,255,.14);
+  /* 默认只露两行：line-height 1.85 × 2 行 = 3.7em */
+  position:relative; max-height:3.3em; overflow:hidden;
+  transition:max-height .25s ease;
+}
+.bridges-unit.bridges-verse-open > .bridges-unit-head .bridges-scripture{
+  max-height:none;
+}
+/* 折叠时底部渐隐，暗示经文还有下文 */
+.bridges-unit:not(.bridges-verse-open) > .bridges-unit-head .bridges-scripture::after{
+  content:""; position:absolute; left:0; right:30px; bottom:0; height:1.1em;
+  background:linear-gradient(to bottom,rgba(251,248,241,0),rgba(251,248,241,.38) 88%);
+  pointer-events:none;
+}
+.bridges-scripture p{margin:0 0 1px; text-align:left; line-height:1.58}
+.bridges-scripture p:last-child{margin-bottom:0}
+/* 首字下沉——还原 PDF 里 27pt 的段首大字 */
+.bridges-content p.bridges-lead::first-letter{
+  float:left; font-size:2.9em; line-height:.92; font-weight:600;
+  margin:2px 6px 0 0; color:#6B4E2E;
+}
+/* 传道书：引诗（整首居中，四行一节偶数行缩进，叠句更深，出处靠右）与序言落款 */
+.bridges-content p.ec-poem{display:table; margin:6px auto 18px; text-align:left;
+  font-family:"Kaiti SC",STKaiti,"LXGW WenKai","FangSong",serif; line-height:1.8}
+.bridges-content .ec-in{padding-left:1.6em}
+.bridges-content .ec-in2{padding-left:4.5em}
+.bridges-content .ec-src{display:block; text-align:right; font-size:.9em; color:#6B5A44; margin-top:2px}
+.bridges-content p.bg-center{text-align:right; color:#6B5A44}
+/* 箴言本站新译：原书脚注——角标小号上标，注文排在全部单元之后（细线隔开、小一号） */
+.bridges-content sup.bg-fn{font-size:.62em; line-height:0; margin-left:1px}
+.bridges-content sup.bg-fn a{color:#8A6A3B; text-decoration:none; padding:0 1px}
+.bridges-content .bg-notes{margin:34px 0 0; padding-top:12px; border-top:1px solid rgba(107,78,46,.28); font-size:.84em; line-height:1.75}
+.bridges-content .bg-notes p{margin:0 0 6px; text-align:justify}
+.bridges-content .bg-notes .bg-back{color:#8A6A3B; text-decoration:none; font-size:.85em; margin-right:6px}
+.bridges-content .bg-notes img.bg-glyph{height:1.3em; vertical-align:-.3em}
+.bridges-content a{color:#8A6A3B}
+.bridges-content a:hover{color:#6B4E2E}
+.bridges-chrome{font-size:13px}
+.bridges-chrome a{color:#8A6A3B; text-decoration:none}
+.bridges-chrome a:hover{color:#6B4E2E; text-decoration:underline}
+.bridges-nav{display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px}
+/* ── 传道书中文页（.ec-print）：照英文页（bridges-psalm119-chapter 的 .ec-print，1860 Carter 初版）同一套参数 ──
+   字号 19px、行距 1.32、段首缩一字、段间无空行；章首段（原首字下沉）与引诗/单行引句后的续段不缩进；
+   经文同英文斜体 → 楷体，节号正体加句点，多行悬挂 1.5em、正好两行末行居中；引诗、单行引句小一号居中、正体。
+   标题移进正文卡：第一章「传道书释义」+ 短线 +「第一章」，其余各章只「第N章」，序言「序言」宽字距 + 短线；图上的 hero 不再显示。
+   汉字字族「GH Han」（css/greenhill-han.css，与格林希尔、巴罗夫共用）：正体朱雀仿宋、斜体文鼎楷体；西文、数字用 Old Standard TT。
+   背景图、毛玻璃底色与透明度、经文折叠/注释按钮一概不动。 */
+.ec-print .bridges-hero{display:none}
+.ec-print .bridges-content,
+.ec-print .bridges-content.bridges-content--kai{
+  font-family:"Old Standard TT","GH Han","LXGW Neo ZhiSong","Songti SC",STSong,"Noto Serif CJK SC",serif;
+  font-synthesis-style:none; font-size:19px; line-height:1.32; color:#1b1a18;
+}
+.ec-print .bridges-content p{margin:0; text-indent:1em; text-align:justify}
+/* bridges-lead 每个解经单元都有（原是逐单元首字下沉）；原书只有章首段不缩进 */
+.ec-print .bridges-content > .bridges-unit:first-of-type p.bridges-lead,
+.ec-print .bridges-content p.ec-p1{text-indent:0}
+.ec-print .bridges-content p.bridges-lead::first-letter{float:none; font-size:inherit; line-height:inherit; font-weight:inherit; margin:0; color:inherit}
+.ec-print .bridges-body{padding-top:.5em; padding-bottom:.5em}
+.ec-print .bridges-content h2.ec-book{font-family:inherit; font-weight:normal; color:inherit; text-align:center;
+  font-size:2.05em; letter-spacing:.3em; padding-left:.3em; line-height:1.1; margin:.2em 0 0}
+.ec-print .bridges-content .ec-rule{width:6em; margin:1.2em auto 1.6em; border:0; border-top:1.5px solid #1b1a18}
+.ec-print .bridges-content .ec-rule-s{width:3.2em; margin:.8em auto 1.4em; border-top-width:1px}
+.ec-print .bridges-content h2.ec-chap{font-family:inherit; font-weight:normal; color:inherit; text-align:center;
+  font-size:1.22em; letter-spacing:.15em; padding-left:.15em; line-height:1.2; margin:.4em 0 1em}
+.ec-print .bridges-content h2.ec-pref{letter-spacing:1em; padding-left:1em; font-size:1.12em; margin:.4em 0 0}
+.ec-print .bridges-scripture{font-family:inherit; font-style:italic; color:#1b1a18; max-height:3.05em}
+.ec-print .bridges-scripture p{line-height:1.32; text-align:justify; text-indent:-1.5em; padding-left:1.5em; margin:0}
+.ec-print .bridges-scripture p.ec-v2{text-indent:0; padding-left:0; text-align-last:center}
+.ec-print .bridges-scripture .ec-vn{font-style:normal; margin-right:.25em}
+.ec-print .bridges-content p.ec-poem{font-family:inherit; font-style:normal; text-indent:0; text-align:left;
+  font-size:.82em; line-height:1.4; margin:.55em auto .7em}
+.ec-print .bridges-content .ec-in{padding-left:1.5em}
+.ec-print .bridges-content .ec-src{font-size:1em; color:inherit}
+.ec-print .bridges-content p.ec-quote{text-indent:0; text-align:center; font-size:.82em; margin:.55em 0 .7em}
+.ec-print .bridges-content p.bg-center{text-indent:0; color:inherit}
+/* 印本脚注（箴言新译）：角标同色、注文排在章末，小一号、无框线，上面一条短线 */
+.ec-print .bridges-content sup.bg-fn{font-size:.6em; margin-left:0}
+.ec-print .bridges-content sup.bg-fn a{color:inherit}
+.ec-print .bridges-content .bg-notes{border-top:0; margin-top:2em; padding-top:0; font-size:.76em; line-height:1.45}
+.ec-print .bridges-content .bg-notes::before{content:""; display:block; width:6em; border-top:1px solid #1b1a18; margin:0 0 .8em}
+.ec-print .bridges-content .bg-notes p{margin:0 0 .25em; text-indent:1em; text-align:justify}
+.ec-print .bridges-content .bg-notes .bg-back{color:inherit; font-size:.8em; vertical-align:super; line-height:0; margin-right:.25em}
+/* ── 箴言新译中文页（.ec-pv）：照英文页 .ec-pv（纽约 Carter 1850 年版）与传道书的差异——
+   经文段小一号楷体、首行缩一字、续行顶格、两端对齐（不悬挂、两行也不居中）；
+   第一章书首「箴言释义」窄长大字 + 波浪线花边，再「第一章」；其余各章只「第N章」。 */
+.ec-pv .bridges-scripture{font-size:.84em}
+.ec-pv .bridges-scripture p,
+.ec-pv .bridges-scripture p.ec-v2{line-height:1.3; text-indent:1.2em; padding-left:0; text-align:justify; text-align-last:auto}
+.ec-pv .bridges-content .ec-pv-head{text-align:center; margin:.3em 0 0}
+.ec-pv .bridges-content .ec-pv-head h2.ec-book{font-size:2.3em; letter-spacing:.25em; padding-left:.25em; margin:0; transform:scale(.88,1.1)}
+.ec-pv .bridges-content .ec-wavy{width:18em; max-width:100%; height:.5em; margin:1.1em auto 1.6em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L8 3 Q10 1 12 3 T16 3 T20 3 T24 3 T28 3 T32 3 T36 3 T40 3 T44 3 T48 3 T52 3 T56 3 T60 3 T64 3 T68 3 T72 3 T76 3 T80 3 T84 3 T88 3 T92 3 T96 3 T100 3 T104 3 T108 3 T112 3 T116 3 T120 3 T124 3 T128 3 T132 3 T136 3 T140 3 T144 3 T148 3 L160 3' fill='none' stroke='%231b1a18' stroke-width='.9'/%3E%3C/svg%3E") center / 100% 100% no-repeat}
+.ec-pv .bridges-content h2.ec-chap{font-size:1.3em; letter-spacing:.1em; padding-left:.1em; margin:.4em 0 1em}
+.ec-pv .bridges-content .ec-pv-head + h2.ec-chap{margin-top:0}
+@media(max-width:600px){
+  .ec-pv .bridges-content .ec-pv-head h2.ec-book{font-size:1.8em}
+  .ec-pv .bridges-content .ec-wavy{width:12em}
+}
+@media(max-width:600px){
+  .ec-print .bridges-content{font-size:17px; line-height:1.36}
+  .ec-print .bridges-content h2.ec-book{font-size:1.7em}
+}
+@media(max-width:600px){
+  .bridges-stage{padding:74px 0 44px}
+  .bridges-hero h1{font-size:23px}
+  .bridges-glass-page{padding:18px 0 15px; border-radius:13px}
+  .bridges-nav-lr{gap:10px}
+  .bridges-content{font-size:16px; line-height:1.9}
+  .bridges-scripture{padding-left:0; padding-right:38px}
+  .bridges-toggle{width:26px; font-size:11px; letter-spacing:.18em}
+  .bridges-unit:not(.bridges-verse-open) > .bridges-unit-head .bridges-scripture::after{right:26px}
+}
+</style>
+
+{% if ec_print %}
+<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<script>
+// 传道书中文页印本版式：节号包正体加句点；单行引句居中小号；引句/引诗后续段不缩进；两行经文末行居中
+(function () {
+  var c = document.querySelector('.ec-print .bridges-content');
+  if (!c) return;
+  c.querySelectorAll('.bridges-scripture p').forEach(function (p) {
+    var t = p.firstChild;
+    if (!t || t.nodeType !== 3) return;
+    var m = t.nodeValue.match(/^(\s*)(\d+)\s+/);
+    if (!m) return;
+    var rest = t.splitText(m[0].length);
+    var sp = document.createElement('span');
+    sp.className = 'ec-vn';
+    sp.textContent = m[2] + '.';
+    p.replaceChild(sp, t);
+    sp.after(document.createTextNode('\u2002'));
+  });
+  c.querySelectorAll('.bridges-body > p, .bridges-content > p').forEach(function (p) {
+    var t = p.textContent.trim();
+    if (!p.className && t.length < 60 && /^[‘“]/.test(t) && /[’”][。！？]?$/.test(t) && !/[’”]/.test(t.slice(1, -1))) p.classList.add('ec-quote');
+  });
+  c.querySelectorAll('p').forEach(function (p) {
+    var prev = p.previousElementSibling;
+    if (!p.className && prev && /\b(ec-poem|ec-quote)\b/.test(prev.className)) p.classList.add('ec-p1');
+  });
+  function fit() {
+    if (c.closest('.ec-pv')) return;   // 箴言印本经文段不悬挂、不居中
+    c.querySelectorAll('.bridges-scripture p').forEach(function (v) {
+      v.classList.remove('ec-v2');
+      var lh = parseFloat(getComputedStyle(v).lineHeight);
+      if (Math.round(v.getBoundingClientRect().height / lh) !== 2) return;
+      v.classList.add('ec-v2');
+      if (Math.round(v.getBoundingClientRect().height / lh) < 2) v.classList.remove('ec-v2');
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(fit, 150); });
+})();
+</script>
+{% endif %}
+<script>
+// 入场动画结束后清掉 clip-path/transform：它们会成为后代 sticky/fixed 的
+// 包含块，留着经文就没法置顶了。
+// ── 触屏端弹层「开洞」：视口大小的背景层 + transform 跟随 ──────────────
+// 桌面用 background-attachment: fixed 由浏览器按视口绘制，零 JS；iOS 不支持，
+// 只能自己造一层。定位一律走 transform（合成器属性，不触发重绘）——早先用
+// background-position 每帧改，重绘跟不上滚动，就是用户看到的两层背景互相追。
+(function initBridgesPopupCutoutTouch(){
+  if (!window.matchMedia('(hover: none)').matches) return;   // 桌面走 CSS 那条路
+
+  function layerOf(popup){
+    var l = popup.querySelector('.sp-bg-layer');
+    if (!l) {
+      l = document.createElement('div');
+      l.className = 'sp-bg-layer';
+      popup.insertBefore(l, popup.firstChild);
+    }
+    return l;
+  }
+
+  function sync(){
+    var popup = document.getElementById('scripture-popup');
+    if (!popup || popup.style.display === 'none') return;
+    var r = popup.getBoundingClientRect();
+    // 背景层左上角挪到「视口原点」，露出的就是弹层底下那块景
+    layerOf(popup).style.transform =
+      'translate3d(' + (-r.left) + 'px,' + (-r.top) + 'px,0)';
+  }
+
+  var ticking = false;
+  function schedule(){
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){ ticking = false; sync(); });
+  }
+  window.addEventListener('scroll', schedule, {passive: true});
+  window.addEventListener('resize', schedule);
+
+  // 弹层是组件动态创建、靠改 style/class 显隐且没暴露回调，只能观察 DOM
+  var attached = false;
+  var timer = setInterval(function(){
+    var popup = document.getElementById('scripture-popup');
+    if (!popup || attached) return;
+    attached = true;
+    clearInterval(timer);
+    new MutationObserver(schedule).observe(popup,
+      {attributes: true, attributeFilter: ['style', 'class']});
+    schedule();
+  }, 300);
+})();
+
+// 点击文字块以外的区域（背景图那片）切换顶部导航。
+// 文字块内部、以及任何链接/按钮/表单控件都放行，免得点经文引用或上下章
+// 导航时顺带把导航栏弹出来。
+(function initBridgesNavToggle(){
+  if (window.matchMedia('(max-width: 1170px)').matches) return;   // 移动端保持原生行为
+  var nav = document.querySelector('.navbar-custom');
+  if (!nav) return;
+  document.addEventListener('click', function(e){
+    var t = e.target;
+    if (t.closest && (t.closest('.bridges-glass-page') ||
+                      t.closest('.navbar-custom') ||
+                      t.closest('#scripture-popup') ||
+                      t.closest('a, button, input, select, textarea, label'))) return;
+    nav.classList.toggle('bridges-nav-open');
+  });
+  // 滚动时收起：导航浮在正文上，滚起来还挂着会挡字
+  var last = window.pageYOffset;
+  window.addEventListener('scroll', function(){
+    if (Math.abs(window.pageYOffset - last) > 40) {
+      nav.classList.remove('bridges-nav-open');
+      last = window.pageYOffset;
+    }
+  }, {passive: true});
+})();
+
+(function initBridgesIntro(){
+  var stage = document.querySelector('.bridges-stage');
+  var card  = stage && stage.querySelector('.bridges-glass-page');
+  if (!stage || !card) return;
+  var done = function(){ stage.classList.add('bridges-drop-done'); };
+  card.addEventListener('animationend', done, {once:true});
+  setTimeout(done, 2300);          // 兜底(>动画 2s)：动画被跳过/不支持时也要还原
+})();
+
+// 脚注回链（#fnref-N）指向折叠中的注释：先展开所在单元再滚过去
+(function initBridgesFootnoteJump(){
+  function openFor(hash){
+    if (!/^#fnref-\d+$/.test(hash || '')) return;
+    var el = document.getElementById(hash.slice(1));
+    var unit = el && el.closest('.bridges-unit');
+    if (!unit) return;
+    unit.classList.add('bridges-open', 'bridges-verse-open');
+    var tag = unit.querySelector('.bridges-toggle');
+    if (tag) { tag.textContent = '收起'; tag.title = '收起注释'; }
+    setTimeout(function(){ el.scrollIntoView({block: 'center'}); }, 30);
+  }
+  window.addEventListener('hashchange', function(){ openFor(location.hash); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a.bg-back');
+    if (a) setTimeout(function(){ openFor(a.getAttribute('href')); }, 0);
+  });
+  window.addEventListener('load', function(){ openFor(location.hash); });
+})();
+
+// 两个互不干扰的开关：
+//   点经文块（或头部空白）→ 展开/收起**经文**，不动注释
+//   点右侧「注释」按钮   → 展开/收起**注释**，不动经文
+// 注释展开时经文头转 sticky，滚注释时经文一直钉在顶部。
+(function initBridgesUnits(){
+  document.querySelectorAll('.bridges-unit').forEach(function(unit){
+    var head = unit.querySelector(':scope > .bridges-unit-head');
+    var body = unit.querySelector(':scope > .bridges-body');
+    if (!head || !body) return;
+
+    var tag = document.createElement('span');
+    tag.className = 'bridges-toggle';
+    tag.textContent = '注释';
+    tag.title = '展开注释';
+    head.appendChild(tag);
+
+    // 经文开关
+    head.addEventListener('click', function(e){
+      if (e.target.closest('a')) return;              // 经文里的引用照常弹卡片
+      if (e.target.closest('.bridges-toggle')) return; // 按钮自己处理
+      unit.classList.toggle('bridges-verse-open');
+    });
+
+    // 注释开关
+    tag.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = unit.classList.toggle('bridges-open');
+      tag.textContent = open ? '收起' : '注释';
+      tag.title = open ? '收起注释' : '展开注释';
+      // 收起后若单元已滚出视口上方，把它带回视野，避免页面「跳走」
+      if (!open && head.getBoundingClientRect().top < 0) {
+        head.scrollIntoView({block:'start'});
+      }
+    });
+  });
+})();
+</script>
+
+{%- comment -%}
+  经文弹层配成箴言自己的米色磨砂玻璃，不用默认白底——白框浮在风景图上很跳。
+  crystal=true 启用磨砂外观，配色走 --sp-* 变量注入（各书主题隔离，互不影响）。
+  底色比页面玻璃（.bridges-glass-page 是 .28）实一些：弹层浮在正文之上，
+  太透会跟底下的字叠在一起看不清，取 .62 + blur(26px)。
+{%- endcomment -%}
+<style>
+#scripture-popup {
+  --sp-bg: rgba(247,242,232,.34);
+  --sp-border: rgba(255,255,255,.42);
+}
+#scripture-popup.sp-crystal {
+  /* 出票口：3px，与加尔文一致（组件默认就是 3px，加尔文用的默认参数）。
+     颜色取箴言主题棕 #6B4E2E，并做半透明。 */
+  border-top: 3px solid rgba(107,78,46,.34);
+  border-radius: 14px;
+
+  /* ── 背景必须挂在**外壳**上，不能挂在 inner 上 ────────────────────
+     background-attachment: fixed 的本意是按视口绘制，于是弹层落在页面哪个
+     位置，就透出背景图的哪一块，像开了扇窗。但只要元素自身带 transform 或
+     will-change，按规范 fixed 背景就改为相对**元素自身**——inner 正好两样
+     都有（滑出动画），结果整幅图被 cover 进框里，每个弹层长得一模一样。
+     外壳没有 transform，且 popup 是直接 appendChild 到 document.body 的，
+     祖先链上也没有，所以挂这里 fixed 才真正生效。
+     三层由上而下：米色膜 → 与 .bridges-bg-veil 相同的渐变 → 风景图。 */
+  /* ⚠️ 别用 position:fixed 的伪元素铺背景——fixed 元素的包含块是视口，
+     **不受祖先 overflow:hidden 裁剪**，结果它铺满整个屏幕、把全站内容盖住
+     （踩过，页面只剩一个经文框）。要裁只能靠 clip-path/contain，可那些又会
+     成为包含块、把 fixed 拽回相对自身，等于白做。
+
+     所以桌面仍用 background-attachment: fixed：浏览器自己按视口绘制，与
+     .bridges-bg 同参考系，滚动时由合成器处理，零抖动也零 JS。
+     iOS 不支持它，触屏设备走下面的 backdrop-filter 分支。 */
+  background-image:
+      linear-gradient(rgba(249,245,236,.42), rgba(249,245,236,.42)),
+      linear-gradient(165deg, rgba(58,42,26,.44) 0%, rgba(58,42,26,.22) 38%, rgba(40,30,20,.54) 100%),
+      url('{{ site.baseurl }}/img/{{ bg }}');
+  background-attachment: fixed, fixed, fixed;
+  background-size: cover, cover, cover;
+  background-position: center, center, center;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  box-shadow: 0 12px 34px rgba(74,54,30,.30);
+}
+#scripture-popup.sp-crystal #scripture-popup-inner {
+  /* ⚠️ 顶部必须有圆角，且半径 = 外壳 12px − 色条 3px = 9px。
+     组件默认给 inner 的是 `0 0 12px 12px`（顶部直角）：滑动期间外壳
+     overflow:hidden 把直角裁成圆的，看不出问题；但动画结束 470ms 后 JS 会
+     把 overflow 改成 visible 好让阴影显影，直角当场露到圆角外面，右上角就
+     多出一个方块——用户框出来的正是这里。 */
+  /* 顶部半径 = 外壳 14px − 色条 3px = 11px，贴合外壳 border 内边缘。
+     色条厚度一改这里就得跟着改，否则放开 overflow 后顶角会露台阶。 */
+  border-radius: 11px 11px 14px 14px;
+  padding: 10px 16px 13px;
+  /* ⚠️ 不要 inset 顶部高光：它会在深色色条正下方画一条白线，
+     把色条和主体劈成两截，看着就是「错位」（用户打回过两次）。
+     左右边框也去掉——它们与顶部色条不同色，在两端接头处露出 1px 台阶。
+     整块玻璃只靠底色 + 外阴影成形，不描边。 */
+  border: none;
+
+  /* 背景不在这里——挂在外壳的 ::before 上（见上）。inner 带 transform，
+     任何 transform 祖先都会让后代 fixed 退化为相对自身，背景就跟页面对不齐了。
+     也不用 backdrop-filter：它模糊的是元素背后渲染出来的一切，中间那层
+     .bridges-glass-page 玻璃和上面的正文都躲不掉，两层玻璃一叠就发浑；
+     去掉之后滑动时也不必每帧重算模糊。
+     走到这一步试错的顺序：backdrop-filter（发浑）→ inner 铺图 +
+     background-attachment: fixed（桌面可以，iOS 不支持、手机成白框）→
+     JS 每帧算 background-position（永远慢一帧，两层背景互相追）→
+     现在的 fixed 伪元素（同参考系，零抖动、零 JS）。 */
+  /* inner 只负责滑出动画与承载文字，背景全部交给外壳（见上），
+     否则它自身的 transform 会把 fixed 背景拽成相对自己。 */
+  background: transparent;
+  box-shadow: none;
+
+  /* 不再用 backdrop-filter，滑动时没有逐帧模糊，动画自然就顺了 */
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  will-change: transform;
+  transition: transform .3s cubic-bezier(.22,.61,.36,1);
+}
+/* ⚠️ 关键：标题栏默认自带 background + 又叠一层 backdrop-filter，
+   磨砂上再磨砂，那块就比周围亮一截，看着像贴了个白矩形（用户打回过）。
+   这里让它彻底透明、不再单独模糊，整个弹层才是一块均匀的玻璃。
+   箴言的弹层内容一般就一两节，不会滚动，所以 sticky 底色可以不要。 */
+/* ── 触屏设备：自己造一层「视口大小的背景」来实现开洞 ──────────────────
+   iOS Safari 不支持 background-attachment: fixed（多层值还会让整条 background
+   声明失效、弹层变白框），所以桌面那条路在移动端走不通。
+
+   这里塞一个和视口等大的子层 .sp-bg-layer，铺上同一张图（cover + center，
+   与 .bridges-bg 的规则一致），再由 JS 把它挪到「弹层左上角对应的视口坐标」，
+   露出来的就正好是弹层位置底下的那块景。
+
+   两个要点：
+   - 用 absolute 而不是 fixed：absolute 会正常被外壳的 overflow:hidden 裁成
+     弹层形状；fixed 的包含块是视口、根本不受祖先 overflow 裁剪，会铺满全屏
+     把页面盖住（踩过）。
+   - 用 transform 而不是 background-position 去定位：transform 是合成器属性，
+     更新不触发重绘；之前用 background-position 每帧改，重绘跟不上滚动，
+     看着就是两层背景互相追。 */
+@media (hover: none) {
+  #scripture-popup.sp-crystal {
+    background-image: none !important;
+    background-color: transparent !important;
+    overflow: hidden !important;      /* 裁住背景层；组件 JS 会改成 visible */
+  }
+  #scripture-popup.sp-crystal .sp-bg-layer {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(249,245,236,.42), rgba(249,245,236,.42)),
+        linear-gradient(165deg, rgba(58,42,26,.44) 0%, rgba(58,42,26,.22) 38%, rgba(40,30,20,.54) 100%),
+        url('{{ site.baseurl }}/img/{{ bg }}');
+    background-size: cover, cover, cover;
+    background-position: center, center, center;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    will-change: transform;
+  }
+}
+/* ⚠️ 特异度必须压过组件自带的 `.sp-crystal .sp-header`（同为 0,2,0）。
+   本 <style> 排在 include 之前，同分时后写的赢——上一版就是这么被覆盖掉的，
+   标题栏的白矩形一直还在。加上 #scripture-popup 提到 1,2,0 就与顺序无关了。 */
+#scripture-popup.sp-crystal .sp-header {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  margin: 0 0 6px !important;
+  padding: 0 22px 0 0 !important;
+  border-radius: 0 !important;
+  position: static !important;
+  color: #5C4327;
+  font-size: 13.5px;
+  letter-spacing: .06em;
+}
+#scripture-popup.sp-crystal .sp-verse { color: #3A2E1E; }
+#scripture-popup.sp-crystal #scripture-popup-close { color: #8A6A3B; opacity: .7; }
+#scripture-popup.sp-crystal #scripture-popup-close:hover { color: #5C4327; opacity: 1; }
+</style>
+{% include scripture-popup.html container_selector=".bridges-content" accent="#6B4E2E" vnum="#8A6A3B" slide="down" crystal=true %}

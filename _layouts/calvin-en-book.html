@@ -1,0 +1,130 @@
+---
+layout: default
+---
+
+<div class="container" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1 col-md-12">
+
+      <div style="margin: 32px 0 24px; display:flex; justify-content:space-between; align-items:center;">
+        <a href="{{ site.baseurl }}/calvin/">&larr; 返回书卷列表</a>
+        {% assign zh_id = page.book_id | remove: "-en" %}
+        {% if zh_id != page.book_id %}{% assign zh_idx = site.pages | where: "book_id", zh_id | first %}
+        {% if zh_idx %}<a href="{{ site.baseurl }}/calvin/{{ zh_id }}/" class="lang-switch">中文 &rarr;</a>{% endif %}
+        {% endif %}
+      </div>
+
+      <h2 style="border-bottom: 2px solid #0085a1; padding-bottom:8px; margin-bottom:24px;">
+        {{ page.book_name }}
+      </h2>
+
+      {% if page.has_preface %}
+      <div style="margin-bottom: 16px;">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/preface/" class="preface-link">Translator's Preface &amp; The Argument &rarr;</a>
+      </div>
+      {% endif %}
+
+      {% comment %} titled books (harmony) 只渲染实际存在的章节，避免 chapters 声明大于已发布数时露出「Ch N」占位；
+         无 chapter 字段的书保持按 1..chapters 回退渲染。 {% endcomment %}
+      {% comment %} 章号不一定从 1 起：诗篇卷二是 79–150。用 chapter_start /
+         chapter_end 覆盖，缺省仍是 1..chapters，其他书不受影响。 {% endcomment %}
+      {% assign ch_from = page.chapter_start | default: 1 %}
+      {% assign ch_to = page.chapter_end | default: page.chapters %}
+      {% assign bookpages = site.pages | where: "book_id", page.book_id %}
+      {% assign titled_book = bookpages | where_exp: "p", "p.chapter" | first %}
+      {% assign lastsection = "___start___" %}
+      {% assign pills_open = false %}
+      {% for i in (ch_from..ch_to) %}
+        {% assign chpage = bookpages | where: "chapter", i | first %}
+        {% if titled_book and chpage == nil %}{% continue %}{% endif %}
+        {% comment %} 该章文件不存在就不要挂链接（中译尚未补齐的章会留空档）{% endcomment %}
+        {% assign churl = "/calvin/" | append: page.book_id | append: "/" | append: i | append: "/" %}
+        {% assign realpage = bookpages | where: "url", churl | first %}
+        {% if realpage == nil %}{% continue %}{% endif %}
+        {% assign sec = chpage.section | default: "" %}
+        {% if sec != lastsection %}
+          {% if pills_open %}</div>{% endif %}
+          {% if sec != "" %}<h3 class="ch-section">{{ sec }}</h3>{% endif %}
+          <div class="ch-pills">
+          {% assign pills_open = true %}
+          {% assign lastsection = sec %}
+        {% endif %}
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/{{ i }}/" class="ch-pill">{% if chpage.title %}{{ chpage.title }}{% else %}Ch {{ i }}{% endif %}</a>
+      {% endfor %}
+      {% if pills_open %}</div>{% endif %}
+
+      {% comment %} 附录页（脚注、诗篇新译等），slug 列在 index 的 appendices 里 {% endcomment %}
+      {% if page.appendices %}
+      <h3 class="ch-section">Appendices</h3>
+      <div class="ch-pills">
+        {% for slug in page.appendices %}
+          {% assign apurl = "/calvin/" | append: page.book_id | append: "/" | append: slug | append: "/" %}
+          {% assign appage = bookpages | where: "url", apurl | first %}
+          {% if appage %}<a href="{{ site.baseurl }}{{ apurl }}" class="ch-pill">{{ appage.title }}</a>{% endif %}
+        {% endfor %}
+      </div>
+      {% endif %}
+
+    </div>
+  </div>
+</div>
+
+<style>
+.lang-switch {
+  display: inline-block;
+  padding: 6px 16px;
+  background: #0085a1;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: Georgia, serif;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.lang-switch:hover { background: #006680; color: #fff; text-decoration: none; }
+.preface-link {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  color: #0085a1;
+}
+.preface-link:hover {
+  text-decoration: underline;
+}
+.ch-pills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 10px 0 24px;
+}
+.ch-section {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  color: #0085a1;
+  margin: 30px 0 6px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.ch-pill {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  background: #f5faf5;
+  border: 1px solid #d3e7d4;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.35;
+  font-family: Georgia, serif;
+  color: #2e7d32;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s;
+}
+.ch-pill:hover {
+  background: #e8f5e9;
+  border-color: #4caf50;
+  color: #1b5e20;
+  text-decoration: none;
+}
+</style>

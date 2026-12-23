@@ -1,0 +1,212 @@
+{%- comment -%}
+  约翰斯通《腓立比书讲章》中英章节页照 1875 Oliphant 初版印本版式（2026-12-16，做法同 _includes/davenant-print.html）。
+  johnstone-chapter 对 book_id=philippians 加 .jh-print（中文页另有 .jh-zh）。md 不动——英文 md 是 translate_johnstone 的底本。
+
+  底本影像 johnstone_raw/philippians/src/images/NNNN.jp2（叶号 = 页码 + 16，p.229 之后 + 18）。已读（900px 宽裁图，别再读）：
+    0007 书名页、0015 目录、0017 导论首页（p.1）、0025 第一讲首页（p.9）、0035 第二讲起于页中（p.19）、0056 p.40（正文 + 脚注）、0447 希腊文注首页（p.431）。
+  参数：
+    · 正文 Libre Caslon Text（原书是老式体 Old Style），栏宽 29.5em（无头 Chrome 实测导论首段每行 58–61 字，与原书同）、
+      行高 1.37（原书行距/栏宽 = 0.0465）、段首缩 1em、两端对齐断字。
+    · 讲章：罗马数字讲号「I.」居中 → 讲题全大写宽字距居中 → 题记经文小一号（.84em）悬挂缩进、
+      句末接「—PHIL. i. 1, 2.」（PHIL 小型大写）→ 两行下沉首字。讲号/讲题取自 front matter title（网站标题隐藏）。
+    · 导论、希腊文注、修订译文、坡旅甲书信：开头那几行全大写段落是原书标题，按原书排成居中大题，
+      导论题下、NOTES ON THE GREEK TEXT. 下有「—◆—」花饰；VER. 1. 小型大写。
+    · 脚注：原书印在页脚、无标题，.8em、首行缩 1em、上标号。网站集中排在篇末，去掉「NOTES」标签。
+    · 序言页的书名页照 0007 绝对定位（与首页同一套，见 _includes/johnstone-book-print.html）。
+    · 中文页：参数照英文页；汉字 GH Han、行高 1.6、段首缩两字；讲号「第一讲」，标题照中文 title。
+  没做：书眉（VERS. 3-8.] Pleasant Memories… 19）与分页——md 无分页记号；修订译文原书双栏边码，仍单栏。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.jh-print { --jhp-fs: clamp(13px, calc((100vw - 34px) / 29.5), 19px); --jhp-ink: #1d1c1a; }
+.jh-print .jh-title, .jh-print .jh-subtitle { display: none; }
+.jh-print .jh-content { font-family: "Libre Caslon Text", "GFS Didot", "Times New Roman", serif;
+  font-size: var(--jhp-fs); line-height: 1.37; color: var(--jhp-ink);
+  max-width: 29.5em; margin: 0 auto; }
+.jh-print .jh-content p { margin: 0; text-indent: 1em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.jh-print .jh-content a { color: inherit; }
+
+/* 讲号 + 讲题 */
+.jh-print .jhp-no { text-align: center; font-size: 1.1em; line-height: 1; margin: 1em 0 1.45em; letter-spacing: .04em; }
+.jh-print .jhp-t { text-align: center; font-size: 1.05em; line-height: 1.25; letter-spacing: .09em; margin: 0 0 .75em; }
+
+/* 题记经文：小一号，悬挂缩进，句末接出处 */
+.jh-print .jh-epigraph { background: none; border: 0; padding: 0; margin: 0 0 1.37em;
+  font-size: .84em; line-height: 1.3; color: inherit; }
+.jh-print .jh-content .jh-epigraph p { text-indent: -1.35em; padding-left: 1.35em; text-align: justify; }
+.jh-print .jh-epigraph .jh-ref { display: inline; margin: 0; font-size: 1em; letter-spacing: 0; color: inherit; text-align: left; font-variant: normal; }
+.jh-print .jhp-sc { font-variant: small-caps; }
+
+/* 两行下沉首字 */
+.jh-print .jh-dropcap { float: left; font-family: inherit; font-size: 3.05em; line-height: .78;
+  margin: .07em .06em 0 -.02em; color: inherit; }
+.jh-print .jh-content p.jhp-dc { text-indent: 0; }
+
+/* 原书标题段 */
+.jh-print .jh-content p.jhp-h { text-indent: 0; text-align: center; line-height: 1.2; letter-spacing: .08em;
+  font-size: 1.05em; margin: 0 0 1.1em; -webkit-hyphens: manual; hyphens: manual; }
+.jh-print .jh-content p.jhp-h1 { font-size: 1.4em; letter-spacing: .1em; margin-bottom: .55em; }
+.jh-print .jh-content p.jhp-hs { font-size: .55em; letter-spacing: .12em; margin-bottom: .9em; }
+.jh-print .jhp-orn { display: block; width: 4.6em; height: .5em; margin: .5em auto 1.1em; color: var(--jhp-ink); }
+.jh-print .jh-content .jhp-ver { font-variant: small-caps; }
+.jh-print .jh-vref { font-weight: 400; color: inherit; }
+.jh-print .jh-content .jh-verse-no { color: inherit; font-weight: 400; font-size: .62em; }
+
+/* 导论页顶：LECTURES / ON THE / EPISTLE TO THE PHILIPPIANS. —◆— INTRODUCTION. */
+.jh-print .jh-titlepage { border: 0; padding: 0; margin: 0 0 .4em; font-family: inherit; letter-spacing: .08em; }
+.jh-print .jh-content .jh-titlepage p { text-indent: 0; text-align: center; color: inherit; font-size: 1.05em; line-height: 1.2; margin: 0 0 .8em; }
+.jh-print .jh-content .jh-titlepage p:first-child { font-size: 1.45em; letter-spacing: .22em; color: inherit; margin-bottom: .5em; }
+.jh-print .jh-content .jh-titlepage p.jhp-hs { font-size: .55em; letter-spacing: .12em; }
+.jh-print .jh-content .jh-titlepage p.jhp-big { font-size: 1.35em; letter-spacing: .1em; margin-bottom: .1em; }
+/* 序言页的书名页（绝对定位，照 0007） */
+.jh-print .jhp-tp { position: relative; height: 48.5em; margin: 0 0 2em; }
+.jh-print .jhp-tp .jhp-l { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; line-height: 1; margin-top: -.5em; text-indent: 0; }
+
+/* 献辞 */
+.jh-print .jhp-ded { margin: 0 0 4em; }
+.jh-print .jh-content .jhp-ded p { text-indent: 0; text-align: center; line-height: 1.25; margin: 0 0 .7em; letter-spacing: .06em; }
+.jh-print .jh-content .jhp-ded p.jhp-ds { font-size: .6em; letter-spacing: .12em; }
+.jh-print .jh-content .jhp-ded p.jhp-dm { font-size: .8em; letter-spacing: .1em; }
+.jh-print .jh-verse { color: inherit; font-size: .92em; line-height: 1.3; margin: .5em 0; }
+
+/* 脚注引用号 */
+.jh-print .jh-fn { color: inherit; font-weight: 400; font-size: .62em; }
+/* 脚注：页脚小字，无标题 */
+.jh-print .jh-notes { margin: 2.2em 0 0; padding-top: .9em; border-top: 0; font-size: .8em; line-height: 1.3; color: inherit; }
+.jh-print .jh-notes::before { content: ""; display: block; width: 6em; margin: 0 0 1em; border-top: 1px solid #8a857b; }
+.jh-print .jh-content .jh-notes p { margin: 0 0 .35em; }
+.jh-print .jh-notes .jh-note { position: static; padding-left: 0; text-indent: 1em; }
+.jh-print .jh-back { position: static; font-size: .72em; font-weight: 400; vertical-align: super; line-height: 0;
+  color: inherit; margin-right: .2em; }
+
+/* 中文页 */
+.jh-print.jh-zh .jh-content { font-family: "Libre Caslon Text", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif;
+  font-synthesis-style: none; line-height: 1.6; }
+.jh-print.jh-zh .jh-content p { text-indent: 2em; margin-bottom: 0; }
+.jh-print.jh-zh .jh-content p.jhp-dc { text-indent: 0; }
+.jh-print.jh-zh .jh-content .jh-epigraph p { text-indent: -1em; padding-left: 1em; }
+.jh-print.jh-zh .jh-epigraph { line-height: 1.55; margin-bottom: 1.6em; }
+.jh-print.jh-zh .jh-dropcap { font-size: 2.3em; line-height: 1.05; margin: .1em .1em 0 0; }
+.jh-print.jh-zh .jhp-t { letter-spacing: .3em; }
+.jh-print.jh-zh .jh-content p.jhp-h, .jh-print.jh-zh .jh-content .jh-titlepage p { letter-spacing: .3em; text-indent: .3em; }
+.jh-print.jh-zh .jh-notes { line-height: 1.55; }
+.jh-print.jh-zh .jh-content .jh-notes p { text-indent: 2em; }
+.jh-print.jh-zh .jh-orig { color: #8a857b; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('.jh-print .jh-content');
+  if (!root) return;
+  var ZH = {% if page.zh %}true{% else %}false{% endif %};
+  var TITLE = {{ page.title | jsonify }};
+  var ORN = '<svg class="jhp-orn" viewBox="0 0 92 10" aria-hidden="true"><path d="M0 5H40M52 5H92" stroke="currentColor" stroke-width="1.6"/><path d="M46 1.6L51 5L46 8.4L41 5Z" fill="currentColor"/></svg>';
+
+  // ── 讲章：讲号 + 讲题 ──
+  var ep = root.querySelector('.jh-epigraph');
+  var m = /^(Lecture ([IVXL]+)|第(.+?)讲) · (.+)$/.exec(TITLE);
+  if (ep && m) {
+    var no = document.createElement('div'); no.className = 'jhp-no';
+    no.textContent = m[2] ? m[2] + '.' : '第' + m[3] + '讲';
+    var t = document.createElement('div'); t.className = 'jhp-t';
+    t.textContent = ZH ? m[4] : m[4].toUpperCase() + '.';
+    ep.before(no, t);
+    // 出处接到经文句末：—PHIL. i. 1, 2.
+    var ref = ep.querySelector('.jh-ref'), ps = ep.querySelectorAll('p');
+    if (ref && ps.length > 1) {
+      var last = ps[0];
+      var r = ref.textContent.trim();
+      var tail = document.createElement('span'); tail.className = 'jh-ref';
+      if (ZH) tail.textContent = '——' + r;
+      else { tail.innerHTML = '—<span class="jhp-sc">Phil.</span>' + r.replace(/^Philippians/, '').replace(/\.?$/, '.'); }
+      last.appendChild(tail);
+      ref.closest('p').remove();
+    }
+  }
+
+  // ── 下沉首字所在段顶格 ──
+  root.querySelectorAll('.jh-dropcap').forEach(function (d) { var p = d.closest('p'); if (p) p.classList.add('jhp-dc'); });
+
+  // ── 原书标题段：开头连续的短段（英文全大写；中文无句读） ──
+  function isHead(p) {
+    var s = p.textContent.trim();
+    if (!s || s.length > 60 || p.querySelector('.jh-dropcap')) return false;
+    return ZH ? (s.length <= 24 && !/[。，；：！？]/.test(s)) : (/[A-Z]/.test(s) && !/[a-z]/.test(s));
+  }
+  var heads = [];
+  for (var el = root.firstElementChild; el && el.tagName === 'P' && isHead(el); el = el.nextElementSibling) heads.push(el);
+  // 英文页正文中途的全大写标题段（坡旅甲书信正文前的 EPISTLE OF POLYCARP…）
+  if (!ZH) root.querySelectorAll(':scope > p').forEach(function (p) {
+    if (heads.indexOf(p) < 0 && isHead(p) && p.textContent.trim().length > 12 && !/^VER\./.test(p.textContent.trim())) { p.classList.add('jhp-h'); p.style.marginTop = '1.6em'; }
+  });
+  heads.forEach(function (p, i) {
+    var s = p.textContent.trim();
+    p.classList.add('jhp-h');
+    if (/^(ON|OF) THE\.?$|^(论|之)$/.test(s)) p.classList.add('jhp-hs');
+    else if (i === 0 && heads.length > 1) p.classList.add('jhp-h1');
+  });
+  // NOTES ON THE GREEK TEXT. 与 CHAPTER I. 之间的花饰
+  if (heads.length > 1 && /^(NOTES ON THE GREEK TEXT|希腊文经文注释)/.test(heads[0].textContent.trim()))
+    heads[0].insertAdjacentHTML('afterend', ORN);
+
+  // ── 导论页顶 ──
+  var tp = root.querySelector('.jh-titlepage');
+  var isPreface = /\/preface\/$/.test(location.pathname);
+  if (tp && !isPreface) {
+    var tps = tp.querySelectorAll('p');
+    tps.forEach(function (p, i) {
+      var s = p.textContent.trim();
+      if (/^(ON|OF) THE\.?$|^(论|之)$/.test(s)) p.classList.add('jhp-hs');
+      else if (i === tps.length - 2) p.classList.add('jhp-big');
+    });
+    if (tps.length > 1) tps[tps.length - 1].insertAdjacentHTML('beforebegin', ORN);
+  }
+  // ── 序言页：书名页照 0007 ──
+  if (tp && isPreface) {
+    tp.querySelectorAll('.jh-orig').forEach(function (o) { o.remove(); });  // 中文书名页不带原名括注，否则一行撑出栏外
+    var src = Array.prototype.map.call(tp.querySelectorAll('p'), function (p) { return p.innerHTML.trim(); });
+    // top（以 --jhp-fs 计）、字号、字距
+    var L = [[1.0, 2.0, .2], [5.2, 1.05, .08], [8.9, .6, .1], [14.1, 1.5, .1], [22.4, .82, .03], [24.2, .82, .03],
+             [31.1, .6, .1], [33.0, 1.2, .06], [34.4, .62, .06], [43.5, 1.1, .16], [45.2, 1.1, .12], [47.0, 1.0, .1]];
+    var ded = src.slice(L.length); src = src.slice(0, L.length);  // 第 13 行起是献辞（叶 0009，未读影像，按常例居中排）
+    if (src.length === L.length) {
+      var box = document.createElement('div'); box.className = 'jhp-tp';
+      src.forEach(function (h, i) {
+        var d = document.createElement('div'); d.className = 'jhp-l';
+        d.style.top = 'calc(' + L[i][0] + ' * var(--jhp-fs))'; d.style.fontSize = L[i][1] + 'em';
+        d.style.letterSpacing = L[i][2] + 'em';
+        if (i === 3 && !ZH) { d.style.whiteSpace = 'normal'; d.style.lineHeight = '2.3'; d.style.marginTop = '-1.15em';
+          h = h.replace(/ THE PHILIPPIANS$/, '<br>THE PHILIPPIANS'); d.style.top = 'calc(11.25 * var(--jhp-fs))'; }
+        if (ZH) d.style.letterSpacing = (L[i][2] + .2) + 'em';
+        d.innerHTML = h; box.appendChild(d);
+      });
+      var dd = document.createElement('div'); dd.className = 'jhp-ded';
+      ded.forEach(function (h) {
+        var q = document.createElement('p'); q.innerHTML = h;
+        var t = q.textContent.trim();
+        if (/^(TO THE|OF|BY|致|之|著)$/.test(t)) q.className = 'jhp-ds';
+        else if (/AFFECTION|FRIEND|满怀|朋友/.test(t)) q.className = 'jhp-dm';
+        dd.appendChild(q);
+      });
+      var ph = document.createElement('p'); ph.className = 'jhp-h jhp-h1'; ph.textContent = ZH ? '序言' : 'PREFACE.';
+      tp.replaceWith(box, dd, ph);
+      var first = ph.nextElementSibling;
+      if (first && first.tagName === 'P' && !ZH) {   // 原书正文首字下沉两行
+        var tn = first.firstChild;
+        if (tn && tn.nodeType === 3) { var c0 = tn.textContent.charAt(0); tn.textContent = tn.textContent.slice(1);
+          var dc = document.createElement('span'); dc.className = 'jh-dropcap'; dc.textContent = c0; first.insertBefore(dc, tn); first.classList.add('jhp-dc'); }
+      }
+    }
+  }
+
+  // ── 希腊文注：段首 VER. 1. 小型大写 ──
+  root.querySelectorAll(':scope > p').forEach(function (p) {
+    var t = p.firstChild;
+    if (t && t.nodeType === 3 && /^VERS?\. /.test(t.textContent)) {
+      var mm = /^(VERS?\.)/.exec(t.textContent); t.textContent = t.textContent.slice(mm[1].length);
+      var s = document.createElement('span'); s.className = 'jhp-ver'; s.textContent = mm[1].charAt(0) + mm[1].slice(1).toLowerCase(); p.insertBefore(s, t);
+    }
+  });
+});
+</script>

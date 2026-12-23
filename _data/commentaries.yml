@@ -1,0 +1,846 @@
+# 由 scripts/build_commentaries_index.py 生成，勿手改。
+# 新增注释家改脚本里的 AUTHORS，新增书卷改 BOOKS，然后重跑。
+
+authors:
+  - id: calvin
+    name: "约翰·加尔文"
+    short: "加尔文"
+    en: "John Calvin"
+    years: "1509–1564"
+    work_cn: "加尔文圣经注释"
+    work_en: ""
+    no_bio: true
+    books: 45
+  - id: owen
+    name: "约翰·欧文"
+    short: "欧文"
+    en: "John Owen"
+    years: "1616–1683"
+    work_cn: "约翰欧文·希伯来书注释"
+    work_en: "An Exposition of the Epistle to the Hebrews"
+    no_bio: false
+    books: 2
+  - id: mhenry
+    name: "马太·亨利"
+    short: "亨利"
+    en: "Matthew Henry"
+    years: "1662–1714"
+    work_cn: "马太亨利圣经注释"
+    work_en: "An Exposition of the Old and New Testaments"
+    no_bio: false
+    books: 66
+  - id: bridges
+    name: "查理·毕列志"
+    short: "毕列志"
+    en: "Charles Bridges"
+    years: "1794–1869"
+    work_cn: "箴言书注释"
+    work_en: "An Exposition of the Book of Proverbs"
+    no_bio: false
+    books: 3
+  - id: hodge
+    name: "查尔斯·贺智"
+    short: "贺智"
+    en: "Charles Hodge"
+    years: "1797–1878"
+    work_cn: "罗马书、哥林多前后书注释"
+    work_en: ""
+    no_bio: false
+    books: 4
+  - id: manton
+    name: "托马斯·曼顿"
+    short: "曼顿"
+    en: "Thomas Manton"
+    years: "1620–1677"
+    work_cn: "雅各书注释"
+    work_en: "A Practical Commentary on the Epistle of James"
+    no_bio: false
+    books: 2
+  - id: davenant
+    name: "约翰·达文南特"
+    short: "达文南特"
+    en: "John Davenant"
+    years: "1572–1641"
+    work_cn: "歌罗西书注释"
+    work_en: "An Exposition of the Epistle of St. Paul to the Colossians"
+    no_bio: false
+    books: 1
+  - id: spurgeon
+    name: "查尔斯·司布真"
+    short: "司布真"
+    en: "Charles Haddon Spurgeon"
+    years: "1834–1892"
+    work_cn: "马太福音注释"
+    work_en: "The Gospel of the Kingdom"
+    no_bio: false
+    books: 2
+  - id: durham
+    name: "詹姆斯·达拉谟"
+    short: "达拉谟"
+    en: "James Durham"
+    years: "1622–1658"
+    work_cn: "启示录注释"
+    work_en: "A Commentary upon the Book of the Revelation"
+    no_bio: false
+    books: 2
+  - id: johnstone
+    name: "罗伯特·约翰斯通"
+    short: "约翰斯通"
+    en: "Robert Johnstone"
+    years: ""
+    work_cn: "腓立比书讲疏"
+    work_en: "Lectures Exegetical and Practical on the Epistle of Paul to the Philippians"
+    no_bio: false
+    books: 1
+  - id: perkins
+    name: "威廉·珀金斯"
+    short: "珀金斯"
+    en: "William Perkins"
+    years: "1558–1602"
+    work_cn: "加拉太书注释"
+    work_en: "A Commentarie or Exposition vpon the Fiue First Chapters of the Epistle to the Galatians"
+    no_bio: false
+    books: 1
+  - id: hutcheson
+    name: "乔治·赫奇森"
+    short: "赫奇森"
+    en: "George Hutcheson"
+    years: "1615–1674"
+    work_cn: "约伯记、约翰福音注释"
+    work_en: ""
+    no_bio: false
+    books: 2
+  - id: leighton
+    name: "罗伯特·雷登"
+    short: "雷登"
+    en: "Robert Leighton"
+    years: "1611–1684"
+    work_cn: "彼得前书实用注释"
+    work_en: "A Practical Commentary upon the First Epistle General of St. Peter"
+    no_bio: false
+    books: 1
+  - id: adams
+    name: "托马斯·亚当斯"
+    short: "亚当斯"
+    en: "Thomas Adams"
+    years: "1583–1652"
+    work_cn: "彼得后书注释"
+    work_en: "A Commentary or, Exposition vpon the Diuine Second Epistle Generall, written by the Blessed Apostle St. Peter"
+    no_bio: false
+    books: 1
+  - id: rollock
+    name: "罗伯特·罗洛克"
+    short: "罗洛克"
+    en: "Robert Rollock"
+    years: "1555?–1599"
+    work_cn: "帖撒罗尼迦前后书讲章"
+    work_en: "Lectures vpon the First and Second Epistles of Paul to the Thessalonians"
+    no_bio: false
+    books: 2
+  - id: jenkyn
+    name: "威廉·詹金"
+    short: "詹金"
+    en: "William Jenkyn"
+    years: "1613–1685"
+    work_cn: "犹大书讲解"
+    work_en: "An Exposition of the Epistle of Jude"
+    no_bio: false
+    books: 1
+  - id: candlish
+    name: "罗伯特·坎德利什"
+    short: "坎德利什"
+    en: "Robert S. Candlish"
+    years: "1806–1873"
+    work_cn: "约翰一书讲解"
+    work_en: "The First Epistle of John, Expounded in a Series of Lectures"
+    no_bio: false
+    books: 1
+  - id: fairbairn
+    name: "帕特里克·费尔贝恩"
+    short: "费尔贝恩"
+    en: "Patrick Fairbairn"
+    years: "1805–1874"
+    work_cn: "教牧书信注释"
+    work_en: "The Pastoral Epistles"
+    no_bio: false
+    books: 3
+  - id: taylor
+    name: "托马斯·泰勒"
+    short: "泰勒"
+    en: "Thomas Taylor"
+    years: "1576–1633"
+    work_cn: "提多书注释、诗篇 32 篇注释"
+    work_en: ""
+    no_bio: false
+    books: 2
+  - id: hall
+    name: "托马斯·霍尔"
+    short: "霍尔"
+    en: "Thomas Hall"
+    years: "1610–1665"
+    work_cn: "提摩太后书第三、四章注释"
+    work_en: "A Practical and Polemical Commentary upon the Third and Fourth Chapters of the Latter Epistle of Saint Paul to Timothy"
+    no_bio: false
+    books: 1
+  - id: barlow
+    name: "约翰·巴洛"
+    short: "巴洛"
+    en: "John Barlow"
+    years: "1580/81–?"
+    work_cn: "提摩太后书第一章讲解"
+    work_en: "An Exposition of the Second Epistle of the Apostle Paul to Timothy, the First Chapter"
+    no_bio: false
+    books: 1
+  - id: attersoll
+    name: "威廉·阿特索尔"
+    short: "阿特索尔"
+    en: "William Attersoll"
+    years: "?–1640"
+    work_cn: "腓利门书注释"
+    work_en: "A Commentarie vpon the Epistle of Saint Paule to Philemon"
+    no_bio: false
+    books: 1
+  - id: dickson
+    name: "大卫·迪克森"
+    short: "迪克森"
+    en: "David Dickson"
+    years: "1583?–1663"
+    work_cn: "马太福音简释"
+    work_en: "A Brief Exposition of the Evangel of Jesus Christ according to Matthew"
+    no_bio: false
+    books: 1
+  - id: petter
+    name: "乔治·佩特"
+    short: "佩特"
+    en: "George Petter"
+    years: "?–1654"
+    work_cn: "马可福音注释"
+    work_en: "A Learned, Pious, and Practical Commentary upon the Gospel according to St. Mark"
+    no_bio: false
+    books: 1
+  - id: foote
+    name: "詹姆斯·福特"
+    short: "福特"
+    en: "James Foote"
+    years: ""
+    work_cn: "路加福音讲义"
+    work_en: "Lectures on the Gospel according to Luke"
+    no_bio: false
+    books: 1
+  - id: jones
+    name: "威廉·琼斯"
+    short: "琼斯"
+    en: "William Jones"
+    years: "1561–1636"
+    work_cn: "约翰二书、三书简释"
+    work_en: "A Compendious Explication of the Second and Third Epistles of Saint Iohn"
+    no_bio: false
+    books: 2
+  - id: knox
+    name: "约翰·诺克斯"
+    short: "诺克斯"
+    en: "John Knox"
+    years: "约1514–1572"
+    work_cn: "苦难者的堡垒：诗篇第六篇讲解"
+    work_en: "A Fort for the Afflicted, in an Exposition upon the Sixth Psalm"
+    no_bio: false
+    books: 1
+  - id: hildersham
+    name: "亚瑟·希尔德沙姆"
+    short: "希尔德沙姆"
+    en: "Arthur Hildersham"
+    years: "1563–1632"
+    work_cn: "诗篇 51 篇讲义 152 讲"
+    work_en: "CLII Lectures upon Psalme LI"
+    no_bio: false
+    books: 1
+  - id: caryl
+    name: "约瑟·卡里尔"
+    short: "卡里尔"
+    en: "Joseph Caryl"
+    years: "1602–1673"
+    work_cn: "约伯记讲解"
+    work_en: "An Exposition with Practical Observations upon the Book of Job"
+    no_bio: false
+    books: 1
+  - id: greenhill
+    name: "威廉·格林希尔"
+    short: "格林希尔"
+    en: "William Greenhill"
+    years: "1591–1671"
+    work_cn: "以西结书释义"
+    work_en: "An Exposition of the Prophet Ezekiel, with Useful Observations thereupon"
+    no_bio: false
+    books: 1
+  - id: burroughs
+    name: "耶利米·巴罗夫"
+    short: "巴罗夫"
+    en: "Jeremiah Burroughs"
+    years: "1599–1646"
+    work_cn: "何西阿书讲解"
+    work_en: "An Exposition of the Prophesie of Hosea"
+    no_bio: false
+    books: 1
+  - id: reynolds
+    name: "爱德华·雷诺兹"
+    short: "雷诺兹"
+    en: "Edward Reynolds"
+    years: "1599–1676"
+    work_cn: "诗篇 110 篇释义"
+    work_en: "An Explication of the Hundred and Tenth Psalm"
+    no_bio: false
+    books: 1
+  - id: cowper
+    name: "威廉·考珀"
+    short: "考珀"
+    en: "William Cowper"
+    years: "1568–1619"
+    work_cn: "锡安学子的圣字母表（诗篇 119 篇注释）"
+    work_en: "A Holy Alphabet for Sion's Scholars"
+    no_bio: false
+    books: 1
+  - id: smith
+    name: "塞缪尔·史密斯"
+    short: "史密斯"
+    en: "Samuel Smith"
+    years: "约1584–约1665"
+    work_cn: "诗篇 1 篇、51 篇、90 篇讲解"
+    work_en: "Dauids Blessed Man (Psalm 1); Dauids Repentance (Psalm 51); Moses his Prayer (Psalm 90)"
+    no_bio: false
+    books: 1
+  - id: gouge
+    name: "威廉·古治"
+    short: "古治"
+    en: "William Gouge"
+    years: "1575–1653"
+    work_cn: "圣徒的祭：诗篇 116 篇注释"
+    work_en: "The Saints' Sacrifice: A Commentary on Psalm CXVI"
+    no_bio: false
+    books: 1
+  - id: pierson
+    name: "托马斯·皮尔森"
+    short: "皮尔森"
+    en: "Thomas Pierson"
+    years: "约1570–1633"
+    work_cn: "苦难中的大鼓励：诗篇 27、84、85、87 篇讲解"
+    work_en: "Excellent Encouragements against Afflictions"
+    no_bio: false
+    books: 1
+  - id: alexander
+    name: "约瑟·亚历山大"
+    short: "亚历山大"
+    en: "Joseph Addison Alexander"
+    years: "1809–1860"
+    work_cn: "诗篇、以赛亚书、马太福音、使徒行传注释"
+    work_en: ""
+    no_bio: false
+    books: 4
+  - id: haldane
+    name: "罗伯特·霍尔丹"
+    short: "霍尔丹"
+    en: "Robert Haldane"
+    years: "1764–1842"
+    work_cn: "罗马书释义"
+    work_en: "Exposition of the Epistle to the Romans"
+    no_bio: false
+    books: 1
+  - id: bonar
+    name: "安德鲁·博纳尔"
+    short: "博纳尔"
+    en: "Andrew A. Bonar"
+    years: "1810–1892"
+    work_cn: "诗篇中的基督与教会"
+    work_en: "Christ and His Church in the Book of Psalms"
+    no_bio: false
+    books: 1
+  - id: vos
+    name: "霍志恒"
+    short: "霍志恒"
+    en: "Geerhardus Vos"
+    years: "1862–1949"
+    work_cn: "诗篇的末世论"
+    work_en: "Eschatology of the Psalter"
+    no_bio: false
+    books: 1
+
+books:
+  - id: genesis
+    name: "创世记"
+    en: "Genesis"
+    testament: ot
+    chapters: 50
+    links:
+  - id: exodus
+    name: "出埃及记"
+    en: "Exodus"
+    testament: ot
+    chapters: 40
+    links:
+  - id: leviticus
+    name: "利未记"
+    en: "Leviticus"
+    testament: ot
+    chapters: 27
+    links:
+  - id: numbers
+    name: "民数记"
+    en: "Numbers"
+    testament: ot
+    chapters: 36
+    links:
+  - id: deuteronomy
+    name: "申命记"
+    en: "Deuteronomy"
+    testament: ot
+    chapters: 34
+    links:
+  - id: joshua
+    name: "约书亚记"
+    en: "Joshua"
+    testament: ot
+    chapters: 24
+    links:
+  - id: judges
+    name: "士师记"
+    en: "Judges"
+    testament: ot
+    chapters: 21
+    links:
+  - id: ruth
+    name: "路得记"
+    en: "Ruth"
+    testament: ot
+    chapters: 4
+    links:
+  - id: 1samuel
+    name: "撒母耳记上"
+    en: "1 Samuel"
+    testament: ot
+    chapters: 31
+    links:
+  - id: 2samuel
+    name: "撒母耳记下"
+    en: "2 Samuel"
+    testament: ot
+    chapters: 24
+    links:
+  - id: 1kings
+    name: "列王纪上"
+    en: "1 Kings"
+    testament: ot
+    chapters: 22
+    links:
+  - id: 2kings
+    name: "列王纪下"
+    en: "2 Kings"
+    testament: ot
+    chapters: 25
+    links:
+  - id: 1chronicles
+    name: "历代志上"
+    en: "1 Chronicles"
+    testament: ot
+    chapters: 29
+    links:
+  - id: 2chronicles
+    name: "历代志下"
+    en: "2 Chronicles"
+    testament: ot
+    chapters: 36
+    links:
+  - id: ezra
+    name: "以斯拉记"
+    en: "Ezra"
+    testament: ot
+    chapters: 10
+    links:
+  - id: nehemiah
+    name: "尼希米记"
+    en: "Nehemiah"
+    testament: ot
+    chapters: 13
+    links:
+  - id: esther
+    name: "以斯帖记"
+    en: "Esther"
+    testament: ot
+    chapters: 10
+    links:
+  - id: job
+    name: "约伯记"
+    en: "Job"
+    testament: ot
+    chapters: 42
+    pick: true
+    pick_n: 2
+    pick_c0: "#8a1a4b"
+    pick_c1: "#ac3d67"
+    links:
+      - {author: hutcheson, path: "/hutcheson/job/", url_tpl: "/hutcheson/job/__CH__/", title_cn: "约伯记释义", title_en: "An Exposition of the Book of Job", c0: "#24753a", c1: "#2f8f46"}
+      - {author: caryl, path: "/caryl/job/", url_tpl: "/caryl/job/__CH__/", title_cn: "约伯记讲解", title_en: "An Exposition with Practical Observations upon the Book of Job", c0: "#6e4a41", c1: "#986d62"}
+  - id: psalms
+    name: "诗篇"
+    en: "Psalms"
+    testament: ot
+    chapters: 150
+    pick: true
+    pick_n: 15
+    pick_c0: "#2c2864"
+    pick_c1: "#4a4382"
+    links:
+      - {author: alexander, path: "/alexander/psalms/zh/", url_tpl: "/alexander/psalms/zh/__CH__/", title_cn: "诗篇注释", title_en: "The Psalms Translated and Explained", c0: "#5f2323", c1: "#7d2f2f"}
+      - {author: spurgeon, path: "/spurgeon/psalms/zh/", url_tpl: "/spurgeon/psalms/zh/__CH__/", title_cn: "大卫的宝库", title_en: "The Treasury of David", c0: "#3a3018", c1: "#4a3b22"}
+      - {author: vos, path: "/vos/psalter/zh/", url_tpl: "/vos/psalter/zh/__CH__/", title_cn: "诗篇的末世论", title_en: "Eschatology of the Psalter", c0: "#7b46a3", c1: "#9e61ca"}
+      - {author: bonar, path: "/bonar/psalms/zh/", url_tpl: "/bonar/psalms/zh/__CH__/", title_cn: "诗篇中的基督与教会", title_en: "Christ and His Church in the Book of Psalms", c0: "#a95c56", c1: "#d2776f"}
+      - {author: owen, path: "/owen/psalm130/zh/", url_tpl: "/owen/psalm130/zh/__CH__/", title_cn: "诗篇 130 篇实践讲解", title_en: "A Practical Exposition upon Psalm CXXX", c0: "#14382f", c1: "#1f5a4b"}
+      - {author: manton, path: "/manton/psalm119/", url_tpl: "/manton/psalm119/__CH__/", title_cn: "诗篇 119 篇讲章", title_en: "One Hundred and Ninety Sermons on the Hundred and Nineteenth Psalm", c0: "#4a2540", c1: "#5b2f4a"}
+      - {author: bridges, path: "/bridges/psalm119/", url_tpl: "/bridges/psalm119/__CH__/", title_cn: "诗篇 119 篇讲解", title_en: "An Exposition of Psalm CXIX", c0: "#5B3A29", c1: "#96613F"}
+      - {author: knox, path: "/knox/psalm6/zh/", url_tpl: "/knox/psalm6/zh/__CH__/", title_cn: "诗篇第 6 篇讲解", title_en: "A Fort for the Afflicted, in an Exposition upon the Sixth Psalm", c0: "#0f4c5c", c1: "#16697d"}
+      - {author: hildersham, path: "/hildersham/psalm51/", url_tpl: "/hildersham/psalm51/__CH__/", title_cn: "诗篇 51 篇讲义 152 讲", title_en: "CLII Lectures upon Psalme LI", c0: "#5f2357", c1: "#85327a"}
+      - {author: reynolds, path: "/reynolds/psalm110/", url_tpl: "/reynolds/psalm110/__CH__/", title_cn: "诗篇 110 篇释义", title_en: "An Explication of the Hundreth and Tenth Psalme", c0: "#23503a", c1: "#34794f"}
+      - {author: cowper, path: "/cowper/psalm119/", url_tpl: "/cowper/psalm119/__CH__/", title_cn: "锡安学子的圣字母表", title_en: "A Holy Alphabet for Sion's Scholars", c0: "#6b6128", c1: "#a49746"}
+      - {author: smith, path: "/smith/psalm1/zh/", url_tpl: "/smith/psalm1/zh/__CH__/", title_cn: "大卫的有福之人（诗篇 1 篇）", title_en: "Dauids Blessed Man", c0: "#27707a", c1: "#3aa0af"}
+      - {author: smith, path: "/smith/psalm51/zh/", url_tpl: "/smith/psalm51/zh/__CH__/", title_cn: "大卫的悔改（诗篇 51 篇）", title_en: "Dauids Repentance", c0: "#27707a", c1: "#3aa0af"}
+      - {author: smith, path: "/smith/psalm90/zh/", url_tpl: "/smith/psalm90/zh/__CH__/", title_cn: "摩西的祷告（诗篇 90 篇）", title_en: "Moses his Prayer", c0: "#27707a", c1: "#3aa0af"}
+      - {author: taylor, path: "/taylor/psalm32/", url_tpl: "/taylor/psalm32/__CH__/", title_cn: "大卫的学问（诗篇 32 篇注释）", title_en: "Dauids Learning, or The Way to True Happinesse", c0: "#4050b3", c1: "#6f77e0"}
+      - {author: gouge, path: "/gouge/psalm116/", url_tpl: "/gouge/psalm116/__CH__/", title_cn: "圣徒的祭：诗篇 116 篇注释", title_en: "The Saints' Sacrifice: A Commentarie on the CXVI. Psalme", c0: "#3d1d5a", c1: "#592b82"}
+      - {author: pierson, path: "/pierson/psalm27/", url_tpl: "/pierson/psalm27/__CH__/", title_cn: "大卫在患难中的得胜（诗篇 27 篇）", title_en: "Davids Triumph over Distresse", c0: "#1f3a7a", c1: "#354aa0"}
+      - {author: pierson, path: "/pierson/psalm84/", url_tpl: "/pierson/psalm84/__CH__/", title_cn: "大卫心中的渴慕（诗篇 84 篇）", title_en: "David's Heart's Desire", c0: "#1f3a7a", c1: "#354aa0"}
+      - {author: pierson, path: "/pierson/psalm85/", url_tpl: "/pierson/psalm85/__CH__/", title_cn: "教会在苦难中的操练（诗篇 85 篇）", title_en: "The Church's Exercise under Affliction", c0: "#1f3a7a", c1: "#354aa0"}
+      - {author: pierson, path: "/pierson/psalm87/", url_tpl: "/pierson/psalm87/__CH__/", title_cn: "教会的大宪章（诗篇 87 篇）", title_en: "The Great Charter of the Church", c0: "#1f3a7a", c1: "#354aa0"}
+      - {author: calvin, path: "/calvin/psalm119-sermons/", url_tpl: "/calvin/psalm119-sermons/__CH__/", title_cn: "诗篇 119 篇讲章", title_en: "Two and Twenty Sermons upon the Hundredth and Nineteenth Psalm", c0: "#5a0000", c1: "#800000"}
+  - id: proverbs
+    name: "箴言"
+    en: "Proverbs"
+    testament: ot
+    chapters: 31
+    links:
+      - {author: bridges, path: "/bridges/proverbs/", url_tpl: "/bridges/proverbs/__CH__/", title_cn: "箴言书注释", title_en: "An Exposition of the Book of Proverbs", c0: "#5B3A29", c1: "#96613F"}
+  - id: ecclesiastes
+    name: "传道书"
+    en: "Ecclesiastes"
+    testament: ot
+    chapters: 12
+    links:
+      - {author: bridges, path: "/bridges/ecclesiastes/zh/", url_tpl: "/bridges/ecclesiastes/zh/__CH__/", title_cn: "传道书释义", title_en: "An Exposition of the Book of Ecclesiastes", c0: "#5B3A29", c1: "#96613F"}
+  - id: songofsolomon
+    name: "雅歌"
+    en: "Song of Solomon"
+    testament: ot
+    chapters: 8
+    links:
+      - {author: durham, path: "/durham/songofsolomon/zh/", url_tpl: "/durham/songofsolomon/zh/__CH__/", title_cn: "雅歌之钥", title_en: "Clavis Cantici, or An Exposition of the Song of Solomon", c0: "#4a3566", c1: "#674c8e"}
+  - id: isaiah
+    name: "以赛亚书"
+    en: "Isaiah"
+    testament: ot
+    chapters: 66
+    pick: true
+    pick_n: 1
+    pick_c0: "#567b59"
+    pick_c1: "#6d9c71"
+    links:
+      - {author: alexander, path: "/alexander/isaiah/zh/", url_tpl: "/alexander/isaiah/zh/__CH__/", title_cn: "以赛亚书注释", title_en: "The Earlier and Later Prophecies of Isaiah", c0: "#5f2323", c1: "#7d2f2f"}
+  - id: jeremiah
+    name: "耶利米书"
+    en: "Jeremiah"
+    testament: ot
+    chapters: 52
+    links:
+  - id: lamentations
+    name: "耶利米哀歌"
+    en: "Lamentations"
+    testament: ot
+    chapters: 5
+    links:
+  - id: ezekiel
+    name: "以西结书"
+    en: "Ezekiel"
+    testament: ot
+    chapters: 48
+    links:
+      - {author: greenhill, path: "/greenhill/ezekiel/", url_tpl: "/greenhill/ezekiel/__CH__/", title_cn: "以西结书释义", title_en: "An Exposition of the Prophet Ezekiel, with Useful Observations thereupon", c0: "#6e4513", c1: "#935d1a"}
+  - id: daniel
+    name: "但以理书"
+    en: "Daniel"
+    testament: ot
+    chapters: 12
+    links:
+  - id: hosea
+    name: "何西阿书"
+    en: "Hosea"
+    testament: ot
+    chapters: 14
+    links:
+      - {author: burroughs, path: "/burroughs/hosea/", url_tpl: "/burroughs/hosea/__CH__/", title_cn: "何西阿书讲解", title_en: "An Exposition of the Prophesie of Hosea", c0: "#3d5046", c1: "#546c60"}
+  - id: joel
+    name: "约珥书"
+    en: "Joel"
+    testament: ot
+    chapters: 3
+    links:
+  - id: amos
+    name: "阿摩司书"
+    en: "Amos"
+    testament: ot
+    chapters: 9
+    links:
+  - id: obadiah
+    name: "俄巴底亚书"
+    en: "Obadiah"
+    testament: ot
+    chapters: 1
+    links:
+  - id: jonah
+    name: "约拿书"
+    en: "Jonah"
+    testament: ot
+    chapters: 4
+    links:
+  - id: micah
+    name: "弥迦书"
+    en: "Micah"
+    testament: ot
+    chapters: 7
+    links:
+  - id: nahum
+    name: "那鸿书"
+    en: "Nahum"
+    testament: ot
+    chapters: 3
+    links:
+  - id: habakkuk
+    name: "哈巴谷书"
+    en: "Habakkuk"
+    testament: ot
+    chapters: 3
+    links:
+  - id: zephaniah
+    name: "西番雅书"
+    en: "Zephaniah"
+    testament: ot
+    chapters: 3
+    links:
+  - id: haggai
+    name: "哈该书"
+    en: "Haggai"
+    testament: ot
+    chapters: 2
+    links:
+  - id: zechariah
+    name: "撒迦利亚书"
+    en: "Zechariah"
+    testament: ot
+    chapters: 14
+    links:
+  - id: malachi
+    name: "玛拉基书"
+    en: "Malachi"
+    testament: ot
+    chapters: 4
+    links:
+  - id: matthew
+    name: "马太福音"
+    en: "Matthew"
+    testament: nt
+    chapters: 28
+    pick: true
+    pick_n: 3
+    pick_c0: "#764000"
+    pick_c1: "#9b5b15"
+    links:
+      - {author: spurgeon, path: "/spurgeon/matthew/zh/", url_tpl: "/spurgeon/matthew/zh/__CH__/", title_cn: "马太福音注释", title_en: "The Gospel of the Kingdom", c0: "#3a3018", c1: "#4a3b22"}
+      - {author: dickson, path: "/dickson/matthew/", url_tpl: "/dickson/matthew/__CH__/", title_cn: "马太福音简释", title_en: "A Brief Exposition of the Evangel of Jesus Christ according to Matthew", c0: "#661b6f", c1: "#8b2499"}
+      - {author: alexander, path: "/alexander/matthew/zh/", url_tpl: "/alexander/matthew/zh/__CH__/", title_cn: "马太福音释义", title_en: "The Gospel according to Matthew Explained", c0: "#5f2323", c1: "#7d2f2f"}
+  - id: mark
+    name: "马可福音"
+    en: "Mark"
+    testament: nt
+    chapters: 16
+    links:
+      - {author: petter, path: "/petter/mark/", url_tpl: "/petter/mark/__CH__/", title_cn: "马可福音注释", title_en: "A Learned, Pious, and Practical Commentary upon the Gospel according to St. Mark", c0: "#2a7d16", c1: "#38a622"}
+  - id: luke
+    name: "路加福音"
+    en: "Luke"
+    testament: nt
+    chapters: 24
+    links:
+      - {author: foote, path: "/foote/luke/", url_tpl: "/foote/luke/__CH__/", title_cn: "路加福音讲义", title_en: "Lectures on the Gospel according to Luke", c0: "#a13140", c1: "#d14457"}
+  - id: john
+    name: "约翰福音"
+    en: "John"
+    testament: nt
+    chapters: 21
+    links:
+      - {author: hutcheson, path: "/hutcheson/john/", url_tpl: "/hutcheson/john/__CH__/", title_cn: "约翰福音注释", title_en: "An Exposition of the Gospel of Jesus Christ according to John", c0: "#24753a", c1: "#2f8f46"}
+  - id: acts
+    name: "使徒行传"
+    en: "Acts"
+    testament: nt
+    chapters: 28
+    links:
+      - {author: alexander, path: "/alexander/acts/zh/", url_tpl: "/alexander/acts/zh/__CH__/", title_cn: "使徒行传注释", title_en: "The Acts of the Apostles Explained", c0: "#5f2323", c1: "#7d2f2f"}
+  - id: romans
+    name: "罗马书"
+    en: "Romans"
+    testament: nt
+    chapters: 16
+    pick: true
+    pick_n: 2
+    pick_c0: "#591c70"
+    pick_c1: "#7b3695"
+    links:
+      - {author: hodge, path: "/hodge/romans/zh/", url_tpl: "/hodge/romans/zh/__CH__/", title_cn: "罗马书注释", title_en: "Commentary on the Epistle to the Romans", c0: "#152840", c1: "#2b5080"}
+      - {author: haldane, path: "/haldane/romans/zh/", url_tpl: "/haldane/romans/zh/__CH__/", title_cn: "罗马书释义", title_en: "Exposition of the Epistle to the Romans", c0: "#774e76", c1: "#9b6899"}
+  - id: 1corinthians
+    name: "哥林多前书"
+    en: "1 Corinthians"
+    testament: nt
+    chapters: 16
+    links:
+      - {author: hodge, path: "/hodge/1corinthians/zh/", url_tpl: "/hodge/1corinthians/zh/__CH__/", title_cn: "哥林多前书注释", title_en: "An Exposition of the First Epistle to the Corinthians", c0: "#152840", c1: "#2b5080"}
+  - id: 2corinthians
+    name: "哥林多后书"
+    en: "2 Corinthians"
+    testament: nt
+    chapters: 13
+    links:
+      - {author: hodge, path: "/hodge/2corinthians/zh/", url_tpl: "/hodge/2corinthians/zh/__CH__/", title_cn: "哥林多后书注释", title_en: "An Exposition of the Second Epistle to the Corinthians", c0: "#152840", c1: "#2b5080"}
+  - id: galatians
+    name: "加拉太书"
+    en: "Galatians"
+    testament: nt
+    chapters: 6
+    links:
+      - {author: perkins, path: "/perkins/galatians/", url_tpl: "/perkins/galatians/__CH__/", title_cn: "加拉太书注释", title_en: "A Commentarie or Exposition vpon the Fiue First Chapters of the Epistle to the Galatians", c0: "#7a2249", c1: "#9b2d5f"}
+  - id: ephesians
+    name: "以弗所书"
+    en: "Ephesians"
+    testament: nt
+    chapters: 6
+    links:
+      - {author: hodge, path: "/hodge/ephesians/", url_tpl: "/hodge/ephesians/__CH__/", title_cn: "以弗所书注释", title_en: "An Exposition of Ephesians", c0: "#152840", c1: "#2b5080"}
+  - id: philippians
+    name: "腓立比书"
+    en: "Philippians"
+    testament: nt
+    chapters: 4
+    links:
+      - {author: johnstone, path: "/johnstone/philippians/", url_tpl: "/johnstone/philippians/__CH__/", title_cn: "腓立比书讲疏", title_en: "Lectures Exegetical and Practical on the Epistle of Paul to the Philippians", c0: "#0d5690", c1: "#106ab2"}
+  - id: colossians
+    name: "歌罗西书"
+    en: "Colossians"
+    testament: nt
+    chapters: 4
+    links:
+      - {author: davenant, path: "/davenant/colossians/", url_tpl: "/davenant/colossians/__CH__/zh/", title_cn: "歌罗西书注释", title_en: "An Exposition of the Epistle of St. Paul to the Colossians", c0: "#3f5122", c1: "#556b2f"}
+  - id: 1thessalonians
+    name: "帖撒罗尼迦前书"
+    en: "1 Thessalonians"
+    testament: nt
+    chapters: 5
+    links:
+      - {author: rollock, path: "/rollock/1thessalonians/", url_tpl: "/rollock/1thessalonians/__CH__/", title_cn: "帖撒罗尼迦前书讲章", title_en: "Lectures vpon the First Epistle of Paul to the Thessalonians", c0: "#584600", c1: "#786000"}
+  - id: 2thessalonians
+    name: "帖撒罗尼迦后书"
+    en: "2 Thessalonians"
+    testament: nt
+    chapters: 3
+    links:
+      - {author: rollock, path: "/rollock/2thessalonians/", url_tpl: "/rollock/2thessalonians/__CH__/", title_cn: "帖撒罗尼迦后书讲章", title_en: "Lectures vpon the Second Epistle of the Apostle Paul to the Thessalonians", c0: "#584600", c1: "#786000"}
+  - id: 1timothy
+    name: "提摩太前书"
+    en: "1 Timothy"
+    testament: nt
+    chapters: 6
+    links:
+      - {author: fairbairn, path: "/fairbairn/1timothy/zh/", url_tpl: "/fairbairn/1timothy/zh/__CH__/", title_cn: "提摩太前书注释", title_en: "The Pastoral Epistles: The Greek Text and Translation, with Introduction, Expository Notes, and Dissertations", c0: "#8e3f82", c1: "#bc65ac"}
+  - id: 2timothy
+    name: "提摩太后书"
+    en: "2 Timothy"
+    testament: nt
+    chapters: 4
+    links:
+      - {author: barlow, path: "/barlow/2timothy/", url_tpl: "/barlow/2timothy/__CH__/", title_cn: "提摩太后书第一章讲解", title_en: "An Exposition of the Second Epistle of the Apostle Paul to Timothy, the First Chapter", c0: "#007162", c1: "#2b9b8a"}
+      - {author: fairbairn, path: "/fairbairn/2timothy/zh/", url_tpl: "/fairbairn/2timothy/zh/__CH__/", title_cn: "提摩太后书注释", title_en: "The Pastoral Epistles: The Greek Text and Translation, with Introduction, Expository Notes, and Dissertations", c0: "#8e3f82", c1: "#bc65ac"}
+      - {author: hall, path: "/hall/2timothy/", url_tpl: "/hall/2timothy/__CH__/", title_cn: "提摩太后书第三、四章注释", title_en: "A Practical and Polemical Commentary upon the Third and Fourth Chapters of the Latter Epistle of Saint Paul to Timothy", c0: "#536513", c1: "#769019"}
+  - id: titus
+    name: "提多书"
+    en: "Titus"
+    testament: nt
+    chapters: 3
+    links:
+      - {author: taylor, path: "/taylor/titus/", url_tpl: "/taylor/titus/__CH__/", title_cn: "提多书注释", title_en: "A Commentarie vpon the Epistle of S. Paul written to Titus", c0: "#4050b3", c1: "#6f77e0"}
+      - {author: fairbairn, path: "/fairbairn/titus/zh/", url_tpl: "/fairbairn/titus/zh/__CH__/", title_cn: "提多书注释", title_en: "The Pastoral Epistles: The Greek Text and Translation, with Introduction, Expository Notes, and Dissertations", c0: "#8e3f82", c1: "#bc65ac"}
+  - id: philemon
+    name: "腓利门书"
+    en: "Philemon"
+    testament: nt
+    chapters: 1
+    links:
+      - {author: attersoll, path: "/attersoll/philemon/", url_tpl: "/attersoll/philemon/__CH__/", title_cn: "腓利门书注释", title_en: "A Commentarie vpon the Epistle of Saint Paule to Philemon", c0: "#565582", c1: "#8e8cbd"}
+  - id: hebrews
+    name: "希伯来书"
+    en: "Hebrews"
+    testament: nt
+    chapters: 13
+    links:
+      - {author: owen, path: "/owen/hebrews/", url_tpl: "/owen/hebrews/__CH__/zh/", title_cn: "约翰欧文·希伯来书注释", title_en: "An Exposition of the Epistle to the Hebrews", c0: "#14382f", c1: "#1f5a4b"}
+  - id: james
+    name: "雅各书"
+    en: "James"
+    testament: nt
+    chapters: 5
+    links:
+      - {author: manton, path: "/manton/james/zh/", url_tpl: "/manton/james/__CH__/zh/", title_cn: "雅各书注释", title_en: "A Practical Commentary, or an Exposition with Notes on the Epistle of James", c0: "#4a2540", c1: "#5b2f4a"}
+  - id: 1peter
+    name: "彼得前书"
+    en: "1 Peter"
+    testament: nt
+    chapters: 5
+    links:
+      - {author: leighton, path: "/leighton/1peter/", url_tpl: "/leighton/1peter/__CH__/", title_cn: "彼得前书实用注释", title_en: "A Practical Commentary upon the First Epistle General of St. Peter", c0: "#22226e", c1: "#2d2d99"}
+  - id: 2peter
+    name: "彼得后书"
+    en: "2 Peter"
+    testament: nt
+    chapters: 3
+    links:
+      - {author: adams, path: "/adams/2peter/", url_tpl: "/adams/2peter/__CH__/", title_cn: "彼得后书注释", title_en: "A Commentary or, Exposition vpon the Diuine Second Epistle Generall, written by the Blessed Apostle St. Peter", c0: "#48484e", c1: "#66666c"}
+  - id: 1john
+    name: "约翰一书"
+    en: "1 John"
+    testament: nt
+    chapters: 5
+    links:
+      - {author: candlish, path: "/candlish/1john/", url_tpl: "/candlish/1john/__CH__/", title_cn: "约翰一书讲解", title_en: "The First Epistle of John, Expounded in a Series of Lectures", c0: "#8a5462", c1: "#b07080"}
+  - id: 2john
+    name: "约翰二书"
+    en: "2 John"
+    testament: nt
+    chapters: 1
+    links:
+      - {author: jones, path: "/jones/2john/", url_tpl: "/jones/2john/__CH__/", title_cn: "约翰二书简释", title_en: "A Compendious Explication of the Second Epistle of Saint Iohn", c0: "#685e37", c1: "#9c9066"}
+  - id: 3john
+    name: "约翰三书"
+    en: "3 John"
+    testament: nt
+    chapters: 1
+    links:
+      - {author: jones, path: "/jones/3john/", url_tpl: "/jones/3john/__CH__/", title_cn: "约翰三书简释", title_en: "A Compendious Explication of the Third Epistle of Saint Iohn", c0: "#685e37", c1: "#9c9066"}
+  - id: jude
+    name: "犹大书"
+    en: "Jude"
+    testament: nt
+    chapters: 1
+    links:
+      - {author: jenkyn, path: "/jenkyn/jude/", url_tpl: "/jenkyn/jude/__CH__/", title_cn: "犹大书讲解", title_en: "An Exposition of the Epistle of Jude", c0: "#9a4425", c1: "#cd5f37"}
+  - id: revelation
+    name: "启示录"
+    en: "Revelation"
+    testament: nt
+    chapters: 22
+    links:
+      - {author: durham, path: "/durham/revelation/zh/", url_tpl: "/durham/revelation/zh/__CH__/", title_cn: "启示录注释", title_en: "A Commentary upon the Book of the Revelation", c0: "#4a3566", c1: "#674c8e"}
+
+harmony:

@@ -1,0 +1,122 @@
+---
+layout: default
+---
+
+<!-- Page Header -->
+<header class="intro-header" style="background-image: url('{{ site.baseurl }}/img/{% if page.header-img %}{{ page.header-img }}{% else %}psalm-bg-mountain.jpg{% endif %}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading">
+                    <h1>{{ page.book_name }}</h1>
+                    <span class="subheading">马太亨利圣经注释</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="row">
+        <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+            <p style="margin-bottom:24px;">
+                <a href="{{ site.baseurl }}/mhenry/">&larr; 返回书卷列表</a>
+            </p>
+
+            {% assign book_chapters = site.pages | where: "book_id", page.book_id | where: "layout", "mhenry-chapter" %}
+            {% assign chapter_nums = book_chapters | map: "chapter" %}
+            {% assign book_preface = site.pages | where: "book_id", page.book_id | where: "layout", "mhenry-preface" | first %}
+
+            <div class="col-md-12 mh-book-chapters-col">
+                <h3 class="mh-section-title">❧ {{ page.book_name }} · 章节目录</h3>
+                <div class="mh-chapter-grid">
+                    {% if book_preface %}
+                    <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/preface/" class="mhenry-chapter-btn mhenry-chapter-btn--has-content mhenry-chapter-btn--preface">前言</a>
+                    {% endif %}
+                    {% for i in (1..page.chapters) %}
+                    <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/{{ i }}/" class="mhenry-chapter-btn{% if chapter_nums contains i %} mhenry-chapter-btn--has-content{% endif %}" title="第 {{ i }} 章" aria-label="第 {{ i }} 章">{{ i }}</a>
+                    {% endfor %}
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<style>
+/* 章节目录：数字格（圣经类应用通行做法），只放章号，宽度自适应；前言单独一行 */
+.mh-chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+    gap: 8px;
+}
+.mhenry-chapter-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 4px;
+    background: #F5F5F5;
+    border: 1px solid #DDD;
+    border-radius: 6px;
+    color: #BBB !important;
+    text-decoration: none !important;
+    font-size: 16px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    cursor: default;
+    pointer-events: none;
+    -webkit-tap-highlight-color: transparent;
+}
+.mhenry-chapter-btn--preface {
+    grid-column: 1 / -1;
+    font-size: 15px;
+    letter-spacing: .3em;
+}
+@media (max-width: 767px) {
+    .mh-chapter-grid { grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
+    .mhenry-chapter-btn { height: 42px; font-size: 15px; }
+}
+.mhenry-chapter-btn--has-content {
+    background: #FFF8E1;
+    border: 2px solid #C9922A;
+    color: #7B5E3A !important;
+    font-weight: bold;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.mhenry-chapter-btn--has-content:hover {
+    background: #C9922A;
+    border-color: #C9922A;
+    color: #fff !important;
+}
+.mhenry-chapter-btn--preface {
+    background: #EEF6FF;
+    border-color: #3A7ABD;
+    color: #2A5A8A !important;
+}
+.mhenry-chapter-btn--preface:hover {
+    background: #3A7ABD;
+    border-color: #3A7ABD;
+    color: #fff !important;
+}
+.mh-section-title {
+    border-bottom: 2px solid #C9922A;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 0;
+    color: #5D3A1A;
+    letter-spacing: .04em;
+}
+.mh-book-chapters-col {
+    margin-bottom: 24px;
+}
+</style>
+
+{% if page.custom_style %}<style>{{ page.custom_style }}</style>{% endif %}
+
+{% comment %} 钻石风格：叙事/福音书/较大书信统一银蓝；14 卷补译书信改用各自 inline 水晶风，不含于此表 {% endcomment %}
+{% assign diamond_books = "matthew,mark,luke,john,acts,romans,1corinthians,2corinthians,philemon,hebrews,1peter,2peter,revelation" | split: "," %}
+{% if diamond_books contains page.book_id %}{% include mhenry-diamond.html %}{% endif %}

@@ -1,0 +1,705 @@
+{% raw %}<!--
+  Scripture reference popup — 共用模块
+  调用：{% include scripture-popup.html container_id="calvin-col" %}
+       {% include scripture-popup.html container_id="mhenry-col" %}
+
+  功能：扫描容器内文本节点里的圣经引用（如"约3：16"、"（49：7）"），
+       渲染成可点击的 inline span；点击弹出和合本经文气泡。
+
+  依赖：page.book_id (英文 book key)、page.book_name (中文卷名)
+        /assets/cuv/v1/<卷号>.json (和合本分卷，scripts/split_cuv.py 生成)
+-->{% endraw %}
+{% assign sp_accent = include.accent | default: '#800000' %}
+{% assign sp_vnum = include.vnum | default: '#000080' %}
+{% assign sp_down = false %}{% if include.slide == 'down' %}{% assign sp_down = true %}{% endif %}
+{% comment %} 颜色统一走 CSS 变量，调用方（如 mhenry 各卷）可用 --sp-accent/--sp-bg/--sp-vnum/--sp-border
+   注入「当前书卷主题色」；未注入时回退到上面的 Liquid 默认（calvin 酒红 / owen 墨绿）。
+   include.crystal=true 时给弹框加 .sp-crystal，启用磨砂玻璃「水晶」外观。 {% endcomment %}
+<style>
+/* ── Scripture reference inline link ────────────────────
+   Visually identical to surrounding text; clicks are handled
+   by JS via event delegation on this class. */
+.scripture-ref {
+    color: inherit;
+    border-bottom: none;
+    background: transparent;
+    cursor: text;
+    white-space: inherit;
+    text-decoration: none;
+}
+/* ── Scripture popup ──────────────────────────────────── */
+/* 出票结构：外壳=固定的竖直出票口（overflow 裁剪 + 左侧酒红竖条），
+   里层「票」从 translateX(-101%) 平移滑出，被出票口裁剪；滑出后放开裁剪显影阴影。 */
+#scripture-popup {
+    position: absolute;
+    z-index: 9999;
+    overflow: hidden;
+    border-radius: 8px;
+    {% if sp_down %}border-top: 3px solid var(--sp-accent, {{ sp_accent }});   /* 水平出票口（顶部色条, 向下出票）*/
+    {% else %}border-left: 3px solid var(--sp-accent, {{ sp_accent }});   /* 竖直出票口（左侧色条）*/{% endif %}
+    max-width: 360px;
+    min-width: 180px;
+    display: none;
+    font-size: 14px;
+}
+#scripture-popup-inner {
+    padding: 12px 16px 14px;
+    position: relative;
+    background: var(--sp-bg, #fff);
+    border: 1px solid var(--sp-border, #e4dede);
+    {% if sp_down %}border-top: none;
+    border-radius: 0 0 8px 8px;
+    transform: translateY(-101%);   /* 票藏在顶部出票口内 */
+    {% else %}border-left: none;
+    border-radius: 0 8px 8px 0;
+    transform: translateX(-101%);   /* 票藏在左侧出票口内 */{% endif %}
+    box-shadow: 0 6px 22px rgba(0,0,0,0.16), 0 2px 6px rgba(0,0,0,0.06);
+    transition: transform .44s cubic-bezier(.22,.61,.36,1);
+}
+/* ── 水晶（磨砂玻璃）外观：仅 .sp-crystal 生效（mhenry 各卷） ── */
+#scripture-popup.sp-crystal { border-radius: 14px; }
+.sp-crystal #scripture-popup-inner {
+    background: var(--sp-bg, rgba(255,255,255,0.86));
+    backdrop-filter: blur(18px) saturate(1.15);
+    -webkit-backdrop-filter: blur(18px) saturate(1.15);
+    border: 1px solid var(--sp-border, rgba(180,180,180,0.4));
+    {% if sp_down %}border-top: none; border-radius: 0 0 14px 14px;
+    {% else %}border-left: none; border-radius: 0 14px 14px 0;{% endif %}
+    box-shadow:
+        inset 1px 1px 0 rgba(255,255,255,0.75),
+        0 12px 40px rgba(60,60,80,0.20),
+        0 2px 8px rgba(60,60,80,0.10);
+}
+#scripture-popup.sp-open #scripture-popup-inner {
+    transform: {% if sp_down %}translateY(0){% else %}translateX(0){% endif %};   /* 平移滑出 */
+}
+@media (prefers-reduced-motion: reduce) {
+    #scripture-popup-inner { transition: none; }
+}
+#scripture-popup-content {
+    max-height: 74vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+#scripture-popup-content::-webkit-scrollbar { width: 8px; }
+#scripture-popup-content::-webkit-scrollbar-thumb { background: rgba(0,0,0,.18); border-radius: 4px; }
+#scripture-popup-close {
+    position: absolute;
+    top: 6px; right: 8px;
+    z-index: 2;
+    background: none; border: none;
+    font-size: 18px; cursor: pointer;
+    color: #aaa; line-height: 1; padding: 0 4px;
+}
+#scripture-popup-close:hover { color: #333; }
+.sp-header {
+    font-weight: bold;
+    color: var(--sp-accent, {{ sp_accent }});
+    font-size: 13px;
+    margin-bottom: 8px;
+    padding-right: 20px;
+    letter-spacing: .04em;
+    position: sticky;        /* 滚动时标题常驻顶部 */
+    top: 0;
+    background: var(--sp-bg, #fff);
+    padding-top: 2px;
+    z-index: 1;
+}
+.sp-crystal .sp-header {
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    margin: -2px -4px 8px;
+    padding: 4px 4px 4px;
+    border-radius: 8px 8px 0 0;
+}
+.sp-verse {
+    font-family: "STSong","SimSun","宋体",serif;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #333;
+    margin: 2px 0;
+}
+.sp-vnum {
+    color: var(--sp-vnum, {{ sp_vnum }});
+    font-weight: bold;
+    font-style: normal;
+    font-size: 11px;
+    vertical-align: super;
+    margin-right: 2px;
+}
+.sp-grouplabel {
+    color: var(--sp-accent, {{ sp_accent }});
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .03em;
+    margin: 10px 0 3px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--sp-border, #e4dede);
+}
+.sp-grouplabel:first-child { margin-top: 2px; padding-top: 0; border-top: none; }
+.sp-not-found { color: #999; font-size: 13px; padding: 4px 0; }
+.sp-loading { color: #aaa; font-size: 13px; padding: 4px 0; }
+</style>
+
+<script>
+/* ── Scripture Reference Popup ─────────────────────────────────────────────── */
+(function initScriptureRefs() {
+    // Book names → VolumeSN, sorted longest-first for regex priority
+    var BOOKS = [
+        ['帖撒罗尼迦前书',52],['帖撒罗尼迦后书',53],
+        ['撒母耳记上',9],['撒母耳记下',10],
+        ['列王纪上',11],['列王纪下',12],
+        ['历代志上',13],['历代志下',14],
+        ['哥林多前书',46],['哥林多后书',47],
+        ['提摩太前书',54],['提摩太后书',55],
+        ['彼得前书',60],['彼得后书',61],
+        ['约翰一书',62],['约翰二书',63],['约翰三书',64],
+        ['耶利米哀歌',25],['约书亚记',6],['士师记',7],
+        ['以斯拉记',15],['尼希米记',16],['以斯帖记',17],
+        ['撒迦利亚书',38],['哈巴谷书',35],['西番雅书',36],
+        ['俄巴底亚书',31],['腓立比书',50],['腓利门书',57],
+        ['歌罗西书',51],['希伯来书',58],['加拉太书',48],
+        ['以弗所书',49],['以赛亚书',23],['以西结书',26],
+        ['但以理书',27],['何西阿书',28],['阿摩司书',30],
+        ['使徒行传',44],['约翰福音',43],['马太福音',40],
+        ['马可福音',41],['路加福音',42],['耶利米书',24],
+        ['哈该书',37],['弥迦书',33],['那鸿书',34],
+        ['约珥书',29],['约拿书',32],['玛拉基书',39],
+        ['启示录',66],['传道书',21],['申命记',5],
+        ['创世记',1],['出埃及记',2],['利未记',3],['民数记',4],
+        ['路得记',8],['约伯记',18],['诗篇',19],['箴言',20],
+        ['雅歌',22],['罗马书',45],['雅各书',59],['犹大书',65],
+        ['提多书',56],
+        // 2-char abbreviations (before single-char to avoid ambiguity)
+        ['帖前',52],['帖后',53],['撒上',9],['撒下',10],
+        ['王上',11],['王下',12],['代上',13],['代下',14],
+        ['林前',46],['林后',47],['提前',54],['提后',55],
+        ['彼前',60],['彼后',61],['约一',62],['约二',63],['约三',64],
+        // 大写数字变体(壹/贰/叁=一/二/三): 部分译文用 约壹/约贰/约叁 指约翰一二三书
+        ['约壹',62],['约贰',63],['约叁',64],
+        // Single-char abbreviations
+        ['创',1],['出',2],['利',3],['民',4],['申',5],
+        ['书',6],['士',7],['得',8],['拉',15],['尼',16],
+        ['斯',17],['伯',18],['诗',19],['箴',20],['传',21],
+        ['歌',22],['赛',23],['耶',24],['哀',25],['结',26],
+        ['但',27],['何',28],['珥',29],['摩',30],['俄',31],
+        ['拿',32],['弥',33],['鸿',34],['哈',35],['番',36],
+        ['该',37],['亚',38],['玛',39],['太',40],['可',41],
+        ['路',42],['约',43],['徒',44],['罗',45],['加',48],
+        ['弗',49],['腓',50],['西',51],['多',56],['门',57],
+        ['来',58],['雅',59],['犹',65],['启',66]
+    ];
+
+    var bookMap = {};
+    BOOKS.forEach(function(b){ if(!bookMap[b[0]]) bookMap[b[0]] = b[1]; });
+    // 卷号→书卷全名(每卷取最长名, 即全名): 供弹层标题显示全名(正文缩写不变)。
+    var VOL_NAME = {};
+    BOOKS.forEach(function(b){
+        if (!VOL_NAME[b[1]] || b[0].length > VOL_NAME[b[1]].length) VOL_NAME[b[1]] = b[0];
+    });
+    // 全名相邻二字对: 单字缩写防误伤用 —— 前一字+缩写若是某书卷全名的相邻二字
+    // (如「以赛」属「以赛亚书」→缩写在词中间, 跳过), 否则(如「看赛」)放行, 使
+    // 「参看赛65:1」这类合法引用不被误滤。
+    var BOOK_PAIRS = {};
+    BOOKS.forEach(function(b){
+        var n = b[0];
+        if (n.length >= 2) for (var i = 0; i < n.length - 1; i++) BOOK_PAIRS[n.substr(i, 2)] = 1;
+    });
+
+    // Current page book volume (for bare references like （49：7）)
+    var BOOK_ID_VOL = {
+        'genesis':1,'exodus':2,'leviticus':3,'numbers':4,'deuteronomy':5,
+        'joshua':6,'judges':7,'ruth':8,'1samuel':9,'2samuel':10,
+        '1kings':11,'2kings':12,'1chronicles':13,'2chronicles':14,
+        'ezra':15,'nehemiah':16,'esther':17,'job':18,'psalms':19,
+        'proverbs':20,'ecclesiastes':21,'songofsolomon':22,'isaiah':23,
+        'jeremiah':24,'lamentations':25,'ezekiel':26,'daniel':27,
+        'hosea':28,'joel':29,'amos':30,'obadiah':31,'jonah':32,
+        'micah':33,'nahum':34,'habakkuk':35,'zephaniah':36,'haggai':37,
+        'zechariah':38,'malachi':39,'matthew':40,'mark':41,'luke':42,
+        'john':43,'acts':44,'romans':45,'1corinthians':46,'2corinthians':47,
+        'galatians':48,'ephesians':49,'philippians':50,'colossians':51,
+        '1thessalonians':52,'2thessalonians':53,'1timothy':54,'2timothy':55,
+        'titus':56,'philemon':57,'hebrews':58,'james':59,'1peter':60,
+        '2peter':61,'1john':62,'2john':63,'3john':64,'jude':65,'revelation':66
+    };
+    var PAGE_VOL = BOOK_ID_VOL['{{ page.book_id }}'] || 0;
+    var PAGE_BOOK_NAME = '{{ page.book_name }}';
+
+    // Build regex: bookName + chapter + [：:] + verse + optional [-endVerse]
+    var bookPat = BOOKS.map(function(b){
+        return b[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    }).join('|');
+    // 经文末尾 verses 部分：v1[-v2][、v3、v4...]  支持范围和逗号/顿号列表混合
+    // 例: "8:15"  "8:15-17"  "12:11, 12"  "12:1, 5, 10"  "8:16-18、23"  "8:15、17-19、22"
+    // 列表项 \d 后加 (?!\s*[：:]) 负向前瞻: "、2:9" 的 "2" 是新章(带冒号), 不当作本章的节吃掉
+    // 前瞻必须写成 (?!\d*\s*[：:])：只写 (?!\s*[：:]) 时，引擎会回溯到只吃 1 位数字
+    // 来绕过前瞻——「马太福音 5:13，14:21」被解析成 5:13、1，后面的 4:21 整段丢掉。
+    var VERSES_TAIL = '(\\d{1,3})(?:\\s*[－\\-–—]\\s*(\\d{1,3}))?((?:\\s*[,，、]\\s*\\d{1,3}(?!\\d*\\s*[：:])(?:\\s*[－\\-–—]\\s*\\d{1,3})?){0,9})';
+    // Format A: 书名后可选空格（"罗马书 8:15" 也要识别; `《...》` 括号可选）
+    // 允许两侧 `《》` / `〈〉` 包裹
+    var REF_RE = new RegExp(
+        '[《〈]?(' + bookPat + ')[》〉]?\\s*(\\d{1,3})\\s*[：:]\\s*' + VERSES_TAIL,
+        'g'
+    );
+    // Format C: `《诗篇》第 118 篇 25 节` / `《以赛亚书》第 6 章 9 节` / `《罗马书》第 8 章 1 节`
+    // 中文口语式引用: [第]N章|篇 <节号表达式> [两/数]节。「第」可省(`《申命记》30章12节`);
+    // 节号可为单节、范围(1-3)、或列表(1、2)，后可跟量词「两/三/数/几节」(`《以赛亚书》65章1、2两节`)。
+    // m[3] 捕获整个节号表达式, 交给 parseVerseExpr 解析。
+    var REF_CN_RE = new RegExp(
+        '《(' + bookPat + ')》\\s*第?\\s*(\\d{1,3})\\s*[章篇]\\s*' +
+        '(\\d{1,3}(?:\\s*[、,，]\\s*\\d{1,3})*(?:\\s*[－\\-–—]\\s*\\d{1,3})?)' +
+        '\\s*[两三四五六七八九十数几]?\\s*节',
+        'g'
+    );
+    // 解析中文节号表达式("1"、"1-3"、"1、2、5"、"1-3、7")为节号数组
+    function parseVerseExpr(expr) {
+        var out = [], seen = {};
+        expr.split(/[、,，]/).forEach(function(part) {
+            part = part.trim();
+            var rm = part.match(/^(\d+)\s*[－\-–—]\s*(\d+)$/);
+            if (rm) { for (var v = +rm[1]; v <= +rm[2]; v++) { if (!seen[v]) { seen[v] = 1; out.push(v); } } }
+            else if (/^\d+$/.test(part)) { var n = +part; if (!seen[n]) { seen[n] = 1; out.push(n); } }
+        });
+        return out;
+    }
+    // Format C 同书续接: "《耶利米书》7章13节 与 11章7节" 里 `与/和/及/、/；` + N章M节
+    // (沿用前一个书卷, 合并进同一张卡片)。锚定子串开头。
+    var CONT_CN_RE = new RegExp(
+        '^\\s*[与和及、；;,，]\\s*第?\\s*(\\d{1,3})\\s*[章篇]\\s*' +
+        '(\\d{1,3}(?:\\s*[、,，]\\s*\\d{1,3})*(?:\\s*[－\\-–—]\\s*\\d{1,3})?)' +
+        '\\s*[两三四五六七八九十数几]?\\s*节'
+    );
+    // Bare reference: （49：7）等 — uses current book
+    var BARE_RE = new RegExp(
+        '[（(](\\d{1,3})\\s*[：:]\\s*' + VERSES_TAIL + '[）)]',
+        'g'
+    );
+
+    // 把正则匹配的 verse-tail group 解析为 verse number 数组
+    // v1: 起始节, vEnd: 范围末（可选）, vList: "、v3-v4、v5..." 追加列表（可选）
+    function parseVerses(v1, vEnd, vList) {
+        var arr = [parseInt(v1)];
+        if (vEnd) {
+            var end = parseInt(vEnd);
+            for (var v = arr[0] + 1; v <= end; v++) arr.push(v);
+        }
+        if (vList) {
+            // 每段可能是单节 "23" 或范围 "17-19"
+            vList.split(/[,，、]/).forEach(function(s){
+                s = s.trim();
+                if (!s) return;
+                var rm = s.match(/^(\d+)\s*[－\-–—]\s*(\d+)$/);
+                if (rm) {
+                    var a = parseInt(rm[1]), b = parseInt(rm[2]);
+                    for (var v = a; v <= b; v++) arr.push(v);
+                } else {
+                    arr.push(parseInt(s));
+                }
+            });
+        }
+        // 去重（保留顺序）
+        var seen = {}, out = [];
+        arr.forEach(function(n){ if(!seen[n]){ seen[n]=1; out.push(n); }});
+        return out;
+    }
+
+    // ── CUV data loader：按卷取 + 本机缓存 ─────────────
+    // 分卷文件 assets/cuv/v<CUV_VER>/<卷号>.json 由 scripts/split_cuv.py 从 cuv.json 生成。
+    // 不取整本 cuv.json：GitHub Pages 只给 max-age=600，且每次部署都换 ETag，
+    // 整本 1.2MB（gzip）几乎每次都得重下。单卷取一次存进 localStorage，经文不变就不再联网；
+    // 改了经文要把 CUV_VER 加一（与 split_cuv.py 的 VER 同步），旧缓存随之作废。
+    var CUV_VER = 1, CUV_LS = 'cuv' + CUV_VER + ':';
+    var _cuv = {}, _pending = {};
+    function lsGet(vol) {
+        try { var t = localStorage.getItem(CUV_LS + vol); return t ? JSON.parse(t) : null; }
+        catch(e) { return null; }
+    }
+    function lsPut(vol, text) {
+        try { localStorage.setItem(CUV_LS + vol, text); } catch(e) { /* 无痕/超额：只用内存 */ }
+    }
+    function loadVol(vol, cb) {
+        vol = String(vol);
+        if (_cuv[vol]) { cb(_cuv[vol]); return; }
+        var hit = lsGet(vol);
+        if (hit) { _cuv[vol] = hit; cb(hit); return; }
+        if (_pending[vol]) { _pending[vol].push(cb); return; }
+        _pending[vol] = [cb];
+        var done = function(book, text) {
+            if (book) { _cuv[vol] = book; if (text) lsPut(vol, text); }
+            var cbs = _pending[vol]; delete _pending[vol];
+            cbs.forEach(function(fn){ fn(book || null); });
+        };
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', '{{ site.baseurl }}/assets/cuv/v' + CUV_VER + '/' + vol + '.json');
+        xhr.onload = function() {
+            if (xhr.status !== 200) { done(null); return; }
+            var book = null;
+            try { book = JSON.parse(xhr.responseText); } catch(e) {}
+            done(book, book && xhr.responseText);
+        };
+        xhr.onerror = function() { done(null); };
+        xhr.send();
+    }
+
+    // ── Popup ───────────────────────────────────────────
+    var popup = null, hideTimer = null, currentRef = null;
+    function ensurePopup() {
+        if (popup) return;
+        popup = document.createElement('div');
+        popup.id = 'scripture-popup';
+        {% if include.crystal %}popup.classList.add('sp-crystal');{% endif %}
+        popup.innerHTML = '<div id="scripture-popup-inner">'
+            + '<button id="scripture-popup-close" title="关闭">×</button>'
+            + '<div id="scripture-popup-content"></div>'
+            + '</div>';
+        document.body.appendChild(popup);
+        document.getElementById('scripture-popup-close').onclick = hidePopup;
+        document.addEventListener('click', function(e){
+            if (popup && popup.style.display !== 'none' &&
+                !popup.contains(e.target) &&
+                !e.target.classList.contains('scripture-ref'))
+                hidePopup();
+        });
+        document.addEventListener('keydown', function(e){
+            if (e.key === 'Escape') hidePopup();
+        });
+    }
+    // 收回：反向平移滑回出票口，动画结束再隐藏（不是瞬间消失）
+    function hidePopup() {
+        if (!popup || popup.style.display === 'none') return;
+        clearTimeout(hideTimer);
+        currentRef = null;
+        popup.style.overflow = 'hidden';       // 裁剪，准备滑回
+        popup.classList.remove('sp-open');     // 触发反向平移
+        hideTimer = setTimeout(function(){ popup.style.display = 'none'; }, 460);
+    }
+    function showPopupAt(anchor, html) {
+        ensurePopup();
+        clearTimeout(hideTimer);             // 取消未完成的收回
+        document.getElementById('scripture-popup-content').innerHTML = html;
+        popup.classList.remove('sp-open');   // 票复位到出票口内
+        popup.style.overflow = 'hidden';     // 滑动期间裁剪
+        popup.style.display = 'block';
+        // Position below the anchor, constrained to viewport
+        var rect = anchor.getBoundingClientRect();
+        var top = rect.bottom + window.pageYOffset + 6;
+        var left = rect.left + window.pageXOffset;
+        popup.style.top = top + 'px';
+        popup.style.left = '0px'; // measure width first
+        var pw = popup.offsetWidth;
+        var maxLeft = window.innerWidth - pw - 12;
+        popup.style.left = Math.max(8, Math.min(left, maxLeft)) + 'px';
+        // 下一帧触发向右平移出票；滑完放开裁剪让阴影显影
+        requestAnimationFrame(function(){ popup.classList.add('sp-open'); });
+        setTimeout(function(){ if (popup.classList.contains('sp-open')) popup.style.overflow = 'visible'; }, 470);
+    }
+
+    function getVerses(book, ch, verses) {
+        if (!book) return null;
+        var chapter = book[String(ch)];
+        if (!chapter) return null;
+        var out = [];
+        verses.slice(0, 10).forEach(function(v) {  // 最多 10 节防爆
+            if (chapter[String(v)]) out.push({v:v, text:chapter[String(v)]});
+        });
+        return out.length ? out : null;
+    }
+
+    function escHtml(s) {
+        return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    // ── Linkify text nodes ───────────────────────────────
+    // 容器选择器由调用者传入（见文件顶部注释里 include 示例）
+    var col = document.querySelector('{{ include.container_selector }}');
+    if (!col) return;
+
+    var CJK_RE = /[一-鿿㐀-䶿]/;
+    function makeRefSpan(vol, groups, displayText, label) {
+        // groups: [{ch, verses:[...]}, ...] → data-groups="5:10,11;14:3"（一处引用可含多组）
+        var g = groups.map(function(x){ return x.ch + ':' + x.verses.join(','); }).join(';');
+        return '<span class="scripture-ref"'
+            + ' data-vol="' + vol + '"'
+            + ' data-groups="' + g + '"'
+            + (label ? ' data-label="' + escHtml(label) + '"' : '')
+            + '>'
+            + escHtml(displayText) + '</span>';
+    }
+
+    var CONT_RE = /^(?:\s*等[处語语等]{0,2})?(?:\s*[;；、,，]\s*|\s+)(\d{1,3})\s*[：:]\s*(\d{1,3})(?:\s*[－\-–—]\s*(\d{1,3}))?((?:\s*[,，、]\s*\d{1,3}(?!\d*\s*[：:])(?:\s*[－\-–—]\s*\d{1,3})?){0,9})/;
+
+    // 书卷名单独排成斜体的引用：「<em>以弗所书</em> 5:19」——书名和章节号落在两个
+    // 文本节点，下面逐节点的扫描认不出来（达拉谟雅歌、赫奇森约翰中文页照印本把
+    // 书名排斜体）。先在这里把 <em>/<i> 连同紧跟的「章:节…」一起包成 scripture-ref，
+    // 斜体原样保留；剩下的文本照常交给后面的扫描。
+    Array.prototype.slice.call(col.querySelectorAll('em, i')).forEach(function(em) {
+        if (em.closest('.scripture-ref, a, .mh-verse, .calvin-verse, .bridges-unit-head, .verse-anchor')) return;
+        var next = em.nextSibling;
+        if (!next || next.nodeType !== 3 || !/^\s*\d{1,3}\s*[：:]/.test(next.textContent)) return;
+        // 斜体把前面的词一起框进去的（「<em>约沙法，历代志上</em> 17:3」）：把结尾的
+        // 书卷名拆成独立的 <em>，前半截留在原样式的另一个 <em> 里，显示不变。
+        var full = em.textContent;
+        if (!bookMap[full.trim()] && em.childNodes.length === 1 && em.firstChild.nodeType === 3) {
+            for (var k = 1; k < full.length - 1; k++) {
+                var tail = full.substring(k);
+                if (bookMap[tail] && !BOOK_PAIRS[full[k - 1] + tail[0]]) {
+                    var head = em.cloneNode(false);
+                    head.textContent = full.substring(0, k);
+                    em.parentNode.insertBefore(head, em);
+                    em.textContent = tail;
+                    break;
+                }
+            }
+        }
+        var bookText = em.textContent;
+        var vol = bookMap[bookText.trim()];
+        if (!vol) return;
+        var s = bookText + next.textContent;
+        REF_RE.lastIndex = 0;
+        var m = REF_RE.exec(s);
+        if (!m || m.index !== 0 || m[0].length <= bookText.length) return;
+        var endIdx = m[0].length;
+        var groups = [{ ch: parseInt(m[2]), verses: parseVerses(m[3], m[4], m[5]) }];
+        for (var ci = 0; ci < 5; ci++) {
+            var mc = s.substring(endIdx).match(CONT_RE);
+            if (!mc) break;
+            groups.push({ ch: parseInt(mc[1]), verses: parseVerses(mc[2], mc[3], mc[4]) });
+            endIdx += mc[0].length;
+        }
+        var label = VOL_NAME[vol] + ' ' + groups.map(function(g) {
+            return g.ch + ':' + (g.verses.length > 1
+                ? g.verses[0] + '-' + g.verses[g.verses.length - 1] : g.verses[0]);
+        }).join('；');
+        var span = document.createElement('span');
+        span.className = 'scripture-ref';
+        span.dataset.vol = vol;
+        span.dataset.groups = groups.map(function(x){ return x.ch + ':' + x.verses.join(','); }).join(';');
+        span.dataset.label = label;
+        var consumed = endIdx - bookText.length;
+        if (consumed < next.textContent.length) next.splitText(consumed);
+        em.parentNode.insertBefore(span, em);
+        span.appendChild(em);
+        span.appendChild(next);
+    });
+
+    var walker = document.createTreeWalker(col, NodeFilter.SHOW_TEXT, null, false);
+    var textNodes = [];
+    var tn;
+    while ((tn = walker.nextNode())) {
+        var el = tn.parentElement, skip = false;
+        while (el && el !== col) {
+            var tag = el.tagName;
+            // 跳过：脚本/样式/链接，已处理的 scripture-ref，以及各 layout
+            // 的经文块（mh-verse=mhenry，calvin-verse=calvin 中文章节，
+            // bridges-unit-head=毕列志箴言的「引用标题 + 经文」置顶区）。
+            // verse-anchor = 加尔文注释头「书卷 章:节。」(calvin-en verse-nav 脚本先于本
+            // 模块运行, 已给注释头 <strong> 加此类): 它是本节跳转锚点、不是经文引用,
+            // 不可 linkify, 否则点注释头会误弹经文卡片(与"点头跳顶部 verse"冲突)。
+            if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'A' ||
+                (el.classList && (
+                    el.classList.contains('scripture-ref') ||
+                    el.classList.contains('mh-verse') ||
+                    el.classList.contains('calvin-verse') ||
+                    el.classList.contains('bridges-unit-head') ||
+                    el.classList.contains('verse-anchor'))))
+            { skip = true; break; }
+            el = el.parentElement;
+        }
+        if (skip) continue;
+        REF_RE.lastIndex = 0; BARE_RE.lastIndex = 0;
+        if (REF_RE.test(tn.textContent) || REF_CN_RE.test(tn.textContent) || (PAGE_VOL && BARE_RE.test(tn.textContent)))
+            textNodes.push(tn);
+    }
+
+    textNodes.forEach(function(node) {
+        var text = node.textContent;
+
+        // Collect all matches (named + bare) sorted by position
+        var matches = [];
+        var m;
+
+        // 同书续接: "出埃及记 18:22；24:1"（分号）或 "诗篇 5:10 14:3"（空格）后跟 ch:v，沿用上一个 book
+        // 锚定在上次匹配尾部紧贴位置（^ 在子串上），最多续 5 段。
+        // 分隔符：可选空格+分号+可选空格，或 一个以上空格（经文串引常用空格分隔多处）。
+        // 分隔符含 `,，`：「雅各书 1:26，3:2」里的「，3:2」原来吃不进来，只弹出 1:26
+        // （分号写法「1:26；3:2」一直是好的）。逗号不会误吃同章节号列表——那种没有
+        // 冒号（「箴言 14:17、29」的 29 已由 VERSES_TAIL 处理），这里要求续接段必须
+        // 形如 N:N；逗号后跟卷名的（「诗篇 25:14，箴言 3:32」）也不匹配，由 REF_RE
+        // 各自成对。语义上就是 principles §0.1：无卷名前缀的引用延续前一卷。
+        // （CONT_RE 定义已提到扫描之前——斜体书名预处理也要用。）
+
+        REF_RE.lastIndex = 0;
+        while ((m = REF_RE.exec(text)) !== null) {
+            // 单字缩写: 仅当「前一字+缩写」是某书卷全名的相邻二字(在词中间)才跳过;
+            // 「看赛」等非书名二字放行, 使「参看赛65:1」可点。
+            if (m[1].length <= 1 && m.index > 0 && BOOK_PAIRS[text[m.index - 1] + m[1]]) continue;
+            var vol = bookMap[m[1]];
+            if (!vol) continue;
+            var startIdx = m.index, endIdx = m.index + m[0].length;
+            var groups = [{ ch: parseInt(m[2]), verses: parseVerses(m[3], m[4], m[5]) }];
+            var display = m[0];
+            // 同书续接（分号或空格分隔）合并进同一处引用，最多续 5 段 → 一张卡片显示全部
+            for (var ci = 0; ci < 5; ci++) {
+                var mc = text.substring(endIdx).match(CONT_RE);
+                if (!mc) break;
+                groups.push({ ch: parseInt(mc[1]), verses: parseVerses(mc[2], mc[3], mc[4]) });
+                display += mc[0];
+                endIdx += mc[0].length;
+            }
+            // 弹层标题用书卷全名(正文缩写显示不变); 全名未知则回退原文
+            var labelA = VOL_NAME[vol] ? (VOL_NAME[vol] + ' ' + groups.map(function(g) {
+                return g.ch + ':' + (g.verses.length > 1
+                    ? g.verses[0] + '-' + g.verses[g.verses.length - 1] : g.verses[0]);
+            }).join('；')) : null;
+            matches.push({
+                index: startIdx, end: endIdx,
+                vol: vol, groups: groups, display: display, label: labelA
+            });
+            REF_RE.lastIndex = endIdx;
+        }
+
+        // Format C: `《诗篇》第 118 篇 25 节` 中文口语式(支持同书续接 与/和 N章M节)
+        REF_CN_RE.lastIndex = 0;
+        while ((m = REF_CN_RE.exec(text)) !== null) {
+            var vol = bookMap[m[1]];
+            if (!vol) continue;
+            var bookName = m[1];
+            var cnGroups = [{ ch: parseInt(m[2]), verses: parseVerseExpr(m[3]) }];
+            if (!cnGroups[0].verses.length) continue;
+            var mEnd = m.index + m[0].length;
+            // 同书续接: "与 11章7节" / "、13章5节" 合并进同一处引用, 最多续 5 段
+            for (var cc = 0; cc < 5; cc++) {
+                var mcn = text.substring(mEnd).match(CONT_CN_RE);
+                if (!mcn) break;
+                var cvs = parseVerseExpr(mcn[2]);
+                if (!cvs.length) break;
+                cnGroups.push({ ch: parseInt(mcn[1]), verses: cvs });
+                mEnd += mcn[0].length;
+            }
+            // Skip if overlaps with an earlier match
+            var overlapCN = false;
+            for (var ii = 0; ii < matches.length; ii++) {
+                if (m.index < matches[ii].end && mEnd > matches[ii].index)
+                { overlapCN = true; break; }
+            }
+            if (overlapCN) continue;
+            var labelCN = (VOL_NAME[vol] || bookName) + ' ' + cnGroups.map(function(g) {
+                return g.ch + ':' + (g.verses.length > 1
+                    ? g.verses[0] + '-' + g.verses[g.verses.length - 1] : g.verses[0]);
+            }).join('；');
+            matches.push({
+                index: m.index, end: mEnd,
+                vol: vol, groups: cnGroups,
+                display: text.substring(m.index, mEnd), label: labelCN
+            });
+        }
+
+        if (PAGE_VOL) {
+            BARE_RE.lastIndex = 0;
+            while ((m = BARE_RE.exec(text)) !== null) {
+                var ch = parseInt(m[1]);
+                var verses = parseVerses(m[2], m[3], m[4]);
+                // Skip if overlaps with a named match
+                var overlap = false;
+                for (var i = 0; i < matches.length; i++) {
+                    if (m.index < matches[i].end && m.index + m[0].length > matches[i].index)
+                    { overlap = true; break; }
+                }
+                if (overlap) continue;
+                var vSuffix = verses.length > 1
+                    ? (verses[0] + '-' + verses[verses.length - 1])
+                    : String(verses[0]);
+                var label = PAGE_BOOK_NAME + ch + '：' + vSuffix;
+                matches.push({
+                    index: m.index, end: m.index + m[0].length,
+                    vol: PAGE_VOL, groups: [{ ch: ch, verses: verses }],
+                    display: m[0], label: label
+                });
+            }
+        }
+
+        if (!matches.length) return;
+        matches.sort(function(a,b){ return a.index - b.index; });
+
+        var html = '', last = 0;
+        matches.forEach(function(mt) {
+            if (mt.index < last) return; // skip overlaps
+            html += escHtml(text.substring(last, mt.index));
+            html += makeRefSpan(mt.vol, mt.groups, mt.display, mt.label);
+            last = mt.end;
+        });
+        html += escHtml(text.substring(last));
+        var span = document.createElement('span');
+        span.innerHTML = html;
+        node.parentNode.replaceChild(span, node);
+    });
+
+    // ── 空闲预取：本页引用最多的几卷先取好，第一次点就不用等 ─
+    (function(){
+        var cnt = {};
+        col.querySelectorAll('.scripture-ref').forEach(function(r){
+            var v = r.dataset.vol; if (v) cnt[v] = (cnt[v] || 0) + 1;
+        });
+        if (PAGE_VOL) cnt[PAGE_VOL] = 1e9;  // 本卷排第一
+        var vols = Object.keys(cnt).sort(function(a,b){ return cnt[b] - cnt[a]; }).slice(0, 6);
+        var idle = window.requestIdleCallback || function(fn){ return setTimeout(fn, 1500); };
+        (function next(){
+            if (!vols.length) return;
+            idle(function(){ loadVol(vols.shift(), next); });
+        })();
+    })();
+
+    // ── Click handler ────────────────────────────────────
+    col.addEventListener('click', function(e) {
+        // 斜体书名包在 scripture-ref 里（见上），点到的可能是里面的 <em>
+        var ref = e.target.closest ? e.target.closest('.scripture-ref') : null;
+        if (!ref || !col.contains(ref)) return;
+        e.stopPropagation();
+
+        // 再点同一引用 → 滑动收回（toggle）
+        if (popup && popup.style.display !== 'none' && currentRef === ref) {
+            hidePopup();
+            return;
+        }
+        currentRef = ref;
+
+        var vol = +ref.dataset.vol;
+        // data-groups="5:10,11;14:3" → [{ch,verses}]（一处引用可含多组，同卡展示）
+        var groups = (ref.dataset.groups || '').split(';').map(function(g){
+            var p = g.split(':');
+            return { ch: +p[0], verses: (p[1] || '').split(',').map(Number).filter(function(n){ return !isNaN(n); }) };
+        }).filter(function(g){ return g.ch; });
+        // data-label holds the full "书名chapter：verse" for bare references
+        var headerText = ref.dataset.label || ref.textContent;
+
+        ensurePopup();
+        showPopupAt(ref,
+            '<div class="sp-header">' + escHtml(headerText) + '</div>'
+            + '<div class="sp-loading">加载中…</div>');
+
+        loadVol(vol, function(book) {
+            var inner = '<div class="sp-header">' + escHtml(headerText) + '</div>';
+            var any = false;
+            groups.forEach(function(grp) {
+                var verses = getVerses(book, grp.ch, grp.verses);
+                if (verses && verses.length) {
+                    any = true;
+                    // 多组时每组前加小标题「章:节」以区分不同章
+                    if (groups.length > 1)
+                        inner += '<div class="sp-grouplabel">' + grp.ch + ':' + grp.verses.join('、') + '</div>';
+                    verses.forEach(function(vv) {
+                        inner += '<div class="sp-verse"><sup class="sp-vnum">' + vv.v + '</sup>'
+                              + escHtml(vv.text) + '</div>';
+                    });
+                }
+            });
+            if (!any) inner += '<div class="sp-not-found">未找到对应经文</div>';
+            if (popup && popup.style.display !== 'none') {
+                document.getElementById('scripture-popup-content').innerHTML = inner;
+            }
+        });
+    });
+})();
+</script>

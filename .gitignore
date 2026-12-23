@@ -1,0 +1,315 @@
+
+# Created by https://www.gitignore.io/api/macos
+# Directories potentially created on remote AFP share
+# End of https://www.gitignore.io/api/macos
+# Files that might appear in the root of a volume
+# Icon must end with two \r
+# OCR per-page intermediates (large, resumable; only commit the assembled
+# OCR 判读运行日志与明细（可重跑，不入库）
+# Thumbnails
+# calvin_<book>_zh.md)
+# debug file
+# extract 之后、repair 之前的快照，纯本地便利：调修复规则时回到干净起点用。
+# scripts/extract_manton_james.py 顶部 docstring 的下载地址。
+# （item id 见 alexander_raw/psalms/PROVENANCE.md）。
+# 合计 1GB 量级，且全部可从 Internet Archive 重新取得
+# 重跑 extract_alexander_psalms.py 即可再生（约 30 秒），不必进库。
+# 抽取产物 en_chapters/ 与 chapters_raw/ 是文本，照常入库。
+# 曼顿雅各书：CCEL 下载的底本（pdf/txt/epub + epub 解包目录）不入库。
+# 判读结果本身在 logs/alexander_psalms_residue_round{1,2}.tsv 里，那才是要入库的。
+# 本仓库不跟踪任何 pdf/epub 源文件；重新获取见
+# 诗篇残留判读的裁图（19M，70 张）。跑 psalms_residue_crop.py --build 即可再生，
+# 达文南特扫描件底本（39M + 37M，可从 archive.org 重新下载，不入库）
+# 亚历山大《诗篇注释》的 IA 原始件（ABBYY XML/gz、PDF、pickle 缓存）。
+# 曼顿雅各书翻译运行日志（缓存与译稿入库，日志不入库）
+### macOS ###
+*.DS_Store
+.AppleDB
+.AppleDesktop
+.AppleDouble
+.DocumentRevisions-V100
+.LSOverride
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+._*
+.apdisk
+.com.apple.timemachine.donotpresent
+.fseventsd
+Icon
+Network Trash Folder
+Temporary Items
+_site
+alexander_raw/isaiah/en_chapters.bak/
+alexander_raw/isaiah/src/
+alexander_raw/psalms/en_chapters.bak/
+alexander_raw/psalms/src/
+calvin_raw/*-scan/ocr/
+davenant_raw/colossians/*.pdf
+davenant_raw/colossians/diag/
+johnstone_raw/philippians/src/vlm/
+logs/adj_*.log
+logs/adjudicate_*.md
+logs/manton_james_zh.log
+logs/quote_crops/
+logs/residue_crops/
+manton_raw/james/source/
+manton_raw/james/zh_translate_issues.log
+
+# 帕金斯加拉太书：IA 1604 扫描件原图、hOCR、本地 OCR 与判读拼图（可从 archive.org 重新取得，
+# item id 见 perkins_raw/galatians/PROVENANCE.md）
+perkins_raw/galatians/witness_1604/
+perkins_raw/galatians/witness_1607/
+perkins_raw/galatians/witness_1617/
+# 赫奇森 1841 他版页图与 OCR（可由 scripts/hutcheson_witness.py fetch/ocr 重建）
+hutcheson_raw/john/witness_1841/
+hutcheson_raw/john/zh_trial_backup_*/
+# 雷登证人 hOCR 与页图（可由 scripts/leighton_witness.py fetch 重建）
+leighton_raw/1peter/witness/
+
+# 亚当斯《彼得后书》证人页图/hOCR（可重下）
+adams_raw/2peter/witness/
+adams_raw/2peter/tcp_main_tokens.json
+
+# Jekyll 增量编译的依赖表与缓存（本地专用）
+.jekyll-metadata
+.jekyll-cache/
+# 罗洛克帖撒罗尼迦书：证人整页图、本地 OCR、判读图（可重跑 rollock_bim_ocr / rollock_witness 重建）
+rollock_raw/thessalonians/witness/
+# 詹金犹大书：证人 hOCR、整页图、裁图、判读图（可由 scripts/jenkyn_witness.py build/sheets 重建）
+jenkyn_raw/jude/witness/
+jenkyn_raw/jude/tcp_main_tokens.json
+
+# 坎德利什约翰一书：Monergism PDF / e-Sword .doc（下载地址见 PROVENANCE.md）与对齐中间产物
+candlish_raw/1john/src/
+candlish_raw/1john/work/
+
+# 费尔贝恩教牧书信：StudyLight 录入本快照与扫描本 OCR（下载地址见 PROVENANCE.md）
+fairbairn_raw/pastoral/src/
+
+# 泰勒提多书：证人整页图、本地 OCR、判读图（可重跑 taylor_bim_ocr / taylor_witness 重建）
+taylor_raw/titus/witness/
+
+# 霍尔、巴洛提摩太后书：证人整页图、本地 OCR、判读图与原图裁片（可重跑 *_bim_ocr / *_witness / tcp_native 重建）
+hall_raw/2timothy/witness/
+barlow_raw/2timothy/witness/
+barlow_raw/2timothy-1632/witness/
+
+# 亚历山大使徒行传：Monergism 录入本、扫描本 ABBYY、KJV USFM（地址见 PROVENANCE.md）与对齐中间产物、裁图
+alexander_raw/acts/src/
+alexander_raw/acts/work/
+# 亚历山大马太福音：Precept Austin 网页与扫描本 ABBYY 可按 PROVENANCE 重下；work/ 是缓存、页图、裁图
+alexander_raw/matthew/src/
+alexander_raw/matthew/work/
+
+# 阿特索尔腓利门书：证人整页图、本地 OCR、1633 版 djvu.xml、判读图（可重跑 attersoll_witness 重建）
+attersoll_raw/philemon/witness/
+
+# 迪克森马太福音：证人整页图、本地 OCR、判读图（可重跑 dickson_bim_ocr / dickson_witness 重建）
+dickson_raw/matthew/witness/
+
+# 佩特马可福音：证人整页图、本地 OCR、判读图（可重跑 petter_witness anchors / petter_bim_ocr 重建）
+petter_raw/mark/witness/
+
+# 福特路加讲义：ABBYY / 扫描 PDF 不入库（item id 见 foote_raw/luke/PROVENANCE.md）
+foote_raw/luke/src/
+foote_raw/luke/pdf/
+
+# 琼斯约翰二、三书：证人整页图、裁图（可重跑 jones_witness 重建）
+jones_raw/witness/
+jones_raw/witness1636/
+foote_raw/luke/tess_grc/
+_site_lite/
+_config_lite.yml
+haldane_raw/romans/src/
+
+# 加尔文撒母耳记上讲章（拉丁文）：CO 29/30 扫描 PDF（各 40MB+，日内瓦大学开放档案可重新下载）与拉丁文 hunspell 展开词表（1800 万行），不入库；见 calvin_sermons_raw/1samuel/PROVENANCE.md
+calvin_sermons_raw/1samuel/src/
+calvin_sermons_raw/1samuel/lexicon/
+foote_raw/luke/.publish.lock
+
+# 博纳尔《诗篇》：src/ 是 Monergism PDF、IA 1859 扫描页与 hOCR、WLC，均可重下载；work/ 下对照图与 WLC 索引是派生物。
+# 重建脚注所需的 work/hocr_lines.json 等小文件照常入库。
+bonar_raw/psalms/src/
+bonar_raw/psalms/work/*sheets*/
+bonar_raw/psalms/work/fn_cont/
+bonar_raw/psalms/work/wlc_index.json
+
+# 论单篇诗篇的三部专书：src/ 是 CCEL ThML、Biblical eLearning 网页本、Digital Puritan 等下载件，可重新下载；行表是派生物
+owen_raw/psalm130/src/
+owen_raw/hebrews/src/
+manton_raw/psalm119/src/
+bridges_raw/psalm119/src/
+bridges_raw/psalm119/work/
+# 卡里尔约伯记缺部页图（可由 scripts/caryl_ocr.py fetch 重建）
+caryl_raw/job_ocr/*/img/
+caryl_raw/job_ocr/*/alto/
+# 巴罗夫何西阿书：IA 证人 djvu.xml、页码表、页图（可由 scripts/burroughs_witness.py fetch 重建）
+burroughs_raw/hosea/witness/
+
+# 毕列志箴言英文底本：sg-audiotreasures 抓下的 580 个网页（66MB），可重抓；入库的是生成的英文页与 en_fixes/en_marg
+bridges_raw/proverbs/en_src/
+
+# 慕理罗马书：版权期内（Eerdmans 1959/1965），只在本地，不推送
+murray_raw/
+murray/
+_layouts/murray-chapter.html
+_data/local_links.yml
+# 加密上站（murray-lock/）的访问码与盐：绝不提交（上面 murray_raw/ 已含，这里单列防误删）
+murray_raw/lock_code.txt
+murray_raw/lock_salt.txt
+**/lock_code.txt
+
+# 杨以赛亚书：版权期内（Eerdmans 1965），只在本地
+young_raw/
+young/
+_layouts/young-chapter.html
+
+# 罗伯森《诗篇的脉络》：版权期内（P&R 2015，作者在世），只在本地
+robertson_raw/
+robertson/
+_layouts/robertson-chapter.html
+
+# 亨德里克森马太福音（Baker 1973，版权期内）：仅本地
+hendriksen_raw/
+hendriksen/
+_layouts/hendriksen-chapter.html
+# 亨德里克森马可福音（Baker 1975）：选择页只在本地（2026-12-23）
+commentaries/mark/
+# 亨德里克森加拉太、以弗所、腓立比、歌罗西、腓利门（Baker 1962–1968）：选择页只在本地（2026-12-23）
+commentaries/galatians/
+commentaries/ephesians/
+commentaries/philippians/
+commentaries/colossians/
+commentaries/philemon/
+
+# book_pdf 渲染端依赖
+scripts/book_pdf/node_modules/
+# 杜吉德《以西结书》（NIVAC, Zondervan 1999）：版权期内，只在本地
+duguid_raw/
+duguid/
+_layouts/duguid-chapter.html
+
+# 柯里德《创世记》两卷（EP Study Commentary, Evangelical Press 2003/2015）：版权期内，只在本地，不推送、不做加密上站
+currid_raw/
+currid/
+_layouts/currid-chapter.html
+scripts/currid_*.py
+
+
+# 斯通豪斯《路加对基督的见证》（Eerdmans 1951，作者 1962 卒）：明文只在本地；线上是加密壳页 stonehouse-lock/（2026-12-23）
+stonehouse_raw/
+stonehouse/
+_layouts/stonehouse-chapter.html
+
+# 2026-12-23 新仓库只放网站内容：底本、日志、脚本、工具配置、pdf 只在本地，不进版本库
+*_raw/
+logs/
+scripts/
+.claude/
+*.pdf
+
+# 2026-12-23 新仓库先只放「历代解经·诗篇」+ 网站框架；其余只在本地。
+# 要上线别的书卷：在下面放行它的路径（!/作者/书卷/），再 git add。
+/*
+!/.github/
+!/.gitignore
+!/.ruby-version
+!/_config.yml
+!/Gemfile
+!/Gemfile.lock
+!/_data/
+!/_includes/
+!/_layouts/
+!/css/
+!/js/
+!/fonts/
+!/assets/
+!/pwa/
+!/sw.js
+!/offline.html
+!/404.html
+!/favicon.ico
+!/favicon.png
+!/favicon.svg
+!/robots.txt
+!/LICENSE
+!/search/
+!/search.json
+!/index.html
+!/alexander/
+/alexander/*
+!/alexander/psalms/
+!/bonar/
+/bonar/*
+!/bonar/psalms/
+!/bridges/
+/bridges/*
+!/bridges/psalm119/
+!/calvin/
+/calvin/*
+!/calvin/psalm119-sermons/
+!/commentaries/
+/commentaries/*
+!/commentaries/authors/
+/commentaries/authors/*
+!/commentaries/authors/alexander.md
+!/commentaries/authors/bonar.md
+!/commentaries/authors/bridges.md
+!/commentaries/authors/cowper.md
+!/commentaries/authors/gouge.md
+!/commentaries/authors/hildersham.md
+!/commentaries/authors/knox.md
+!/commentaries/authors/manton.md
+!/commentaries/authors/owen.md
+!/commentaries/authors/pierson.md
+!/commentaries/authors/reynolds.md
+!/commentaries/authors/smith.md
+!/commentaries/authors/spurgeon.md
+!/commentaries/authors/taylor.md
+!/commentaries/authors/vos.md
+!/commentaries/index.html
+!/commentaries/psalms/
+!/cowper/
+/cowper/*
+!/cowper/psalm119/
+!/gouge/
+/gouge/*
+!/gouge/psalm116/
+!/hildersham/
+/hildersham/*
+!/hildersham/psalm51/
+!/knox/
+/knox/*
+!/knox/psalm6/
+!/manton/
+/manton/*
+!/manton/psalm119/
+!/owen/
+/owen/*
+!/owen/psalm130/
+!/pierson/
+/pierson/*
+!/pierson/psalm27/
+!/pierson/psalm84/
+!/pierson/psalm85/
+!/pierson/psalm87/
+!/reynolds/
+/reynolds/*
+!/reynolds/psalm110/
+!/smith/
+/smith/*
+!/smith/psalm1/
+!/smith/psalm51/
+!/smith/psalm90/
+!/spurgeon/
+/spurgeon/*
+!/spurgeon/psalms/
+!/taylor/
+/taylor/*
+!/taylor/psalm32/
+!/vos/
+/vos/*
+!/vos/psalter/
+# img 只跟踪诗篇用到的图（已跟踪的不受忽略影响）；新图要 git add -f

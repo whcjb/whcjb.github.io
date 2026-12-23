@@ -1,0 +1,220 @@
+---
+layout: default
+---
+{%- comment -%}
+  达文南特卷二后半的附卷页：《论基督之死》七章 + 致读者、论法国教会之争、
+  以及原书的六种索引。
+
+  ⚠️ 不复用 davenant-chapter.html。那个 layout 里有两样东西只对注释正文成立：
+  章顶的节号胶囊导航（扫 .dv-anchor 里的 colossians-N-M）与跨注释家对读条
+  （compare-commentary，按歌罗西书某章某节取别家）。附卷不是逐节注释，
+  没有节号可挂，硬套过去只会挂出一条空导航和一条对不上的对读条。
+
+  配色 / 字体 / 脚注样式与 davenant-chapter.html 同源（橄榄绿 #556b2f，
+  选色依据见该文件注释）。两份各自成套，改一处不牵连另一处。
+
+  front matter:
+    up_url / up_label      顶部回链（一律回书卷目录页）
+    prev_url / prev_label  上一篇（可缺）
+    next_url / next_label  下一篇（可缺）
+    kicker                 标题上方的小字（如「论基督之死」）
+    subtitle               标题下方的原书副题
+    dense                  索引页用：改窄行距 + 等宽数字，见 .dv-dense
+{%- endcomment -%}
+
+<div class="container davenant-wrap{% if page.en_url %} dv-zh{% endif %}" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+
+      <div class="dv-chrome" style="margin: 18px 0 22px;">
+        <a href="{{ site.baseurl }}{{ page.up_url }}">&larr; {{ page.up_label }}</a>
+        <span>{% if page.zh_url %}<a class="dv-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}</span>
+      </div>
+
+      {% if page.kicker %}<div class="dv-kicker">{{ page.kicker }}</div>{% endif %}
+      <h1 class="dv-title">{{ page.title }}</h1>
+      {% if page.subtitle %}<div class="dv-subtitle">{{ page.subtitle }}</div>{% endif %}
+
+      <div class="dv-nav">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
+      </div>
+
+      <div class="dv-content{% if page.dense %} dv-dense{% endif %}">
+        {{ content }}
+      </div>
+
+      {% if page.date %}
+      <div class="dv-chrome" style="margin-top:32px; font-size:12px; color:#9a9a92; text-align:right;">
+        Published {{ page.date | date: "%Y-%m-%d %H:%M" }}
+      </div>
+      {% endif %}
+
+      <div class="dv-nav" style="margin-top:44px; padding-top:16px; border-top:1px solid var(--dv-rule);">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+.davenant-wrap {
+  --dv-ink: #556b2f;
+  --dv-ink-dark: #3f5122;
+  --dv-rule: #d7ddc8;
+  --dv-paper: #fbfaf4;
+}
+.dv-chrome, .dv-nav { font-size: 13px; display: flex; justify-content: space-between;
+  align-items: center; gap: 10px; flex-wrap: wrap; }
+.dv-chrome a, .dv-nav a { color: var(--dv-ink); }
+.dv-chrome a:hover, .dv-nav a:hover { color: var(--dv-ink-dark); }
+.dv-kicker { font-family: Georgia, serif; font-size: 12px; letter-spacing: .16em;
+  text-transform: uppercase; color: #8a8a7c; margin-bottom: 6px; }
+.dv-title { font-family: Georgia, "Times New Roman", serif; font-size: 30px;
+  font-weight: bold; color: var(--dv-ink-dark); margin: 0 0 6px; }
+.dv-subtitle { font-family: Georgia, serif; font-size: 14.5px; color: #6a6a5c;
+  line-height: 1.65; padding-bottom: 12px; border-bottom: 2px solid var(--dv-ink); }
+.dv-title:last-child, .dv-title + .dv-nav { border-bottom: 0; }
+.dv-nav { margin: 14px 0 26px; }
+
+/* ── 正文 ───────────────────────────────────────────────────────── */
+.dv-content { font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 16.5px; line-height: 1.85; color: #2b2b26; }
+.dv-content h2 { font-size: 16px; font-weight: bold; color: var(--dv-ink);
+  letter-spacing: .04em; margin: 30px 0 12px; text-align: center; }
+.dv-content p { margin: 0 0 15px; text-align: justify; }
+.dv-content a { color: var(--dv-ink); }
+
+/* 超长页的渲染内存：与 davenant-chapter.html 同因同治。论文单章最长
+   （第七章书页 512–558）虽不及注释 ch1，仍是几万字一页，屏外段落跳过
+   排版与绘制。contain-intrinsic-size 用 `auto <长度>`，来回滚动不跳。 */
+.dv-content > p, .dv-content > .dv-verse, .dv-content > .footnotes {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 360px;
+}
+
+/* 段首编号：原书是普通段落起首的编号，不是悬挂列表。包成 span 只为挡住
+   kramdown 的 ol/li 转换（不转会重排号）。 */
+.dv-enum { font-weight: bold; color: var(--dv-ink); }
+
+/* 引诗：原书把 Prosper 的英译韵文与拉丁原诗另起短行缩排。判据是**几何**
+   不是内容——这几行的 x0 比版心左界多缩 0.08–0.13 个版心宽，且右边参差
+   （正文是齐的），坐标在 OCR 层里是准的，与「拿内容猜版式」无关。
+   不做这一步时它们是三四个独立段落，段间还带整段的行距，读着散。 */
+.dv-verse { margin: 14px 0 6px; padding-left: 8%; }
+.dv-verse p { margin: 0 0 2px; text-align: left; font-size: 15.5px;
+  color: #3b3b34; }
+/* 出处行：`Cap. 10, &c.` / `Cap. 13.` 单独一行排在版心右侧。不单独成块的话
+   会被并到下一段开头，读者看到的是 `Cap. 10, &c. Yet the same Prosper says…` */
+/* ⚠️ 带 `.dv-content` 前缀：上面 `.dv-content p` 是 (0,1,1)，
+   裸类名 (0,1,0) 的 text-align 会被 justify 压掉（margin 早先靠
+   !important 顶住了，对齐没有）。dv-end 同理。 */
+.dv-content .dv-cite { text-align: right; font-size: 14px; color: #6a6a5c;
+  margin: 0 0 16px !important; }
+
+/* 篇内居中斜体的小鉴题（`For Note p. 26.` 一类，卷一末尾《Addenda》五条）。
+   ⚠️ 与 dv-cite / dv-end 同理，选择器必须带 `.dv-content` 前缀压过
+   `.dv-content p`（0,1,1），裸类名 (0,1,0) 的 text-align 会被 justify 吃掉。*/
+.dv-content .dv-subhead { text-align: center; font-style: italic;
+  font-size: 15.5px; color: var(--dv-ink-dark); margin: 26px 0 10px; }
+
+/* 卷末的 END OF THE DISSERTATION. / FINIS. */
+.dv-content .dv-end { text-align: center; letter-spacing: .18em; font-size: 12.5px;
+  color: #8a8a7c; margin: 34px 0 8px; }
+
+/* ── 索引页 ─────────────────────────────────────────────────────── */
+/* 原书索引是双栏密排，页码指向 1831 年印本。网页改单栏悬挂缩进：分栏是
+   纸面排版的产物，照搬到窄屏只会碎掉；条目与页码的对应关系才是内容。 */
+.dv-dense { font-size: 15px; line-height: 1.6; }
+.dv-dense p { margin: 0 0 3px; text-align: left;
+  font-variant-numeric: tabular-nums; }
+.dv-dense .dv-idx, .dv-dense .dv-idx-2 { padding-left: 1.7em; text-indent: -1.7em; }
+.dv-dense .dv-idx-2 { margin-left: 1.7em; }        /* 子条目再缩一级 */
+.dv-dense .dv-idx-letter { margin: 22px 0 8px; font-weight: bold;
+  font-size: 17px; color: var(--dv-ink-dark); letter-spacing: .12em;
+  border-bottom: 1px solid var(--dv-rule); }
+.dv-dense .dv-idx-caption { font-size: 12px; letter-spacing: .08em;
+  text-transform: uppercase; color: #9a9a8c; margin: 14px 0 6px; }
+.dv-dense .dv-idx-note { font-style: italic; color: #6a6a5c; margin: 0 0 14px; }
+.dv-dense .dv-idx-lead { font-size: 13px; color: #6a6a5c; background: #f4f6ec;
+  border-left: 3px solid var(--dv-rule); padding: 9px 13px; margin: 0 0 20px; }
+.dv-dense h2 { text-align: left; margin: 26px 0 10px; }
+/* 传略索引原书是个小表：姓名 … │ 卷一页码 ┃ 卷二页码。竖线右边那一栏
+   单独排到行尾，不然「435 到底是卷一还是卷二」就丢了。 */
+.dv-idx-b { float: right; margin-left: 12px; color: var(--dv-ink-dark); }
+
+/* ── 脚注 ───────────────────────────────────────────────────────── */
+.dv-content .footnotes { margin-top: 36px; padding-top: 14px;
+  border-top: 1px solid var(--dv-rule); font-size: 13.5px; color: #55554c; }
+/* 序号要留够位置。`.footnotes` 上有 content-visibility:auto，它带 paint
+   containment——`<li>` 的序号排在 ol 内容盒之外的话会被**直接裁掉**，
+   页面上就是 `68.` 只剩半个 `8`（用户实测）。1.4em ≈ 19px 只够一位数，
+   本卷第一章有 173 条注，三位数的 `173.` 要 29px。留到 3em。 */
+.dv-content .footnotes ol { padding-left: 3em; }
+.dv-content .footnotes li { margin-bottom: 8px; }
+.dv-fn-page { color: #9a9a8c; font-size: 11.5px; }
+.dv-content sup[id^="fnref:"] { scroll-margin-top: 80px; }
+/* 中文页（有 en_url）：字体与行距照注释正文中文页 davenant-chapter.html 同一套 */
+   上面 content-visibility 的估高按英文 1.85 算的，中文行高降到 1.65 后同比
+   缩到 320px（360 × 1.65/1.85）。 */
+.dv-zh .dv-content { font-family: "Songti SC", STSong, "Noto Serif CJK SC",
+  "Source Han Serif SC", Georgia, serif; line-height: 1.65; }
+/* 只收无 class 的正文段：带 class 的版式块（dv-cite 2px、dv-outline 2px、
+   dv-attrib 12px…）各有自己的段距，用 .dv-content p 一刀切会把清单撑开。 */
+.dv-zh .dv-content > p:not([class]) { margin-bottom: 10px; }
+.dv-zh .dv-content > p { contain-intrinsic-size: auto 320px; }
+.dv-zh .dv-scripture { padding: 10px 16px 2px; margin: 14px 0 16px; }
+.dv-zh .dv-scripture p { margin-bottom: 8px; }
+.dv-zh .dv-content h2 { margin: 24px 0 10px; }
+.dv-zh .dv-content .footnotes { line-height: 1.6; }
+.dv-zh .dv-content .footnotes li { margin-bottom: 5px; }
+/* 原名/原词/出处括注「署名[subscription]」「Augustine[奥古斯丁]」：小一号、灰字、
+   方括号，不抢正文（publish 时由 translate_davenant.bracket_glosses 换）。 */
+.dv-zh .dv-orig { font-size: .82em; color: #8b8b80; margin: 0 1px; }
+.dv-zh .dv-orig em { color: inherit; }
+/* 法国教会之争三部分开头的论题（原书斜体、与正文分排）；写 p.dv-thesis 才压得过 .dv-content p */
+.dv-content p.dv-thesis { text-align: center; margin: 4px 0 16px; }
+.dv-content p.dv-thesis-hang { text-align: left; padding-left: 2em; text-indent: -1em; }
+.dv-lang { border: 1px solid var(--dv-rule); border-radius: 4px; padding: 4px 10px; }
+.dv-lang:hover { background: var(--dv-ink); color: var(--dv-paper) !important;
+  text-decoration: none !important; }
+</style>
+{% if page.url contains '/gallican/' %}
+<script>
+// 《法国教会之争》两套对照字母 a–g：前半法国一方的问题、后半达文南特的逐条答复，同字母一问一答。
+// 同一字母在页内出现两次（副标题 + 正文都算），两处互链：点问题里的 ᵇ 跳到答复的 ᵇ，再点跳回。
+(function () {
+  var sups = document.querySelectorAll('.dv-subtitle sup, .dv-content sup');
+  var by = {};
+  sups.forEach(function (s) {
+    var k = s.textContent.trim();
+    if (/^[a-g]$/.test(k) && !s.closest('.footnotes')) (by[k] = by[k] || []).push(s);
+  });
+  Object.keys(by).forEach(function (k) {
+    var l = by[k];
+    if (l.length !== 2) return;
+    var zh = document.documentElement.lang === 'zh' || {{ page.en_url | jsonify }} !== null;
+    [['q', 'r', zh ? '跳到答复 ' : 'Go to the reply '], ['r', 'q', zh ? '跳回问题 ' : 'Back to the question ']].forEach(function (x, i) {
+      var s = l[i];
+      s.id = 'gc-' + x[0] + '-' + k;
+      var a = document.createElement('a');
+      a.href = '#gc-' + x[1] + '-' + k;
+      a.className = 'gc-key';
+      a.title = x[2] + k;
+      a.textContent = k;
+      s.textContent = '';
+      s.appendChild(a);
+    });
+  });
+})();
+</script>
+<style>
+.davenant-wrap .gc-key { text-decoration: none !important; color: inherit; font: inherit; }
+.davenant-wrap .gc-key:hover { color: var(--dv-ink); }
+.davenant-wrap sup[id^="gc-"] { scroll-margin-top: 90px; }
+.davenant-wrap sup[id^="gc-"]:target { background: #f3e9b8; border-radius: 2px; }
+</style>
+{% endif %}
+{% if page.en_url %}{% include scripture-popup.html container_selector=".dv-content" accent="#556b2f" vnum="#8a9b6a" slide="down" %}{% endif %}

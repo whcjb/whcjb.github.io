@@ -1,0 +1,103 @@
+{%- comment -%}
+  史密斯诗篇三书英文首页照原书（2026-12-14，配合 _includes/smith-print.html 的章节页）。参数：pfx（so / sm / sx）、book（psalm1 / psalm51 / psalm90）。
+  页头换成书名页：取 smith/<book>/title.md 里已照影像手排的那段 .tpg（psalm90 无影像，那页本身已注明）；
+  下面的按钮格子由 JS 改排成印本式点线目录：卷首各篇居中斜体，正文各段「Ver. N. ……… 原书页码」。
+  页码 = 该英文页第一个页码锚点；锚点前已有正文（该页从上一印本页中间接起）则减一。原书本无目录，点线目录是仿原书体例的导航。
+  中文首页同套：书名页取中文书名页（smith/<book>/zh/title.md，照同一张影像手排的中译），目录标签用中文，页码与英文同号。
+{%- endcomment -%}
+{%- assign sb_turl = "/smith/" | append: include.book | append: "/title/" -%}{%- if page.zh -%}{%- assign sb_turl = "/smith/" | append: include.book | append: "/zh/title/" -%}{%- endif -%}
+{%- assign sb_tp = site.pages | where: "url", sb_turl | first -%}
+{%- assign sb_tpg = sb_tp.content | replace: 'class="tpg-', 'class="TPGX-' | split: '<div class="tpg' -%}
+{%- assign sb_tpg = sb_tpg[1] | split: '<p class="TPGX-note"' | first | replace: 'class="TPGX-', 'class="tpg-' -%}
+{%- assign sb_layout = "smith-" | append: include.book | append: "-chapter" -%}
+{%- assign sb_pbcls = 'class="' | append: include.pfx | append: '-pb" id="p' -%}
+{%- capture sb_pmap -%}{%- for pg in site.pages -%}{%- if pg.layout == sb_layout and pg.zh != true -%}{%- assign sb_s = pg.url | split: '/' | last -%}{%- assign sb_p = pg.content | split: sb_pbcls -%}{%- if sb_p.size > 1 -%}{%- assign sb_n = sb_p[1] | split: '"' | first | plus: 0 -%}{%- assign sb_pre = sb_p[0] | strip_html | remove: '#' | remove: '*' | strip -%}{%- if sb_pre.size > 20 -%}{%- assign sb_n = sb_n | minus: 1 -%}{%- endif -%}{{ sb_s }}:{{ sb_n }};{%- endif -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{% include titlepage-css.html %}
+<div class="sb-tp"><div class="tpg{{ sb_tpg }}</div>
+{% if include.book == "psalm90" %}<p class="sb-tpnote">{% unless page.zh %}No scan of the 1656 edition could be found: this title page is not set from the original image. {% endunless %}1656 年版找不到影像，书名页不是照原图排。</p>{% endif %}
+<div class="sb-pages" hidden data-pages="{{ sb_pmap }}"></div>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.smith-book-print .sb-tp { margin: 4px 0 30px; }
+.smith-book-print .sb-tpnote { white-space: normal; max-width: 34em; margin-left: auto !important; margin-right: auto !important; text-align: center; font-size: 12.5px; color: #8a857e; margin: -18px 0 26px; }
+.smith-book-print .sb-tp .tpg { font-family: "IM Fell English", "EB Garamond", Georgia, serif; }
+.sb-done > [class*="-sec-hd"], .sb-done > [class*="-fronts"], .sb-done > [class*="-grid"] { display: none !important; }
+.smith-book-print .sb-toc { list-style: none; margin: 0 auto; padding: 0; max-width: 26em; font-family: "IM Fell English", Georgia, serif;
+  font-size: 20px; line-height: 1.5; color: #1b1a17; }
+.smith-book-print .sb-toc li { margin: 0; }
+.smith-book-print .sb-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.smith-book-print .sb-toc a:hover { color: #27707a; }
+.smith-book-print .sb-toc .sb-no { white-space: nowrap; }
+.smith-book-print .sb-toc .sb-dots { flex: 1; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.28em); min-width: 1.5em; }
+.smith-book-print .sb-toc .sb-p { white-space: nowrap; min-width: 1.8em; text-align: right; }
+.smith-book-print .sb-toc li.sb-h { text-align: center; font-size: 1.2em; letter-spacing: .06em; margin: 1.1em 0 .4em;
+  padding-top: .5em; border-top: 1.5px solid #1b1a17; }
+.smith-book-print .sb-toc li.sb-h:first-child { border-top: 0; padding-top: 0; margin-top: .2em; }
+.smith-book-print .sb-toc li.sb-c a { justify-content: center; font-style: italic; }
+.smith-book-print .sb-toc .sb-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.smith-book-print [class$="-note"] { font-family: "IM Fell English", Georgia, serif; color: #6d6860; font-size: 14px; margin-top: 2.6em; }
+.smith-book-print.sb-zh .sb-toc, .smith-book-print.sb-zh .sb-tp .tpg, .smith-book-print.sb-zh [class$="-note"] {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.smith-book-print.sb-zh .sb-toc li.sb-h { letter-spacing: .3em; }
+/* 中文首页只留书名页 + 点线目录：原来的按钮格子与文本说明都不要（用户 2026-12-14） */
+.sb-zh .sb-done > [class*="-note"], .sb-zh.sb-done > [class*="-note"] { display: none !important; }
+@media (max-width: 767px) { .smith-book-print .sb-toc { font-size: 17px; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var wrap = document.querySelector('.smith-book-print');
+  if (!wrap) return;
+  var P = '{{ include.pfx }}';
+  var ZH = {% if page.zh %}true{% else %}false{% endif %};
+  if (ZH) wrap.classList.add('sb-zh');
+  var pages = {};
+  (wrap.querySelector('.sb-pages').dataset.pages || '').split(';').forEach(function (kv) { var a = kv.split(':'); if (a[1]) pages[a[0]] = a[1]; });
+  var ul = document.createElement('ul'); ul.className = 'sb-toc';
+  function head(html) { var li = document.createElement('li'); li.className = 'sb-h'; li.innerHTML = html; ul.appendChild(li); }
+  function row(href, lab, pg, cls) {
+    var li = document.createElement('li'); if (cls) li.className = cls;
+    var a = document.createElement('a'); a.href = href;
+    a.innerHTML = '<span class="sb-no">' + lab + '</span>' + (pg ? '<span class="sb-dots"></span><span class="sb-p">' + pg + '</span>' : '');
+    li.appendChild(a); ul.appendChild(li);
+  }
+  function slugOf(href) { return href.replace(/\/$/, '').split('/').pop(); }
+  // 卷首：书名页本身已在页头，不再列
+  var fr = wrap.querySelectorAll('.' + P + '-fronts a');
+  var fl = Array.prototype.filter.call(fr, function (a) { return slugOf(a.getAttribute('href')) !== 'title'; });
+  if (fl.length) {
+    head(ZH ? '卷首' : 'T<span class="sb-sc">he</span> F<span class="sb-sc">ore</span>-<span class="sb-sc">matter</span>.');
+    fl.forEach(function (a) {
+      var lab = a.childNodes[0].textContent.trim(); if (!ZH && !/[.:]$/.test(lab)) lab += '.';
+      var s = slugOf(a.getAttribute('href'));
+      row(a.getAttribute('href'), lab, s === 'prayers' ? pages[s] : '', s === 'prayers' ? '' : 'sb-c');
+    });
+  }
+  head(ZH ? '讲解' : 'T<span class="sb-sc">he</span> E<span class="sb-sc">xposition</span>.');
+  wrap.querySelectorAll('.' + P + '-grid a').forEach(function (a) {
+    var href = a.getAttribute('href'), s = slugOf(href);
+    var t = a.childNodes[0].textContent.trim(), lab;
+    var zm = ZH && /^第\s*(\d+)(?:\s*[–-]\s*(\d+))?\s*节(?:\s*·\s*(之.))?/.exec(t);
+    var m = !ZH && /^Verses? (\d+)(?:[–-](\d+))?(?: · Part (\d))?/.exec(t);
+    if (zm) {
+      lab = '第 ' + zm[1] + (zm[2] ? (+zm[2] - +zm[1] > 1 ? '–' : '、') + zm[2] : '') + ' 节' + (zm[3] ? ' <i>' + zm[3] + '</i>' : '');
+    } else if (ZH) {
+      lab = s === 'prayers' ? '晨祷文、晚祷文' : t;
+    } else if (m) {
+      lab = 'Ver. ' + m[1] + (m[2] ? (+m[2] - +m[1] > 1 ? '—' : ', ') + m[2] : '') + '.';
+      if (m[3]) lab += ' <i>Part ' + m[3] + '.</i>';
+    } else lab = t + (/[.:]$/.test(t) ? '' : '.');
+    row(href, lab, pages[s], '');
+  });
+  // 祷文在 psalm1 卷末
+  var pr = Array.prototype.find.call(fr, function (a) { return slugOf(a.getAttribute('href')) === 'prayers'; });
+  if (pr) {
+    ul.querySelectorAll('li').forEach(function (li) { var a = li.querySelector('a'); if (a && slugOf(a.getAttribute('href')) === 'prayers') li.remove(); });
+    row(pr.getAttribute('href'), 'A Prayer for the Morning, and for the Euening.', pages.prayers, '');
+  }
+  var first = wrap.querySelector('.' + P + '-sec-hd');
+  first.parentNode.insertBefore(ul, first);
+  first.parentNode.classList.add('sb-done');
+});
+</script>

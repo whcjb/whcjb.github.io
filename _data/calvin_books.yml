@@ -1,0 +1,346 @@
+old_testament:
+  - id: genesis
+    name: 创世记
+    chapters: 50
+  - id: harmony-law-index
+    name: "摩西五经合参 · 经文索引"
+    is_index: true
+  - id: harmony-law-1
+    name: 摩西五经合参（卷一）
+    chapters: 28
+    en: Harmony of the Law (Vol. 1)
+  - id: harmony-law-2
+    name: 摩西五经合参（卷二）
+    chapters: 23
+    en: Harmony of the Law (Vol. 2)
+  - id: harmony-law-3
+    name: 摩西五经合参（卷三）
+    chapters: 14
+    en: Harmony of the Law (Vol. 3)
+  - id: harmony-law-4
+    name: 摩西五经合参（卷四）
+    chapters: 2
+    en: Harmony of the Law (Vol. 4)
+  - id: joshua
+    name: 约书亚记
+    chapters: 24
+  - id: psalms-1
+    name: 诗篇（卷一）
+    chapters: 78
+    en: Psalms (Vol. 1)
+  - id: psalms-2
+    name: 诗篇（卷二）
+    chapters: 72
+    en: Psalms (Vol. 2)
+  - id: isaiah-1
+    name: 以赛亚书（卷一）
+    chapters: 37
+    en: Isaiah (Vol. 1)
+  - id: isaiah-2
+    name: 以赛亚书（卷二）
+    chapters: 29
+    en: Isaiah (Vol. 2)
+  - id: jeremiah-1
+    name: 耶利米书（卷一）
+    chapters: 24
+    en: Jeremiah (Vol. 1)
+  - id: jeremiah-2
+    name: 耶利米书（卷二）
+    chapters: 29
+    en: Jeremiah (Vol. 2)
+  - id: lamentations
+    name: 耶利米哀歌
+    chapters: 5
+  - id: ezekiel
+    name: 以西结书
+    chapters: 20
+  - id: daniel
+    name: 但以理书
+    chapters: 12
+  - id: hosea
+    name: 何西阿书
+    chapters: 14
+  - id: joel
+    name: 约珥书
+    chapters: 3
+  - id: amos
+    name: 阿摩司书
+    chapters: 9
+  - id: obadiah
+    name: 俄巴底亚书
+    chapters: 1
+  - id: jonah
+    name: 约拿书
+    chapters: 4
+  - id: micah
+    name: 弥迦书
+    chapters: 7
+  - id: nahum
+    name: 那鸿书
+    chapters: 3
+  - id: habakkuk
+    name: 哈巴谷书
+    chapters: 3
+  - id: zephaniah
+    name: 西番雅书
+    chapters: 3
+  - id: haggai
+    name: 哈该书
+    chapters: 2
+  - id: zechariah
+    name: 撒迦利亚书
+    chapters: 14
+  - id: malachi
+    name: 玛拉基书
+    chapters: 4
+
+new_testament:
+  - id: harmony-index
+    name: "共观福音 · 经文索引"
+    is_index: true
+  - id: harmony-1
+    name: 共观福音（卷一）
+    chapters: 10
+  - id: harmony-2
+    name: 共观福音（卷二）
+    chapters: 13
+  - id: harmony-3
+    name: 共观福音（卷三）
+    chapters: 9
+  - id: john
+    name: 约翰福音
+    chapters: 21
+  - id: acts
+    name: 使徒行传
+    chapters: 28
+  - id: romans
+    name: 罗马书
+    chapters: 16
+  - id: 1corinthians
+    name: 哥林多前书
+    chapters: 16
+  - id: 2corinthians
+    name: 哥林多后书
+    chapters: 13
+  - id: galatians
+    name: 加拉太书
+    chapters: 6
+  - id: ephesians
+    name: 以弗所书
+    chapters: 6
+  - id: philippians
+    name: 腓立比书
+    chapters: 4
+  - id: colossians
+    name: 歌罗西书
+    chapters: 4
+  - id: 1thessalonians
+    name: 帖撒罗尼迦前书
+    chapters: 5
+  - id: 2thessalonians
+    name: 帖撒罗尼迦后书
+    chapters: 3
+  - id: 1timothy
+    name: 提摩太前书
+    chapters: 6
+  - id: 2timothy
+    name: 提摩太后书
+    chapters: 4
+  - id: titus
+    name: 提多书
+    chapters: 3
+  - id: philemon
+    name: 腓利门书
+    chapters: 1
+  - id: hebrews
+    name: 希伯来书
+    chapters: 13
+  - id: james
+    name: 雅各书
+    chapters: 5
+  - id: 1peter
+    name: 彼得前书
+    chapters: 5
+  - id: 2peter
+    name: 彼得后书
+    chapters: 3
+  - id: 1john
+    name: 约翰一书
+    chapters: 5
+  - id: jude
+    name: 犹大书
+    chapters: 1
+
+english_old_testament:
+  - id: genesis-en
+    name: Genesis
+    chapters: 50
+  - id: harmony-law-1-en
+    name: Harmony of the Law (Vol. 1)
+    cn: 摩西五经合参（卷一）
+    chapters: 11
+  - id: harmony-law-2-en
+    name: Harmony of the Law (Vol. 2)
+    cn: 摩西五经合参（卷二）
+    chapters: 11
+  - id: harmony-law-3-en
+    name: Harmony of the Law (Vol. 3)
+    cn: 摩西五经合参（卷三）
+    chapters: 11
+  - id: harmony-law-4-en
+    name: Harmony of the Law (Vol. 4)
+    cn: 摩西五经合参（卷四）
+    chapters: 7
+  - id: joshua-en
+    name: Joshua
+    chapters: 24
+  - id: psalms-1-en
+    name: Psalms (Vol. 1)
+    cn: 诗篇（卷一）
+    chapters: 78
+  - id: psalms-2-en
+    name: Psalms (Vol. 2)
+    cn: 诗篇（卷二）
+    chapters: 72
+  - id: isaiah-1-en
+    name: Isaiah (Vol. 1)
+    cn: 以赛亚书（卷一）
+    chapters: 37
+  - id: isaiah-2-en
+    name: Isaiah (Vol. 2)
+    cn: 以赛亚书（卷二）
+    chapters: 29
+  - id: jeremiah-1-en
+    name: Jeremiah (Vol. 1)
+    cn: 耶利米书（卷一）
+    chapters: 24
+  - id: jeremiah-2-en
+    name: Jeremiah (Vol. 2)
+    cn: 耶利米书（卷二）
+    chapters: 29
+  - id: lamentations-en
+    name: Lamentations
+    chapters: 5
+  - id: ezekiel-en
+    name: Ezekiel
+    chapters: 20
+  - id: daniel-en
+    name: Daniel
+    chapters: 12
+  - id: hosea-en
+    name: Hosea
+    chapters: 14
+  - id: joel-en
+    name: Joel
+    chapters: 3
+  - id: amos-en
+    name: Amos
+    chapters: 9
+  - id: obadiah-en
+    name: Obadiah
+    chapters: 1
+  - id: jonah-en
+    name: Jonah
+    chapters: 4
+  - id: micah-en
+    name: Micah
+    chapters: 7
+  - id: nahum-en
+    name: Nahum
+    chapters: 3
+  - id: habakkuk-en
+    name: Habakkuk
+    chapters: 3
+  - id: zephaniah-en
+    name: Zephaniah
+    chapters: 3
+  - id: haggai-en
+    name: Haggai
+    chapters: 2
+  - id: zechariah-en
+    name: Zechariah
+    chapters: 14
+  - id: malachi-en
+    name: Malachi
+    chapters: 4
+
+english_new_testament:
+  - id: harmony-index-en
+    name: "Harmony · Scripture Index"
+    cn: 福音书合参 · 经文索引
+    is_index: true
+  - id: harmony-1-en
+    name: Harmony of the Evangelists (Vol. 1)
+    cn: 福音书合参（卷一）
+    chapters: 10
+  - id: harmony-2-en
+    name: Harmony of the Evangelists (Vol. 2)
+    cn: 福音书合参（卷二）
+    chapters: 13
+  - id: harmony-3-en
+    name: Harmony of the Evangelists (Vol. 3)
+    cn: 福音书合参（卷三）
+    chapters: 9
+  - id: john-en
+    name: John
+    chapters: 21
+  - id: acts-en
+    name: Acts
+    chapters: 28
+  - id: romans-en
+    name: Romans
+    chapters: 16
+  - id: 1corinthians-en
+    name: 1 Corinthians
+    chapters: 16
+  - id: 2corinthians-en
+    name: 2 Corinthians
+    chapters: 13
+  - id: galatians-en
+    name: Galatians
+    chapters: 6
+  - id: ephesians-en
+    name: Ephesians
+    chapters: 6
+  - id: philippians-en
+    name: Philippians
+    chapters: 4
+  - id: colossians-en
+    name: Colossians
+    chapters: 4
+  - id: 1thessalonians-en
+    name: 1 Thessalonians
+    chapters: 5
+  - id: 2thessalonians-en
+    name: 2 Thessalonians
+    chapters: 3
+  - id: 1timothy-en
+    name: 1 Timothy
+    chapters: 6
+  - id: 2timothy-en
+    name: 2 Timothy
+    chapters: 4
+  - id: titus-en
+    name: Titus
+    chapters: 3
+  - id: philemon-en
+    name: Philemon
+    chapters: 1
+  - id: hebrews-en
+    name: Hebrews
+    chapters: 13
+  - id: james-en
+    name: James
+    chapters: 5
+  - id: 1peter-en
+    name: 1 Peter
+    chapters: 5
+  - id: 2peter-en
+    name: 2 Peter
+    chapters: 3
+  - id: 1john-en
+    name: 1 John
+    chapters: 5
+  - id: jude-en
+    name: Jude
+    chapters: 1

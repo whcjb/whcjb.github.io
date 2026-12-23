@@ -1,0 +1,433 @@
+---
+layout: default
+title: 历代解经
+description: 加尔文与马太亨利之外的历代改革宗注释——欧文《希伯来书注释》、毕列志《箴言书注释》、贺智《罗马书·哥林多前后书注释》、曼顿《雅各书注释》、达文南特《歌罗西书注释》、亚历山大《诗篇注释》，按书卷检索。
+---
+
+{%- comment -%}
+  「历代解经」总目：按书卷排的按钮网格，版式与尺寸一律照 /calvin/ 主页
+  （.calvin-book-grid minmax(140px,1fr) / gap 10px / .calvin-book-btn
+  min-height 82px），只是类名换成 cx- 前缀，免得改这里波及加尔文那一页。
+
+  收录范围：**加尔文与马太亨利之外**的注释家。那两位各有自己的书卷主页，
+  在这里再列一遍等于把上百个重复入口铺满整版，真正新增的信息反而被淹掉。
+  收录名单由 _data/commentaries.yml 驱动，本页不硬编码；只有 .cx-who-<id>
+  的左侧色标需要在下面的 CSS 里各加一行。
+  其余书卷画成虚线框，表示「尚无别家注释」，不可点。
+
+  数据来自 _data/commentaries.yml，由 scripts/build_commentaries_index.py
+  生成（EXCLUDED_AUTHORS 控制排除谁）。新增注释家重跑脚本即可，本页不用改。
+
+  ⚠️ Liquid 的 for 不接受管道表达式（for x in "a,b" | split: ","），会静默
+  产出空循环，必须先 assign（踩过）。
+{%- endcomment -%}
+
+<style>
+  /* 色板与加尔文主页同源，值照抄，改这里不影响那一页 */
+  .cx-wrap {
+    --cx-bg: #faf7f0;
+    --cx-ink: #3a342c;
+    --cx-ink-light: #8a8275;
+    --cx-primary: #2d4a3a;
+    --cx-gold: #c9a96e;
+    --cx-rule: #d4c5a8;
+    --cx-pending-border: #d8cdb8;
+    --cx-pending-text: #a89e8c;
+    font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif;
+    color: var(--cx-ink);
+  }
+  body:has(.cx-wrap) { background-color: #faf7f0; }
+
+  /* ── 页首 ────────────────────────────────────────── */
+  .cx-hero { text-align: center; padding: 46px 0 6px; }
+  .cx-hero h1 {
+    font-size: 30px; letter-spacing: .3em; color: var(--cx-primary);
+    margin: 0 0 10px; font-weight: 600; text-indent: .3em;
+  }
+  .cx-hero-en {
+    font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
+    font-size: 13px; color: var(--cx-ink-light); letter-spacing: .06em;
+  }
+  .cx-hero-rule {
+    display: flex; align-items: center; justify-content: center;
+    gap: 9px; margin: 18px 0 0;
+  }
+  .cx-hero-rule::before, .cx-hero-rule::after {
+    content: ''; height: 1px; width: 60px; background: var(--cx-rule);
+  }
+  .cx-hero-rule i {
+    width: 4px; height: 4px; background: var(--cx-gold);
+    transform: rotate(45deg); display: block;
+  }
+  .cx-intro {
+    max-width: 640px; margin: 26px auto 0; text-align: center;
+    font-size: 13.5px; line-height: 1.9; color: var(--cx-ink-light);
+  }
+
+  /* ── 本页收录 ─────────────────────────────────────── */
+  .cx-roster {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    /* 格线画在卡片上（右/下边框），末排空位不露底色 */
+    border-top: 1px solid #e7e0cc; border-left: 1px solid #e7e0cc;
+    margin: 20px 0 0;
+  }
+  /* 「本页收录」两格加左侧色标，与下面书卷格子的填充色呼应 */
+  .cx-who {
+    background: #fdfbf6; padding: 10px 11px;
+    text-decoration: none !important; display: block;
+    border-left: 3px solid transparent;
+    transition: background .16s ease;
+    border-right: 1px solid #e7e0cc; border-bottom: 1px solid #e7e0cc;
+  }
+  .cx-who-owen    { border-left-color: #1f5a4b; }
+  .cx-who-bridges { border-left-color: #96613F; }
+  .cx-who-hodge   { border-left-color: #2b5080; }   /* 贺智两卷分色，收录栏取前书的靛蓝 */
+  .cx-who-manton  { border-left-color: #5b2f4a; }
+  .cx-who-davenant{ border-left-color: #556b2f; }
+  .cx-who-alexander { border-left-color: #7d2f2f; }
+  .cx-who:hover { background: #f4efe2; }
+  .cx-who-pic { float: left; width: 36px; height: 44px; margin: 1px 9px 2px 0; border-radius: 50% / 46%;
+    object-fit: cover; object-position: 50% 18%; border: 1px solid #e2d9c3; background: #ece5d3; }
+  .cx-who-nopic { display: flex; align-items: center; justify-content: center; font-size: 16px;
+    color: #a89c80; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
+  .cx-who::after { content: ""; display: block; clear: both; }
+  .cx-who-go { float: right; font-size: 10.5px; font-weight: normal; color: #b0a68d; letter-spacing: .06em; }
+  .cx-who:hover .cx-who-go { color: var(--cx-primary); }
+  .cx-who-name { font-size: 13.5px; color: var(--cx-primary); font-weight: 600; letter-spacing: .04em; }
+  .cx-who-meta {
+    font-family: 'Georgia', 'Times New Roman', serif; font-size: 10.5px;
+    color: var(--cx-ink-light); margin-top: 1px;
+  }
+  .cx-who-work { clear: left; font-size: 12px; color: #6d6455; margin-top: 6px; line-height: 1.45; }
+  .cx-who-work em {
+    display: block; font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 10.5px; color: #b0a68d; margin-top: 1px;
+  }
+  @media (max-width: 991px) { .cx-roster { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  /* ── 分卷标题 ─────────────────────────────────────── */
+  .cx-section { margin-top: 46px; }
+  .cx-section-title {
+    display: flex; align-items: baseline; gap: 12px;
+    border-bottom: 1px solid var(--cx-rule); padding-bottom: 9px; margin: 0 0 18px;
+  }
+  /* 页尾「本页收录」：与最后一排书卷格子拉开距离。必须写在
+     .cx-section-title 之后——那条 `margin: 0 0 18px` 是简写，
+     放前面会被它把 margin-top 重置回 0（本次踩过）。 */
+  .cx-roster-title { margin-top: 76px; }
+  .cx-section-zh {
+    font-size: 17px; font-weight: 600; color: var(--cx-primary); letter-spacing: .16em;
+  }
+  .cx-section-en {
+    font-family: 'Georgia', serif; font-style: italic;
+    font-size: 12px; color: var(--cx-ink-light);
+  }
+  .cx-section-count {
+    margin-left: auto; font-family: 'Georgia', serif;
+    font-size: 12px; color: var(--cx-ink-light);
+  }
+
+  /* ── 书卷按钮网格：尺寸与 /calvin/ 主页一致 ──────────── */
+  .cx-book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+  }
+  .cx-book-btn {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 12px 14px; min-height: 82px; border-radius: 3px;
+    text-decoration: none !important;
+    transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
+    font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif;
+  }
+  .cx-book-name { font-size: 15px; line-height: 1.3; letter-spacing: .02em; }
+  .cx-book-name-en {
+    font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
+    font-size: 11px; line-height: 1.25; margin-top: 3px; opacity: .7; letter-spacing: .02em;
+  }
+  .cx-book-meta {
+    font-size: 11px; margin-top: 4px; letter-spacing: .05em; opacity: .6;
+    font-family: 'Georgia', serif;
+  }
+  /* 有别家注释：整格填该注释家的主题色。
+     色值照搬首页资源卡片（index.html 的 .res-card-owen / .res-card-bridges），
+     不另调——那是各家在站内既定的身份色，两处对不上会显得是两套东西。
+     悬停时压深一档并抬起 1px，与加尔文主页那套交互一致。 */
+  .cx-book-btn--has {
+    color: #fff !important;
+    border: 1px solid transparent;
+    box-shadow: 0 1px 3px rgba(45,74,58,.14);
+  }
+  .cx-book-btn--has:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(45,74,58,.26);
+    text-decoration: none !important;
+  }
+  .cx-book-btn--has .cx-book-name-en { opacity: .72; }
+  .cx-book-btn--has .cx-book-meta { opacity: .78; }
+  .cx-book-btn--has:hover .cx-book-meta { opacity: .95; }
+  .cx-book-meta-au { font-family: inherit; letter-spacing: .04em; }
+  /* 主题色不再按注释家写死 CSS 类，改由数据给出（_data/commentaries.yml 的
+     c0/c1，见 build_commentaries_index.py 的 AUTHOR_COLORS / BOOK_COLORS）。
+     原因：贺智一人两卷各配一色，按注释家一色的模型表达不了；改成数据驱动后，
+     以后加卷只改生成器一处，本页不用动。
+     hover 用 brightness 压深，省掉为每个色再写一份深色值。 */
+  .cx-book-btn--has { background: linear-gradient(135deg, var(--c0), var(--c1)); }
+  .cx-book-btn--has:hover { filter: brightness(.82); }
+  /* 两家合用一张卡片（_data 里 duo: true，见 build_commentaries_index.py 的 DUO_BOOKS）：
+     按斜线分成几条色带，每家一条，各自可点（clip-path 与作者名位置由数据给出）。底色是一条「甲色 → 乙色」的渐变，交界只留中间一窄条（用户 2026-11-03：融合部分要窄；又要像真实颜料交融，见卡片上方 SVG 注释），
+     渐变向量取用户坐标 (0,10)→(200,90)，等色线正好是 (120,0)–(80,100)，与两半 clip-path 的分界 60%→40% 重合；再用 SVG 噪声位移（feTurbulence + feDisplacementMap）把这条交界扭成流纹，像两股颜料互相渗开。
+     两个 <a> 用 clip-path 按交界的大致走向分区；书名压在上层、不接点击，点到哪半边就去哪家。 */
+  .cx-book-btn--duo { position: relative; overflow: hidden; background: none; padding: 12px 14px 30px; }
+  .cx-book-btn--duo:hover { filter: none; transform: none; }
+  .cx-duo-paint { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .cx-book-btn--duo .cx-book-name, .cx-book-btn--duo .cx-book-name-en { position: relative; z-index: 2; pointer-events: none; }
+  .cx-duo-half { position: absolute; inset: 0; z-index: 1; color: #fff !important; text-decoration: none !important; }
+      .cx-duo-half::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0); transition: background .2s ease; }
+  .cx-duo-half:hover::before, .cx-duo-half:focus-visible::before { background: rgba(0,0,0,.2); }
+  .cx-duo-half .cx-book-meta { position: absolute; bottom: 9px; margin: 0; opacity: .85; transform: translateX(-50%); white-space: nowrap; }
+  .cx-duo-half:hover .cx-book-meta { opacity: 1; }
+  @media (max-width: 768px) {
+    .cx-book-btn--duo { padding: 10px 11px 28px; }
+  }
+  /* 尚无别家注释：虚线描边，不可点（同加尔文主页 --pending） */
+  /* 合列卡片的几家名字：不折行，卡片高度与其他卡片一致（用户 2026-11-10：马太三家名字折成两行把卡片撑大了）；
+     几家之间用斜线分隔，不用间隔号——单作者卡片的全名里本身就有「·」（约瑟·亚历山大），用「·」分家会看成一个人名 */
+  .cx-book-meta--pick { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: 0; font-size: 10.5px; }
+  .cx-book-meta--pick .cx-sep { font-family: Georgia, serif; margin: 0 .5px; opacity: .75; }
+  .cx-book-btn--none {
+    background: transparent; border: 1px dashed var(--cx-pending-border);
+    color: var(--cx-pending-text) !important; cursor: default;
+  }
+  .cx-book-btn--none .cx-book-meta { opacity: .7; }
+
+  @media (max-width: 768px) {
+    .cx-hero { padding: 34px 0 4px; }
+    .cx-hero h1 { font-size: 23px; letter-spacing: .22em; text-indent: .22em; }
+    .cx-hero-rule::before, .cx-hero-rule::after { width: 44px; }
+    .cx-book-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
+    .cx-book-btn { min-height: 74px; padding: 10px 11px; }
+    .cx-book-name { font-size: 14px; }
+    .cx-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
+
+<div class="container cx-wrap" style="padding-top: 40px;">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1 col-md-12">
+
+      <div class="cx-hero">
+        <h1>历代解经</h1>
+        <div class="cx-hero-en">Commentaries Through the Ages</div>
+        <div class="cx-hero-rule"><i></i></div>
+        <p class="cx-intro">
+          加尔文与马太亨利之外的历代改革宗注释，按书卷汇整。
+          那两位各有专属版面（<a href="{{ site.baseurl }}/calvin/">加尔文圣经注释</a>、<a href="{{ site.baseurl }}/mhenry/">马太亨利圣经注释</a>），
+          此处不再重列。虚线书卷表示尚无别家注释。
+        </p>
+      </div>
+
+      {%- assign author_map = site.data.commentaries.authors -%}
+      {%- assign groups = "ot,nt" | split: "," -%}
+      {%- for group in groups -%}
+      {%- assign rows = site.data.commentaries.books | where: "testament", group -%}
+      {%- if rows.size > 0 -%}
+      {%- assign n_has = 0 -%}
+      {%- for b in rows -%}{%- if b.links.size > 0 -%}{%- assign n_has = n_has | plus: 1 -%}{%- endif -%}{%- endfor -%}
+      <section class="cx-section">
+        <h3 class="cx-section-title">
+          <span class="cx-section-zh">{% if group == "ot" %}旧　约{% else %}新　约{% endif %}</span>
+          <span class="cx-section-en">{% if group == "ot" %}Old Testament{% else %}New Testament{% endif %}</span>
+          <span class="cx-section-count">{{ n_has }} / {{ rows.size }}</span>
+        </h3>
+        <div class="cx-book-grid">
+          {%- for b in rows -%}
+          {%- if b.duo and b.links.size >= b.duo_n -%}
+          <div class="cx-book-btn cx-book-btn--has cx-book-btn--duo">
+            {%- comment -%}
+              颜料交融（几家合用一张卡片，数据见 build_commentaries_index.py 的 DUO_BOOKS / duo_geometry）：
+              第一家铺满 → 每道交界：右边一家向左淡淡晕开一层 → 右边一家经遮罩叠上 → 左边一家向右淡淡渗回一层
+              → 交界一道减色混合的暗色水线 → 整张一层淡淡的水渍。渐变向量取用户坐标 (0,50)→(195.01,81.2)，
+              偏移 t 的等色线正好经过 (100t%, 50%)、上下各偏 DUO_SLANT=4 个百分点，与色带 clip-path 重合。
+              遮罩与水线用同一组噪声（同 seed），两层边缘严丝合缝；低频定起伏、高频出毛边，轻微模糊让边发虚。
+            {%- endcomment -%}
+            <svg class="cx-duo-paint" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <defs>
+                {%- for l in b.links limit: b.duo_n %}
+                <linearGradient id="cxduo-g{{ forloop.index0 }}-{{ b.id }}" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="195.01" y2="81.2">
+                  <stop offset="0" stop-color="{{ l.c0 }}"/><stop offset="1" stop-color="{{ l.c1 }}"/></linearGradient>
+                {%- endfor %}
+                <filter id="cxduo-fe-{{ b.id }}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.011 0.03" numOctaves="2" seed="4" result="lo"/>
+                  <feTurbulence type="fractalNoise" baseFrequency="0.06 0.17" numOctaves="3" seed="17" result="hi"/>
+                  <feDisplacementMap in="SourceGraphic" in2="lo" scale="34" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+                  <feDisplacementMap in="d1" in2="hi" scale="10" xChannelSelector="G" yChannelSelector="R" result="d2"/>
+                  <feGaussianBlur in="d2" stdDeviation="0.8"/>
+                </filter>
+                <filter id="cxduo-fb-{{ b.id }}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.02 0.05" numOctaves="3" seed="23" result="n"/>
+                  <feDisplacementMap in="SourceGraphic" in2="n" scale="30" xChannelSelector="R" yChannelSelector="G" result="d"/>
+                  <feGaussianBlur in="d" stdDeviation="2.2"/>
+                </filter>
+                <filter id="cxduo-fw-{{ b.id }}" x="0" y="0" width="100%" height="100%">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.035 0.07" numOctaves="3" seed="8"/>
+                  <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 0.9"/>
+                </filter>
+                {%- for sm in b.duo_seams %}
+                {%- assign k = forloop.index %}
+                <linearGradient id="cxduo-gs{{ k }}-{{ b.id }}" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="195.01" y2="81.2">
+                  <stop offset="{{ sm.t | minus: 0.01 }}" stop-color="#000"/><stop offset="{{ sm.t | plus: 0.01 }}" stop-color="#fff"/></linearGradient>
+                <linearGradient id="cxduo-gb{{ k }}-{{ b.id }}" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="195.01" y2="81.2">
+                  <stop offset="{{ sm.t | minus: 0.06 }}" stop-color="#000"/><stop offset="{{ sm.t }}" stop-color="#fff"/></linearGradient>
+                <linearGradient id="cxduo-gr{{ k }}-{{ b.id }}" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="195.01" y2="81.2">
+                  <stop offset="{{ sm.t | minus: 0.06 }}" stop-color="#000"/><stop offset="{{ sm.t }}" stop-color="#fff"/><stop offset="{{ sm.t | plus: 0.06 }}" stop-color="#000"/></linearGradient>
+                <mask id="cxduo-m{{ k }}-{{ b.id }}" maskUnits="userSpaceOnUse" x="-30" y="-30" width="260" height="160">
+                  <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-gs{{ k }}-{{ b.id }})" filter="url(#cxduo-fe-{{ b.id }})"/></mask>
+                <mask id="cxduo-mb{{ k }}-{{ b.id }}" maskUnits="userSpaceOnUse" x="-30" y="-30" width="260" height="160">
+                  <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-gb{{ k }}-{{ b.id }})" filter="url(#cxduo-fb-{{ b.id }})"/></mask>
+                <mask id="cxduo-mr{{ k }}-{{ b.id }}" maskUnits="userSpaceOnUse" x="-30" y="-30" width="260" height="160">
+                  <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-gr{{ k }}-{{ b.id }})" filter="url(#cxduo-fb-{{ b.id }})"/></mask>
+                <filter id="cxduo-fr{{ k }}-{{ b.id }}" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+                  <feTurbulence type="fractalNoise" baseFrequency="0.011 0.03" numOctaves="2" seed="4" result="lo"/>
+                  <feTurbulence type="fractalNoise" baseFrequency="0.06 0.17" numOctaves="3" seed="17" result="hi"/>
+                  <feDisplacementMap in="SourceGraphic" in2="lo" scale="34" xChannelSelector="R" yChannelSelector="G" result="d1"/>
+                  <feDisplacementMap in="d1" in2="hi" scale="10" xChannelSelector="G" yChannelSelector="R" result="d2"/>
+                  <feColorMatrix in="d2" type="luminanceToAlpha" result="a"/>
+                  <feGaussianBlur in="a" stdDeviation="2.8" result="ab"/>
+                  <feComposite in="ab" in2="a" operator="arithmetic" k2="2.6" k3="-2.6" result="r1"/>
+                  <feComposite in="a" in2="ab" operator="arithmetic" k2="2" k3="-2" result="r2"/>
+                  <feMerge result="rim"><feMergeNode in="r1"/><feMergeNode in="r2"/></feMerge>
+                  <feTurbulence type="fractalNoise" baseFrequency="0.05 0.12" numOctaves="2" seed="29" result="v"/>
+                  <feColorMatrix in="v" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.2 -0.55" result="va"/>
+                  <feComposite in="rim" in2="va" operator="in" result="rimv"/>
+                  <feFlood flood-color="{{ sm.mix }}"/>
+                  <feComposite in2="rimv" operator="in"/>
+                </filter>
+                {%- endfor %}
+              </defs>
+              <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-g0-{{ b.id }})"/>
+              {%- for sm in b.duo_seams %}
+              {%- assign k = forloop.index %}{%- assign kp = forloop.index0 %}
+              <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-g{{ k }}-{{ b.id }})" mask="url(#cxduo-mb{{ k }}-{{ b.id }})" opacity=".42"/>
+              <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-g{{ k }}-{{ b.id }})" mask="url(#cxduo-m{{ k }}-{{ b.id }})"/>
+              <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-g{{ kp }}-{{ b.id }})" mask="url(#cxduo-mr{{ k }}-{{ b.id }})" opacity=".34"/>
+              <rect x="-30" y="-30" width="260" height="160" fill="url(#cxduo-gs{{ k }}-{{ b.id }})" filter="url(#cxduo-fr{{ k }}-{{ b.id }})" opacity=".9"/>
+              {%- endfor %}
+              <rect x="0" y="0" width="200" height="100" filter="url(#cxduo-fw-{{ b.id }})" opacity=".14"/>
+            </svg>
+            {%- for l in b.links limit: b.duo_n %}
+            {%- assign au_ = author_map | where: "id", l.author | first -%}
+            {%- assign bd = b.duo_bands[forloop.index0] %}
+            <a class="cx-duo-half" style="clip-path: {{ bd.clip }};" href="{{ site.baseurl }}{{ l.path }}"
+               title="{{ au_.name }} · {{ l.title_cn }}{% if l.title_en != '' %} · {{ l.title_en }}{% endif %}">
+              <span class="cx-book-meta cx-book-meta-au" style="left: {{ bd.label }}%;">{{ au_.short }}</span></a>
+            {%- endfor %}
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+          </div>
+          {%- elsif b.pick and b.links.size >= b.pick_n -%}
+          {%- comment -%}
+            几家合列、点进去再选（build_commentaries_index.py 的 PICK_BOOKS）：卡片用书卷自己的独立色
+            （PICK_COLORS，不是哪一家的作者色），写几家的名字；整张卡片链到 /commentaries/<书>/ 选择页。
+          {%- endcomment -%}
+          {%- comment -%} 同一作者同卷几本专书（史密斯：诗篇 51、90 篇）在 links 里相邻出现，名字只写一次 {%- endcomment -%}
+          {%- assign pk_names = "" -%}{%- assign pk_prev = "" -%}
+          {%- for l in b.links -%}
+            {%- if l.author == pk_prev -%}{%- continue -%}{%- endif -%}
+            {%- assign pk_prev = l.author -%}
+            {%- assign au_ = author_map | where: "id", l.author | first -%}
+            {%- if pk_names == "" -%}{%- assign pk_names = au_.short -%}
+            {%- else -%}{%- assign pk_names = pk_names | append: '<span class="cx-sep">/</span>' | append: au_.short -%}{%- endif -%}
+          {%- endfor -%}
+          <a href="{{ site.baseurl }}/commentaries/{{ b.id }}/"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ b.pick_c0 }}; --c1: {{ b.pick_c1 }};"
+             title="{{ b.name }} · {{ pk_names | strip_html }}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au cx-book-meta--pick">{{ pk_names }}</span>
+          </a>
+          {%- elsif b.links.size > 0 and site.data.local_links[b.id] or b.links.size > 0 and site.data.locked_links[b.id] -%}
+          {%- comment -%}
+            只有一家上站、另有版权书的书卷：本地（_data/local_links.yml，gitignore）或线上凭访问码（_data/locked_links.yml）
+            都把单家卡片换成选择页入口 commentaries/<书>/。只有本地书的，选择页也只在本地（gitignore）；有加密上站的（以西结书），选择页要提交。
+          {%- endcomment -%}
+          {%- assign l = b.links | first -%}
+          {%- assign au = author_map | where: "id", l.author | first -%}
+          {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
+          <a href="{{ site.baseurl }}/commentaries/{{ b.id }}/"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+             title="{{ b.name }} · {{ au.short }} / {{ lk.name }}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au cx-book-meta--pick">{{ au.short }}<span class="cx-sep">/</span>{{ lk.name }}</span>
+          </a>
+          {%- elsif b.links.size > 0 -%}
+          {%- assign l = b.links | first -%}
+          {%- assign au = author_map | where: "id", l.author | first -%}
+          <a href="{{ site.baseurl }}{{ l.path }}"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+             title="{{ l.title_cn }}{% if l.title_en != '' %} · {{ l.title_en }}{% endif %}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au">{{ au.name }}</span>
+          </a>
+          {%- elsif site.data.local_links[b.id] or site.data.locked_links[b.id] -%}
+          {%- comment -%} 线上一家都没有、只有版权书（杨但以理书）：本地链明文（local_links），线上链凭访问码阅读的壳页（locked_links）。 {%- endcomment -%}
+          {%- comment -%} 同一卷有两本以上（杨创世记三本）：链选择页 commentaries/<书>/（2026-12-22 起随加密壳页上站）。 {%- endcomment -%}
+          {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
+          {%- assign lk_href = lk.path -%}{%- if site.data.local_links[b.id].size > 1 or site.data.locked_links[b.id].size > 1 -%}{%- capture lk_href -%}/commentaries/{{ b.id }}/{%- endcapture -%}{%- endif -%}
+          <a href="{{ site.baseurl }}{{ lk_href }}"
+             class="cx-book-btn cx-book-btn--has"
+             style="--c0: {{ lk.c0 }}; --c1: {{ lk.c1 }};"
+             title="{{ lk.title_cn }} · {{ lk.title_en }}">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta cx-book-meta-au">{{ lk.name }}</span>
+          </a>
+          {%- else -%}
+          <span class="cx-book-btn cx-book-btn--none">
+            <span class="cx-book-name">{{ b.name }}</span>
+            <span class="cx-book-name-en">{{ b.en }}</span>
+            <span class="cx-book-meta">{{ b.chapters }} 章</span>
+          </span>
+          {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </section>
+      {%- endif -%}
+      {%- endfor -%}
+
+      <h3 class="cx-section-title cx-roster-title">
+        <span class="cx-section-zh">本页收录</span>
+        <span class="cx-section-en">Commentators on This Page</span>
+      </h3>
+      <div class="cx-roster">
+        {%- for a in author_map -%}
+        {%- unless a.id == "calvin" or a.id == "mhenry" or a.no_bio -%}
+        {%- comment -%} 左侧色标取该注释家书卷链接的主题色（_data 里的 c1），不再在 CSS 里逐家手写——
+          以前只写了六家，后加的司布真、达拉谟、约翰斯通、珀金斯都没有色标（用户截图）。{%- endcomment -%}
+        {%- assign who_c = "transparent" -%}
+        {%- for b in site.data.commentaries.books -%}{%- for l in b.links -%}
+          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
+        {%- endfor -%}{%- endfor -%}
+        <a class="cx-who cx-who-{{ a.id }}" href="{{ site.baseurl }}/commentaries/authors/{{ a.id }}/"
+           style="border-left-color: {{ who_c }};" title="{{ a.name }}生平">
+          {%- if site.data.commentator_portraits[a.id] %}<img class="cx-who-pic" src="{{ site.baseurl }}/img/commentators/{{ a.id }}.jpg" alt="" loading="lazy">
+          {%- else %}<span class="cx-who-pic cx-who-nopic">{{ a.short | slice: 0 }}</span>{%- endif %}
+          <div class="cx-who-name">{{ a.name }}<span class="cx-who-go">生平 &rsaquo;</span></div>
+          <div class="cx-who-meta">{{ a.en }}{% if a.years != "" %} · {{ a.years }}{% endif %}</div>
+          <div class="cx-who-work">
+            《{{ a.work_cn }}》
+            {%- if a.work_en != "" %}<em>{{ a.work_en }}</em>{% endif -%}
+          </div>
+        </a>
+        {%- endunless -%}
+        {%- endfor -%}
+      </div>
+
+    </div>
+  </div>
+</div>

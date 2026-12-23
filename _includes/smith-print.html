@@ -1,0 +1,571 @@
+{%- comment -%}
+  史密斯诗篇三书英文页照原书印本排（.smith-print，2026-12-14）。三个 layout（smith-psalm1/51/90-chapter）共用，
+  参数：pfx（so / sm / sx 类名前缀）、book（psalm1 / psalm51 / psalm90）。已照影像手排的书名页与献辞页不套。
+  中文页同套（.sp-zh，2026-12-14 用户要「中文也与 pdf 一致」）：版面参数全照英文页，汉字 GH Han，木刻首字改双线方框 + 首个汉字。
+  md 不动：translate_smith.py 读 smith/<book>/<slug>.md，版式全在本文件的 CSS/JS 里。
+
+  看过的影像（IA bim 影像，叶号 = archive.org …/page/nNNN.jpg，下载在 smith_raw/<book>/witness/pages/，别再读）：
+    psalm1（1616 第二版）：叶 14 表首页、18 第 1 页、37 第 20 页、39–40 第 22–23 页、130 第 113 页、313 第 302 页。
+    psalm51（1614）：叶 12 致读者首页、17 表第 2 页、29 Contents、32 第 1 页、83 第 50 页、88–89 第 55–56 页、
+      164 第 119 页（VERSE. 3. 起）、178 第 133 页（方括号小题）。
+    psalm90（1656）：IA 上没有同版影像，照前两书同一作者、同一路数排，页上注明「不是照原图排」。
+  量得（两书相同）：整页一个细线框，正文栏 : 旁注栏 ≈ 77 : 23，旁注栏在外侧（verso 在左、recto 在右）；
+  书眉一行在框内，页码在旁注栏顶，下各一道线；正文每行约 32 字符（1614 本字略小，约 34），行距约 1.17，
+  段首缩约 1em、段间无空行、两端对齐；旁注小一号左齐。
+  被讲解的经文：VERSE. N. 小型大写居中，经文斜体悬挂缩进（经文里原本的强调反排正体）；
+  方括号小题（psalm51）上一道线、斜体居中；小题后的首段两行高普通大写首字。
+  木刻（img/smith/）：psalm1-head-1616a（第 1 页花饰带）、-1616b（第 113 页结纹带）、-1616c（表首页）、
+    psalm1-initial-C（4 行）、psalm1-initial-H（6 行）、psalm51-head-1614（致读者）、psalm51-strip-1614（Contents）、
+    psalm51-initial-C（人面 C，6 行）、psalm51-initial-T（5 行）；psalm51 第 1 页花饰带与 psalm1 第 1 页同一块版。
+  没做：书帖号与接页词（catchword）、网页一页跨多个原书页时旁注栏不随页翻边（按本页首个原书页定左右）。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.smith-print { --sp-ink: #1b1a17; --sp-lh: 1.17; --sp-main: 19em; --sp-mc: 4.4em; --sp-gap: .45em; --sp-pad: .55em;
+  --sp-fs: clamp(14px, calc((100vw - 34px) / 24.9), 22px); }
+.smith-print.sp-1614 { --sp-main: 18em; --sp-mc: 4.25em; --sp-fs: clamp(14px, calc((100vw - 34px) / 23.8), 21px); }
+/* 网站自加的页题、返回链接、中文版按钮不印；顶部上一页/下一页改成左右各半的隐形点击区 */
+.smith-print .sp-hide { display: none !important; }
+.smith-print .sp-navtop { opacity: 0; margin: 0 !important; gap: 0 !important; }
+.smith-print .sp-navtop > * { flex: 1 1 50%; display: block; height: 70px; cursor: default; }
+
+.smith-print .sp-sheet {
+  box-sizing: content-box; width: min(var(--sp-main), calc(100vw - 34px - var(--sp-mc) - 2 * var(--sp-gap) - var(--sp-pad))); margin: 0 auto 10px;
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif; font-size: var(--sp-fs); line-height: var(--sp-lh);
+  color: var(--sp-ink); display: flow-root; position: relative; border: 1.5px solid var(--sp-ink);
+  padding: 0 calc(var(--sp-mc) + 2 * var(--sp-gap)) .8em var(--sp-pad);
+  background: linear-gradient(var(--sp-ink), var(--sp-ink)) no-repeat right calc(var(--sp-mc) + var(--sp-gap)) top / 1.2px 100%;
+}
+.smith-print .sp-sheet.sp-verso { padding: 0 var(--sp-pad) .8em calc(var(--sp-mc) + 2 * var(--sp-gap));
+  background-position: left calc(var(--sp-mc) + var(--sp-gap)) top; }
+.smith-print .sp-sheet p { margin: 0; text-indent: 1em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.smith-print .sp-sheet a { color: inherit; }
+.smith-print .sp-sheet .sp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.smith-print .sp-sheet .sp-scw { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; text-transform: lowercase; letter-spacing: .06em; }
+
+/* 书眉：正文栏一格、旁注栏一格（页码），各自一道下线 */
+.smith-print .sp-rh { display: flex; margin: 0 calc(-1 * (var(--sp-mc) + 2 * var(--sp-gap))) .35em calc(-1 * var(--sp-pad)); min-height: 1.5em; }
+.smith-print .sp-verso .sp-rh { flex-direction: row-reverse; margin: 0 calc(-1 * var(--sp-pad)) .35em calc(-1 * (var(--sp-mc) + 2 * var(--sp-gap))); }
+.smith-print .sp-rh-main { flex: 1; display: flex; justify-content: space-between; align-items: baseline; gap: .6em;
+  border-bottom: 1.2px solid var(--sp-ink); margin: 0 var(--sp-gap) 0 var(--sp-pad); padding: .12em 0 .05em; white-space: nowrap; }
+.smith-print .sp-verso .sp-rh-main { margin: 0 var(--sp-pad) 0 var(--sp-gap); }
+.smith-print .sp-rh-main .sp-it { font-style: italic; }
+.smith-print .sp-rh-main.sp-center { justify-content: center; letter-spacing: .08em; }
+.smith-print .sp-rh-p { width: var(--sp-mc); flex: none; text-align: center; border-bottom: 1.2px solid var(--sp-ink);
+  margin: 0 var(--sp-gap); padding: .12em 0 .05em; }
+
+/* 原书页码锚点：保留，退成极淡的小字 */
+.smith-print .sp-sheet [data-p]::before { font-family: Georgia, serif; font-size: 10px; color: #c4bfb6; border: 0; padding: 0;
+  margin: 0 1px; vertical-align: 2px; }
+
+/* 旁注：外侧栏小字左齐 */
+.smith-print .sp-sheet .sp-mn { float: right; clear: right; box-sizing: border-box;
+  width: calc((var(--sp-mc) - var(--sp-gap)) / .74); margin: .12em calc(-1 * (var(--sp-mc) + var(--sp-gap)) / .74) .15em .3em;
+  padding: 0; border: 0; font-size: .74em; line-height: 1.12; color: inherit; text-indent: 0; text-align: left; font-style: normal;
+  -webkit-hyphens: auto; hyphens: auto; overflow-wrap: anywhere; }
+.smith-print .sp-sheet.sp-verso .sp-mn { float: left; clear: left; margin: .12em .3em .15em calc(-1 * (var(--sp-mc) + var(--sp-gap)) / .74); }
+
+/* 标题 */
+.smith-print .sp-sheet h3 { font-family: inherit; font-weight: normal; color: inherit; text-align: center; line-height: 1.12;
+  margin: .3em 0 .35em; font-size: 1em; }
+.smith-print .sp-sheet .sp-ruled { border-top: 1.2px solid var(--sp-ink); padding-top: .55em; margin-top: .55em; }
+.smith-print .sp-sheet .sp-rule-b { border-bottom: 1.2px solid var(--sp-ink); padding-bottom: .3em; }
+.smith-print .sp-sheet .sp-l { display: block; }
+.smith-print .sp-sheet .sp-xl { font-size: 1.85em; line-height: 1.08; }
+.smith-print .sp-sheet .sp-lg { font-size: 1.55em; line-height: 1.12; }
+.smith-print .sp-sheet .sp-md { font-size: 1.2em; line-height: 1.12; }
+.smith-print .sp-sheet .sp-i { font-style: italic; }
+.smith-print .sp-sheet .sp-i em, .smith-print .sp-sheet .sp-i i { font-style: normal; }
+.smith-print .sp-sheet .sp-r { font-style: normal; }
+.smith-print .sp-sheet .sp-vh { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; font-style: normal;
+  letter-spacing: .12em; text-align: center; text-indent: 0; margin: .45em 0 .1em; }
+.smith-print .sp-sheet .sp-vh em { font-style: normal; }
+/* 经文：斜体、悬挂缩进、左齐 */
+.smith-print .sp-sheet .sp-verse { font-style: italic; text-align: left; text-indent: -1.4em; padding-left: 1.7em; margin: 0 0 .5em;
+  font-size: 1em; line-height: var(--sp-lh); }
+.smith-print .sp-sheet .sp-verse em { font-style: normal; }
+.smith-print .sp-sheet .sp-verse.sp-num { text-indent: -1.1em; padding-left: 1.1em; text-align: justify; margin-bottom: 0; }
+.smith-print .sp-sheet .sp-vh + .sp-verse.sp-num { margin-bottom: .45em; }
+.smith-print .sp-sheet .sp-verse.sp-v90 em { font-style: italic; }
+.smith-print .sp-sheet .sp-verse .sp-n { font-style: normal; display: inline-block; min-width: 1.1em; text-indent: 0; }
+.smith-print .sp-sheet .sp-lemma { font-style: italic; text-align: center; text-indent: 0; padding-top: .55em; margin: .55em 0 .5em;
+  border-top: 1.2px solid var(--sp-ink); }
+.smith-print .sp-sheet .sp-lemma em { font-style: normal; }
+.smith-print .sp-sheet .sp-text { background: none; border: 0; padding: 0; margin: 0; }
+.smith-print .sp-sheet .sp-insert { color: inherit; }
+
+/* 花饰带 */
+.smith-print .sp-sheet img.sp-hp { display: block; width: 100%; height: auto; margin: .45em 0 .55em; }
+.smith-print .sp-sheet img.sp-hp.sp-strip { width: 92%; margin: .35em auto .3em; }
+
+/* 首字：木刻（行数照原书）；普通大写两行首字 */
+.smith-print .sp-sheet img.sp-wc { float: left; height: calc(var(--sp-dcl, 4) * var(--sp-lh) * 1em - .2em); width: auto;
+  margin: .16em .22em 0 0; }
+.smith-print .sp-sheet .sp-dc2 { float: left; font-size: calc(2 * var(--sp-lh) * 1em - .05em); line-height: .82;
+  margin: .07em .04em 0 0; font-style: normal; }
+.smith-print .sp-sheet .sp-dcN { float: left; font-size: calc(var(--sp-dcl, 3) * var(--sp-lh) * 1em - .1em); line-height: .8;
+  margin: .06em .06em 0 0; font-style: normal; }
+.smith-print .sp-sheet .sp-dcp { text-indent: 0 !important; }
+
+/* 目录表：条目文字斜体、编号正体，悬挂缩进，页码靠右 */
+.smith-print .sp-sheet .sp-item { margin: 0 !important; padding-left: 1.3em; text-indent: -1.3em; text-align: justify !important;
+  font-style: italic; }
+.smith-print .sp-sheet .sp-item em { font-style: normal; }
+.smith-print .sp-sheet .sp-item .sp-pg { float: right; font-style: italic; text-indent: 0; padding-left: .6em; }
+.smith-print .sp-sheet .sp-item .sp-pg em { font-style: italic; }
+.smith-print .sp-sheet .sp-item::after { content: ""; display: block; clear: both; }
+.smith-print .sp-sheet .sp-listhead { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; letter-spacing: .1em;
+  text-align: center !important; text-indent: 0; margin: .5em 0 .25em !important; font-weight: normal; color: inherit; font-size: 1em; }
+.smith-print .sp-sheet.sp-italic-body > p { font-style: italic; }
+.smith-print .sp-sheet.sp-italic-body > p em { font-style: normal; }
+.smith-print .sp-sheet .sp-closer { text-align: right !important; font-style: italic; text-indent: 0; margin-top: .4em !important; }
+.smith-print .sp-sheet .sp-salute { text-indent: 0; margin: .3em 0 .2em !important; letter-spacing: .08em; }
+.smith-print .sp-sheet .sp-finis { text-align: center !important; text-indent: 0; letter-spacing: .3em; margin-top: .6em !important; }
+
+/* 补页（1868 Nichol 本）与缺页说明：保留成虚线框，字体照正文 */
+.smith-print .sp-sheet .sp-fill { border: 1px dashed #b9b2a6; border-radius: 0; background: none; padding: .35em .45em .3em;
+  margin: .4em 0 .5em; }
+.smith-print .sp-sheet .sp-fill-h { font-family: Georgia, serif; font-size: 12px; line-height: 1.5; color: #8a6d3b;
+  text-align: left !important; text-indent: 0; margin: 0 0 .5em !important; }
+.smith-print .sp-sheet .sp-lost { font-family: Georgia, serif; font-size: 12px; line-height: 1.5; text-indent: 0; margin: .4em 0 !important; }
+.smith-print .sp-sheet .sp-gap { font-family: Georgia, serif; font-size: .8em; }
+.smith-print .sp-note { max-width: 30em; margin: 4px auto 14px; font-family: Georgia, serif; font-size: 12.5px; line-height: 1.5;
+  color: #8a857e; text-align: center; }
+.smith-print .sp-stamp-w { width: calc(var(--sp-main) + var(--sp-mc) + 2 * var(--sp-gap) + var(--sp-pad)); margin-left: auto; margin-right: auto;
+  font-size: var(--sp-fs); }
+.smith-print .sp-stamp-w > * { font-size: 12px; }
+
+/* ── 中文页（.sp-zh）：栏宽、字号、行距、缩进、版框、书眉、标题、经文、首字行数全用英文页同一套；
+   汉字字体照格林希尔 / 詹金 / 帕金斯中文页：合成字族「GH Han」正体朱雀仿宋、斜体文鼎楷体，缺字霞鹜新致宋补；拉丁字母仍用 IM Fell。
+   英文的斜体处中文排楷体（同一套反排规则）；小型大写的「VERSE. 3.」「THE TEXT.」中文改疏排。
+   木刻首字的花饰框里是拉丁字母，中文页不能借用：同尺寸方框（双线）内放本段首个汉字，行数照英文页同一处的木刻。 */
+.smith-print.sp-zh .sp-sheet {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+.smith-print.sp-zh .sp-sheet .sp-vh,
+.smith-print.sp-zh .sp-sheet .sp-listhead { font-family: inherit; letter-spacing: .3em; }
+.smith-print.sp-zh .sp-sheet h3 .sp-l { letter-spacing: .08em; }
+.smith-print.sp-zh .sp-sheet .sp-xl { letter-spacing: .14em; }
+.smith-print.sp-zh .sp-rh-main.sp-center { letter-spacing: .3em; }
+.smith-print.sp-zh .sp-rh-main .sp-it { letter-spacing: .1em; }
+.smith-print .sp-sheet .sp-zcap { float: left; box-sizing: border-box; display: flex; align-items: center; justify-content: center;
+  width: calc(var(--sp-dcl, 4) * var(--sp-lh) * 1em - .2em); height: calc(var(--sp-dcl, 4) * var(--sp-lh) * 1em - .2em);
+  margin: .16em .3em 0 0; border: 3px double var(--sp-ink); font-style: normal; line-height: 1; text-indent: 0; }
+.smith-print .sp-sheet .sp-zcap > span { font-size: calc((var(--sp-dcl, 4) * var(--sp-lh) - 1.3) * 1em); }
+</style>
+<script>
+(function () {
+  var wrap = document.querySelector('.smith-print');
+  if (!wrap) return;
+  var P = wrap.dataset.pfx, BOOK = wrap.dataset.book, slug = wrap.dataset.slug || '';
+  var box = wrap.querySelector('.' + P + '-content');
+  if (!box) return;
+  var IMG = '{{ site.baseurl }}/img/smith/';
+  var ZH = wrap.classList.contains('sp-zh');
+  wrap.classList.remove(P + '-zh');  // 去掉网站原来的中文版式（行距、楷体斜体等），全用印本版式
+  var RUN = (ZH ? { psalm1: '大卫的有福之人', psalm51: '大卫的悔改', psalm90: '摩西的祈祷' }
+               : { psalm1: 'Dauids Blessed Man.', psalm51: 'Dauids Repentance.', psalm90: 'Moses his Prayer.' })[BOOK];
+  var CJK = /[\u3400-\u9fff]/;
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function q(sel, root) { return Array.prototype.slice.call((root || box).querySelectorAll(sel)); }
+  function cls(c) { return '.' + P + '-' + c; }
+  function textStart(node) {  // 首个非空文本节点
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null), t;
+    while ((t = w.nextNode())) { if (t.parentElement.closest(cls('margin') + ',' + cls('pb'))) continue; if (/\S/.test(t.nodeValue)) return t; }
+    return null;
+  }
+  function plain(h) { return h.textContent.replace(/\s+/g, ' ').trim(); }
+
+  // 网站自加的东西不印
+  q(cls('chrome') + ',' + cls('title') + ',' + cls('subtitle'), wrap).forEach(function (e) { e.classList.add('sp-hide'); });
+  var navs = q(cls('nav'), wrap); if (navs[0]) navs[0].classList.add('sp-navtop');
+  var stamp = wrap.querySelector(cls('stamp')); if (stamp) { var sw = el('div', 'sp-stamp-w'); stamp.parentNode.insertBefore(sw, stamp); sw.appendChild(stamp); }
+
+  box.classList.add('sp-sheet');
+  box.setAttribute('lang', ZH ? 'zh-CN' : 'en');
+  q(cls('margin')).forEach(function (m) { m.classList.add('sp-mn'); });
+
+  // ── 首个原书页码 → 书眉、旁注栏左右 ──
+  var pb = box.querySelector(cls('pb') + '[data-p]');
+  var pno = pb ? parseInt(pb.dataset.p, 10) : 0;
+  if (pb) {  // 锚点前已有正文 → 本页从上一页中间接起
+    var r = document.createRange(); r.setStart(box, 0); r.setEndBefore(pb);
+    var before = r.cloneContents(); q(cls('margin') + ',' + cls('pb') + ',h3', before).forEach(function (x) { x.remove(); });
+    if (/[A-Za-z\u3400-\u9fff]/.test(before.textContent)) pno -= 1;
+  }
+  var firstEl = box.firstElementChild;
+  while (firstEl && (firstEl.tagName === 'STYLE' || firstEl.matches(cls('pb')))) firstEl = firstEl.nextElementSibling;
+  var front = /^(doctrines|to-the-reader|the-psalm|dedication)$/.test(slug);
+  var verso = pno ? pno % 2 === 0 : false;
+  if (verso) box.classList.add('sp-verso');
+
+  var vnum = (slug.match(/^v(\d+)/) || [])[1] || (slug === 'introduction' ? '1' : '');
+  var rh = el('div', 'sp-rh'), main = el('div', 'sp-rh-main'), pcell = el('div', 'sp-rh-p');
+  rh.appendChild(main); rh.appendChild(pcell);
+  // 篇首页：标题就在原书某页页顶（首个页码锚点在标题里或紧挨在它前面）
+  var opensSection = !!(firstEl && firstEl.tagName === 'H3' && pb && (firstEl.contains(pb) || box.firstElementChild === pb || (pb.nextElementSibling === firstEl)));
+  if (firstEl && firstEl.tagName === 'H3' && slug === 'introduction') opensSection = true;
+  if (front) {
+    // 前置部分首页：书眉只有两道线
+  } else if (pno) {
+    pcell.textContent = pno;
+    var ver = vnum ? (ZH ? '第 ' + vnum + ' 节' : 'V<span class="sp-sc">er</span>.' + vnum + '.') : '';
+    if (slug === 'prayers') ver = '', RUN = ZH ? (pno < 309 ? '晨祷文' : '晚祷文') : (pno < 309 ? 'A Morning Prayer.' : 'An Euening Prayer.');
+    if ((opensSection && slug !== 'introduction') || (slug === 'the-title' && pno === 1)) {
+      // 篇首页（花饰带起头）书眉只留页码
+    } else if (opensSection && slug === 'introduction') {
+      main.innerHTML = '<span>' + ver + '</span>';
+    } else if (verso) {
+      main.innerHTML = '<span class="sp-it">' + RUN + '</span>' + (ver ? '<span>' + ver + '</span>' : '');
+      if (!ver) main.className += ' sp-center';
+    } else {
+      main.innerHTML = (ver ? '<span>' + ver + '</span>' : '') + '<span class="sp-it">' + RUN + '</span>';
+      if (!ver) main.className += ' sp-center';
+      else main.style.justifyContent = 'flex-start';
+    }
+  }
+  box.insertBefore(rh, box.firstChild);
+
+  // ── 全大写词 → 首字母 + 小型大写（GOD、LORD、IESVS CHRIST）；罗马数字不动 ──
+  function smallCaps(node) {
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null), list = [];
+    while (w.nextNode()) list.push(w.currentNode);
+    list.forEach(function (t) {
+      if (t.parentElement.closest('.sp-mn, .sp-sc, .sp-scw, .sp-rh, .sp-vh, .sp-listhead, .sp-salute, .sp-finis, .sp-fill-h, .sp-lost, ' + cls('gap'))) return;
+      var s = t.nodeValue; if (!/[A-Z]{2}/.test(s)) return;
+      var f = document.createDocumentFragment(), last = 0;
+      s.replace(/\b([A-Z])([A-Z]+)\b/g, function (m, a, b, i) {
+        f.appendChild(document.createTextNode(s.slice(last, i)));
+        if (/^[IVXLC]+$/.test(m)) f.appendChild(document.createTextNode(m));
+        else { f.appendChild(document.createTextNode(a)); f.appendChild(el('span', 'sp-sc', b.toLowerCase())); }
+        last = i + m.length; return m;
+      });
+      f.appendChild(document.createTextNode(s.slice(last)));
+      t.parentNode.replaceChild(f, t);
+    });
+  }
+
+  // 「VERSE. 3.」一类：小型大写居中，节号用原书的罗马 I（只有 1 作 I）
+  function verseHead(txt) {
+    var z = txt.replace(/[:：\s]+$/, '').match(/^第\s*([\d、，,\s]+?)\s*节$/);
+    if (z) return el('p', 'sp-vh', '第 ' + z[1].replace(/\s+/g, '') + ' 节');
+    var m = txt.replace(/[:\s]+$/, '').match(/^(?:VERSE|VEERS|Verse|Ver|Vers|V)\.?\s*([\d,\s]+)\.?$/i);
+    if (!m) return null;
+    var n = m[1].replace(/\s+/g, ' ').trim();
+    return el('p', 'sp-vh', 'Verse. ' + (n === '1' ? 'I' : n) + '.');
+  }
+  function headpiece(name, strip) { var im = el('img', 'sp-hp' + (strip ? ' sp-strip' : '')); im.src = IMG + name + '.png'; im.alt = ''; return im; }
+  // 段首两个大写字母（BLessed、NOw、DAVID 的首字）→ 两行普通首字
+  function dropTwo(p) {
+    if (!p || p.tagName !== 'P' || p.querySelector(cls('dropcap')) || p.className) return;
+    var t = textStart(p); if (!t) return;
+    var m = ZH ? t.nodeValue.match(/^(\s*)([\u3400-\u9fff])/) : t.nodeValue.match(/^(\s*)([A-Z])(?=[A-Z][a-z]|[A-Z]{2,}\b|[A-Z]\b)/);
+    if (!m) return;
+    t.nodeValue = t.nodeValue.slice(m[0].length);
+    t.parentNode.insertBefore(el('span', 'sp-dc2', m[2]), t);
+    p.classList.add('sp-dcp');
+  }
+  function nextP(e) { var n = e.nextElementSibling; while (n && (n.matches(cls('pb')) || n.tagName === 'STYLE')) n = n.nextElementSibling; return n; }
+  // 把 h3 的内容按某个 em 分成两段（返回分割点后的 HTML）
+  function splitAfterEm(h, re) {
+    var ems = q('em', h).filter(function (e) { return re.test(e.textContent.trim()); });
+    if (!ems.length) return null;
+    var r = document.createRange(); r.setStartAfter(ems[0]); r.setEndAfter(h.lastChild);
+    var tail = r.extractContents(); var pre = ems[0]; pre.remove();
+    return { tag: pre.textContent.trim(), tail: tail };
+  }
+
+  // ── 各书标题 ──
+  var h3s = q(':scope > h3');
+  h3s.forEach(function (h, idx) {
+    var t = plain(h);
+    var atTop = h === firstEl && (opensSection || front);
+    function movePb() { q(cls('pb'), h).forEach(function (x) { h.before(x); }); }
+
+    if (ZH) {
+      // ── 中文页：同一套标题版式，文字取中译 ──
+      if (BOOK === 'psalm1' && slug === 'introduction' && /^平实浅明的/.test(t)) {
+        movePb();
+        h.innerHTML = '<span class="sp-l sp-xl">平实浅明的</span><span class="sp-l sp-xl sp-i">诗篇第一篇讲解</span>'
+          + '<span class="sp-l sp-md">先在讲台上宣讲，<br>今为神教会的益处付印。</span>';
+        h.classList.add('sp-rule-b');
+        h.after(el('h3', 'sp-rule-b', '<span class="sp-l sp-xl sp-i">诗篇第一篇</span>')); h.before(headpiece('psalm1-head-1616a'));
+        return;
+      }
+      if (BOOK === 'psalm1' && /^诗篇第一篇$/.test(t)) {
+        movePb(); h.classList.add('sp-rule-b');
+        h.innerHTML = '<span class="sp-l sp-xl">诗篇第一篇</span>'; h.style.paddingBottom = '.5em'; h.style.marginBottom = '.6em';
+        if (atTop || (h.previousElementSibling && h.previousElementSibling.matches(cls('pb')))) h.before(headpiece('psalm1-head-1616b'));
+        return;
+      }
+      if (slug === 'doctrines' && idx === 0) {
+        movePb();
+        h.innerHTML = BOOK === 'psalm51' ? '<span class="sp-l sp-lg">本书简要讲论的</span><span class="sp-l sp-md sp-i">主要教义一览</span>'
+          : '<span class="sp-l sp-lg">' + t.replace(/一览$/, '') + '</span><span class="sp-l sp-md sp-i">一览</span>';
+        h.before(headpiece(BOOK === 'psalm51' ? 'psalm51-head-1614' : 'psalm1-head-1616c'));
+        return;
+      }
+      if (slug === 'to-the-reader' && idx === 0) {
+        movePb();
+        var rd = plain(h).split('：');
+        h.innerHTML = '<span class="sp-l sp-lg">' + rd[0] + (rd[1] ? '：' : '') + '</span>' + (rd[1] ? '<span class="sp-l sp-md">' + rd[1] + '</span>' : '');
+        h.before(headpiece(BOOK === 'psalm51' ? 'psalm51-head-1614' : 'psalm1-head-1616c'));
+        box.classList.add('sp-italic-body');
+        return;
+      }
+      if (slug === 'the-psalm' && /^(内容提要|诗篇第九十篇)$/.test(t)) {
+        movePb(); h.innerHTML = '<span class="sp-l sp-md">' + t + '</span>';
+        h.before(headpiece('psalm51-strip-1614', true));
+        return;
+      }
+      if (slug === 'the-psalm' && /^诗篇第 51 篇/.test(t)) {
+        var tz = textStart(h); tz.nodeValue = tz.nodeValue.replace(/^\s*诗篇第 51 篇[\s　]*/, '');
+        var subz = el('p', 'sp-psalm-sub'); while (h.firstChild) subz.appendChild(h.firstChild);
+        subz.style.textIndent = '0'; subz.style.marginBottom = '.45em';
+        h.after(subz); h.className = 'sp-vh'; h.textContent = '诗篇第五十一篇'; h.style.margin = '.2em 0 .1em';
+        return;
+      }
+      if (slug === 'the-psalm' && /^神人摩西的祈祷/.test(t)) { h.classList.add('sp-i'); return; }
+      if (BOOK === 'psalm51' && slug === 'the-title' && idx === 0) {
+        movePb();
+        var rest = t.replace(/^诗篇第 51 篇[\s　]*经文[\s　]*/, '');
+        var insz = el('h3', 'sp-rule-b sp-insert', '<span class="sp-l sp-xl">平实浅明的</span><span class="sp-l sp-xl"><i>诗篇第五十一篇</i>讲解</span>'
+          + '<span class="sp-l sp-md">先在讲台上宣讲，<br>今为<i>神教会的益处</i>付印。</span>');
+        insz.title = 'EEBO-TCP 未录这几行，据 1614 印本影像（IA 叶 32）补译';
+        h.before(headpiece('psalm1-head-1616a')); h.before(insz);
+        h.className = 'sp-rule-b'; h.innerHTML = '<span class="sp-l sp-xl sp-i">诗篇第五十一篇</span>'; h.style.paddingBottom = '.35em';
+        var vhz = el('p', 'sp-vh', '经文'), vpz = el('p', 'sp-verse', rest);
+        h.after(vhz); vhz.after(vpz); vpz.style.paddingLeft = '1.7em'; vpz.style.textIndent = '-1.7em';
+        return;
+      }
+      // 经节起首：「第 3 节 3. 因为……」「诗篇 51 篇　第 1 节　神啊……」
+      var tz2 = textStart(h);
+      var zm = tz2 && tz2.nodeValue.match(/^\s*(?:诗篇\s*51\s*篇[\s　]*)?第\s*([\d、，,\s]+?)\s*节[：:]?[\s　]*/);
+      if (zm && (BOOK === 'psalm51' || BOOK === 'psalm90') && /^(?:诗篇\s*51\s*篇[\s　]*)?第/.test(t)) {
+        var headz = verseHead('第 ' + zm[1] + ' 节');
+        tz2.nodeValue = tz2.nodeValue.slice(zm[0].length);
+        var nz = tz2.nodeValue.match(/^\s*(\d+)\.?\s*/);
+        var vpz2 = el('p', 'sp-verse');
+        while (h.firstChild) vpz2.appendChild(h.firstChild);
+        if (nz) { tz2.nodeValue = tz2.nodeValue.slice(nz[0].length); vpz2.insertBefore(el('span', 'sp-n', nz[1] + '.'), vpz2.firstChild); vpz2.classList.add('sp-num'); }
+        if (BOOK === 'psalm90') vpz2.classList.add('sp-v90');
+        h.replaceWith(headz); headz.after(vpz2);
+        if (!atTop) headz.classList.add('sp-ruled');
+        dropTwo(nextP(vpz2));
+        return;
+      }
+      if (slug === 'prayers') {
+        h.classList.add(atTop ? 'sp-pr' : 'sp-ruled'); h.style.fontSize = '1.35em';
+        if (atTop) h.before(headpiece('psalm1-head-1616b'));
+        return;
+      }
+      if (atTop && !/^[\[［〔]/.test(t)) { h.style.fontSize = '1.2em'; if (/^神人摩西的祈祷/.test(t)) h.classList.add('sp-i'); return; }
+      h.classList.add('sp-lemma');
+      dropTwo(nextP(h));
+      return;
+    }
+
+    // psalm1 第 1 页：花饰带 + 书题 + 篇题（叶 18）
+    if (BOOK === 'psalm1' && slug === 'introduction' && /^A Plaine and Familiar/.test(t)) {
+      var pbs = q(cls('pb'), h);
+      h.innerHTML = '<span class="sp-l sp-xl">A Plaine and Familiar</span><span class="sp-l sp-xl sp-i">Exposition vpon the first</span>'
+        + '<span class="sp-l sp-md">Psalme; first Preached, and<br>now published for the be-<br>nefite of Gods Church.</span>';
+      pbs.forEach(function (x) { h.insertBefore(x, h.firstChild); });
+      h.classList.add('sp-rule-b');
+      var h2 = el('h3', 'sp-rule-b', '<span class="sp-l sp-xl sp-i">The first Psalme.</span>');
+      h.after(h2); h.before(headpiece('psalm1-head-1616a'));
+      return;
+    }
+    // psalm1 各节篇首「The first Psalme.」（叶 130）
+    if (BOOK === 'psalm1' && /^The first Psalme\.$/.test(t)) {
+      h.classList.add('sp-rule-b');
+      q(cls('pb'), h).forEach(function (x) { h.before(x); });
+      h.innerHTML = '<span class="sp-l sp-xl">The first Psalme.</span>';
+      h.style.paddingBottom = '.5em'; h.style.marginBottom = '.6em';
+      if (atTop || (h.previousElementSibling && h.previousElementSibling.matches(cls('pb')))) h.before(headpiece('psalm1-head-1616b'));
+      return;
+    }
+    // 表（叶 14）：花饰带，首行大号
+    if (slug === 'doctrines' && idx === 0) {
+      q(cls('pb'), h).forEach(function (x) { h.before(x); });
+      if (BOOK === 'psalm1') h.innerHTML = '<span class="sp-l sp-lg">A Table of the Prin-</span><span class="sp-l sp-md">cipall Doctrines contained</span><span class="sp-l sp-md sp-i">in this Booke.</span>';
+      else if (BOOK === 'psalm51') h.innerHTML = '<span class="sp-l sp-lg">The Table of the</span><span class="sp-l sp-md">principall Doctrines briefly</span><span class="sp-l sp-md sp-i">handled in this Booke.</span>';
+      else h.innerHTML = '<span class="sp-l sp-lg">A Table of the</span><span class="sp-l sp-md">principall Doctrines contained</span><span class="sp-l sp-md sp-i">in this Book.</span>';
+      h.before(headpiece(BOOK === 'psalm51' ? 'psalm51-head-1614' : 'psalm1-head-1616c'));
+      return;
+    }
+    // 致读者（psalm51 叶 12）
+    if (slug === 'to-the-reader' && idx === 0) {
+      q(cls('pb'), h).forEach(function (x) { h.before(x); });
+      if (BOOK === 'psalm51') h.innerHTML = '<span class="sp-l sp-lg">To the Christian Rea-</span><span class="sp-l sp-md">der Grace and Peace.</span>';
+      else h.innerHTML = '<span class="sp-l sp-lg">To the Christian</span><span class="sp-l sp-md">Reader.</span>';
+      h.before(headpiece(BOOK === 'psalm51' ? 'psalm51-head-1614' : 'psalm1-head-1616c'));
+      box.classList.add('sp-italic-body');
+      return;
+    }
+    // Contents（psalm51 叶 29）：窄花饰条 + 标题 + PSALME 51. + 题注
+    if (slug === 'the-psalm' && /^The Contents\.$|^The XC Psalme\.$/.test(t)) {
+      q(cls('pb'), h).forEach(function (x) { h.before(x); });
+      h.innerHTML = '<span class="sp-l sp-md">' + t + '</span>';
+      h.before(headpiece(BOOK === 'psalm51' ? 'psalm51-strip-1614' : 'psalm51-strip-1614', true));
+      return;
+    }
+    if (slug === 'the-psalm' && /^PSALME 51\./.test(t)) {
+      var tw = textStart(h); tw.nodeValue = tw.nodeValue.replace(/^\s*PSALME 51\.\s*/, '');
+      var sub = el('p', 'sp-psalm-sub'); while (h.firstChild) sub.appendChild(h.firstChild);
+      sub.style.textIndent = '0'; sub.style.marginBottom = '.45em';
+      h.after(sub); h.className = 'sp-vh'; h.textContent = 'Psalme. 51.'; h.style.margin = '.2em 0 .1em';
+      return;
+    }
+    if (slug === 'the-psalm' && BOOK === 'psalm90' && /^A Prayer of/.test(t)) { h.classList.add('sp-i'); return; }
+
+    // psalm51 第 1 页（叶 32）：花饰带 + 书题（TCP 未录，照影像补）+ Psalme 51. + THE TEXT. + 题注
+    if (BOOK === 'psalm51' && slug === 'the-title' && idx === 0) {
+      var sp = splitAfterEm(h, /^THE TEXT\.$/);
+      q(cls('pb'), h).forEach(function (x) { h.before(x); });
+      var ins = el('h3', 'sp-rule-b sp-insert', '<span class="sp-l sp-xl">A plaine and familiar</span><span class="sp-l sp-xl"><i>Exposition vpon the</i> 51.</span>'
+        + '<span class="sp-l sp-md">Psalme; First preached, and<br>now published for the bene-<br><i>fit of Gods Church.</i></span>');
+      ins.title = 'EEBO-TCP 未录这几行，据 1614 印本影像（IA 叶 32）补';
+      h.before(headpiece('psalm1-head-1616a')); h.before(ins);
+      h.className = 'sp-rule-b'; h.innerHTML = '<span class="sp-l sp-xl sp-i">Psalme 51.</span>'; h.style.paddingBottom = '.35em';
+      var vh = el('p', 'sp-vh', 'The Text.'), vp = el('p', 'sp-verse');
+      if (sp) vp.appendChild(sp.tail);
+      h.after(vh); vh.after(vp); vp.style.paddingLeft = '1.7em'; vp.style.textIndent = '-1.7em';
+      return;
+    }
+    // psalm90 the-title 首行、正文中的 A Prayer of Moses 小题
+    // psalm51 / psalm90 经节起首：*VERSE. 3.* 3. For I … / Ver. 1. *Lord …*
+    if (BOOK === 'psalm51' && /^Psalme 51\.\s*VERSE/.test(t)) {  // v1：「*Psalme* 51. *VERSE 1.* …」
+      var e1 = h.querySelector('em'); if (e1 && /^Psalme$/.test(e1.textContent.trim())) {
+        var nx1 = e1.nextSibling; e1.remove(); if (nx1 && nx1.nodeType === 3) nx1.nodeValue = nx1.nodeValue.replace(/^\s*51\.\s*/, ''); }
+      t = plain(h);
+    }
+    var vm = t.match(/^((?:VERSE|VEERS|Verse|Vers|Ver|V)\.?\s*[\d,\s]+[.:])\s*/i);
+    if (vm && (BOOK === 'psalm51' || BOOK === 'psalm90')) {
+      var head = verseHead(vm[1].replace(/\.$/, '').replace(/:$/, ''));
+      // 去掉开头的 VERSE 标记（psalm51 在 em 里，psalm90 是正体）
+      var lead = h.querySelector('em');
+      if (lead && /^(VERSE|VEERS|Ver)/i.test(lead.textContent.trim()) && plain(h).indexOf(lead.textContent.trim()) === 0) lead.remove();
+      else { var ts = textStart(h); if (ts) ts.nodeValue = ts.nodeValue.replace(/^\s*(?:VERSE|VEERS|Verse|Vers|Ver|V)\.?\s*[\d,\s]+[.:]\s*/i, ''); }
+      var ts2 = textStart(h);
+      var nm = ts2 && ts2.nodeValue.match(/^\s*(\d+)\.?\s+/);
+      var vp2 = el('p', 'sp-verse');
+      while (h.firstChild) vp2.appendChild(h.firstChild);
+      if (nm) { ts2.nodeValue = ts2.nodeValue.slice(nm[0].length); vp2.insertBefore(el('span', 'sp-n', nm[1] + '.'), vp2.firstChild); vp2.classList.add('sp-num'); }
+      if (BOOK === 'psalm90') vp2.classList.remove('sp-verse'), vp2.classList.add('sp-verse', 'sp-v90');
+      h.replaceWith(head); head.after(vp2);
+      if (!atTop) head.classList.add('sp-ruled');
+      dropTwo(nextP(vp2));
+      return;
+    }
+    // 其余小题（方括号小题、讲解中途的经文短语、祷文题目）：上一道线、斜体居中
+    if (slug === 'prayers') {
+      h.classList.add(atTop ? 'sp-pr' : 'sp-ruled');
+      h.style.fontSize = '1.35em';
+      if (atTop) h.before(headpiece('psalm1-head-1616b'));
+      return;
+    }
+    if (atTop && !/^\[/.test(t)) { h.classList.add('sp-md-h'); h.style.fontSize = '1.2em'; if (/^A Prayer of/.test(t)) h.classList.add('sp-i'); return; }
+    h.classList.add('sp-lemma');
+    dropTwo(nextP(h));
+  });
+
+  // psalm1：被讲解的经文块（.so-text）与 VERSE 1. / 经文短语（.so-quote）
+  q(cls('text')).forEach(function (d) {
+    d.classList.add('sp-text');
+    q('p', d).forEach(function (p, i) {
+      var vh = verseHead(plain(p)); if (vh) { p.replaceWith(vh); return; }
+      p.classList.add('sp-verse');
+    });
+    dropTwo(nextP(d));
+  });
+  q(cls('quote')).forEach(function (p) {
+    var vh = verseHead(plain(p));
+    if (vh) { q(cls('pb') + ',' + cls('margin'), p).forEach(function (x) { vh.appendChild(x); }); p.replaceWith(vh); return; }
+    p.classList.remove(P + '-quote'); p.classList.add('sp-verse');
+    var n = nextP(p); if (n && n.classList.contains(P + '-quote')) return;
+    dropTwo(n);
+  });
+  // 首段：书题、小题直接接正文的也加两行首字
+  q(':scope > h3').forEach(function (h) { var n = nextP(h); if (n && n.tagName === 'P' && !n.className) dropTwo(n); });
+
+  // 目录表
+  q(cls('item')).forEach(function (p) {
+    p.classList.add('sp-item');
+    if (ZH) p.innerHTML = p.innerHTML.replace(/\s*((?:<em>)?第\s*(?:<em>)?\s*[\d、，,\s]+\s*(?:<\/em>)?\s*页。?(?:<\/em>)?|<em>\s*[\d.\s]+<\/em>\.?)\s*$/, ' <span class="sp-pg">$1</span>');
+    else p.innerHTML = p.innerHTML.replace(/\s*((?:pag(?:e)?\.?|Page|p\.)?\s*<em>\s*[\d.\s]+<\/em>\.?|(?:pag(?:e)?\.?|Page|p\.)\s*[\d.]+)\s*$/i, ' <span class="sp-pg">$1</span>');
+  });
+  var firstItem = box.querySelector(cls('item'));
+  if (firstItem && slug === 'doctrines' && BOOK === 'psalm1') {
+    var e0 = firstItem.querySelector('em');
+    if (e0 && ZH && /^教义/.test(e0.textContent)) { e0.innerHTML = e0.innerHTML.replace(/^教/, '<span class="sp-dc2">教</span>'); firstItem.style.paddingLeft = '0'; firstItem.style.textIndent = '0'; }
+    if (e0 && /^DOctrine/.test(e0.textContent)) { e0.innerHTML = e0.innerHTML.replace(/^DO/, '<span class="sp-dc2">D</span>O'); firstItem.style.paddingLeft = '0'; firstItem.style.textIndent = '0'; }
+  }
+  q(cls('listhead')).forEach(function (p) {
+    p.classList.add('sp-listhead');
+    var vh = verseHead(plain(p)); if (vh) p.textContent = vh.textContent;
+  });
+  q(cls('closer')).forEach(function (p) { p.classList.add(/^(FINIS\.?|终。?)$/.test(plain(p)) ? 'sp-finis' : 'sp-closer'); });
+  q(cls('salute')).forEach(function (p) { p.classList.add('sp-salute'); });
+  q(cls('fill')).forEach(function (d) { d.classList.add('sp-fill'); });
+  q(cls('fill-h')).forEach(function (d) { d.classList.add('sp-fill-h'); });
+  q(cls('lost')).forEach(function (d) { d.classList.add('sp-lost'); });
+
+  // psalm51 Contents：经文诗行斜体、节号正体悬挂；第 1 节两行首字 H + AVE 小型大写
+  if (slug === 'the-psalm') {
+    q(':scope > p').forEach(function (p) {
+      if (p.className) return;
+      var e = p.firstElementChild;
+      if (!e || e.tagName !== 'EM' || !/^(\d+|第\s*\d+\s*节)/.test(e.textContent.trim())) return;
+      var m = e.textContent.trim().replace(/^第\s*(\d+)\s*节/, '$1').replace(/^(\d+)\./, '$1').match(/^(\d+)\s*(.*)$/);
+      p.classList.add('sp-verse', 'sp-num');
+      var n = el('span', 'sp-n', m[1]);
+      if (m[2] && ZH) { e.replaceWith(n, el('span', 'sp-dc2', m[2][0]), el('span', 'sp-r', m[2].slice(1))); p.classList.add('sp-v1'); }
+      else if (m[2]) { e.replaceWith(n, el('span', 'sp-dc2', m[2][0]), el('span', 'sp-scw sp-r', m[2].slice(1))); p.classList.add('sp-v1'); }
+      else e.replaceWith(n);
+    });
+  }
+
+  // 木刻首字
+  var cuts = {
+    psalm1: { C: ['psalm1-initial-C', 4], H: ['psalm1-initial-H', 6] },
+    psalm51: { C: ['psalm51-initial-C', 6], T: ['psalm51-initial-T', 5] },
+    psalm90: {}
+  }[BOOK];
+  var zhCut = {
+    psalm1: { introduction: 4, v2: 6, 'v3-1': 6, v4: 6, v5: 6, v6: 6 },
+    psalm51: { 'the-title': 6, 'to-the-reader': 6, v3: 5, 'v12-13': 5, v19: 5 },
+    psalm90: {}
+  }[BOOK];
+  q(cls('dropcap')).forEach(function (dc) {
+    var L = dc.textContent.trim(), c = cuts[L];
+    var p = dc.closest('p'); if (p) p.classList.add('sp-dcp');
+    if (ZH) {
+      if (zhCut[slug]) { var z = el('span', 'sp-zcap'); z.style.setProperty('--sp-dcl', zhCut[slug]); z.appendChild(el('span', '', L)); dc.replaceWith(z); }
+      else { dc.className = 'sp-dcN'; dc.style.setProperty('--sp-dcl', 3); }
+      return;
+    }
+    // 首字后的同一词若全大写 → 整词小型大写（ONCERNING、ITHERTO）
+    var nx = dc.nextSibling;
+    if (nx && nx.nodeType === 3) {
+      var mm = nx.nodeValue.match(/^([A-Z]{2,})(\b.*)$/s);
+      if (mm) { nx.nodeValue = mm[2]; dc.after(el('span', 'sp-scw', mm[1])); }
+    }
+    if (c) {
+      var img = el('img', 'sp-wc'); img.src = IMG + c[0] + '.png'; img.alt = L; img.style.setProperty('--sp-dcl', c[1]);
+      dc.replaceWith(img);
+    } else {
+      dc.className = 'sp-dcN'; dc.style.setProperty('--sp-dcl', 3);
+    }
+  });
+  smallCaps(box);
+
+  if (BOOK === 'psalm90') {
+    var note = el('p', 'sp-note', ZH ? '1656 年版找不到影像，本页照史密斯 1614／1616 两书的版式排，不是照原图排。' : 'The 1656 edition has no scan available, so this page follows the layout of Smith’s 1614/1616 books, <b>not</b> the original image. 1656 年版找不到影像，本页照史密斯 1614／1616 两书的版式排，不是照原图排。');
+    box.parentNode.insertBefore(note, box);
+  }
+
+})();
+</script>

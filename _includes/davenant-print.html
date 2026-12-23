@@ -1,0 +1,225 @@
+{%- comment -%}
+  达文南特《歌罗西书注释》英文章节页照 1831 Allport 英译本印本版式（2026-12-16）。
+  davenant-chapter 中英页都套：外层 .davenant-wrap 加 .dv-print（中文页另有 .dv-zh）。md 不动——英文 md 是 translate_davenant.py 的底本。
+  中文页（用户 2026-12-16 要求同改）：栏宽、字号、缩进、经文/节题/章首排法全照英文页；汉字 GH Han，行高 1.5，段首缩两字；
+    章首「圣保罗／达／歌罗西人书／注释」＋横线＋「第一章」，二三章「第二章／之／注释」（中文 md 只有一段 .dv-synopsis）；节题前加「第二章　」。
+
+  底本：davenant_raw/colossians/expositionofepis0{1,2}dave.pdf。已读影像（220dpi 裁图，别再读）：
+    卷一 pdf 11 书名页、87 第 1 页（卷首书题 + CHAP. I. + 经文 + 首字）、89 第 3 页（正文 + 脚注）、140 第 54 页（节题 Verses 3, 4.）；
+    卷二 pdf 13 第 4 页（EXPOSITION / OF / THE THIRD CHAPTER. + 短线 + 首字）。
+  其余参数由 OCR 行框量（vol1_lines.jsonl，scan p88/p139）：
+    · 正文栏 1165px、行距 53.5px、段首缩 47px、每行约 57 字 → Old Standard TT 栏宽 25.4em（无头 Chrome 实测
+      同一段落断行数与原书相同）、行高 1.17、段首缩 1em；两端对齐、断字。
+    · 经文：通篇斜体（节号正体），节号缩 1em、转行缩 3.4em；经文后空一行。md 里几节挤在一段、以 <strong>N.</strong>
+      分隔，JS 按节号拆成一节一行。网站加的「Colossians 1:1,2」出处行隐藏。
+    · 节题（Verses 3, 4.）居中正体，与正文同号；每章第一个节题前加「CHAP. II.」（第四章原书作「CHAP. IV.—Vers. 1.」）。
+    · 脚注：.8em、行高 1.19、首行缩 1em（原书每页 * † ‡ 重起，网站集中在章末、仍用数字）。
+    · 章首：第一章 AN EXPOSITION / OF THE / EPISTLE OF ST. PAUL TO THE / COLOSSIANS. + 横线 + CHAP. I.；
+      二、三章 EXPOSITION / OF / THE SECOND CHAPTER. + 短横线（md 里是三个 .dv-synopsis 段）；首段首字大一号、顶格。
+      第四章原书不另起页，没有章题，直接「CHAP. IV.—Vers. 1.」。
+    · 被注释词（lemma）原书斜体、不加粗，收尾「]」正体。
+  没做：书眉（Ver. 1.｜EPISTLE TO THE COLOSSIANS.｜页码）与分页——md 里没有分页记号。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.dv-print { --dvp-fs: clamp(14px, calc((100vw - 34px) / 25.4), 20px); --dvp-ink: #1c1b19; }
+.dv-print > .row > #cmpCol > .dv-title { display: none; }
+.dv-print .dv-content { font-family: "Old Standard TT", "GFS Didot", "Times New Roman", serif;
+  font-size: var(--dvp-fs); line-height: 1.17; color: var(--dvp-ink);
+  max-width: 25.4em; margin-left: auto; margin-right: auto; font-kerning: normal; }
+.dv-print .dv-content p { margin: 0; text-indent: 1em; text-align: justify;
+  -webkit-hyphens: auto; hyphens: auto; }
+.dv-print .dv-content > p, .dv-print .dv-content > .dv-scripture { contain-intrinsic-size: auto 120px; }
+.dv-print .dv-content a { color: inherit; }
+.dv-print .dv-content em { font-style: italic; }
+.dv-print .dv-content h1 { display: none; }
+
+/* 节题：居中正体，与正文同号 */
+.dv-print .dv-content h2 { font-family: inherit; font-size: 1em; font-weight: 400; letter-spacing: 0; color: inherit;
+  text-align: center; margin: 1.17em 0 .1em; line-height: 1.17; }
+
+/* 经文 */
+.dv-print .dv-scripture { background: none; border: 0; border-radius: 0; padding: 0;
+  margin: .15em 0 1.17em; font-style: italic; }
+.dv-print .dv-scripture .dv-scripture-ref { display: none; }
+.dv-print .dv-scripture p { margin: 0; text-indent: 0; text-align: justify; }
+.dv-print .dv-scripture strong { font-weight: 400; font-style: normal; }
+.dv-print .dv-content .dv-scripture p.dvp-v { padding-left: 3.4em; text-indent: -2.4em; }
+.dv-print .dvp-v-n { display: inline-block; min-width: 1.4em; text-indent: 0; font-style: normal; }
+.dv-print .dv-content .dv-scripture p.dvp-v-solo { padding-left: 2.1em; text-indent: -1.1em; }
+
+/* 章首 */
+.dv-print .dvp-head { position: relative; margin: 0 0 1.2em; text-indent: 0; }
+.dv-print .dvp-hl { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap;
+  line-height: 1; margin-top: -.5em; }
+.dv-print .dvp-hb { font-weight: 700; }
+.dv-print .dvp-sc { font-size: .5em; letter-spacing: .12em; }
+.dv-print .dvp-rule { position: absolute; left: 50%; height: 0; border-top: 1.5px solid var(--dvp-ink); }
+.dv-print .dvp-ini { font-size: 1.75em; line-height: 1; }
+/* 首字比行高高，段落上的 content-visibility 会按段框裁掉字顶 */
+.dv-print .dv-content > p.dvp-first { content-visibility: visible; }
+.dv-print .dv-content p.dvp-first { text-indent: 0; }
+
+/* lemma：斜体不加粗，收尾 ] 正体 */
+.dv-print .dv-lemma { font-weight: 400; font-style: italic; color: inherit; }
+.dv-print .dvp-br { font-style: normal; }
+.dv-print .dv-enum { font-weight: 400; color: inherit; }
+
+/* 版式块：去掉网站配色，跟正文同号 */
+.dv-print .dv-content .dv-synopsis { margin: .6em 0; text-indent: 0; text-align: center; }
+.dv-print .dv-content .dv-rubric { margin: .3em 0 .3em 2em; text-indent: 0; }
+.dv-print .dv-content .dv-attrib { color: inherit; font-size: 1em; margin: 0 0 .3em; text-align: right; text-indent: 0; }
+.dv-print .dv-outline { margin: .3em 0 .3em 2em; }
+.dv-print .dv-outline p { margin: 0; text-indent: 0; text-align: left; }
+.dv-print .dv-cites { margin: .3em 0 .3em 2em; }
+.dv-print .dv-content .dv-cite-label, .dv-print .dv-content .dv-brace-label { color: inherit; font-weight: 400; }
+.dv-print .dv-brace-list, .dv-print .dv-brace-outline .dv-brace-list { border-left-color: #b9b4a8; }
+
+/* 脚注引用：小号上标 */
+.dv-print .dv-content sup { font-size: .6em; line-height: 0; }
+.dv-print .dv-content sup a { text-decoration: none; }
+
+/* 脚注：.8em，首行缩 1em，序号挨着正文（原书 * † ‡ 也是这样起头） */
+.dv-print .dv-content .footnotes { margin-top: 2.4em; padding-top: 0; border-top: 0;
+  font-size: .8em; line-height: 1.19; color: var(--dvp-ink); }
+.dv-print .dv-content .footnotes hr { width: 6em; margin: 0 auto 1.4em; border: 0; border-top: 1px solid var(--dvp-ink); }
+.dv-print .dv-content .footnotes ol { padding-left: 0; list-style-position: inside; }
+.dv-print .dv-content .footnotes li { margin: 0 0 .55em; text-indent: 1em; text-align: justify;
+  -webkit-hyphens: auto; hyphens: auto; }
+.dv-print .dv-content .footnotes li p { display: inline; text-indent: 0; }
+/* 中文页：参数照英文页；汉字 GH Han（斜体走楷），行高 1.5（英文 1.17 汉字会挤），段首缩两字 */
+.dv-print.dv-zh .dv-content { font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif;
+  font-synthesis-style: none; line-height: 1.5; }
+.dv-print.dv-zh .dv-content p { text-indent: 2em; }
+.dv-print.dv-zh .dv-content > p:not([class]) { margin-bottom: 0; }
+.dv-print.dv-zh .dv-content p.dvp-first { text-indent: 0; }
+.dv-print.dv-zh .dv-scripture { padding: 0; margin: .15em 0 1.5em; }
+.dv-print.dv-zh .dv-scripture p { margin: 0; }
+.dv-print.dv-zh .dv-content .dv-scripture p.dvp-v { padding-left: 3.2em; text-indent: -2.2em; }
+.dv-print.dv-zh .dv-content .dv-scripture p.dvp-v-solo { padding-left: 3em; text-indent: -1em; }
+.dv-print.dv-zh .dv-content h2 { margin: 1.5em 0 .1em; line-height: 1.5; }
+.dv-print.dv-zh .dv-content .footnotes { line-height: 1.5; }
+.dv-print.dv-zh .dv-content .footnotes li { text-indent: 2em; margin-bottom: .4em; }
+.dv-print.dv-zh .dv-orig { color: #8a8478; }
+.dv-print.dv-zh .dvp-ini { font-size: 1.5em; }
+.dv-print .dv-fn-page { color: #8a8478; font-size: .85em; }
+.dv-print .dv-content .footnotes .reversefootnote { color: #8a8478; text-decoration: none; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('.dv-print .dv-content');
+  if (!root) return;
+  var CH = {{ page.chapter | default: 0 }};
+  var ROM = ['', 'I', 'II', 'III', 'IV'];
+  var ZH = {% if page.zh %}true{% else %}false{% endif %};
+  var CN = ['', '一', '二', '三', '四'];
+
+  // ── 经文：一节一行。节号 <strong>N.</strong> 常嵌在 <em> 里，用 Range 从节号处切开，保留外层斜体 ──
+  root.querySelectorAll('.dv-scripture > p:not(.dv-scripture-ref)').forEach(function (p) {
+    var nums = Array.prototype.filter.call(p.querySelectorAll('strong'), function (st) { return /^\s*\d+\.\s*$/.test(st.textContent); });
+    var parts = [p];
+    for (var k = nums.length - 1; k >= 0; k--) {
+      var r = document.createRange(); r.setStartBefore(nums[k]); r.setEndAfter(p.lastChild);
+      var before = document.createRange(); before.setStart(p, 0); before.setEndBefore(nums[k]);
+      if (!before.toString().trim()) continue;            // 节号前面没有字：就是本段开头
+      var np = document.createElement('p'); np.appendChild(r.extractContents());
+      p.after(np); parts.splice(1, 0, np);
+    }
+    parts.forEach(function (q) {
+      var st = Array.prototype.find.call(q.querySelectorAll('strong'), function (x) { return /^\s*\d+\.\s*$/.test(x.textContent); });
+      q.className = 'dvp-v';
+      if (st) {
+        var n = document.createElement('span'); n.className = 'dvp-v-n'; n.textContent = st.textContent.trim();
+        st.remove(); q.insertBefore(n, q.firstChild);
+      } else q.classList.add('dvp-v-solo');
+      // 去掉节号后紧跟的空白、空 em
+      var w = document.createTreeWalker(q, NodeFilter.SHOW_TEXT), t;
+      while ((t = w.nextNode())) { if (t.parentNode.className === 'dvp-v-n') continue; t.textContent = t.textContent.replace(/^\s+/, ''); if (t.textContent) break; }
+    });
+  });
+
+  // ── lemma 的收尾 ] 正体 ──
+  root.querySelectorAll('.dv-lemma').forEach(function (s) {
+    var t = s.lastChild;
+    if (t && t.nodeType === 3 && /\]\s*$/.test(t.textContent)) {
+      t.textContent = t.textContent.replace(/\]\s*$/, '');
+      var b = document.createElement('span'); b.className = 'dvp-br'; b.textContent = ']'; s.appendChild(b);
+    }
+  });
+
+  // ── 章首 ──
+  function line(top, txt, fs, w, cls) {
+    return '<div class="dvp-hl' + (cls ? ' ' + cls : '') + '" style="top:calc(' + top + ' * var(--dvp-fs));font-size:' + fs + 'em" data-top="' + top + '" data-w="' + w + '">' + txt + '</div>';
+  }
+  function rule(top, w) {
+    return '<div class="dvp-rule" style="top:' + top + 'em;width:' + w + 'em;margin-left:' + (-w / 2) + 'em"></div>';
+  }
+  var h1 = root.querySelector('h1'), head = null, firstP = null;
+  if (h1 && CH === 1) {
+    head = document.createElement('div'); head.className = 'dvp-head'; head.style.height = '15.9em';
+    head.innerHTML = ZH
+      ? line(1.8, '圣保罗', 1.05, 4.6, 'dvp-hb') + line(4.0, '达', .62, .62, 'dvp-hb')
+        + line(6.15, '歌罗西人书', 1.3, 9.5) + line(8.5, '注释', 1.12, 4.4)
+        + rule(11.9, 10.2) + line(14.9, '第一章', 1, 4.9)
+      : line(1.8, 'AN EXPOSITION', 1.05, 9.1, 'dvp-hb') + line(4.0, 'OF THE', .5, 1.9, 'dvp-hb')
+        + line(6.15, 'EPISTLE OF ST. PAUL TO THE', 1.3, 22.9) + line(8.5, 'COLOSSIANS.', 1.12, 8.0)
+        + rule(11.9, 10.2) + line(14.9, 'CHAP. I.', 1, 4.9);
+    h1.replaceWith(head);
+    var sc = head.nextElementSibling;
+    while (sc && !sc.classList.contains('dv-scripture')) sc = sc.nextElementSibling;
+    firstP = sc && sc.nextElementSibling;
+  } else if (h1 && (CH === 2 || CH === 3)) {
+    var syn = [], el = h1.nextElementSibling;
+    while (el && el.classList.contains('dv-synopsis') && syn.length < 3) { syn.push(el); el = el.nextElementSibling; }
+    if (syn.length === 3 || (ZH && syn.length === 1)) {  // 中文 md 三行并成一段「第三章注释」
+      head = document.createElement('div'); head.className = 'dvp-head'; head.style.height = '11.6em';
+      head.innerHTML = ZH
+        ? line(1.8, '第' + CN[CH] + '章', .88, 4.2, 'dvp-hb') + line(4.0, '之', .45, .45, 'dvp-hb')
+          + line(5.8, '注释', 1.14, 6.5) + rule(9.25, 3.6)
+        : line(1.8, 'EXPOSITION', .88, 6.3, 'dvp-hb') + line(4.0, 'OF', .45, .8, 'dvp-hb')
+          + line(5.8, syn[2].textContent.trim(), 1.14, 16.3) + rule(9.25, 3.6);
+      syn.forEach(function (s) { s.remove(); });
+      h1.replaceWith(head);
+      firstP = head.nextElementSibling;
+    }
+  }
+  if (firstP && firstP.tagName === 'P') {
+    firstP.classList.add('dvp-first');
+    var tn = firstP.firstChild;
+    if (tn && tn.nodeType === 3) {
+      var m = /^(\s*)(\S)/.exec(tn.textContent);
+      if (m) {
+        var rest = tn.splitText(m[1].length + 1);
+        tn.textContent = m[2];
+        var sp = document.createElement('span'); sp.className = 'dvp-ini';
+        firstP.insertBefore(sp, tn); sp.appendChild(tn);
+      }
+    }
+  }
+  // 每章第一个节题前加 CHAP. N.
+  var h2 = root.querySelector('h2');
+  if (h2 && CH > 1) h2.textContent = ZH ? ('第' + CN[CH] + '章' + (CH === 4 ? '——' : '　') + h2.textContent.trim())
+    : ('CHAP. ' + ROM[CH] + (CH === 4 ? '.—' : '.  ') + h2.textContent.trim());
+
+  // 章首各行按原书行宽撑字距
+  function fit() {
+    if (!head) return;
+    var base = parseFloat(getComputedStyle(head).fontSize), box = head.clientWidth;
+    head.querySelectorAll('.dvp-hl').forEach(function (el) {
+      el.style.letterSpacing = ''; el.style.textIndent = ''; el.style.transform = '';
+      var target = Math.min(parseFloat(el.dataset.w) * base, box);
+      var r = document.createRange(); r.selectNodeContents(el);
+      var w = r.getBoundingClientRect().width, n = el.textContent.length;
+      if (n > 1 && w < target) {
+        var ls = (target - w) / (n - 1);
+        el.style.letterSpacing = ls + 'px'; el.style.textIndent = ls + 'px';
+      } else if (w > target) el.style.transform = 'scaleX(' + (target / w).toFixed(4) + ')';
+    });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  window.addEventListener('resize', fit);
+});
+</script>

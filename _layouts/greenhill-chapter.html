@@ -1,0 +1,558 @@
+---
+layout: default
+---
+{%- comment -%}
+  威廉·格林希尔《以西结书释义》(1645–1662，五卷) 的章节页（中英共用，靠 page.zh 切换）。
+
+  ⚠️ 不复用别家 layout：每本书独立样式（用户既定规矩）。骨架取自 dickson-chapter。
+  按 2026-10-16 起的新书规矩：章顶不放「跳到某节」下拉，副标题作者写英文原名。
+
+  配色琥珀铜：卡片色 #935d1a，与「历代解经」已登记各色（含深端）及加尔文酒红、马太亨利金、站点 Hux 蓝、
+  缺字红相比最小 ΔE 16.1（CIE76，#786000）；色板已挤，同档里取最远的一个。白底对比度 5.5，页内文字与链接直接用它，深端 #6e4513。
+
+  本书版式要点（底本 EEBO-TCP 五卷，见 scripts/extract_greenhill.py）：
+  - 一段经文一页：段首经文 → `.gh-text`（`.gh-ref` 一行出处 + 经文），其后每节一个 commentary-anchor。
+  - 原书页边纲目标记（Note 1 / Observ. 1 …）→ `.gh-mark` 小标签。
+  - 印本页码 → `.gh-pb`，id `#pN`。
+  - 编者推补 → `.gh-conj`（方括号另色）；待定的缺字 → `.gh-gap`（标红）。
+{%- endcomment -%}
+
+{%- comment -%}
+  段落页照原书印本排（.gh-print，2026-12-07）：条件 page.chapter + title 含「:」（段落页），中英都套（中文另加 .gh-zh 覆盖）；
+  章目录页、扉页献辞等不套。各卷版式略有不同，按章号给 .gh-v1…gh-v5（1–5 / 6–13 / 14–19 / 20–29 / 30–48）。
+  英文 md 是翻译底本，只在 publish_greenhill_en.print_md() 里动已译完的章；中文 md 由 publish_greenhill_zh.print_md() 处理。
+{%- endcomment -%}
+{%- assign gh_print = false -%}
+{%- if page.chapter and page.title contains ":" -%}{%- assign gh_print = true -%}{%- endif -%}
+{%- assign gh_ch = page.chapter | plus: 0 -%}
+{%- if gh_ch <= 5 %}{% assign gh_vol = 1 %}{% elsif gh_ch <= 13 %}{% assign gh_vol = 2 %}{% elsif gh_ch <= 19 %}{% assign gh_vol = 3 %}{% elsif gh_ch <= 29 %}{% assign gh_vol = 4 %}{% else %}{% assign gh_vol = 5 %}{% endif -%}
+{%- assign gh_dc_key = page.name | remove: ".md" -%}
+{%- comment -%} 卷首 8 篇也照原书排（2026-12-09，scripts/greenhill_front.py）：标题、落款分行在 md 里，这里挂类——
+  .gh-front；.gh-inv 底子斜体（md 的 * 标在正体处，整篇正斜翻转）；.gh-fbig / .gh-fmid 正文放大。卷次按篇名。 {%- endcomment -%}
+{%- assign gh_front = "vol1-dedication vol1-well-willers vol1-introduction prolegomena vol2-dedication vol3-dedication vol4-dedication vol5-to-the-reader" | split: " " -%}
+{%- assign gh_fcls = "" -%}
+{%- if gh_front contains gh_dc_key -%}
+  {%- assign gh_print = true -%}
+  {%- assign gh_vol = gh_dc_key | slice: 3, 1 -%}{%- if gh_dc_key == "prolegomena" %}{% assign gh_vol = "1" %}{% endif -%}
+  {%- assign gh_fcls = " gh-front gh-f-" | append: gh_dc_key -%}
+  {%- assign gh_inv = "vol1-well-willers vol1-introduction vol3-dedication vol4-dedication vol5-to-the-reader" | split: " " -%}
+  {%- if gh_inv contains gh_dc_key %}{% assign gh_fcls = gh_fcls | append: " gh-inv" %}{% endif -%}
+  {%- if gh_dc_key == "vol1-dedication" or gh_dc_key == "vol1-well-willers" %}{% assign gh_fcls = gh_fcls | append: " gh-fbig" %}{% endif -%}
+  {%- if gh_dc_key == "vol5-to-the-reader" %}{% assign gh_fcls = gh_fcls | append: " gh-fmid" %}{% endif -%}
+{%- endif -%}
+{%- comment -%} 五卷书名页（manual_pages 手排的 .gh-tp）也套印本字体：照胶片 v1/v3/v4/v5 0000（2026-12-09）定字号、外框，
+  大字行（EXPOSITION / EZEKIEL）由 JS 撑满框宽。第二卷无胶片，照别卷。 {%- endcomment -%}
+{%- if gh_dc_key contains "-title" and gh_dc_key contains "vol" -%}
+  {%- assign gh_print = true -%}
+  {%- assign gh_vol = gh_dc_key | slice: 3, 1 -%}
+  {%- assign gh_fcls = " gh-tpage gh-f-" | append: gh_dc_key -%}
+{%- endif -%}
+<div class="container greenhill-wrap{% if page.zh %} gh-zh{% endif %}{% if gh_print %} gh-print gh-v{{ gh_vol }}{{ gh_fcls }}{% endif %}"{% assign gh_items = site.data.greenhill_items[gh_dc_key] %}{% if page.zh and gh_items.zh != true %}{% assign gh_items = nil %}{% endif %}{% if gh_print and gh_items %} data-items="{{ gh_items | jsonify | escape }}"{% endif %}{% if gh_print and site.data.greenhill_dropcaps[gh_dc_key] %} data-dc-img="{{ site.baseurl }}/img/greenhill/dc/{% if page.zh %}zh/{% endif %}{{ site.data.greenhill_dropcaps[gh_dc_key].img }}.png" data-dc-lines="{{ site.data.greenhill_dropcaps[gh_dc_key].lines }}"{% endif %} style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
+
+      <div class="gh-chrome">
+        <a href="{{ site.baseurl }}/greenhill/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
+        {% if page.zh %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
+        {% else %}{% if page.zh_url %}<a class="gh-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
+      </div>
+
+      <h1 class="gh-title">{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="gh-subtitle">{{ page.subtitle }}</p>{% endif %}
+
+      <div class="gh-nav">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+      {%- comment -%}
+        对比注释抽屉：只给正文章节页（有 page.chapter）。self 把本书自己排除，中英两版 key 不同。
+      {%- endcomment -%}
+      {% if page.chapter %}
+      {% assign cc_self = "greenhill-en" %}{% if page.zh %}{% assign cc_self = "greenhill" %}{% endif %}
+      {% include compare-commentary-head.html self=cc_self content_class="gh-content" self_label="格林希尔" %}
+      {% endif %}
+      <div class="gh-content">
+        {{ content }}
+      </div>
+      {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
+
+      {% if page.date %}
+      <div class="gh-stamp">{% if page.zh %}译于{% else %}Published{% endif %} {{ page.date | date: "%Y-%m-%d %H:%M" }}</div>
+      {% endif %}
+
+      <div class="gh-nav gh-nav-foot">
+        {% if page.prev_url %}<a href="{{ site.baseurl }}{{ page.prev_url }}">&larr; {{ page.prev_label }}</a>
+        {% else %}<span></span>{% endif %}
+        {% if page.next_url %}<a href="{{ site.baseurl }}{{ page.next_url }}">{{ page.next_label }} &rarr;</a>
+        {% else %}<span></span>{% endif %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// 段前经文框：标进 scripture-popup 的 skip 列表（框里本身就是经文，不再 linkify）
+(function () {
+  document.querySelectorAll('.gh-content .gh-text').forEach(function (box) {
+    box.classList.add('verse-anchor');
+  });
+})();
+</script>
+<script>
+// 脚注：底部每条前插编号回跳（与 calvin-en 同）
+(function () {
+  document.querySelectorAll('.gh-content .footnotes ol li[id]').forEach(function (li) {
+    var label = li.id.replace(/^fn:/, '');
+    var a = document.createElement('a');
+    a.href = '#fnref:' + label; a.className = 'fn-backref-num'; a.textContent = label; a.title = '返回引用位置';
+    li.insertBefore(a, li.firstChild);
+  });
+})();
+</script>
+
+
+{%- comment -%}
+  经文引用弹层：只给中文页（模块认的是中文书卷名）。accent/vnum 必须写字面量
+  （Jekyll 3 的 include 参数不接受变量）——与下方 CSS 的 --gh-ink 两处同值，改色要一起改。
+{%- endcomment -%}
+{% if page.zh %}
+{% include scripture-popup.html container_selector=".gh-content" accent="#935d1a" vnum="#6e4513" slide="down" %}
+{% endif %}
+
+<style>
+.greenhill-wrap {
+  --gh-ink: #935d1a;
+  --gh-ink-dark: #6e4513;
+  --gh-ink-light: #d9b98a;
+  --gh-rule: #f0e4d2;
+  --gh-paper: #fbf6ee;
+  --gh-body: #2a2118;
+}
+.greenhill-wrap .gh-chrome,
+.greenhill-wrap .gh-nav {
+  font-size: 13px; display: flex; justify-content: space-between; gap: 12px;
+  align-items: center; font-family: Georgia, "Times New Roman", serif;
+}
+.greenhill-wrap .gh-chrome { margin: 18px 0 22px; }
+.greenhill-wrap .gh-chrome a,
+.greenhill-wrap .gh-nav a { color: var(--gh-ink); text-decoration: none; }
+.greenhill-wrap .gh-chrome a:hover,
+.greenhill-wrap .gh-nav a:hover { color: var(--gh-ink-dark); text-decoration: underline; }
+.greenhill-wrap .gh-lang { border: 1px solid var(--gh-rule); border-radius: 4px; padding: 4px 10px; }
+.greenhill-wrap .gh-lang:hover { background: var(--gh-ink); color: #fff !important; text-decoration: none; }
+.greenhill-wrap .gh-title {
+  font-family: Georgia, "Times New Roman", serif; font-size: 30px; font-weight: normal;
+  color: var(--gh-ink-dark); text-align: center; margin: 10px 0 4px; line-height: 1.3;
+}
+.greenhill-wrap .gh-subtitle {
+  text-align: center; font-size: 14px; color: #857868; margin: 0 0 18px;
+  font-family: Georgia, "Times New Roman", serif; font-style: italic;
+}
+.greenhill-wrap .gh-nav { margin: 14px 0 26px; }
+.greenhill-wrap .gh-nav-foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--gh-rule); }
+
+/* 正文 */
+.greenhill-wrap .gh-content {
+  font-family: Georgia, "Times New Roman", "Songti SC", STSong, serif;
+  font-size: 17px; line-height: 1.85; color: var(--gh-body);
+}
+.greenhill-wrap .gh-content p { margin: 0 0 16px; text-align: justify; }
+.greenhill-wrap .gh-content h2 {
+  font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: normal;
+  text-align: center; color: var(--gh-ink-dark); margin: 10px 0 18px; line-height: 1.5; letter-spacing: .03em;
+}
+.greenhill-wrap .gh-content a { color: var(--gh-ink); }
+
+/* 章目录页（/greenhill/<书>/<章>/）：本章各段 */
+.greenhill-wrap .gh-secrule { border: 0; border-top: 1px solid var(--gh-rule); margin: 22px 0 18px; }
+.greenhill-wrap .gh-sec { scroll-margin-top: 70px; }
+.greenhill-wrap .gh-chtoc { list-style: none; padding: 0; margin: 10px 0; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.greenhill-wrap .gh-chtoc a { display: block; padding: 9px 13px; border: 1px solid var(--gh-rule);
+  border-radius: 4px; background: var(--gh-paper); text-decoration: none; color: #2a2118; line-height: 1.45; }
+.greenhill-wrap .gh-chtoc a:hover { border-color: var(--gh-ink); color: var(--gh-ink-dark); }
+.greenhill-wrap .gh-chtoc small { display: block; color: #857868; font-size: 12.5px; }
+.greenhill-wrap .gh-chtoc a.gh-other { border-style: dashed; color: #998b7a; }
+
+/* 段前排出的经文：一节一行 */
+.greenhill-wrap .gh-text {
+  background: var(--gh-paper); border-left: 3px solid var(--gh-ink);
+  padding: 12px 18px; margin: 6px 0 20px; color: #3d3226;
+}
+.greenhill-wrap .gh-text p { margin: 0; text-align: left; }
+.greenhill-wrap .gh-text p + p { margin-top: 8px; }
+.greenhill-wrap .gh-text .gh-vlabel { font-size: 13px; letter-spacing: .04em; color: var(--gh-ink-dark); margin: 0 0 4px; font-style: italic; }
+.greenhill-wrap .commentary-anchor {
+  display: block; height: 0; line-height: 0; margin: 0; padding: 0;
+  overflow: hidden; visibility: hidden; scroll-margin-top: 80px;
+}
+
+/* 中文页：音译专名后的原名对照，小一号灰字 */
+.greenhill-wrap.gh-zh .gh-orig { font-size: .82em; color: #857868; margin: 0 1px;
+  font-family: Georgia, "Times New Roman", serif; white-space: nowrap; }
+
+/* 页边旁注 */
+.greenhill-wrap .gh-margin {
+  display: block; margin: 2px 0 8px; padding-left: 10px; border-left: 2px solid var(--gh-rule);
+  font-size: 13px; line-height: 1.55; color: #7a6e60; font-style: normal; text-align: left;
+}
+@media (min-width: 1200px) {
+  .greenhill-wrap .gh-margin {
+    float: right; clear: right; width: 150px; margin: 4px -182px 8px 16px;
+    padding-left: 8px; text-indent: 0;
+  }
+}
+
+/* 印本页码（各卷自起）：空锚点，行内显示「p. N」小灰字 */
+.greenhill-wrap .gh-pb { scroll-margin-top: 80px; cursor: help; }
+.greenhill-wrap .gh-pb[data-p]::before {
+  content: "p." attr(data-p); font-size: 10.5px; color: #b8aa98; font-style: normal;
+  font-family: Georgia, serif; letter-spacing: .02em; margin: 0 4px;
+  border: 1px solid #f0e4d2; border-radius: 3px; padding: 0 3px; vertical-align: 1px;
+}
+
+/* 花饰首字 */
+.greenhill-wrap .gh-dropcap {
+  float: left; font-family: Georgia, "Times New Roman", serif; font-size: 3.1em;
+  line-height: .84; margin: 4px 7px 0 0; color: var(--gh-ink-dark);
+}
+
+/* 原书分条（1. 2. …） */
+.greenhill-wrap .gh-item { padding-left: 1.4em; margin: 0 0 8px !important; }
+/* 逐句引出的经文（录入本 <q>）：讲解的小标题 */
+.greenhill-wrap .gh-quote { text-align: left !important; font-weight: 600; color: var(--gh-ink-dark);
+  margin: 26px 0 10px !important; padding-left: 10px; border-left: 3px solid var(--gh-ink-light); }
+
+/* ── 正文版式照原书（old-book-ocr §3.3a）── */
+/* 段落首行缩进；段首有花饰首字、分条、经文框、旁注的不缩 */
+.greenhill-wrap .gh-content > p { text-indent: 1.4em; }
+.greenhill-wrap .gh-content > p:has(> .gh-dropcap:first-child),
+.greenhill-wrap .gh-content > p:has(> .gh-pb:first-child + .gh-dropcap) { text-indent: 0; }
+.greenhill-wrap .gh-dropcap { font-size: 3.3em; line-height: .8; margin: 5px 6px 0 0; color: #1f1f1f; }
+/* 段前经文：原书整段斜体、每节悬挂缩进，不加底色框 */
+.greenhill-wrap .gh-text { background: none; border-left: 0; padding: 0 0 0 1.6em; margin: 4px 0 22px; color: #2b2219; font-style: italic; }
+.greenhill-wrap .gh-text p { text-indent: -1.6em; }
+.greenhill-wrap .gh-text em { font-style: normal; }
+/* 标题：VERS. 60, 61. 段首居中大字、加宽字距；所引经文行居中斜体；Vers. N 起头的齐左悬挂 */
+.greenhill-wrap .gh-content h3.gh-h-vers, .greenhill-wrap .gh-content h4.gh-h-vers {
+  text-align: center; font-size: 24px; font-weight: normal; letter-spacing: .12em; color: #1f1f1f; margin: 34px 0 18px; }
+.greenhill-wrap .gh-content .gh-h-c { text-align: center; font-weight: normal; color: #1f1f1f; font-size: 17px; margin: 24px 0 10px; }
+.greenhill-wrap .gh-content .gh-h-lv { text-align: left; font-weight: normal; color: #1f1f1f; font-size: 17px;
+  padding-left: 1.6em; text-indent: -1.6em; margin: 24px 0 10px; }
+.greenhill-wrap .gh-content .gh-h-it { font-style: italic; }
+.greenhill-wrap .gh-content .gh-h-it em, .greenhill-wrap .gh-content .gh-up { font-style: normal; }
+.greenhill-wrap .gh-content h3:not([class]) em, .greenhill-wrap .gh-content .gh-h-c:not(.gh-h-it) em { font-style: italic; }
+/* 原书分条：悬挂缩进，子条再缩一级 */
+.greenhill-wrap .gh-item { padding-left: 0; text-indent: 1.4em; margin: 0 0 4px !important; text-align: left !important; }
+.greenhill-wrap .gh-item.gh-lv2 { padding-left: 3.4em; text-indent: -1.2em; }
+.greenhill-wrap .gh-item.gh-lv3 { padding-left: 5em; text-indent: -1.2em; }
+@media (max-width: 600px) {
+  .greenhill-wrap .gh-content h3.gh-h-vers, .greenhill-wrap .gh-content h4.gh-h-vers { font-size: 19px; letter-spacing: .06em; }
+  .greenhill-wrap .gh-text { padding-left: 1.1em; }
+  .greenhill-wrap .gh-text p { text-indent: -1.1em; }
+  .greenhill-wrap .gh-item.gh-lv2 { padding-left: 2.4em; }
+  .greenhill-wrap .gh-item.gh-lv3 { padding-left: 3.6em; }
+}
+
+/* 页边旁注 → 页底脚注（与加尔文注释 calvin-en 同式） */
+.greenhill-wrap .gh-content sup[id^="fnref:"] { scroll-margin-top: 80px; }
+.greenhill-wrap .gh-content sup[id^="fnref:"] a { text-decoration: none; color: #0085a1; font-size: .8em; padding: 0 1px; }
+.greenhill-wrap .gh-content .footnotes { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 14px; color: #555; }
+.greenhill-wrap .gh-content .footnotes ol { list-style: none; padding-left: 0; margin: 0; }
+.greenhill-wrap .gh-content .footnotes li { display: flex; gap: .5em; margin-bottom: 8px; line-height: 1.7; scroll-margin-top: 80px; }
+.greenhill-wrap .fn-backref-num { flex-shrink: 0; min-width: 1.8em; text-align: right; color: #0085a1; font-weight: bold;
+  font-size: .9em; text-decoration: none; padding-top: .05em; }
+.greenhill-wrap .fn-backref-num:hover { text-decoration: underline; }
+.greenhill-wrap .gh-content .footnotes li > p { margin: 0 !important; flex: 1; text-indent: 0 !important; text-align: left !important; }
+.greenhill-wrap .gh-content .footnotes .reversefootnote { margin-left: .3em; color: #aaa; text-decoration: none; font-size: .85em; }
+
+/* 底本里读不出的字 */
+.greenhill-wrap .gh-gap { color: #c0392b; background: #fdecea; border-radius: 2px; padding: 0 2px; cursor: help; }
+/* 编者推补：方括号 + 另色，与原文区分 */
+.greenhill-wrap .gh-conj { color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; cursor: help; font-style: normal; font-family: "Helvetica Neue", Arial, "PingFang SC", sans-serif; font-size: .92em; text-decoration: underline dotted #c08a2a; text-underline-offset: 2px; }
+
+/* 书名页、献辞落款 */
+.greenhill-wrap .gh-closer { text-align: right !important; font-style: italic; color: #584b3d; }
+
+/* 小标题：逐语解说的引语、分论点（录入本 section / subsection） */
+.greenhill-wrap .gh-content h3 { font-family: Georgia, "Times New Roman", serif; font-size: 17.5px; font-weight: 600;
+  color: var(--gh-ink-dark); margin: 30px 0 10px; line-height: 1.5; text-align: left; }
+.greenhill-wrap .gh-content h4 { font-family: Georgia, "Times New Roman", serif; font-size: 16px; font-weight: 600;
+  font-style: italic; color: var(--gh-ink-dark); margin: 22px 0 8px; line-height: 1.5; }
+.greenhill-wrap .gh-content h5 { font-size: 15px; font-weight: 600; color: #584b3d; margin: 18px 0 6px; }
+.greenhill-wrap .gh-listhead { font-weight: 600; margin: 14px 0 6px !important; }
+/* 引诗：逐行 */
+.greenhill-wrap .gh-poem { margin: 6px 0 18px; padding-left: 2.2em; font-style: italic; }
+.greenhill-wrap .gh-poem p { margin: 0 !important; text-align: left !important; }
+/* 引文里嵌的另一篇（录入本 floatingText） */
+.greenhill-wrap .gh-float { border: 1px solid var(--gh-rule); border-radius: 4px; padding: 12px 18px; margin: 8px 0 20px; background: #fff; }
+/* 表（卷首目录、卷末索引） */
+.greenhill-wrap .gh-table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.6; margin: 8px 0 22px; }
+.greenhill-wrap .gh-table caption { caption-side: top; text-align: left; font-weight: 600; color: var(--gh-ink-dark); padding: 6px 0; }
+.greenhill-wrap .gh-table td, .greenhill-wrap .gh-table th { border-bottom: 1px solid var(--gh-rule); padding: 5px 6px; vertical-align: top; text-align: left; }
+.greenhill-wrap .gh-table th { background: var(--gh-paper); color: var(--gh-ink-dark); font-weight: normal; font-style: italic; }
+.greenhill-wrap .gh-table td:last-child { white-space: nowrap; }
+@media (max-width: 767px) { .greenhill-wrap .gh-table { display: block; overflow-x: auto; } }
+
+/* 讲题经文框：出处一行 + 经文；经文里的讲道日期（原书页边）浮在框右 */
+.greenhill-wrap .gh-text .gh-ref { display: block; font-variant: small-caps; letter-spacing: .04em;
+  font-size: 14px; color: var(--gh-ink-dark); margin-bottom: 2px; }
+.greenhill-wrap .gh-text .gh-margin { float: right; clear: none; width: auto; margin: 0 0 4px 14px !important;
+  padding: 1px 8px; border: 1px solid var(--gh-rule); border-left: 1px solid var(--gh-rule); border-radius: 3px;
+  font-size: 12px; font-style: italic; color: #7a6e60; background: #fff; white-space: nowrap; }
+
+/* 原书页边纲目标记（Observ. 1 / Use 2 / Quest. / Answ.）：行首小标签 */
+.greenhill-wrap .gh-mark { display: inline-block; font-family: Georgia, "Times New Roman", serif; font-size: 11.5px;
+  font-style: normal; line-height: 1.5; color: var(--gh-ink-dark); background: var(--gh-paper);
+  border: 1px solid var(--gh-rule); border-radius: 3px; padding: 0 5px; margin-right: 6px; vertical-align: 2px;
+  white-space: nowrap; }
+
+/* 卷首字母索引 */
+.greenhill-wrap .gh-ixterm { font-weight: 600; color: var(--gh-ink-dark); margin: 12px 0 2px !important; text-align: left !important; }
+.greenhill-wrap .gh-ixsub { padding-left: 1.4em; margin: 0 0 2px !important; font-size: 15.5px; line-height: 1.6; text-align: left !important; }
+.greenhill-wrap .gh-ixsub a, .greenhill-wrap .gh-ixterm a { color: var(--gh-ink); text-decoration: none; border-bottom: 1px dotted var(--gh-ink-light); }
+
+/* 录入本止于 p.884 */
+.greenhill-wrap .gh-endnote { margin-top: 28px !important; padding: 10px 14px; border: 1px dashed var(--gh-ink-light);
+  border-radius: 4px; font-size: 14px; color: #584b3d; background: var(--gh-paper); }
+
+.greenhill-wrap .gh-salute { font-style: italic; text-align: left !important; margin: 0 0 10px !important; }
+
+.greenhill-wrap .gh-stamp {
+  margin-top: 32px; font-size: 12px; color: #9aa8a5; text-align: right;
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .03em;
+}
+.greenhill-wrap :target { background: #fbf6ee; transition: background .4s; }
+
+/* 中文页 */
+.greenhill-wrap.gh-zh .gh-content {
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+}
+.greenhill-wrap.gh-zh .gh-title { font-family: "Songti SC", STSong, Georgia, serif; }
+.greenhill-wrap.gh-zh .gh-text { font-family: "Kaiti SC", STKaiti, KaiTi, "Songti SC", serif; }
+
+@media (max-width: 767px) {
+  .greenhill-wrap .gh-title { font-size: 24px; }
+  .greenhill-wrap .gh-content { font-size: 16px; line-height: 1.8; }
+}
+
+/* ── 英文段落页照 1645–1662 初版印本（.gh-print）──
+   看过的影像：v1 bim_0042（1649 二版卷首）、v3 bim_0357（p.352）、v4 bim_0008/0009/0056（pp.1–2、49）、v5 bim_0072/0076（pp.61、65）。
+   共同：17 世纪老体（IM Fell English），行距近 solid（屏幕放到 1.3），段间无空行、段首缩 1em、两端对齐；
+   章题 CHAP. 大号加宽、上有花饰带；逐句引经小标题与正文同号斜体；纲目 Obs. 正体接排行首，不是小标签；
+   花饰首字占四行。书眉页码不排，页码锚点照旧淡显。 */
+.greenhill-wrap.gh-print .gh-content:not(.cmp-calvin) {
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif;
+  font-size: 18.5px; line-height: 1.3; color: #1b1a17; hyphens: auto; -webkit-hyphens: auto;
+}
+.greenhill-wrap.gh-print .gh-content:where(:not(.cmp-calvin)) > p { margin: 0; text-indent: 1em; text-align: justify; }
+.greenhill-wrap.gh-print .gh-content a { color: inherit; }
+.greenhill-wrap.gh-print .gh-pb[data-p]::before { font-family: Georgia, serif; border-color: #e4e1da; color: #aaa49a; }
+/* 中文页不显示印本页码（锚点 #pN 保留，跳转照常）；英文页不动 */
+.greenhill-wrap.gh-zh .gh-pb[data-p]::before { content: none; }
+.greenhill-wrap.gh-zh .gh-pb { cursor: auto; }
+/* 章题：花饰带 + CHAP.（OCR 字高：第五卷约正文大写 1.45 倍、字距很宽；第四卷与正文大写几乎同高、无花饰） */
+.greenhill-wrap.gh-print .gh-content h2.gh-h-c { font-family: inherit; font-size: 1.45em; letter-spacing: .2em; line-height: 1.2;
+  color: #1b1a17; margin: 1.2em 0 .5em; font-style: normal; }
+.greenhill-wrap.gh-print .gh-content h2.gh-h-c::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center; letter-spacing: .35em;
+  font-size: .6em; line-height: 1; margin: 0 0 1.1em; color: #3a3833; }
+.greenhill-wrap.gh-print.gh-v4 .gh-content h2.gh-h-c { font-size: 1.2em; letter-spacing: .08em; margin-top: .6em; }
+.greenhill-wrap.gh-print.gh-v4 .gh-content h2.gh-h-c::before { display: none; }
+/* 第四卷卷首书题（20-1）：逐行定字号，题下一道细线 */
+.greenhill-wrap.gh-print .gh-content h2.gh-h-book { font-family: inherit; font-style: normal; text-align: center; color: #1b1a17;
+  line-height: 1; margin: .8em 0 .6em; padding-bottom: .35em; border-bottom: 1px solid #1b1a17; letter-spacing: 0; }
+.greenhill-wrap.gh-print .gh-content h2.gh-h-book::before { display: none; }
+.greenhill-wrap.gh-print .gh-tl { display: block; }
+.greenhill-wrap.gh-print .gh-tl-s { font-size: 18.5px; letter-spacing: .12em; margin: .3em 0 .15em; }
+.greenhill-wrap.gh-print .gh-tl-m { font-size: min(2.6em, 10vw); margin: .05em 0; }
+.greenhill-wrap.gh-print .gh-tl-l { font-size: min(3.7em, 14vw); }
+.greenhill-wrap.gh-print .gh-tl-xl { font-size: min(3.5em, 13vw); letter-spacing: .2em; margin-right: -.2em; }
+/* Vers. 1, 2, 3 … 段首节号行：第五卷居中、与正文同号（第三卷录入本那种段首 VERS. 仍大字加宽） */
+.greenhill-wrap.gh-print .gh-content .gh-h-vers { font-family: inherit; color: #1b1a17; }
+.greenhill-wrap.gh-print.gh-v5 .gh-content .gh-h-vers,
+.greenhill-wrap.gh-print.gh-v4 .gh-content .gh-h-vers { font-size: 1.05em; letter-spacing: .02em; margin: .2em 0 .8em; }
+/* 段前经文：整段斜体；节节另起、悬挂缩进 */
+.greenhill-wrap.gh-print .gh-text { font-family: inherit; font-size: 1em; padding-left: 1.5em; margin: .3em 0 1.1em; color: #1b1a17; }
+.greenhill-wrap.gh-print .gh-text p { text-indent: -1.5em; text-align: justify; margin: 0 !important; }
+.greenhill-wrap.gh-print .gh-text p + p { margin-top: 0 !important; }
+/* 第四卷：节号挂在左边空里，回行齐经文左缘（不悬挂） */
+.greenhill-wrap.gh-print.gh-v4 .gh-text { padding-left: 1.3em; }
+.greenhill-wrap.gh-print.gh-v4 .gh-text p { text-indent: 0; }
+.greenhill-wrap.gh-print.gh-v4 .gh-text p > .gh-vno { display: inline-block; width: 1.3em; margin: 0 -.25em 0 -1.3em; font-style: normal; }
+/* 小标题 */
+.greenhill-wrap.gh-print .gh-content h3, .greenhill-wrap.gh-print .gh-content h4 { font-family: inherit; font-weight: normal; color: #1b1a17; line-height: 1.3; }
+.greenhill-wrap.gh-print .gh-content .gh-h-c:not(h2) { font-size: 1em; margin: 1em 0 .35em; }
+.greenhill-wrap.gh-print .gh-content .gh-h-lv { font-size: 1em; margin: 1em 0 .4em; padding-left: 1.6em; text-indent: -1.6em; text-align: justify; }
+.greenhill-wrap.gh-print.gh-v3 .gh-content .gh-h-lv { font-size: 1.12em; padding-left: 2.6em; text-indent: -2.2em; }
+.greenhill-wrap.gh-print .gh-content h3:not([class]), .greenhill-wrap.gh-print .gh-content h4:not([class]) { font-size: 1em; font-weight: normal; margin: .9em 0 .3em; }
+/* 逐句引经（录入本 <q>）：与正文同号斜体，缩进 1.5em，不加粗不加线，前后不空行 */
+.greenhill-wrap.gh-print .gh-content .gh-quote { font-weight: normal; font-style: italic; color: #1b1a17; border-left: 0;
+  padding-left: 0; margin: 0 !important; text-indent: 1.5em; text-align: left !important; }
+.greenhill-wrap.gh-print .gh-content .gh-quote em { font-style: normal; }
+/* 纲目标记：正体接排行首 */
+.greenhill-wrap.gh-print .gh-mark { display: inline; font-family: inherit; font-size: 1em; color: inherit; background: none;
+  border: 0; padding: 0; margin: 0 .35em 0 0; vertical-align: baseline; }
+/* 分条：首行缩 1em、回行顶格；子条号挂出、回行齐文字 */
+.greenhill-wrap.gh-print .gh-item { text-indent: 1em; padding-left: 0; margin: 0 !important; text-align: justify !important; }
+.greenhill-wrap.gh-print .gh-item.gh-lv2 { padding-left: 3.6em; text-indent: -1.3em; }
+.greenhill-wrap.gh-print .gh-item.gh-lv3 { padding-left: 5.2em; text-indent: -1.3em; }
+.greenhill-wrap.gh-print .gh-item.gh-lv4 { padding-left: 6.8em; text-indent: -1.3em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-num { text-indent: 1em; }
+/* 首字照原书（各卷证人扫描逐处对过，2026-12-08）：
+   普通段首：两行高的正体大写，无框无底纹（原书绝大多数如此）；
+   章首花叶木刻：_data/greenhill_dropcaps.json 记哪几篇、用哪块（img/greenhill/dc/<篇>.png，从证人扫描裁出）、原书占几行，JS 套 .gh-dc-w。
+   尺寸照原书「木刻高 ÷ 正文大写高」换算：原书行距约 1.65 个大写高，本页大写 .676em，故原书一行 ≈ 1.12em（--dcs＝行数）。
+   中文页：用抠掉字母、花纹补满的木刻（img/greenhill/dc/zh/，scripts/greenhill_dc_zh.py 生成），汉字白字墨边压在正中，
+   跟原书字母同一种刻法，不垫白格（用户 2026-12-08 定）；普通段首照英文两行高。 */
+.greenhill-wrap.gh-print .gh-dropcap { font-family: inherit; font-size: 2.65em; line-height: .78; color: #1b1a17; font-style: normal;
+  text-indent: 0; margin: .03em .06em 0 0; padding: 0; border: 0; outline: 0; background: none; }
+.greenhill-wrap.gh-print .gh-dropcap.gh-dc-w { box-sizing: border-box; font-size: calc(var(--dcs) * .52em); width: 2.155em; height: 2.155em;
+  display: flex; align-items: center; justify-content: center; float: left;
+  line-height: 1; color: transparent; margin: .12em .32em .08em 0; mix-blend-mode: multiply;
+  background: var(--dci) center / 100% 100% no-repeat; }
+.greenhill-wrap.gh-print .gh-content > p:has(.gh-dropcap) { text-indent: 0; }   /* 中文页首字常包在 <em> 里（「<em>以</em>西结」），不能只认直接子元素 */
+/* 两行首字只在本段内浮动：中文首段常比英文短（30:10「这几句话…」只一行），不收住会把下一段也挤到首字旁边；章首木刻照原书让后文绕排，不收 */
+.greenhill-wrap.gh-print .gh-content > p:has(.gh-dropcap:not(.gh-dc-w)) { display: flow-root; }
+/* 纲目分条逐段照原书（_data/greenhill_items.json，scripts/greenhill_item_layout.py 据扫描与 OCR 实测生成；中英同段号）：
+   h＝悬挂（条号缩约 2.8 字，正文与回行齐在 4.3 字，子条每级再进 1.5 字）；f＝普通分条（上面 .gh-item 原样式）；
+   o＝不带条号的「First, …」贴边悬挂（32-1：首行缩半字、回行 1.6 字）。 */
+.greenhill-wrap.gh-print .gh-content > p.gh-hi { padding-left: 4.3em; text-indent: -1.5em; }
+/* 紧跟章首木刻的分条（32-1）：整条排在木刻右边，否则负缩进把条号压到木刻底下 */
+.greenhill-wrap.gh-print .gh-content > p:is(.gh-hi, .gh-ho) { display: flow-root; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv2 { padding-left: 5.8em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv3 { padding-left: 7.3em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-hi.gh-lv4 { padding-left: 8.8em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-ho { padding-left: 1.6em; text-indent: -1.1em; }
+/* 第五卷：「First, Observe;」另行缩进，其下教义整段斜体悬挂，前后各空一行 */
+.greenhill-wrap.gh-print.gh-v5 .gh-content:where(:not(.cmp-calvin)) > p:where(:not([class])) { text-indent: 2em; }
+.greenhill-wrap.gh-print.gh-v5 .gh-content > p:has(.gh-dropcap) { text-indent: 0; }   /* 上条同权重写在后，首字段要再压回来，否则右侧正文被推 2em */
+.greenhill-wrap.gh-print .gh-content > p.gh-obs { text-indent: 3em; margin-top: 1.2em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-doct { font-style: italic; padding-left: 1.8em; text-indent: -.8em; margin: .35em 0 1.2em; }
+.greenhill-wrap.gh-print .gh-content > p.gh-doct em { font-style: italic; }
+/* 段首另起（经文框、标题之后的第一段）印本照样缩进，这里不另作处理 */
+.greenhill-wrap.gh-print .gh-content .footnotes { font-family: inherit; font-size: 15px; line-height: 1.4; }
+@media (max-width: 767px) {
+  .greenhill-wrap.gh-print .gh-content:not(.cmp-calvin) { font-size: 16.5px; line-height: 1.36; }
+  .greenhill-wrap.gh-print .gh-content h2.gh-h-c { font-size: 1.3em; letter-spacing: .12em; }
+}
+/* ── 中文段落页：严格照英文页（用户 2026-12-07 定）——字号、行距、缩进、标题、首字、经文悬挂全用英文页同一套，
+   只补汉字字体，照英文页「一套铅字正体＋斜体」配两副印刷字，合成字族「GH Han」（css/greenhill-han.css，
+   scripts/greenhill_han_font.py 生成）：正体＝朱雀仿宋（聚珍仿宋铅字复刻，OFL），斜体＝文鼎 PL 中楷 UKai CN（印刷楷体，Arphic PL）。
+   英文哪里是斜体，中文自动用楷体；斜体里的正体回仿宋。朱雀仿宋缺「祂」等 12 字，正体处由霞鹜新致宋补；
+   都走 jsDelivr 按字切片、缓存一年，没加载到时回退系统宋体。font-synthesis-style: none——汉字不再被浏览器推斜。
+   汇文明朝体（铅印质感最强）不用：简体码位里混画了大量繁体/日文字形（论→論、证→証、铁→鉄、继→継…）。 */
+.greenhill-wrap.gh-print.gh-zh .gh-content:not(.cmp-calvin),
+.greenhill-wrap.gh-print.gh-zh .gh-text,
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap,
+.greenhill-wrap.gh-print.gh-zh .gh-content .footnotes {
+  font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  font-synthesis-style: none; }
+/* 中文首字：普通段首两行高（汉字字面比拉丁大写高，字号小一些）；章首木刻上汉字约占六成，白字、墨边垫在字下（paint-order），
+   木刻总边长与英文页同为 --dcs × 1.12em */
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap { font-size: 2.05em; line-height: 1; margin: .03em .08em 0 0; }
+.greenhill-wrap.gh-print.gh-zh .gh-dropcap.gh-dc-w { color: #fff; font-size: calc(var(--dcs) * .672em); width: 1.667em; height: 1.667em;
+  margin: .07em .2em .05em 0; padding: 0 0 .03em; font-weight: 700;
+  -webkit-text-stroke: .1em #1b1a17; paint-order: stroke fill; }
+/* —— 卷首 8 篇（.gh-front，2026-12-09 照证人胶片；标题、落款分行由 scripts/greenhill_front.py 落进 md）——
+   标题正体居中、逐行定字号（原书标题里的斜体词在 md 是 .gh-up）；首题上一道花饰；
+   .gh-inv 底子斜体：md 的星号标在正体处，整段正斜翻转；.gh-fbig（第一卷献辞、致读者）/.gh-fmid（第五卷致读者）正文放大；
+   落款分行：套语右齐、署名另行，第三至五卷日期排左与署名并排。 */
+.greenhill-wrap.gh-print.gh-front .gh-content :is(h2, h3).gh-h-c { font-family: inherit; font-style: normal; font-size: 1em; letter-spacing: 0;
+  line-height: 1.12; text-align: center; color: #1b1a17; margin: .2em 0 .9em; padding: 0; border: 0; }
+.greenhill-wrap.gh-print.gh-front .gh-content :is(h2, h3).gh-h-c::before { display: none; }
+.greenhill-wrap.gh-print.gh-front .gh-content :is(h2, h3).gh-h-c:not(:has(.gh-fl-lemma))::before {
+  content: "\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766\2766";
+  display: block; overflow: hidden; white-space: nowrap; text-align: center; letter-spacing: .35em;
+  font-size: .6em; line-height: 1; margin: 0 0 1.4em; color: #3a3833; }
+.greenhill-wrap.gh-print.gh-front .gh-content .gh-h-c .gh-up { font-style: italic; }
+.greenhill-wrap.gh-print.gh-front .gh-fl { display: block; margin: .08em 0; }
+.greenhill-wrap.gh-print.gh-front .gh-fl-s { font-size: 1em; letter-spacing: .18em; margin: .25em 0 .1em; }
+.greenhill-wrap.gh-print.gh-front .gh-fl-n { font-size: min(1.2em, 5.4vw); }
+.greenhill-wrap.gh-print.gh-front .gh-fl-m { font-size: min(1.45em, 6.2vw); }
+.greenhill-wrap.gh-print.gh-front .gh-fl-l { font-size: min(1.75em, 7vw); }
+.greenhill-wrap.gh-print.gh-front .gh-fl-xl { font-size: min(2.1em, 7.8vw); }
+.greenhill-wrap.gh-print.gh-front .gh-fl-xxl { font-size: min(2.5em, 8.8vw); }
+.greenhill-wrap.gh-print.gh-front .gh-fl-sp { letter-spacing: .18em; }
+.greenhill-wrap.gh-print.gh-front .gh-fl-blk { text-align: justify; text-align-last: center; hyphens: auto; -webkit-hyphens: auto; }
+/* 总论：题下一道线；「The Book of the Prophet Ezekiel.」是正文字号的斜体小题 */
+.greenhill-wrap.gh-print.gh-f-prolegomena .gh-content h2.gh-h-c:not(:has(.gh-fl-lemma)) { padding-bottom: .45em; border-bottom: 2px solid #1b1a17; }
+.greenhill-wrap.gh-print.gh-front .gh-fl-lemma { font-style: italic; font-size: 1em; }
+.greenhill-wrap.gh-print.gh-front .gh-content .gh-h-c .gh-fl-lemma .gh-up { font-style: normal; }
+/* 正文 */
+.greenhill-wrap.gh-print.gh-fbig .gh-content:where(:not(.cmp-calvin)) > p { font-size: min(1.45em, 5.9vw); line-height: 1.22; }
+.greenhill-wrap.gh-print.gh-fmid .gh-content:where(:not(.cmp-calvin)) > p { font-size: min(1.25em, 5.2vw); line-height: 1.25; }
+.greenhill-wrap.gh-print.gh-inv .gh-content:where(:not(.cmp-calvin)) > p { font-style: italic; }
+.greenhill-wrap.gh-print.gh-inv .gh-content:where(:not(.cmp-calvin)) > p em { font-style: normal; }
+.greenhill-wrap.gh-print.gh-front .gh-content > p.gh-salute { font-size: 1em; font-style: italic; text-indent: 1em; margin: 0 0 .5em !important; }
+/* 落款 */
+.greenhill-wrap.gh-print.gh-front .gh-cl { margin: 1.3em 0 .4em; color: #1b1a17; }
+.greenhill-wrap.gh-print.gh-fbig .gh-cl { font-size: min(1.45em, 5.9vw); }
+.greenhill-wrap.gh-print.gh-fmid .gh-cl { font-size: min(1.25em, 5.2vw); }
+.greenhill-wrap.gh-print.gh-front .gh-cl p { margin: 0 !important; text-indent: 0 !important; text-align: right !important; font-style: normal; line-height: 1.3; }
+.greenhill-wrap.gh-print.gh-front .gh-cl em { font-style: italic; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-in1 { padding-right: 2.2em; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-nm { margin-top: .7em !important; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-sc { font-size: .86em; letter-spacing: .1em; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-big { font-size: 1.3em; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-c { text-align: center !important; width: fit-content; margin-left: auto !important; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-ctr { text-align: center !important; margin-top: .6em !important; }
+.greenhill-wrap.gh-print.gh-front .gh-cl p.gh-cl-sp { letter-spacing: .25em; }
+.greenhill-wrap.gh-print.gh-front .gh-cl-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 1em; margin-top: .5em; }
+.greenhill-wrap.gh-print.gh-front .gh-cl-row p.gh-cl-d { text-align: left !important; }
+.greenhill-wrap.gh-print.gh-front .gh-cl-row p:not(.gh-cl-d) { margin-left: auto !important; }
+</style>
+{% include greenhill-tp.html %}
+{% if gh_print %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<script>
+// 印本版式的几处结构：第四卷经文框节号挂出；第五卷「First, Observe;」与其下教义段；第四卷分条（「1 The …」）
+(function () {
+  var root = document.querySelector('.greenhill-wrap.gh-print');
+  if (!root) return;
+  // 章首花叶木刻（_data/greenhill_dropcaps.json）：只套本篇第一个首字
+  var dcImg = root.getAttribute('data-dc-img'), dc0 = root.querySelector('.gh-content .gh-dropcap');
+  if (dcImg && dc0) {
+    dc0.classList.add('gh-dc-w');
+    dc0.style.setProperty('--dci', 'url("' + dcImg + '")');
+    dc0.style.setProperty('--dcs', root.getAttribute('data-dc-lines') * 1.12);
+  }
+  // 书名页（_includes/greenhill-tp.html）
+  if (root.classList.contains('gh-tpage')) greenhillFitTp(root);
+  // 纲目分条（_data/greenhill_items.json）：按 .gh-content > p 段号挂样式
+  var items = root.getAttribute('data-items');
+  if (items) {
+    var box = [].filter.call(root.querySelectorAll('.gh-content'), function (d) { return !d.classList.contains('cmp-calvin'); })[0];
+    var ps = box ? [].filter.call(box.children, function (e) { return e.tagName === 'P'; }) : [];
+    items = JSON.parse(items);
+    var cls = { h: ['gh-item', 'gh-hi'], f: ['gh-item'], o: ['gh-ho'] };
+    Object.keys(cls).forEach(function (k) {
+      (items[k] || []).forEach(function (i) { if (ps[i]) cls[k].forEach(function (c) { ps[i].classList.add(c); }); });
+    });
+  }
+  root.querySelectorAll('.gh-content .gh-text p').forEach(function (p) {
+    var f = p.firstElementChild;
+    if (f && f.tagName === 'EM' && p.firstChild === f && /^\d+$/.test(f.textContent.trim())) f.classList.add('gh-vno');
+  });
+  // 「First, Observe;」之外还有倒装「Observe, First.」、光秃「Observe,」「Again Observe,」（第五卷约 20 处）
+  var obsRe = /^(?:(?:[A-Z][a-z]+[,;]?|We may also here)\s+)?[Oo]bserv[a-z.]*(?:[,;]?\s*(?:[A-Z][a-z]+|hence))?\s*[;:,.]?$|^(?:(?:第[一二三四五六七八九十]+|首先|其次|再次|再者|又|最后)[，,、]?\s*(?:请|要|可)?(?:注意|观察|看)|(?:注意|观察)(?:[，,、]\s*(?:第[一二三四五六七八九十]+|其[一二三四五六七八九十]+|首先|其次|再次|最后))?)[：:；;。，,]?$/;
+  root.querySelectorAll('.gh-content > p').forEach(function (p) {
+    if (p.classList.contains('gh-obs') || obsRe.test(p.textContent.trim())) {   // 中文页由发布脚本按英文同位块挂好
+      p.classList.add('gh-obs');
+      var n = p.nextElementSibling;
+      if (n && n.tagName === 'P' && n.children.length >= 1) {
+        var t = n.textContent.trim(), it = 0;
+        n.querySelectorAll(':scope > em').forEach(function (e) { it += e.textContent.trim().length; });
+        if (t.length && it / t.length > 0.9) n.classList.add('gh-doct');
+      }
+    }
+  });
+})();
+</script>
+{% endif %}
