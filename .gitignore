@@ -357,6 +357,9 @@ scripts/
 !/hendriksen-lock/galatians/**
 !/commentaries/galatians/
 !/commentaries/galatians/**
+# 亨德里克森罗马书（Banner 1980–82）：2026-12-24 加密上站，壳页 hendriksen-lock/romans/；选择页 commentaries/romans/ 早已入库
+!/hendriksen-lock/romans/
+!/hendriksen-lock/romans/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/

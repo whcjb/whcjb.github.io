@@ -2,6 +2,8 @@
 # 慕理罗马书：版权期内（Eerdmans 1959/1965），2026-12-15 用户定加访问码上站
 romans:
   - {name: "慕理", en: "John Murray", path: "/murray-lock/romans/zh/", title_cn: "罗马书注释", title_en: "The Epistle to the Romans (NICNT)", c0: "#34495e", c1: "#4f6d8a"}
+  # 亨德里克森罗马书注释：版权期内（Banner 1980–82），2026-12-24 第十五章译完后用户定加密提交（共用一个码）；入口指中文首页（未译篇灰显，英文版从首页进）
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/romans/zh/", title_cn: "罗马书注释", title_en: "Exposition of Romans (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
 # 杨以赛亚书三卷：版权期内（Eerdmans 1965–1972），2026-12-16 用户定照慕理加访问码上站（共用一个码）；12-21 中译完成后入口改指中文首页
 isaiah:
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/isaiah/zh/", title_cn: "以赛亚书注释（三卷）", title_en: "The Book of Isaiah (NICOT)", c0: "#4a3d28", c1: "#6b5a3e"}
