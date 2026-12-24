@@ -175,8 +175,6 @@ _layouts/robertson-chapter.html
 hendriksen_raw/
 hendriksen/
 _layouts/hendriksen-chapter.html
-# 亨德里克森马可福音（Baker 1975）：选择页只在本地（2026-12-23）
-commentaries/mark/
 # 亨德里克森加拉太、以弗所、腓立比、歌罗西、腓利门（Baker 1962–1968）：选择页只在本地（2026-12-23）
 commentaries/galatians/
 commentaries/ephesians/
@@ -350,6 +348,11 @@ scripts/
 !/hendriksen-lock/john/**
 !/commentaries/john/
 !/commentaries/john/**
+# 亨德里克森马可福音（Baker 1975）：2026-12-24 加密上站，壳页 hendriksen-lock/mark/；选择页 commentaries/mark/ 随之提交
+!/hendriksen-lock/mark/
+!/hendriksen-lock/mark/**
+!/commentaries/mark/
+!/commentaries/mark/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
