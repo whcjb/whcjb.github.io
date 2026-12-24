@@ -336,6 +336,9 @@ scripts/
 /stonehouse-lock/*
 !/stonehouse-lock/luke/
 !/stonehouse-lock/luke/**
+# 亨德里克森路加福音（Baker 1978）：2026-12-24 已译部分加密上站，壳页 hendriksen-lock/luke/；选择页 commentaries/luke/ 早已入库
+!/hendriksen-lock/luke/
+!/hendriksen-lock/luke/**
 !/commentaries/luke/
 !/commentaries/luke/**
 !/hutcheson/
