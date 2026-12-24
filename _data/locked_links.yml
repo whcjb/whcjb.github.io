@@ -31,3 +31,6 @@ luke:
 # 亨德里克森马可福音注释：版权期内（Baker 1975），2026-12-24 中译完成后用户定照马太福音加访问码上站（共用一个码）；入口指中文首页；线上马可福音走选择页（佩特 / 亨德里克森）
 mark:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/mark/zh/", title_cn: "马可福音注释", title_en: "Exposition of the Gospel According to Mark (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 亨德里克森加拉太书注释：版权期内（Baker 1968），2026-12-24 中译完成后用户定提交，照马可福音加访问码上站（共用一个码）；入口指中文首页；线上加拉太书走选择页（帕金斯 / 亨德里克森）
+galatians:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/galatians/zh/", title_cn: "加拉太书注释", title_en: "Exposition of Galatians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}

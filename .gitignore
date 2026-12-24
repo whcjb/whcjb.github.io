@@ -175,8 +175,7 @@ _layouts/robertson-chapter.html
 hendriksen_raw/
 hendriksen/
 _layouts/hendriksen-chapter.html
-# 亨德里克森加拉太、以弗所、腓立比、歌罗西、腓利门（Baker 1962–1968）：选择页只在本地（2026-12-23）
-commentaries/galatians/
+# 亨德里克森以弗所、腓立比、歌罗西、腓利门（Baker 1962–1968）：选择页只在本地（2026-12-23）
 commentaries/ephesians/
 commentaries/philippians/
 commentaries/colossians/
@@ -353,6 +352,11 @@ scripts/
 !/hendriksen-lock/mark/**
 !/commentaries/mark/
 !/commentaries/mark/**
+# 亨德里克森加拉太书（Baker 1968）：2026-12-24 加密上站，壳页 hendriksen-lock/galatians/；选择页 commentaries/galatians/ 随之提交
+!/hendriksen-lock/galatians/
+!/hendriksen-lock/galatians/**
+!/commentaries/galatians/
+!/commentaries/galatians/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
