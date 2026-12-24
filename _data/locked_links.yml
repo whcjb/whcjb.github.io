@@ -30,7 +30,7 @@ john:
 # 斯通豪斯《路加对基督的见证》：版权书（Eerdmans 1951），2026-12-23 用户定加访问码上站（共用一个码）；入口指中文首页；线上路加福音走选择页
 luke:
   - {name: "斯通豪斯", en: "Ned B. Stonehouse", path: "/stonehouse-lock/luke/zh/", title_cn: "路加对基督的见证", title_en: "The Witness of Luke to Christ", c0: "#2f4a5a", c1: "#4d6b7d"}
-  # 亨德里克森路加福音注释：版权期内（Baker 1978），2026-12-24 译到第十章时用户定已译部分加密上站（共用一个码）；入口指中文首页（未译篇灰显，英文版从首页进）
+  # 亨德里克森路加福音注释：版权期内（Baker 1978），2026-12-24 用户定加密上站（共用一个码），同日中译全书完成；入口指中文首页
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/luke/zh/", title_cn: "路加福音注释", title_en: "Exposition of the Gospel According to Luke (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
 # 亨德里克森马可福音注释：版权期内（Baker 1975），2026-12-24 中译完成后用户定照马太福音加访问码上站（共用一个码）；入口指中文首页；线上马可福音走选择页（佩特 / 亨德里克森）
 mark:
