@@ -1,0 +1,294 @@
+{%- comment -%}
+  罗洛克《帖撒罗尼迦前书讲章》中英文页照 1606 爱丁堡 Charteris 初版印本排（.rl-print，2026-12-25）。
+  章节页（rollock-chapter）与英文首页（rollock-book）共用；md 不动（中译底本），版式全在这里。
+  看过的影像（witness/img 叶号 = bim_NNNN，别再读）：0 书名页；2、9 献辞首末页；10 致读者；11、13 提要首末页；14、15、16 第 1–3 页；
+    27 讲开头：14 27 39 52 64 76 89 101 113 124 136/137 150/151 163 176 191 203 215/216 229/230 243 255 269 281 294 308/309 321 334 346；
+    各讲末页：26 51 75 88 112 162 175 190 202 242 254 280 333 359。叶号 = 页码 + 13。
+  量得（按正文栏宽 C）：正文每行约 57 字符 → 字号 C/23，行距等于字号（密排），段首缩约 1em，段间不空；
+    书题四行：C×.112 / .0575 / .047 斜体 / .055，每行按原书行长定字距；木刻首字高 8 行；经文斜体、强调反排正体；旁注在外侧、斜体、无栏线。
+  与原书不同处（网页做不到或有意）：长 ſ 作 s；行尾断字随屏宽；书眉、页码只放在讲首；旁注一律在右；不印书帖号与接页词。
+  中文页（.rl-zh）：同一套尺寸、花饰、标题层级；汉字正体朱雀仿宋、斜体处文鼎楷体（GH Han）。汉字是满格方块，行距放到 1.25（原书 1.0 会上下相贴）；
+    木刻首字「在弟世」是合成的：底子取原书 I 字木刻，见 rollock_raw/thessalonians/print_tools/zh_initials.py。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" media="print" onload="this.media='all'">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.rl-print { --rp-ink: #1b1814; --rp-c: 84cqw; }
+.rl-print #cmpCol, .rl-print .rl-content.cmp-calvin, .rl-print .rl-pbox { container-type: inline-size; }
+.rl-print .rl-chrome, .rl-print .rl-title, .rl-print .rl-subtitle { display: none !important; }
+.rl-print .rl-nav:not(.rl-nav-foot) { opacity: 0; margin: 0; gap: 0; }
+.rl-print .rl-nav:not(.rl-nav-foot) > * { flex: 1 1 50%; display: block; height: 70px; cursor: default; }
+
+.rl-print .rl-content:not(.cmp-calvin) { width: var(--rp-c); margin: 0 auto; display: flow-root; color: var(--rp-ink);
+  font-family: "IM Fell English", Georgia, "Times New Roman", serif; font-size: calc(var(--rp-c) / 23); line-height: 1; }
+.rl-print.rl-notes .rl-content:not(.cmp-calvin) { margin: 0 0 0 1cqw; }
+.rl-print .rl-content p { margin: 0; text-indent: 1.05em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.rl-print .rl-content a { color: inherit; }
+.rl-print .rp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; }
+.rl-print .rl-gap { font-family: Georgia, serif; font-size: .8em; }
+.rl-print h2 .rl-pb::before { display: none; }
+.rl-print .rl-pb[data-p]::before { font-size: 9px; color: #c4bfb6; border: 0; padding: 0; margin: 0 1px; vertical-align: 2px; }
+
+/* 书眉：页码在外侧（双数左、单数右），原书这一页有栏题的照印 */
+.rl-print .rp-rh { display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; margin: 0 0 .3em; font-size: 1.06em; min-height: 1.1em; }
+.rl-print .rp-rh > :last-child { text-align: right; }
+
+/* 花饰带、花边横条（裁自原书影像） */
+.rl-print img.rp-band { display: block; height: auto; margin: 0 auto; }
+.rl-print img.rp-rule { display: block; width: 100%; height: auto; margin: .55em 0 .75em; }
+.rl-print img.rp-tail { display: block; height: auto; margin: 1.7em auto .6em; }
+
+/* 书题：逐行照原书断行、字号、行长 */
+.rl-print .rl-content h2 { font: inherit; color: inherit; letter-spacing: 0; text-align: center; margin: 0; line-height: 1; }
+.rl-print .rp-l { display: block; white-space: nowrap; text-align: center; font-size: calc(var(--rp-c) * var(--f)); line-height: 1; margin-top: calc(var(--rp-c) * var(--g, .004)); }
+.rl-print .rp-l > span { display: inline-block; }
+
+/* 讲前经文 */
+.rl-print .rl-text { background: none; border: 0; padding: 0; margin: 0; color: inherit; cursor: auto; }
+.rl-print .rl-text .rl-vlabel { font-size: 1.04em; font-style: normal; color: inherit; text-align: center; text-indent: 0; margin: 0 0 .22em; letter-spacing: .06em; }
+.rl-print .rl-text p.rl-v { font-style: italic; text-align: justify; text-indent: 1.6em; margin: 0; }
+.rl-print .rl-text p.rl-v em { font-style: normal; }
+.rl-print .rl-text + .commentary-anchor ~ .rl-text { margin-top: .15em; }
+.rl-print .rp-open { margin-top: 1.55em !important; text-indent: 0 !important; }
+
+/* 木刻首字：高八行 */
+.rl-print img.rp-cut { float: left; height: calc(var(--n, 8) * 1em - .12em); width: auto; margin: .1em .14em .02em 0; }
+.rl-print .rp-plain { float: left; font-style: normal; font-size: calc(var(--n) * 1em * 1.38); line-height: .74; margin: .02em .05em 0 0; }
+
+/* 旁注：外侧一栏，斜体，不加线 */
+.rl-print .rl-margin { float: right; clear: right; width: calc(14.2cqw); margin: 0 -15.2cqw .5em 0; padding: 0; border: 0;
+  font-size: .9em; line-height: 1.06; font-style: italic; color: inherit; text-align: left; text-indent: 0; -webkit-hyphens: auto; hyphens: auto; }
+.rl-print .rl-margin em { font-style: normal; }
+
+/* 讲末：逐行收短居中 */
+.rl-print .rl-content .rp-tl { display: block; text-align: center; text-align-last: center; text-indent: 0; white-space: nowrap; }
+.rl-print .rp-open > img + .rl-pb::before { display: none; }
+.rl-print p.rp-cut-end { text-align-last: justify; }
+.rl-print p.rp-finis { text-align: center !important; text-indent: 0 !important; font-size: 2.35em; letter-spacing: .09em; margin-top: 1em !important; }
+
+.rl-print.rp-dedication .rl-content:not(.cmp-calvin) { line-height: 1.12; font-size: calc(var(--rp-c) / 22); }
+.rl-print.rp-to-the-reader .rl-content p { font-style: italic; }
+.rl-print.rp-to-the-reader .rl-content p em { font-style: normal; }
+.rl-print .rl-closer { font-style: normal; color: inherit; }
+.rl-print .rp-sign span { display: block; text-indent: 0; }
+
+/* 书名页 */
+.rl-print .rl-tpg { width: 74cqw; max-width: none; --rp-c: 74cqw; margin: 1em auto 2em; padding: 0; border: 0; background: none; line-height: 1; color: inherit; font-family: inherit; }
+.rl-print .rl-tpg .rl-tpg-l { letter-spacing: 0; }
+.rl-print .rl-tpg .sc { font-family: "IM Fell English SC", "IM Fell English", serif; font-variant: normal; letter-spacing: .1em; }
+.rl-print .rl-tpg, .rl-print .rl-tpg-dev { text-align: center; }
+.rl-print .rl-tpg-orn img { width: 100%; height: auto; display: block; margin: 0 0 calc(74cqw * .035); }
+.rl-print .rl-tpg-dev { margin: calc(74cqw * .035) 0 calc(74cqw * .04); }
+.rl-print .rl-tpg-dev img { width: 56%; height: auto; max-width: none; }
+
+/* 首页目录 */
+.rl-print .rl-pbox { font-family: "IM Fell English", Georgia, serif; color: var(--rp-ink); }
+.rl-print .rp-toc { width: 84cqw; margin: 1.2em auto 2em; font-size: clamp(16px, calc(84cqw / 27), 24px); line-height: 1.32; }
+.rl-print .rp-toc img { display: block; width: 100%; height: auto; margin: 0 0 1em; }
+.rl-print .rp-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.rl-print .rp-toc a:hover { color: #786000; }
+.rl-print .rp-toc i { margin-left: .6em; }
+.rl-print .rp-toc .d { flex: 1; min-width: 1.5em; margin: 0 .4em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); }
+.rl-print .rp-toc h3 { font: inherit; font-size: 1.12em; letter-spacing: .12em; text-align: center; margin: .8em 0 .25em; }
+.rl-print .rp-toc h3 a { display: inline; }
+/* 中文页 */
+.rl-print.rl-zh { --rp-c: 80cqw; }
+.rl-print.rl-zh .rl-content:not(.cmp-calvin), .rl-print.rl-zh .rl-pbox { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif; font-synthesis-style: none; }
+.rl-print.rl-zh .rl-content:not(.cmp-calvin) { font-size: calc(var(--rp-c) / 24); line-height: 1.25; }
+.rl-print.rl-zh .rl-text { font-family: inherit; }
+.rl-print.rl-zh .rl-content p { text-indent: 2em; }
+.rl-print.rl-zh .rl-text p.rl-v { text-indent: 2em; }
+.rl-print.rl-zh .rl-text .rl-vlabel { letter-spacing: .08em; }
+.rl-print.rl-zh .rl-margin { width: 17.6cqw; margin-right: -18.8cqw; font-size: .74em; line-height: 1.2; }
+.rl-print.rl-zh .rl-margin { text-indent: 0; }
+.rl-print.rl-zh .rl-orig { font-family: inherit; font-style: normal; font-size: .78em; color: inherit; margin: 0; white-space: inherit; }
+.rl-print.rl-zh .rl-conj { font-style: inherit; }
+.rl-print.rl-zh img.rp-cut { height: calc(6 * 1.25em - .2em); margin: .12em .3em .02em 0; }
+.rl-print.rl-zh .rp-plain { font-size: calc(var(--n) * 1.2em); line-height: 1; margin: .02em .1em 0 0; }
+.rl-print.rl-zh .rl-tpg { font-family: inherit; }
+.rl-print.rl-zh .rl-tpg .rl-orig { font-size: .72em; }
+
+@media (max-width: 767px) {
+  .rl-print { --rp-c: 100cqw; }
+  .rl-print .rl-content:not(.cmp-calvin), .rl-print.rl-notes .rl-content:not(.cmp-calvin) { margin: 0; font-size: 18px; line-height: 1.12; }
+  .rl-print.rp-dedication .rl-content:not(.cmp-calvin) { font-size: 18px; line-height: 1.15; }
+  .rl-print img.rp-cut { height: calc(6 * 1.12em - .1em); }
+  .rl-print .rl-margin { width: 27%; margin: .1em 0 .3em .6em; font-size: .82em; }
+  .rl-print .rl-tpg, .rl-print .rp-toc { width: 94cqw; --rp-c: 94cqw; }
+  .rl-print .rp-toc i { font-size: .88em; }
+  .rl-print.rl-zh { --rp-c: 100cqw; }
+  .rl-print.rl-zh .rl-content:not(.cmp-calvin) { font-size: 18px; line-height: 1.4; }
+  .rl-print.rl-zh img.rp-cut { height: calc(5 * 1.4em - .3em); }
+  .rl-print.rl-zh .rl-margin { width: 27%; margin: .2em 0 .3em .6em; }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('.rl-print'); if (!root) return;
+  var IMG = '{{ site.baseurl }}/img/rollock/';
+  var ZH = root.classList.contains('rl-zh'), CN = function (n) { var d = '一二三四五六七八九'; return (n > 19 ? d[(n / 10 | 0) - 1] : '') + (n > 9 ? '十' : '') + (n % 10 ? d[n % 10 - 1] : ''); };
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function pic(n, c, w) { var i = el('img', c); i.src = IMG + n + '.png'; i.alt = ''; if (w) i.style.width = w * 100 + '%'; return i; }
+  // 一行：[文字, 字号/栏宽, 行长/栏宽, 斜体?, 行前空/栏宽]；行长靠字距凑
+  function line(a) { var s = el('span', 'rp-l'); s.style.setProperty('--f', a[1]); if (a[4]) s.style.setProperty('--g', a[4]);
+    var i = el('span', '', a[0]); if (a[3]) i.style.fontStyle = 'italic'; i.dataset.w = a[2]; s.appendChild(i); return s; }
+  function fit() { root.querySelectorAll('[data-w]').forEach(function (s) {
+    s.style.letterSpacing = '0'; s.style.marginRight = '0'; s.style.fontSize = '';
+    var fs = parseFloat(getComputedStyle(s).fontSize), C = s.parentNode.clientWidth || 1, n = s.textContent.length - 1;
+    var W = s.getBoundingClientRect().width, ls = (C * s.dataset.w - W) / n / fs;
+    if (ls < 0) { s.style.fontSize = (C * s.dataset.w / W).toFixed(4) + 'em'; ls = 0; }      // 原书字身比 IM Fell 窄：缩字号，不挤字距
+    if (ls > (ZH ? 1.2 : .45)) ls = ZH ? 1.2 : .45;
+    s.style.letterSpacing = ls.toFixed(4) + 'em'; s.style.marginRight = -ls.toFixed(4) + 'em'; }); }
+  function whenFonts(f) { var F = '20px "IM Fell English"'; Promise.all([document.fonts.load(F), document.fonts.load('italic ' + F), document.fonts.load('20px "IM Fell English SC"')]).then(f, f); }
+
+  // 字体到了才量：样式表、字体任一晚到都重算一次
+  function watch(f) { whenFonts(f); addEventListener('load', function () { whenFonts(f); setTimeout(function () { whenFonts(f); }, 600); }); var tm; document.fonts.addEventListener('loadingdone', function () { clearTimeout(tm); tm = setTimeout(f, 150); }); }
+
+  // 书名页（叶 0）：[字号, 行长, 行前空]
+  var tp = root.querySelector('.rl-tpg');
+  if (tp) {
+    var on = tp.querySelector('.rl-tpg-orn img'); if (on) on.src = IMG + 'band-heart.png';      // 同一条花饰带，去了污渍
+    var M = [[.106, 1, 0], [.058, 1, .018], [.046, .907, .018], [.05, .646, .01], [.085, .98, .05], [.053, .9, .012], [.045, .746, .012], [.046, .634, .012], [.05, .33, 0], [.052, .96, .014], [.043, .735, .012], [.043, .48, .008], [.044, .55, .015]];
+    if (ZH) M = [[.165, .5, 0], [.075, .42, .02], [.066, .62, .02], [.075, .34, .016], [.082, .76, .05], [.042, .97, .022], [.042, .58, .018], [.042, .56, .018], [.055, .24, 0], [.05, .8, .018], [.043, .44, .016], [.043, .36, .014], [.036, .8, .018]];
+    tp.querySelectorAll('.rl-tpg-l').forEach(function (d, i) { var m = M[i]; if (!m) return; var l = line([d.innerHTML, m[0], m[1], d.classList.contains('it'), m[2]]); l.classList.add('rl-tpg-l'); d.replaceWith(l); });
+  }
+
+  // ── 英文首页：书名页下接点线目录（原书无目录，仿其体例作导航）──
+  var toc = root.querySelector('.rl-tocsrc');
+  if (toc) {
+    var pg = {}; (toc.dataset.pages || '').split(';').forEach(function (x) { var k = x.split('='); if (k[1]) pg[k[0]] = k[1]; });
+    var O = 'First Second Thride Fourth Fifth Sixt Seventh Eight Ninth Tenth Eleventh Twelfth'.split(' ');
+    var R = 'XIII XIIII XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII'.split(' ');
+    var box = el('div', 'rp-toc'); box.appendChild(pic('rule-arrow'));
+    var uls = toc.querySelectorAll('ul.rl-toc'), ch = {}, cur = 0;
+    toc.querySelectorAll('ul.rl-chgrid a').forEach(function (a) { ch[a.getAttribute('href').split('/').slice(-2)[0]] = a.getAttribute('href'); });
+    function row(a, t, r, p) { var x = el('a', '', '<span>' + t + '</span>' + (r ? '<i>' + r + '</i>' : '') + '<span class="d"></span><span>' + (p || '') + '</span>'); x.href = a.getAttribute('href'); return x; }
+    uls[0].querySelectorAll('a').forEach(function (a) { if (!/\/title\/$/.test(a.getAttribute('href'))) { var x = row(a, a.textContent, '', ''); x.querySelector('.d').style.borderBottom = 0; box.appendChild(x); } });
+    uls[1].querySelectorAll('a').forEach(function (a, i) {
+      var s = a.getAttribute('href').split('/').slice(-2)[0], c = s.split('-')[0], ref = a.querySelector('small').textContent.replace(/^(\D*1 Thessalonians|帖撒罗尼迦前书) /, '');
+      if (c !== cur) { cur = c; box.appendChild(el('h3', '', '<a href="' + (ch[c] || a.getAttribute('href').replace(/[^/]+\/$/, c + '/')) + '">' + (ZH ? '第' + CN(+c) + '章' : 'CHAP. ' + ['', 'I', 'II', 'III', 'IIII', 'V'][c] + '.') + '</a>')); }
+      box.appendChild(row(a, ZH ? a.firstChild.textContent : 'The ' + (O[i] || R[i - 12] + '.') + ' Lecture', ref, pg[s]));
+    });
+    toc.querySelectorAll('h2.rl-group, ul').forEach(function (x) { x.remove(); });
+    toc.parentNode.insertBefore(box, toc);
+    watch(fit); addEventListener('resize', fit); return;
+  }
+
+  var box = root.querySelector('.rl-content:not(.cmp-calvin)'); if (!box) return;
+  var slug = root.dataset.slug;
+  if (box.querySelector('.rl-margin')) root.classList.add('rl-notes');
+
+  // 每讲：[序数, 书题断法 a/b/c, 花饰带, 横条, 书眉页码, 书眉栏题（节引在单数页页码前）, 第二行行长, 讲末 0 齐排 1 收短 2 收短且 AMEN 独行, 末尾花饰带]
+  var V = 'vine', H = 'heart-ends', L = {
+    '1-1': ['', 'x', V, 'chain', 1, '', 0, 0], '1-4': ['SECOND', 'a', V, 'chain', 14, '', .9, 0], '1-7': ['THRIDE', 'a', '', 'arrow', 26, 'The third Lecture vpon the 1. Epist.', .9, 2, 1],
+    '1-9': ['FOVRTH', 'a', V, 'arrow', 39, '|v. 9.', .9, 0], '2-3': ['FIFTH', 'a', '', 'arrow', 51, 'CHAP. 2. v. 3.', .9, 2], '2-8': ['SIXT', 'b', V, 'chain', 63, '|v. 8.', .73, 1, 1],
+    '2-13': ['SEVENTH', 'b', V, 'chain', 76, '', .75, 0], '2-15': ['EIGHT', 'b', V, 'arrow', 88, 'The eight Lecture vpon the 1. Epist.', .93, 2, 1], '2-17': ['NINTH', 'b', V, 'arrow', 100, '', .88, 0],
+    '3-1': ['TENTH', 'b', V, 'arrow', 111, 'CHAP. 3.', .85, 0], '3-5': ['ELEVENTH', 'b', V, 'arrow', 123, 'CHAP. 3. v. 4.', .85, 0], '3-9': ['TWELFTH', 'b', V, 'arrow', 137, 'CHAP. 3. v. 8.', .85, 1, 1],
+    '3-13': ['XIII.', 'c', V, 'arrow', 150, '', .89, 2], '4-3': ['XIIII.', 'c', V, 'arrow', 163, '', .87, 2], '4-6': ['XV.', 'c', V, 'arrow', 178, '', .89, 2], '4-9': ['XVI.', 'c', V, 'chain', 190, '', .89, 0],
+    '4-13': ['XVII.', 'c', V, 'arrow', 202, 'The seuenteenth Lecture vpon the 1. Epist.', .84, 0], '4-16': ['XVIII.', 'c', V, 'arrow', 216, 'The eighteenth Lecture vpon the 1. Epist.', .84, 2], '5-1': ['XIX.', 'c', V, 'chain', 230, '', .89, 1],
+    '5-4': ['XX.', 'c', V, 'chain', 242, '', .89, 0], '5-8': ['XXI.', 'c', '', 'chain', 256, 'The xxj. Lecture vpon the 1. Epist.', .87, 1], '5-11': ['XXII.', 'c', V, 'chain', 268, '', .88, 0],
+    '5-14': ['XXIII.', 'c', V, 'chain', 281, 'CHAP. 5. v. 14.', .86, 1], '5-16': ['XXIV.', 'c', H, 'arrow', 299, 'CHAP. 5. v. 15.', .86, 0], '5-18': ['XXV.', 'c', H, 'arrow', 308, 'The xxv. Lecture vpon the 1. Epist.', .87, 0],
+    '5-20': ['XXVI.', 'c', 'scroll', 'arrow', 321, '', .87, 0], '5-24': ['XXVII.', 'c', H, 'arrow', 333, 'CHAP. 5. v. 23.', .88, 1] }, LS = L; L = L[slug];
+  var T = {
+    a: function (n, w) { return [['THE ' + n + ' LEC.', .114, 1], ['TVRE VPON THE FIRST EPISTLE', .0575, w], ['OF PAVL TO THE THES-', .047, .635, 1, .008], ['SALONIANS.', .055, .4]]; },
+    b: function (n, w) { return [['THE ' + n + ' LEC.', .114, n === 'SIXT' ? .86 : 1], ['TVRE VPON THE FIRST E-', .0575, w], ['PISTLE OF PAVL TO THE', .047, .655, 1, .008], ['THESSALONIANS.', .055, .47]]; },
+    c: function (n, w) { return [['THE ' + n + ' LECTVRE', .112, 1], ['VPON THE FIRST EPISTLE OF', .0575, w], ['PAVL TO THE THESSA-', .047, .69, 1, .008], ['LONIANS.', .055, .31]]; },
+    x: function () { return [['MAISTER ROL.', .1107, .94], ['LOCKS LECTVRES VPON THE', .0565, .83], ['FIRST EPISTLE OF PAVL TO', .0474, .74, 1, .01], ['THE THESSALONIANS.', .0543, .6]]; }
+  };
+  var F = { dedication: ['heart', 1, [['TO THE RIGHT', .122, .99], ['WORSHIPFVL THEIR MOST LOVING', .057, .99], ['FRIEND IN THE LORD, MAISTER', .047, .92, 1, .008], ['VVILLIAM SCOT OF ELY,', .055, .79], ['grace in this life and euerlasting glorie', .049, .69, 0, .006], ['in the lyfe to come.', .046, .33, 0, .006]]],
+    'to-the-reader': ['leaf', .87, [['TO THE CHRI-', .112, 1], ['STIAN READER.', .057, .63, 0, .02]]],
+    argument: ['leaf-ends', .885, [['THE ARGVMENT', .122, 1], ['OF THE FIRST EPISTLE TO', .058, .83, 0, .012], ['THE THESSALONIANS.', .045, .61, 1, .02]]] }[slug];
+  // 中文：标题四行照原书层级（大字讲次、中字、斜体、末行收短），用词从书名页「论保罗 达帖撒罗尼迦人 前后书」
+  if (ZH && L) {
+    var N = Object.keys(LS).indexOf(slug) + 1, nm = '第' + CN(N) + '讲', cc = slug.split('-');
+    var zt = [[nm, .145, nm.length > 4 ? .86 : nm.length > 3 ? .78 : .7], ['论保罗达', .062, .46, 0, .02], ['帖撒罗尼迦人', .055, .43, 1, .018], ['前书', .058, .17, 0, .016]];
+    if (N === 1) zt = [['罗洛克先生', .135, .94], ['讲章　论保罗达', .062, .62, 0, .02], ['帖撒罗尼迦人', .055, .45, 1, .018], ['前书', .058, .17, 0, .016]];
+    T[L[1]] = function () { return zt; };
+  }
+  if (ZH && F) F[2] = { dedication: [['致尊敬的', .125, .8], ['伊利的威廉·斯科特先生，', .062, .86, 0, .02], ['他们在主里最亲爱的朋友：', .055, .74, 1, .018], ['愿你今生得蒙恩典，', .048, .5, 0, .018], ['来世得享永远的荣耀。', .048, .52, 0, .014]],
+    'to-the-reader': [['致基督徒', .145, .86], ['读者', .062, .2, 0, .02]], argument: [['帖撒罗尼迦', .13, .92], ['前书', .062, .2, 0, .02], ['要旨', .055, .17, 1, .018]] }[slug];
+  function setLines(h, A) { var pb = h.querySelectorAll('.rl-pb'); h.textContent = ''; pb.forEach(function (p) { h.appendChild(p); }); A.forEach(function (a) { h.appendChild(line(a)); }); }
+  var hs = box.querySelectorAll('h2');
+
+  if (L) {
+    var odd = L[4] % 2, x = L[5].split('|'), rh = el('div', 'rp-rh'), mid = x[0], num = (x[1] ? '<em>' + x[1] + '</em>&emsp;' : '') + L[4];
+    if (/^CHAP/.test(mid)) mid = 'to the Thessalonians. C<span class="rp-sc">hap</span>' + mid.slice(4).replace(/v\. /, '<em>v.</em> ');
+    if (ZH) {
+      var cv = L[5].match(/CHAP\. (\d)\.(?: v\. (\d+))?/), vv = L[5].match(/^\|v\. (\d+)/);
+      mid = cv ? '达帖撒罗尼迦人　第' + CN(+cv[1]) + '章' + (cv[2] ? '　第 ' + cv[2] + ' 节' : '') : /Lecture/.test(L[5]) ? '帖撒罗尼迦前书　' + nm : '';
+      num = (vv ? '第 ' + vv[1] + ' 节&emsp;' : '') + L[4];
+    }
+    rh.innerHTML = '<span>' + (odd ? '' : num) + '</span><span>' + mid + '</span><span>' + (odd ? num : '') + '</span>';
+    if (hs[0]) {
+      setLines(hs[0], T[L[1]](L[0], L[6]));
+      hs[0].before(rh); if (L[2]) hs[0].before(pic('band-' + L[2], 'rp-band', L[2] === V ? .92 : 1));
+      hs[0].style.marginTop = '.35em'; hs[0].after(pic('rule-' + L[3], 'rp-rule'));
+      if (hs[1]) { setLines(hs[1], [ZH ? ['第一讲', .06, .28] : ['THE FIRST LECTVRE.', .053, .565]]); hs[1].style.marginBottom = '.75em'; }
+    }
+  } else if (F && hs[0]) {
+    setLines(hs[0], F[2]); hs[0].before(pic('band-' + F[0], 'rp-band', F[1])); hs[0].style.margin = '.45em 0 1.3em';
+  }
+
+  // 经文标目：THESSA. CHAP. 用首字母 + 小型大写；节号与文字间留空；并在一段里的两节分行
+  box.querySelectorAll('.rl-vlabel').forEach(function (p) { p.innerHTML = p.innerHTML.replace(/\b(THESSA|CHAP)\b/g, function (m) { return m[0] + '<span class="rp-sc">' + m.slice(1).toLowerCase() + '</span>'; }); });
+  box.querySelectorAll('p.rl-v').forEach(function (p) {
+    var m = p.innerHTML.match(/^(To serue the liuing and true God\.|要服侍那又真又活的神，) ?(10 [\s\S]*)$/);
+    if (m) { p.innerHTML = m[1]; p.after(el('p', 'rl-v', m[2])); p = p.nextElementSibling; }
+    p.innerHTML = p.innerHTML.replace(/^\s*(\d+\.?) /, '$1&ensp;');
+  });
+
+  // 首字
+  var dc = box.querySelector('.rl-dropcap');
+  if (dc) { var dl = dc.textContent.trim(), im = pic('initial-' + ({ '在': 'zh-zai', '弟': 'zh-di', '世': 'zh-shi' }[dl] || dl), 'rp-cut'); im.alt = dl; if (slug === 'dedication' && !ZH) im.style.setProperty('--n', 7.7);
+    var dp = dc.closest('p'); dp.classList.add('rp-open'); dc.replaceWith(im); if (!L) dp.style.setProperty('margin-top', '0', 'important'); }
+  else if (F) {
+    var fp = box.querySelector('p'), tw = document.createTreeWalker(fp, NodeFilter.SHOW_TEXT), t; while ((t = tw.nextNode()) && !/\S/.test(t.nodeValue)) {}
+    var c0 = t.nodeValue.trim()[0]; t.nodeValue = t.nodeValue.replace(/^\s*./, ''); var s0 = el('span', 'rp-plain', c0); s0.style.setProperty('--n', slug === 'argument' ? (ZH ? 3 : 2.6) : (ZH ? 2 : 1.9));
+    fp.style.textIndent = 0; fp.insertBefore(s0, fp.firstChild);
+  }
+  if (slug === 'to-the-reader') { var fw = box.querySelector('.rl-closer'); if (fw) { fw.previousElementSibling.appendChild(el('span', '', '&emsp;<em>' + fw.textContent + '</em>')); fw.remove(); } }
+  if (slug === 'to-the-reader') box.appendChild(pic('tail-heart', 'rp-tail', .88));
+  if (slug === 'dedication') { box.querySelectorAll('.rl-closer').forEach(function (p) { p.className = 'rp-sign'; p.style.marginTop = '1em';
+      p.innerHTML = '<span style="padding-left:62%"><em>' + (ZH ? '主内敬上' : 'Yours in the Lord') + '</em></span><span style="padding-left:80%">H. C.</span><span style="padding-left:85%">W. A.</span>'; }); box.appendChild(pic('band-leaf-ends', 'rp-tail', .86)); }
+
+  // 长专名大写开头，浏览器不断字：照原书给软连字符（Thessa-lonians、Mace-donia）
+  var HY = { Thessalonians: 'Thes~sa~lo~ni~ans', Thessalonica: 'Thes~sa~lo~ni~ca', Macedonia: 'Ma~ce~do~nia', Philippians: 'Phi~lip~pians', Corinthians: 'Co~rin~thi~ans', Timotheus: 'Ti~mo~theus', Ierusalem: 'Ie~ru~sa~lem' };
+  var hw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), hn; while ((hn = hw.nextNode())) if (!hn.parentNode.closest('h2'))
+    hn.nodeValue = hn.nodeValue.replace(/\b(Thessalonians|Thessalonica|Macedonia|Philippians|Corinthians|Timotheus|Ierusalem)\b/g, function (m) { return HY[m].replace(/~/g, '\u00AD'); });
+
+  // ── 讲末 ──
+  var last, orig, tail;
+  if (L) {
+    var cl = [].slice.call(box.querySelectorAll('.rl-closer')), fin = cl.filter(function (p) { return /FINIS|^终/.test(p.textContent); })[0], am = cl.filter(function (p) { return /amen|阿们/i.test(p.textContent); })[0];
+    if (fin) fin.className = 'rp-finis';
+    var ps = [].slice.call(box.children).filter(function (e) { return e.tagName === 'P' && cl.indexOf(e) < 0; }); last = ps[ps.length - 1];
+    if (am && last) { if (L[7] === 2) { am.className = 'rp-tl'; } else { last.appendChild(document.createTextNode(' ')); last.appendChild(el('span', '', '&ensp;' + am.innerHTML)); am.remove(); } }
+    if (L[8]) (am && am.parentNode ? am : last).after(pic('band-vine', 'rp-tail', .92));
+    if (L[7]) orig = last.innerHTML;
+  }
+  // 从段尾往前切出逐行收短的几行，余下的末行两端对齐
+  function pos(p, k) { var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), n; while ((n = w.nextNode())) { if (n.parentNode.closest('.rl-margin')) continue; if (k <= n.nodeValue.length) return [n, k]; k -= n.nodeValue.length; } return null; }
+  function text(p) { var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), n, s = ''; while ((n = w.nextNode())) if (!n.parentNode.closest('.rl-margin')) s += n.nodeValue; return s; }
+  function cut(scale, cpl) {
+    last.innerHTML = orig; last.classList.remove('rp-cut-end'); var s = text(last), e = s.length, W = [.24, .34, .44, .53, .62, .71, .8, .88], out = [];
+    if (ZH && L[7] === 1) W[0] = .36, W[1] = .42, W[2] = .5;      // 「阿们」接在末行
+    if (s.length < cpl * 7) W = W.slice(0, 5);
+    W.forEach(function (w) { var k = e - Math.round(w * scale * cpl); if (k < cpl) return;
+      if (ZH) { while (k > 0 && (/[，。；：！？、”’」』）》\]…—·]/.test(s[k]) || /[“‘「『（《\[·]/.test(s[k - 1]) || /^\s*阿们/.test(s.slice(k)) || (/[A-Za-z0-9\[ :–]/.test(s[k - 1]) && /[A-Za-z0-9\] :–]/.test(s[k])))) k--; }
+      else while (k > 0 && !/\s/.test(s[k - 1])) k--; out.push([k, e]); e = k; });
+    out.forEach(function (o) { var a = pos(last, o[0] + (/\s/.test(s[o[0]]) ? 1 : 0)), b = pos(last, o[1]); if (!a || !b) return; var r = document.createRange(); r.setStart(a[0], a[1]); r.setEnd(b[0], b[1]);
+      var x = el('span', 'rp-tl'); x.appendChild(r.extractContents()); r.insertNode(x); });
+    last.classList.add('rp-cut-end');
+    var f = last.querySelector('.rp-tl'); if (!f) return 1;
+    if ([].some.call(last.querySelectorAll('.rp-tl'), function (x) { return x.scrollWidth > last.clientWidth; })) return 0;      // 有一行比栏宽长，换个比例
+    last.classList.remove('rp-cut-end'); var r2 = document.createRange(); r2.setStart(last, 0); r2.setEndBefore(f);
+    var q = [].slice.call(r2.getClientRects()).filter(function (z) { return z.width > 2; }), bot = Math.max.apply(0, q.map(function (z) { return z.bottom; })), R = Math.max.apply(0, q.filter(function (z) { return z.bottom > bot - 6; }).map(function (z) { return z.right; }));
+    last.classList.add('rp-cut-end'); return (R - last.getBoundingClientRect().left) / last.clientWidth;
+  }
+  function taper() { if (!orig) return; var fs = parseFloat(getComputedStyle(last).fontSize), cpl = last.clientWidth / fs / (ZH ? 1 : .4), best = [0, 1];
+    for (var s = .84; s <= 1.1; s += .02) { var v = cut(s, cpl); if (v > 1.005) v = 0; if (v > best[0]) best = [v, s]; } cut(best[1], cpl); }
+  var lw = 0; function go() { if (box.clientWidth < 80) return; fit(); lw = box.clientWidth; taper(); }
+  watch(go); new ResizeObserver(function () { if (box.clientWidth !== lw) go(); }).observe(box);
+});
+</script>

@@ -20,7 +20,7 @@ zh: true
 <div class="rl-tpg-l s1">神忠心的仆人</div>
 <div class="rl-tpg-l s4">罗伯特·罗洛克<span class="rl-orig">[Robert Rollock]</span>先生所讲，他生前曾任</div>
 <div class="rl-tpg-l s4">耶稣基督福音的传道人，并任</div>
-<div class="rl-tpg-l s4">爱丁堡<span class="rl-orig">[Edinburgh]</span>*学院院长*。</div>
+<div class="rl-tpg-l s4">爱丁堡<span class="rl-orig">[Edinburgh]</span><em>学院院长</em>。</div>
 <div class="rl-tpg-dev"><img src="{{ site.baseurl }}/img/rollock/device1.png" alt="Printer's device: Justitia and Religio, mottoes SVVM CVIQVE, DEVM COLE, HIS SVFFVLTA DVRANT; initials H C"></div>
 <div class="rl-tpg-l s3 ls">爱丁堡</div>
 <div class="rl-tpg-l s3">罗伯特·查特里斯<span class="rl-orig">[Robert Charteris]</span>印行</div>

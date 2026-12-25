@@ -17,7 +17,10 @@ layout: default
   - 编者推补 → `.rl-conj`（方括号另色）；待定的缺字 → `.rl-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container rollock-wrap{% if page.zh %} rl-zh{% endif %}" style="padding-top: 70px;">
+{%- comment -%} 帖前中英文页都照 1606 印本排（_includes/rollock-print.html）；章目录页（/1/ … /5/，原书无对应）、帖后不套 {%- endcomment -%}
+{%- assign rl_slug = page.url | split: '/' | last -%}
+{%- assign rl_print = false -%}{%- if page.book_id == '1thessalonians' and rl_slug.size > 1 -%}{%- assign rl_print = true -%}{%- endif %}
+<div class="container rollock-wrap{% if page.zh %} rl-zh{% endif %}{% if rl_print %} rl-print rp-{{ rl_slug }}{% endif %}"{% if rl_print %} data-slug="{{ rl_slug }}" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}"{% endif %} style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -228,3 +231,4 @@ layout: default
   .rollock-wrap .rl-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+{% if rl_print %}{% include rollock-print.html %}{% endif %}
