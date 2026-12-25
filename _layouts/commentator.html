@@ -27,6 +27,10 @@ layout: default
 {%- for b in site.data.commentaries.books -%}{%- for l in b.links -%}
   {%- if l.author == page.author_id and l.c1 -%}{%- assign c0 = l.c0 -%}{%- assign c1 = l.c1 -%}{%- endif -%}
 {%- endfor -%}{%- endfor -%}
+{%- comment -%} 版权书只在 _data/locked_links.yml（凭访问码阅读的壳页），按 author 字段认作者（杨）。 {%- endcomment -%}
+{%- for bk in site.data.locked_links -%}{%- for l in bk[1] -%}
+  {%- if l.author == page.author_id and l.c1 -%}{%- assign c0 = l.c0 -%}{%- assign c1 = l.c1 -%}{%- endif -%}
+{%- endfor -%}{%- endfor -%}
 {%- assign pt = site.data.commentator_portraits[page.author_id] -%}
 
 <div class="cb-wrap" style="--cb-c0: {{ c0 }}; --cb-c1: {{ c1 }};">
@@ -73,6 +77,13 @@ layout: default
           <a href="{{ site.baseurl }}{{ l.path }}"><span class="cb-wk-cn">《{{ l.title_cn }}》</span>
             {%- if l.title_en and l.title_en != "" %}<span class="cb-wk-en">{{ l.title_en }}</span>{% endif -%}
             <span class="cb-wk-go">阅读 &rsaquo;</span></a>
+            {%- endif -%}
+          {%- endfor -%}{%- endfor -%}
+          {%- for bk in site.data.locked_links -%}{%- for l in bk[1] -%}
+            {%- if l.author == page.author_id -%}
+          <a href="{{ site.baseurl }}{{ l.path }}"><span class="cb-wk-cn">《{{ l.title_cn }}》</span>
+            {%- if l.title_en and l.title_en != "" %}<span class="cb-wk-en">{{ l.title_en }}</span>{% endif -%}
+            <span class="cb-wk-go">凭访问码 &rsaquo;</span></a>
             {%- endif -%}
           {%- endfor -%}{%- endfor -%}
         </div>

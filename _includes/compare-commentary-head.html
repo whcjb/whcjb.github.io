@@ -55,8 +55,16 @@
   界面文案按语种切换（用户 2026-11-17：英文版界面按钮全是中文）。
   cc_lang 在 foot 里也要用——Jekyll 的 include 与宿主共享上下文，assign 会带过去。
 {%- endcomment -%}
+{%- comment -%}
+  经卷对照轴 = compare_sources.yml（目录扫描的公开书）+ compare_local.yml（登记表里只在本地读的书，gitignore，线上不存在）。
+  本地源不带 url_tpl，带 chmap（章号 → 页面地址），章页命名随意（ch05-07、isa-01-10…）。
+{%- endcomment -%}
+{%- assign cc_key = cc_ch | append: '' -%}
+{%- assign cc_all = site.data.compare_sources.sources[cc_book] | default: empty -%}
+{%- assign cc_loc = site.data.compare_local.sources[cc_book] -%}
+{%- if cc_loc -%}{%- assign cc_all = cc_all | concat: cc_loc -%}{%- endif -%}
 {%- assign cc_self_en = nil -%}
-{%- for s in site.data.compare_sources.sources[cc_book] -%}
+{%- for s in cc_all -%}
   {%- if s.key == include.self and s.label_en -%}{%- assign cc_self_en = s.label_en | split: ' ' | last -%}{%- endif -%}
 {%- endfor -%}
 {%- if cc_lang == 'en' -%}
@@ -68,7 +76,9 @@
 {%- else -%}
   {%- assign cc_t_pick = '对照其他注释' -%}
   {%- assign cc_t_cmp = '对比' -%}
-  {%- assign cc_t_self = include.self_label | default: '本注释' -%}
+  {%- assign cc_t_self = include.self_label -%}
+  {%- unless cc_t_self -%}{%- for s in cc_all -%}{%- if s.author == cc_author and s.lang == 'zh' -%}{%- assign cc_t_self = s.label | remove: '注释' -%}{%- endif -%}{%- endfor -%}{%- endunless -%}
+  {%- assign cc_t_self = cc_t_self | default: '本注释' -%}
   {%- assign cc_t_other = '对照' -%}
   {%- assign cc_t_close = '关闭' -%}
 {%- endif -%}
@@ -80,9 +90,11 @@
 {%- endcomment -%}
 {%- assign cc_list = '' | split: '' -%}
 {%- assign cc_selfen = nil -%}
-{%- for s in site.data.compare_sources.sources[cc_book] -%}
+{%- for s in cc_all -%}
   {%- assign ok = true -%}
-  {%- if cc_ch and s.ch_from and s.ch_to -%}
+  {%- if s.chmap -%}
+    {%- unless s.chmap[cc_key] -%}{%- assign ok = false -%}{%- endunless -%}
+  {%- elsif cc_ch and s.ch_from and s.ch_to -%}
     {%- assign _n = cc_ch | times: 1 -%}
     {%- if _n < s.ch_from or _n > s.ch_to -%}{%- assign ok = false -%}{%- endif -%}
     {%- if s.chs and s.chs contains _n -%}{%- elsif s.chs -%}{%- assign ok = false -%}{%- endif -%}
@@ -113,7 +125,7 @@
                scripts/build_commentaries_index.py 的 AUTHORS 后重跑即可 -->
           {%- for s in cc_list %}
           <button type="button" class="cmp-opt" data-source="{{ s.key }}"
-                  data-url="{{ site.baseurl }}{{ s.url_tpl | replace: '__CH__', cc_ch }}"
+                  data-url="{{ site.baseurl }}{% if s.chmap %}{{ s.chmap[cc_key] }}{% else %}{{ s.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
                   {%- if cc_lang == 'en' and s.label_en %}
                   data-label="{{ s.label_en }}" data-tg="{{ s.label_en | split: ' ' | last }}"
                   data-msg="{{ s.label_en }} has no commentary on this chapter.">
@@ -131,7 +143,7 @@
           {%- if cc_selfen %}
           <!-- 本注释的英文版：图标与措辞照原实现（左右对开的书页，不是两根竖条） -->
           <button type="button" class="cmp-opt" data-source="{{ cc_selfen.key }}"
-                  data-url="{{ site.baseurl }}{{ cc_selfen.url_tpl | replace: '__CH__', cc_ch }}"
+                  data-url="{{ site.baseurl }}{% if cc_selfen.chmap %}{{ cc_selfen.chmap[cc_key] }}{% else %}{{ cc_selfen.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
                   data-label="{{ cc_selfen.label }}" data-tg="英文版"
                   data-msg="本章暂无英文版注释。">
             <svg class="cmp-ic" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">

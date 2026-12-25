@@ -362,6 +362,15 @@ authors:
     work_en: "Eschatology of the Psalter"
     no_bio: false
     books: 1
+  - id: young
+    name: "爱德华·杨"
+    short: "杨"
+    en: "Edward J. Young"
+    years: "1907–1968"
+    work_cn: "以赛亚书注释"
+    work_en: "The Book of Isaiah"
+    no_bio: false
+    books: 2
 
 books:
   - id: genesis

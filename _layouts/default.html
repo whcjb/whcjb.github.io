@@ -8,7 +8,24 @@
 
     {% include nav.html %}
 
+    {%- comment -%}
+      经卷对照轴（2026-12-24）：登记在 _data/compare_sources.yml / compare_local.yml 的 pages 表里的章页，自动在页头挂「对照其他注释」抽屉，
+      书卷 layout 不用接；layout 自己已接（页里已有 cmpHotspot）的不重复挂。见 scripts/build_commentaries_index.py build_compare_local。
+    {%- endcomment -%}
+    {%- assign cc_pg = nil -%}
+    {%- if site.data.compare_local and site.data.compare_local.pages -%}{%- assign cc_pg = site.data.compare_local.pages[page.url] -%}{%- endif -%}
+    {%- unless cc_pg -%}{%- assign cc_pg = site.data.compare_sources.pages[page.url] -%}{%- endunless -%}
+    {%- if cc_pg -%}{%- if content contains 'id="cmpHotspot"' -%}{%- assign cc_pg = nil -%}{%- endif -%}{%- endif -%}
+    {%- if cc_pg %}
+    <div id="cmpCol" class="cmp-auto">
+    {% include compare-commentary-head.html book=cc_pg.b chapter=cc_pg.c self=cc_pg.s content_class="cmp-auto-body" %}
     {{ content }}
+    {% include compare-commentary-foot.html %}
+    </div>
+    {% include compare-auto.html %}
+    {%- else %}
+    {{ content }}
+    {%- endif %}
 
     {% include footer.html %}
 

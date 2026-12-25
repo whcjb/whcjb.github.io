@@ -156,6 +156,8 @@ murray_raw/
 murray/
 _layouts/murray-chapter.html
 _data/local_links.yml
+_data/compare_local.yml
+scripts/compare_register.tsv
 # 加密上站（murray-lock/）的访问码与盐：绝不提交（上面 murray_raw/ 已含，这里单列防误删）
 murray_raw/lock_code.txt
 murray_raw/lock_salt.txt
@@ -572,3 +574,17 @@ scripts/
 !/calvin/**
 !/mhenry/
 !/mhenry/**
+
+# 基斯特马克（NTC, Baker）各卷：版权期内，仅本地；选择页也只在本地（2026-12-25）
+kistemaker_raw/
+kistemaker/
+_layouts/kistemaker-chapter.html
+/commentaries/1corinthians/
+/commentaries/2corinthians/
+/commentaries/1thessalonians/
+/commentaries/2thessalonians/
+/commentaries/1timothy/
+/commentaries/2timothy/
+/commentaries/titus/
+/commentaries/hebrews/
+/commentaries/acts/

@@ -1,0 +1,31 @@
+{% comment %}
+  default.html 自动挂的对照抽屉（经卷对照轴）：整页正文都在 .cmp-stage 里，盖住了隐形热区，
+  所以热区不收点击，改为「点页头空白处」（列顶 230px 内、不是链接按钮）打开卡片。
+  分屏时整页（含 .container 与 bootstrap 栏位）缩进半屏；分屏底色取页面自己的底色（组件默认白底，盖掉了米黄纸色，12-24 用户截图）。
+  页头大图（.intro-header，马太亨利点它是分享）不算：触发区从大图下沿起算。
+{% endcomment %}
+<style>
+.cmp-auto .cmp-hotwrap,.cmp-auto .cmp-hotspot{pointer-events:none}
+.cmp-auto .cmp-hotwrap{top:60px;left:calc(50% - 150px);right:auto;width:440px}
+.cmp-auto .cmp-stage.split .container{width:auto;max-width:100%;padding-top:20px!important}
+.cmp-auto .cmp-stage.split .cmp-calvin [class*="col-"]{width:auto;margin-left:0;float:none}
+</style>
+<script>
+(function(){
+  var col=document.getElementById('cmpCol'), hs=document.getElementById('cmpHotspot');
+  if(!col||!hs||!col.classList.contains('cmp-auto')) return;
+  var stage=document.getElementById('cmpStage'), hero=col.querySelector('header.intro-header');
+  function bg(el){var c=getComputedStyle(el).backgroundColor;return (c&&c!=='transparent'&&c!=='rgba(0, 0, 0, 0)')?c:null;}
+  var pageBg=bg(document.body)||bg(document.documentElement)||'#fff';
+  new MutationObserver(function(){stage.style.background=stage.classList.contains('split')?pageBg:'';})
+    .observe(stage,{attributes:true,attributeFilter:['class']});
+  if(hero){var hw=col.querySelector('.cmp-hotwrap');if(hw)hw.style.top=(hero.getBoundingClientRect().bottom-col.getBoundingClientRect().top+10)+'px';}
+  col.addEventListener('click',function(e){
+    if(e.target.closest('a,button,input,select,textarea,label,.cmp-drawer,.cmp-henry,.cmp-toggle,header.intro-header')) return;
+    if(stage.classList.contains('split')) return;
+    var top=hero?hero.getBoundingClientRect().bottom:col.getBoundingClientRect().top;
+    var y=e.clientY-top; if(y<0||y>230) return;
+    e.stopPropagation(); hs.click();
+  });
+})();
+</script>

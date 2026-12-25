@@ -413,6 +413,9 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
         {%- for b in site.data.commentaries.books -%}{%- for l in b.links -%}
           {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
         {%- endfor -%}{%- endfor -%}
+        {%- for bk in site.data.locked_links -%}{%- for l in bk[1] -%}
+          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
+        {%- endfor -%}{%- endfor -%}
         <a class="cx-who cx-who-{{ a.id }}" href="{{ site.baseurl }}/commentaries/authors/{{ a.id }}/"
            style="border-left-color: {{ who_c }};" title="{{ a.name }}生平">
           {%- if site.data.commentator_portraits[a.id] %}<img class="cx-who-pic" src="{{ site.baseurl }}/img/commentators/{{ a.id }}.jpg" alt="" loading="lazy">

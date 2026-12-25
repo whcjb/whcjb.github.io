@@ -1,0 +1,20 @@
+{%- comment -%}
+  整书「导出 PDF」按钮（通用，任何书卷首页可挂）。PDF 由 scripts/book_pdf.py 按网页原样打印生成，这里只负责下载；
+  文件不存在时按钮不出（加载时 HEAD 探测），配置照出（book_pdf 靠它找目录与要藏的部件）。
+  参数：file  PDF 站内路径，如 /robertson/psalms/flow-of-the-psalms.pdf
+        toc   首页里各篇链接的选择器（按出现顺序成书），如 .rb-toc a
+        hide  导出时藏掉的本书部件（站内导航、上下篇链接等），如 .rb-chrome, .rb-nav
+        label 按钮字样，默认「导出 PDF」
+{%- endcomment -%}
+<span id="pdf-export-cfg" hidden data-file="{{ include.file }}" data-toc="{{ include.toc }}" data-hide="{{ include.hide }}"></span>
+<a class="pdf-export" href="{{ site.baseurl }}{{ include.file }}" download hidden title="整书 PDF，版式同网页">{{ include.label | default: "导出 PDF" }}</a>
+<script>
+(function () {
+  var a = document.currentScript.previousElementSibling;
+  fetch(a.href, { method: 'HEAD' }).then(function (r) { if (r.ok) a.hidden = false; }).catch(function () {});
+})();
+</script>
+<style>
+.pdf-export { border: 1px solid currentColor; border-radius: 4px; padding: 3px 9px; font-size: 12px; text-decoration: none !important; }
+.pdf-export[hidden] { display: none; }
+</style>
