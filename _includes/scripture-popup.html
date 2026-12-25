@@ -491,6 +491,7 @@
         var el = tn.parentElement, skip = false;
         while (el && el !== col) {
             var tag = el.tagName;
+            if (tag === 'svg') { skip = true; break; }   /* SVG 文字里插 HTML 标签会整行不显示 */
             // 跳过：脚本/样式/链接，已处理的 scripture-ref，以及各 layout
             // 的经文块（mh-verse=mhenry，calvin-verse=calvin 中文章节，
             // bridges-unit-head=毕列志箴言的「引用标题 + 经文」置顶区）。
