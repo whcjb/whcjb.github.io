@@ -41,3 +41,6 @@ galatians:
 # 亨德里克森以弗所书注释：版权期内（Baker 1967），2026-12-25 中译完成后用户定加密上站（共用一个码）；入口指中文首页；线上以弗所书走选择页（贺智 / 亨德里克森）
 ephesians:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/ephesians/zh/", title_cn: "以弗所书注释", title_en: "Exposition of Ephesians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 基斯特马克希伯来书注释：版权期内（Baker 1984），2026-12-26 用户定已译部分加密上站（共用一个码）；入口指中文首页（未译篇灰显，英文版从首页进）；线上希伯来书走选择页（欧文 / 基斯特马克）
+hebrews:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/hebrews/zh/", title_cn: "希伯来书注释", title_en: "Exposition of Hebrews (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}

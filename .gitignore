@@ -369,6 +369,13 @@ scripts/
 # 亨德里克森罗马书（Banner 1980–82）：2026-12-24 加密上站，壳页 hendriksen-lock/romans/；选择页 commentaries/romans/ 早已入库
 !/hendriksen-lock/romans/
 !/hendriksen-lock/romans/**
+# 基斯特马克希伯来书（Baker 1984）：2026-12-26 已译部分加密上站，壳页 kistemaker-lock/hebrews/；选择页 commentaries/hebrews/ 随之提交
+!/kistemaker-lock/
+/kistemaker-lock/*
+!/kistemaker-lock/hebrews/
+!/kistemaker-lock/hebrews/**
+!/commentaries/hebrews/
+!/commentaries/hebrews/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -586,5 +593,4 @@ _layouts/kistemaker-chapter.html
 /commentaries/1timothy/
 /commentaries/2timothy/
 /commentaries/titus/
-/commentaries/hebrews/
 /commentaries/acts/
