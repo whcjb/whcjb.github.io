@@ -44,3 +44,6 @@ ephesians:
 # 基斯特马克希伯来书注释：版权期内（Baker 1984），2026-12-26 用户定已译部分加密上站（共用一个码）；入口指中文首页（未译篇灰显，英文版从首页进）；线上希伯来书走选择页（欧文 / 基斯特马克）
 hebrews:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/hebrews/zh/", title_cn: "希伯来书注释", title_en: "Exposition of Hebrews (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 基斯特马克使徒行传注释：版权期内（Baker 1990），2026-12-26 用户定已译部分加密上站（共用一个码）；入口指中文首页（未译篇灰显，英文版从首页进）；线上使徒行传走选择页（亚历山大 / 基斯特马克）
+acts:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/acts/zh/", title_cn: "使徒行传注释", title_en: "Exposition of the Acts of the Apostles (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}

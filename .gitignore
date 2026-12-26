@@ -376,6 +376,11 @@ scripts/
 !/kistemaker-lock/hebrews/**
 !/commentaries/hebrews/
 !/commentaries/hebrews/**
+# 基斯特马克使徒行传（Baker 1990）：2026-12-26 已译部分加密上站，壳页 kistemaker-lock/acts/；选择页 commentaries/acts/ 随之提交
+!/kistemaker-lock/acts/
+!/kistemaker-lock/acts/**
+!/commentaries/acts/
+!/commentaries/acts/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -593,4 +598,3 @@ _layouts/kistemaker-chapter.html
 /commentaries/1timothy/
 /commentaries/2timothy/
 /commentaries/titus/
-/commentaries/acts/
