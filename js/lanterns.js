@@ -13,6 +13,9 @@
     '.site-lanterns.over{height:0}' +                                                    // 页首本来就有空白或题图：不占高度
     '.site-lanterns i{position:absolute;left:0;right:0;height:62px;' +
     'background:url("' + base + '/img/lanterns.svg") 50% 0/auto 100% repeat-x}' +             // 平铺到整个屏幕宽（图两端都是挂点，接得上）
+    // 手机窄，原大小只放得下五六盏：灯缩小，再加一串错开半幅的，上下两排（用户 2026-12-28）
+    '@media(max-width:767px){.site-lanterns i{height:66px;background-image:url("' + base + '/img/lanterns.svg"),url("' + base + '/img/lanterns.svg");' +
+    'background-size:auto 38px;background-position:0 0,-215px 28px}}' +
     '@media(max-width:767px){.lanterns-on .intro-header{padding-top:44px}}' +             // 手机题图矮，标题往下让
     '@media print{.site-lanterns{display:none!important}.lanterns-on .intro-header{padding-top:0}}';
   document.head.appendChild(css);

@@ -1089,3 +1089,24 @@ img::-moz-selection {
 .page-fullscreen footer .copyright a:hover {
   color: #ddd;
 }
+
+/* 手机右侧空白（2026-12-29）：对照抽屉的隐形点击区（_includes/compare-auto.html）写死 440px，在手机上伸出屏幕右边约 95px。
+   放在公共样式里而不改 include：加密书（*-lock）解锁后的页面也吃这份样式，不必重出密文。 */
+#cmpCol.cmp-auto .cmp-hotwrap {
+  width: min(440px, calc(50% + 150px));
+}
+/* iPhone 的 Safari 不认只写在 body 上的 overflow-x: hidden，凡有东西超宽就能横向滑出空白。
+   用 clip：真正裁掉，又不产生滚动容器，不影响 position: sticky。 */
+@supports (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+@media (max-width: 480px) {
+  .btn-sm {
+    padding-left: 5px;
+    padding-right: 5px;
+    letter-spacing: 0;
+  }
+}
