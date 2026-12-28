@@ -149,7 +149,7 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
     font-size: 11px; margin-top: 4px; letter-spacing: .05em; opacity: .6;
     font-family: 'Georgia', serif;
   }
-  /* 有别家注释：整格填该注释家的主题色。
+  /* 有别家注释：只有一家的填该注释家的主题色；有几家的填书卷独立色（_data/book_colors.yml、pick_c0/c1）。
      色值照搬首页资源卡片（index.html 的 .res-card-owen / .res-card-bridges），
      不另调——那是各家在站内既定的身份色，两处对不上会显得是两套东西。
      悬停时压深一档并抬起 1px，与加尔文主页那套交互一致。 */
@@ -242,6 +242,8 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
         </h3>
         <div class="cx-book-grid">
           {%- for b in rows -%}
+          {%- comment -%} 多位注释家的书卷用书卷自己的颜色（_data/book_colors.yml），单一作者的用作者色 {%- endcomment -%}
+          {%- assign bc = site.data.book_colors[b.id] -%}
           {%- if b.duo and b.links.size >= b.duo_n -%}
           <div class="cx-book-btn cx-book-btn--has cx-book-btn--duo">
             {%- comment -%}
@@ -355,9 +357,10 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
           {%- assign l = b.links | first -%}
           {%- assign au = author_map | where: "id", l.author | first -%}
           {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
+          {%- assign cc = bc | default: l -%}
           <a href="{{ site.baseurl }}/commentaries/{{ b.id }}/"
              class="cx-book-btn cx-book-btn--has"
-             style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+             style="--c0: {{ cc.c0 }}; --c1: {{ cc.c1 }};"
              title="{{ b.name }} · {{ au.short }} / {{ lk.name }}">
             <span class="cx-book-name">{{ b.name }}</span>
             <span class="cx-book-name-en">{{ b.en }}</span>
@@ -366,9 +369,10 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
           {%- elsif b.links.size > 0 -%}
           {%- assign l = b.links | first -%}
           {%- assign au = author_map | where: "id", l.author | first -%}
+          {%- assign cc = l -%}{%- if b.links.size > 1 -%}{%- assign cc = bc | default: l -%}{%- endif -%}
           <a href="{{ site.baseurl }}{{ l.path }}"
              class="cx-book-btn cx-book-btn--has"
-             style="--c0: {{ l.c0 }}; --c1: {{ l.c1 }};"
+             style="--c0: {{ cc.c0 }}; --c1: {{ cc.c1 }};"
              title="{{ l.title_cn }}{% if l.title_en != '' %} · {{ l.title_en }}{% endif %}">
             <span class="cx-book-name">{{ b.name }}</span>
             <span class="cx-book-name-en">{{ b.en }}</span>
@@ -379,9 +383,13 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
           {%- comment -%} 同一卷有两本以上（杨创世记三本）：链选择页 commentaries/<书>/（2026-12-22 起随加密壳页上站）。 {%- endcomment -%}
           {%- assign lk = site.data.local_links[b.id] | first -%}{%- unless lk -%}{%- assign lk = site.data.locked_links[b.id] | first -%}{%- endunless -%}
           {%- assign lk_href = lk.path -%}{%- if site.data.local_links[b.id].size > 1 or site.data.locked_links[b.id].size > 1 -%}{%- capture lk_href -%}/commentaries/{{ b.id }}/{%- endcapture -%}{%- endif -%}
+          {%- comment -%} 几本都出自同一人（线上的杨创世记三本）仍用作者色；作者不止一位才用书卷色 {%- endcomment -%}
+          {%- assign lk_all = site.data.local_links[b.id] | default: site.data.locked_links[b.id] -%}
+          {%- assign lk_names = lk_all | map: "name" | uniq -%}
+          {%- assign cc = lk -%}{%- if lk_names.size > 1 -%}{%- assign cc = bc | default: lk -%}{%- endif -%}
           <a href="{{ site.baseurl }}{{ lk_href }}"
              class="cx-book-btn cx-book-btn--has"
-             style="--c0: {{ lk.c0 }}; --c1: {{ lk.c1 }};"
+             style="--c0: {{ cc.c0 }}; --c1: {{ cc.c1 }};"
              title="{{ lk.title_cn }} · {{ lk.title_en }}">
             <span class="cx-book-name">{{ b.name }}</span>
             <span class="cx-book-name-en">{{ b.en }}</span>
