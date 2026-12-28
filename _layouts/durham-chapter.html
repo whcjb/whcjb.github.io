@@ -64,6 +64,11 @@ layout: default
       <h1 class="durham-title">{{ page.title }}</h1>
       {%- endunless -%}
 
+      {%- comment -%} 雅歌一至八章章首花饰带上方挂一串彩灯（用户 2026-12-28）；落在隐形导航的空白里，不占高度、不挡点击 {%- endcomment -%}
+      {%- if page.book_id == 'songofsolomon' and dp_page == 'chap' %}
+      <div class="dp-lanterns cmp-nav" aria-hidden="true"><img src="{{ site.baseurl }}/img/durham/song/lanterns.svg" alt=""></div>
+      {%- endif %}
+
       <div class="durham-nav cmp-nav">
         {% if page.prev_section %}<a href="{{ site.baseurl }}/durham/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}{{ page.prev_section }}/">&larr; {{ page.prev_label }}</a>{% else %}<span></span>{% endif %}
         {% if page.next_section %}<a href="{{ site.baseurl }}/durham/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}{{ page.next_section }}/">{{ page.next_label }} &rarr;</a>{% else %}<span></span>{% endif %}
@@ -297,6 +302,9 @@ function closeDurhamVerseNav() {
 .durham-wrap.dp-print #verse-nav { display: none !important; }
 .durham-wrap.dp-print .durham-nav:not(.durham-nav-foot) { opacity: 0; margin: 0; gap: 0; }
 .durham-wrap.dp-print .durham-nav:not(.durham-nav-foot) > * { flex: 1 1 50%; display: block; height: 110px; cursor: default; }
+.durham-wrap.dp-print .dp-lanterns { position: relative; height: 0; pointer-events: none; }
+.durham-wrap.dp-print .dp-lanterns img { position: absolute; left: 0; top: 22px; width: 100%; height: 70px; max-width: none; margin: 0;
+  object-fit: cover; object-position: left center; }
 .durham-wrap.dp-print .durham-content:not(.cmp-henry) {
   font-family: "IM Fell English", Georgia, "Times New Roman", serif;
   font-size: 18.5px; line-height: 1.3; color: #1b1a17;
