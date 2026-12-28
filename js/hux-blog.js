@@ -81,4 +81,28 @@ jQuery(document).ready(function($) {
                 }
             });
     }
-});
+});;
+
+/* 2027 新年（用户 2026-12-28）：每天第一次打开本站任意页面时，在页面前面放一次整屏开场 js/newyear-2027.js，
+   当天跳转、再打开都不再放。独立功能，挂在这个全站公共脚本里，不改任何页面。首页有自己的装饰（_includes/newyear-2027.html），
+   不放这个，但也算当天第一次。北京时间 2027-02-21 零点起自动停用；之后可连同本段一起删掉。
+   本段在 hux-blog.js 与 hux-blog.min.js 里各有一份（grunt uglify 会由前者生成后者）。 */
+(function () {
+  if (new Date() >= new Date('2027-02-21T00:00:00+08:00')) return;
+  var me = document.currentScript, base = me ? me.src.replace(/\/js\/hux-blog(\.min)?\.js.*$/, '') : '';
+  function go() {
+    if (document.visibilityState !== 'visible') return;   // 后台标签页：等切过来再放
+    document.removeEventListener('visibilitychange', go);
+    var d = new Date(), day = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(), K = 'ny2027-day';
+    try {
+      if (localStorage.getItem(K) === day) return;
+      localStorage.setItem(K, day);
+      if (localStorage.getItem(K) !== day) return;
+    } catch (e) { return; }                               // 记不住日期就不放，免得每页都放
+    if (/^\/(index\.html)?$/.test(location.pathname)) return;
+    var s = document.createElement('script');
+    s.src = base + '/js/newyear-2027.js'; s.setAttribute('data-base', base);
+    document.body.appendChild(s);
+  }
+  document.addEventListener('visibilitychange', go); go();
+})();
