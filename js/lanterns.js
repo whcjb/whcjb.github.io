@@ -11,8 +11,8 @@
   css.textContent =
     '.site-lanterns{position:relative;height:50px;pointer-events:none;z-index:2}' +      // 占 50px：把正文让到灯下面
     '.site-lanterns.over{height:0}' +                                                    // 页首本来就有空白或题图：不占高度
-    '.site-lanterns i{position:absolute;left:0;right:0;height:62px;max-width:968px;margin:0 auto;' +
-    'background:url("' + base + '/img/lanterns.svg") 50% 0/auto 100% no-repeat}' +
+    '.site-lanterns i{position:absolute;left:0;right:0;height:62px;' +
+    'background:url("' + base + '/img/lanterns.svg") 50% 0/auto 100% repeat-x}' +             // 平铺到整个屏幕宽（图两端都是挂点，接得上）
     '@media(max-width:767px){.lanterns-on .intro-header{padding-top:44px}}' +             // 手机题图矮，标题往下让
     '@media print{.site-lanterns{display:none!important}.lanterns-on .intro-header{padding-top:0}}';
   document.head.appendChild(css);
