@@ -47,3 +47,8 @@ hebrews:
 # 基斯特马克使徒行传注释：版权期内（Baker 1990），2026-12-26 用户定加密上站（共用一个码），12-27 中译全书完成；入口指中文首页（英文版从首页进）；线上使徒行传走选择页（亚历山大 / 基斯特马克）
 acts:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/acts/zh/", title_cn: "使徒行传注释", title_en: "Exposition of the Acts of the Apostles (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 亨德里克森帖撒罗尼迦前后书注释：版权期内（Baker 1955），2026-12-28 中译全书完成后用户定加密上站（共用一个码）；两卷合一本，入口各指中文首页的前书 / 后书（英文版从首页进）；线上两卷各走选择页（罗洛克 / 亨德里克森）
+1thessalonians:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/thessalonians/zh/#1thess", title_cn: "帖撒罗尼迦前后书注释", title_en: "Exposition of I and II Thessalonians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+2thessalonians:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/thessalonians/zh/#2thess", title_cn: "帖撒罗尼迦前后书注释", title_en: "Exposition of I and II Thessalonians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}

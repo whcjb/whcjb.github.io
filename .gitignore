@@ -373,6 +373,13 @@ scripts/
 # 亨德里克森罗马书（Banner 1980–82）：2026-12-24 加密上站，壳页 hendriksen-lock/romans/；选择页 commentaries/romans/ 早已入库
 !/hendriksen-lock/romans/
 !/hendriksen-lock/romans/**
+# 亨德里克森帖撒罗尼迦前后书（Baker 1955）：2026-12-28 加密上站，壳页 hendriksen-lock/thessalonians/；选择页 commentaries/{1,2}thessalonians/ 随之提交
+!/hendriksen-lock/thessalonians/
+!/hendriksen-lock/thessalonians/**
+!/commentaries/1thessalonians/
+!/commentaries/1thessalonians/**
+!/commentaries/2thessalonians/
+!/commentaries/2thessalonians/**
 # 基斯特马克希伯来书（Baker 1984）：2026-12-26 已译部分加密上站，壳页 kistemaker-lock/hebrews/；选择页 commentaries/hebrews/ 随之提交
 !/kistemaker-lock/
 /kistemaker-lock/*
@@ -597,8 +604,6 @@ kistemaker/
 _layouts/kistemaker-chapter.html
 /commentaries/1corinthians/
 /commentaries/2corinthians/
-/commentaries/1thessalonians/
-/commentaries/2thessalonians/
 /commentaries/1timothy/
 /commentaries/2timothy/
 /commentaries/titus/
