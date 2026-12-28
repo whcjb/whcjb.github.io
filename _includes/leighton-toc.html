@@ -1,0 +1,6 @@
+{%- comment -%} 雷登彼前目录的一章（参数 ch）。标题文字取原书章题、节题；中文页取中文 md 的节题，链到 zh/。 {%- endcomment -%}
+{%- assign lt_c = site.data.leighton_1peter_print.chapters[include.ch] -%}
+{%- assign lt_base = "/leighton/1peter/" -%}{%- if page.zh -%}{%- assign lt_base = "/leighton/1peter/zh/" -%}{%- endif -%}
+<li class="h"><a href="{{ site.baseurl }}{{ lt_base }}{{ include.ch }}/"><span>{% if page.zh %}{{ lt_c.head_zh }}{% else %}{{ lt_c.head }}{% endif %}</span></a></li>
+{% for u in lt_c.units %}<li><a href="{{ site.baseurl }}{{ lt_base }}{{ u.slug }}/"><span>{% if page.zh %}{{ u.label_zh }}{% else %}{{ u.label }}{% endif %}</span><span class="d"></span><span>{{ u.p }}</span></a></li>
+{% endfor %}

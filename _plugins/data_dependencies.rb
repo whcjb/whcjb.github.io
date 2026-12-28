@@ -48,3 +48,15 @@ module DataDependencies
 end
 
 Jekyll::Hooks.register(:site, :post_read) { |site| DataDependencies.apply(site) }
+
+# 构建途中又存盘的文件：Jekyll 在渲染时才记修改时间，而内容是开头就读进来的——旧内容配上新时间，
+# 下次构建就当它没改，页面一直停在旧版。凡修改时间晚于本次构建开始的，记成 0，下次必重出。
+module MidBuildEdits
+  def add(path)
+    super.tap do
+      entry = metadata[path]
+      entry["mtime"] = Time.at(0) if entry && File.exist?(path) && File.mtime(path) > site.time
+    end
+  end
+end
+Jekyll::Regenerator.prepend(MidBuildEdits)

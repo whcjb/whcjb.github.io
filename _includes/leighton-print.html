@@ -1,0 +1,151 @@
+{%- comment -%}
+  雷登《彼得前书》中英页照 1693/94 印本版式（2026-12-28）。leighton-chapter / leighton-book 外层加 .lt-print（中文页另有 .lt-zh）。
+  中文页：栏宽、横线、首字行数、旁注与页码位置同英文页一张表；汉字正体朱雀仿宋、斜体处楷体（GH Han），每行 24 字，行高 1.45，段首缩两字，首字是大号正体字（原书无木刻，不加框）。
+  md 不动——英文 md 是 translate_leighton.py 的底本。逐节参数在 _data/leighton_1peter_print.json（scripts/leighton/leighton_print_data.py 生成）。
+
+  已读影像（leighton_raw/1peter/witness/img，叶 = 页+14 / 页+12，别再读）：全部 77 处节首；卷一叶 9 11 12 15 16 231 501，
+  卷二叶 6 7 9 10 12 13 14 269 419；旁注页卷一 108 109、卷二 33 175 449 456。
+  量得（hOCR 全书抽样）：每行 50.5（卷一）/ 52.9（卷二）字符；行距 = 列宽 .0495 / .0479；段首缩 .05 列宽；段间不空、两端对齐。
+    · 全书没有木刻花饰与木刻首字：章首是双横线，首字是大号正体铅字（一般 2 行，章首 3 行），后面接大写字母。
+    · 经文：斜体，比正文大 1.22 倍（1:2、1:3–4、1:17、1:25 与正文同号），悬挂缩进 1em，节号正体；2:24 例外（首行缩进、不悬挂）。
+    · 节题居中正体 1.2 倍；上方一道通栏线（起在页顶的节多半没有，照影像逐处定）。
+    · 序言斜体 1.15 倍；旁注 .68 倍，在版心外侧（双数页左、单数页右）。页码「( 2 )」居中于页顶。
+  没做：书帖号、接页词、长 ſ（录入时已归一）；网页不按原书断页，页中换页处把页码放在外侧边栏。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+Double+Pica:ital@0;1&family=GFS+Didot&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.lt-print { --p-ink: #1b1a17; --p-col: 20em; --p-lh: 1;
+  --p-fs: clamp(14px, calc((100vw - 34px) / 20), 24px);
+  --p-body: "IM Fell DW Pica", "GFS Didot", "Times New Roman", serif; --p-disp: "IM Fell Double Pica", "IM Fell DW Pica", serif; }
+.lt-print.ltp-v2 { --p-col: 20.9em; --p-lh: 1.01; --p-fs: clamp(14px, calc((100vw - 34px) / 20.9), 23px); }
+.lt-print .lt-title, .lt-print .lt-subtitle { display: none; }
+.leighton-wrap.lt-print .lt-content { font-family: var(--p-body); font-size: var(--p-fs); line-height: var(--p-lh); color: var(--p-ink);
+  max-width: var(--p-col); margin-left: auto; margin-right: auto; font-variant-numeric: oldstyle-nums; }
+.leighton-wrap.lt-print .lt-content p { margin: 0; text-indent: 1em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.lt-print .lt-content a { color: inherit; }
+
+/* 页顶：页码 + 横线 */
+.lt-print .ltp-folio { text-align: center; font-family: var(--p-disp); font-size: 1.15em; line-height: 1; margin: 0 0 .8em; word-spacing: .15em; }
+.lt-print .ltp-rule { border: 0; border-top: 1.5px solid var(--p-ink); margin: 0 0 .75em; height: 0; }
+.lt-print .ltp-rule2 { border-top-width: 2px; margin-bottom: .95em; }
+.lt-print .ltp-rule2 + .ltp-rule2 { margin: 0 0 3.2em; }
+.leighton-wrap.lt-print .lt-content h2 { font-family: var(--p-disp); font-size: 1.25em; line-height: 1.15; color: inherit; margin: 0 0 .1em; letter-spacing: 0; }
+.leighton-wrap.lt-print .lt-content h2.ltp-big { font-size: 1.75em; margin-bottom: 1.1em; }
+.leighton-wrap.lt-print .lt-content h2.ltp-one { font-size: 1.55em; margin-bottom: .55em; }
+
+/* 节题与经文 */
+.leighton-wrap.lt-print .lt-text { background: none; border: 0; padding: 0; margin: 0 0 1.1em; color: inherit; font-style: italic; }
+.leighton-wrap.lt-print .lt-content .lt-text .lt-vlabel { font-family: var(--p-disp); font-size: 1.2em; line-height: 1.1; font-style: normal;
+  color: inherit; text-align: center; text-indent: 0; letter-spacing: 0; margin: 0 0 .75em; }
+.leighton-wrap.lt-print .lt-content .lt-text.ltp-tight .lt-vlabel { margin-bottom: .15em; }
+.leighton-wrap.lt-print .lt-content .lt-text .lt-vlabel em { font-style: italic; }
+.leighton-wrap.lt-print .lt-content .lt-text .lt-v { font-family: var(--p-disp); font-size: 1.22em; line-height: 1.03; margin: 0;
+  padding-left: 1em; text-indent: -1em; text-align: justify; }
+.leighton-wrap.lt-print .lt-content .lt-text.ltp-small .lt-v { font-family: var(--p-body); font-size: 1em; line-height: var(--p-lh); }
+.leighton-wrap.lt-print .lt-content .lt-text.ltp-flush .lt-v { padding-left: 0; text-indent: 1em; }
+.leighton-wrap.lt-print .lt-content .lt-text.ltp-gap .lt-v + .lt-v { margin-top: .85em; }
+.lt-print .lt-text .lt-v em, .lt-print .ltp-n { font-style: normal; }
+.lt-print .ltp-n { margin-right: .25em; }
+
+/* 首字：大号正体铅字 */
+.leighton-wrap.lt-print .lt-content p.ltp-first { text-indent: 0; }
+.lt-print .ltp-dc { float: left; font-family: var(--p-disp); font-style: normal; -webkit-text-stroke: .012em currentColor;
+  height: calc(var(--ind) * var(--p-lh) * 1em - .4em); margin-right: .08em; }
+.lt-print .ltp-dc b { display: block; font-weight: 400; font-size: calc(var(--dc) * var(--p-lh) * 1.33em); line-height: .72; margin-top: .035em; }
+.lt-print .ltp-apos { float: left; margin-right: -.1em; }
+
+/* 旁注与页码：外侧边栏 */
+.leighton-wrap.lt-print .lt-margin { display: block; float: right; clear: right; width: 5.2em; margin: .1em -5.6em .3em 0; padding: 0; border: 0;
+  font-size: .68em; line-height: 1.06; color: inherit; text-align: left; text-indent: 0; font-style: normal; -webkit-hyphens: auto; hyphens: auto; overflow-wrap: anywhere; }
+.leighton-wrap.lt-print .lt-margin.ltp-l { float: left; clear: left; margin: .1em 0 .3em -5.6em; }
+.lt-print .lt-pb { float: right; clear: right; width: 0; }
+.lt-print .lt-pb::before { content: "( " attr(data-p) " )"; display: block; width: 4em; font-family: var(--p-disp); font-size: .68em; line-height: 1.5;
+  color: #8a857b; text-indent: 0; font-style: normal; vertical-align: baseline; margin: 0 0 0 .45em; white-space: nowrap; }
+.lt-print .lt-pb.ltp-l { float: left; clear: left; }
+.lt-print .lt-pb.ltp-l::before { margin-left: -4.45em; text-align: right; }
+.lt-print .lt-pb.ltp-hide { display: none; }
+@media (max-width: 767px) {
+  .leighton-wrap.lt-print .lt-content { font-size: var(--p-fs); line-height: var(--p-lh); }
+  .leighton-wrap.lt-print .lt-margin { margin: .1em 0 .2em .7em; }
+  .leighton-wrap.lt-print .lt-margin.ltp-l { margin: .1em .7em .2em 0; }
+  .lt-print .lt-pb, .lt-print .lt-pb.ltp-l { float: none; }
+  .lt-print .lt-pb::before, .lt-print .lt-pb.ltp-l::before { display: inline; margin: 0 .2em; }
+}
+
+/* 序言 */
+.leighton-wrap.lt-print .ltp-reader > p { font-family: var(--p-disp); font-size: 1.15em; line-height: 1.08; font-style: italic; }
+.leighton-wrap.lt-print.ltp-v2 .ltp-reader > p { font-size: 1.12em; line-height: 1.15; }
+.lt-print .ltp-reader > p em { font-style: normal; }
+.leighton-wrap.lt-print .ltp-reader > h2 { font-size: 1.95em; margin: 0 0 1em; }
+.lt-print .ltp-reader > h2 .ltp-to { display: block; font-size: .5em; letter-spacing: .28em; margin-bottom: .7em; }
+.leighton-wrap.lt-print .ltp-reader .ltp-rule2 + .ltp-rule2 { margin-bottom: 1.5em; }
+.leighton-wrap.lt-print .lt-content p.lt-closer { color: inherit; text-indent: 0; margin-top: .6em; }
+/* 勘误 */
+.leighton-wrap.lt-print .ltp-err > p { font-size: .74em; line-height: 1.1; text-indent: 0; }
+.lt-print .ltp-err2 > p { font-style: italic; }
+.lt-print .ltp-err2 > p em { font-style: normal; }
+.leighton-wrap.lt-print .ltp-err1 > h2 { font-size: .85em; font-style: italic; font-family: var(--p-body); margin: 0; }
+.leighton-wrap.lt-print .ltp-err2 > h2 { font-size: 1.75em; letter-spacing: .5em; margin: .9em 0 .8em; }
+
+/* 书名页 */
+.lt-print .ltp-tp { max-width: 560px; margin: 0 auto 34px; }
+.lt-print .ltp-tpsvg { display: block; width: 100%; height: auto; margin: 0 auto 26px; fill: #1b1a17; font-family: "IM Fell Double Pica", "IM Fell DW Pica", serif; }
+.lt-print .ltp-tpsvg rect, .lt-print .ltp-tpsvg path { fill: none; stroke: #1b1a17; }
+.lt-print .ltp-tpsvg .i { font-style: italic; }
+
+/* 首页两卷标签 */
+.lt-print .ltp-tabs { display: flex; max-width: 560px; margin: 0 auto 26px; border-bottom: 1px solid #1b1a17; }
+.lt-print .ltp-tabs[hidden], .lt-print .ltp-vol[hidden] { display: none; }
+.lt-print .ltp-tabs button { flex: 1 1 0; min-width: 0; appearance: none; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px;
+  padding: 6px 4px 7px; color: #7d786e; font-family: "IM Fell DW Pica", serif; cursor: pointer; }
+.lt-print .ltp-tabs b { display: block; font-weight: 400; font-size: 21px; line-height: 1.2; }
+.lt-print .ltp-tabs small { display: block; font-size: 14px; line-height: 1.3; }
+.lt-print .ltp-tabs button:hover, .lt-print .ltp-tabs button[aria-selected="true"] { color: #1b1a17; }
+.lt-print .ltp-tabs button[aria-selected="true"] { border-bottom-color: #1b1a17; }
+.lt-print .ltp-tabs button:focus-visible { outline: 2px solid #2d2d99; outline-offset: -2px; }
+
+/* 目录：标题用原书节题，末尾是原书页码（原书本身没有目录） */
+.lt-print .ltp-toc { list-style: none; margin: 0 auto 2.4em; padding: 0; max-width: 21em; font-family: "IM Fell DW Pica", serif; font-size: 21px; line-height: 1.36; color: #1b1a17; }
+.lt-print .ltp-toc li { margin: 0; }
+.lt-print .ltp-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.lt-print .ltp-toc a:hover { color: #2d2d99; }
+.lt-print .ltp-toc .d { flex: 1; min-width: 1.5em; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); }
+.lt-print .ltp-toc .h a { justify-content: center; font-family: "IM Fell Double Pica", serif; font-size: 1.25em; margin: .9em 0 .3em; }
+.lt-print .ltp-toc .c a { justify-content: center; font-style: italic; }
+@media (max-width: 767px) { .lt-print .ltp-toc { font-size: 18px; } }
+.lt-print .lt-note, .lt-print .lt-note-zh { font-family: "IM Fell DW Pica", "Songti SC", STSong, serif; }
+{% if page.zh %}
+/* 中文页 */
+.lt-print.lt-zh, .lt-print.lt-zh.ltp-v2 { --p-col: 24em; --p-lh: 1.45; --p-fs: clamp(16px, calc((100vw - 34px) / 22), 20.5px); font-synthesis-style: none;
+  --p-body: "IM Fell DW Pica", "GH Han", "LXGW Neo ZhiSong", "GFS Didot", "Songti SC", STSong, serif;
+  --p-disp: "IM Fell Double Pica", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; }
+.leighton-wrap.lt-print.lt-zh .lt-content p { text-indent: 2em; }
+.leighton-wrap.lt-print.lt-zh .lt-text { font-family: inherit; margin-bottom: 1.3em; }
+.leighton-wrap.lt-print.lt-zh .lt-content .lt-text .lt-v { font-size: 1.15em; line-height: 1.42; padding-left: 1.2em; text-indent: -1.2em; }
+.leighton-wrap.lt-print.lt-zh .lt-content .lt-text.ltp-small .lt-v { font-size: 1em; line-height: var(--p-lh); }
+.leighton-wrap.lt-print.lt-zh .lt-content .lt-text.ltp-flush .lt-v { padding-left: 0; text-indent: 2em; }
+.leighton-wrap.lt-print.lt-zh .lt-content .lt-text .lt-vlabel { line-height: 1.3; }
+.leighton-wrap.lt-print.lt-zh .lt-content h2 { line-height: 1.35; }
+.leighton-wrap.lt-print.lt-zh .lt-content p.ltp-first { text-indent: 0; }
+.lt-print.lt-zh .ltp-dc { height: calc(var(--ind) * var(--p-lh) * 1em - .3em); margin-right: .16em; -webkit-text-stroke: 0; }
+.lt-print.lt-zh .ltp-dc b { font-size: calc((var(--dc) * var(--p-lh) - .42) * 1em); line-height: 1; margin-top: .06em; }
+.lt-print.lt-zh .ltp-apos { font-size: 1.4em; line-height: 1; margin: .1em -.2em 0 -.5em; }
+.leighton-wrap.lt-print.lt-zh .lt-margin { width: 5.6em; font-size: .72em; line-height: 1.3; margin-right: -6.1em; }
+.leighton-wrap.lt-print.lt-zh .lt-margin.ltp-l { margin-right: 0; margin-left: -6.1em; }
+.leighton-wrap.lt-print.lt-zh .lt-orig { font-family: inherit; font-size: .78em; color: inherit; white-space: normal; }
+.leighton-wrap.lt-print.lt-zh .ltp-reader > p { font-size: 1.08em; line-height: 1.45; }
+.leighton-wrap.lt-print.lt-zh .ltp-err > p { font-size: .82em; line-height: 1.45; }
+.leighton-wrap.lt-print.lt-zh .ltp-err2 > h2 { letter-spacing: .4em; text-indent: .4em; }
+.lt-print.lt-zh .ltp-tpsvg { font-family: "IM Fell Double Pica", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; }
+.lt-print.lt-zh .ltp-tpsvg .m { text-anchor: middle; }
+.lt-print.lt-zh .ltp-toc, .lt-print.lt-zh .ltp-tabs button { font-family: "IM Fell DW Pica", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; }
+.lt-print.lt-zh .ltp-toc { font-size: 19px; line-height: 1.55; }
+.lt-print.lt-zh .ltp-toc .h a { font-family: "IM Fell Double Pica", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; }
+@media (max-width: 767px) {
+  .leighton-wrap.lt-print.lt-zh .lt-margin { margin: .1em 0 .2em .7em; }
+  .leighton-wrap.lt-print.lt-zh .lt-margin.ltp-l { margin: .1em .7em .2em 0; }
+}
+{% endif %}
+</style>

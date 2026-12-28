@@ -6,21 +6,63 @@ layout: default
   目录按原书：卷一（书名页 / 致敬虔的读者 / 第 1–2 章 / 勘误）→ 卷二（书名页 / 致基督徒读者 / 第 3–5 章 / 勘误）。
 {%- endcomment -%}
 
-<div class="container leighton-book" style="padding-top: 70px;">
+<div class="container leighton-book lt-print{% if page.zh %} lt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="lt-booklang">
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="lt-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="lt-hero-author">{{ page.author }}</p>
-        <p class="lt-hero-meta">{{ page.edition }}</p>
+      {%- comment -%} 中英首页同一副排法：两卷标签，书名页照影像排，目录用原书章题、节题作标题（原书没有目录页）；文本说明只放英文首页 {%- endcomment -%}
+      {%- assign lt_b = "/leighton/1peter/" -%}{%- if page.zh -%}{%- assign lt_b = "/leighton/1peter/zh/" -%}{%- endif -%}
+      <div class="ltp-tabs" role="tablist" aria-label="Volumes" hidden>
+        <button type="button" role="tab" id="ltp-tab-1" aria-controls="ltp-vol-1">{% if page.zh %}<b>卷一</b><small>第 1–2 章 · 约克，1693</small>{% else %}<b>Vol. I.</b><small>Chapters 1–2 · York, 1693</small>{% endif %}</button>
+        <button type="button" role="tab" id="ltp-tab-2" aria-controls="ltp-vol-2">{% if page.zh %}<b>卷二</b><small>第 3–5 章 · 伦敦，1694</small>{% else %}<b>Vol. II.</b><small>Chapters 3–5 · London, 1694</small>{% endif %}</button>
       </div>
-
-      {{ content }}
+      <section class="ltp-vol" id="ltp-vol-1" role="tabpanel" aria-labelledby="ltp-tab-1">
+      <div class="ltp-tp"><a href="{{ site.baseurl }}{{ lt_b }}title1/" aria-label="{% if page.zh %}书名页，卷一"{% else %}Title Page, Vol. I"{% endif %}>{% include leighton-titlepage.html vol=1 %}</a></div>
+      <ul class="ltp-toc">
+        <li class="c"><a href="{{ site.baseurl }}{{ lt_b }}reader1/">{% if page.zh %}致敬虔的读者{% else %}To the Pious Reader.{% endif %}</a></li>
+        {% include leighton-toc.html ch="1" %}
+        {% include leighton-toc.html ch="2" %}
+        <li class="c"><a href="{{ site.baseurl }}{{ lt_b }}errata1/">{% if page.zh %}勘误表{% else %}Errata.{% endif %}</a></li>
+      </ul>
+      </section>
+      <section class="ltp-vol" id="ltp-vol-2" role="tabpanel" aria-labelledby="ltp-tab-2">
+      <div class="ltp-tp"><a href="{{ site.baseurl }}{{ lt_b }}title2/" aria-label="{% if page.zh %}书名页，卷二"{% else %}Title Page, Vol. II"{% endif %}>{% include leighton-titlepage.html vol=2 noimp=true %}</a></div>
+      <ul class="ltp-toc">
+        <li class="c"><a href="{{ site.baseurl }}{{ lt_b }}reader2/">{% if page.zh %}致基督徒读者{% else %}To the Christian Reader.{% endif %}</a></li>
+        <li class="c"><a href="{{ site.baseurl }}{{ lt_b }}errata2/">{% if page.zh %}勘误表{% else %}Errata.{% endif %}</a></li>
+        {% include leighton-toc.html ch="3" %}
+        {% include leighton-toc.html ch="4" %}
+        {% include leighton-toc.html ch="5" %}
+      </ul>
+      </section>
+      <script>
+      // 两卷标签：地址带 #vol2 时开卷二（卷二各页的返回链接带着它）；没有 JS 时两卷照样上下排出
+      (function () {
+        var bar = document.querySelector('.ltp-tabs'), tabs = bar.querySelectorAll('button'), vols = document.querySelectorAll('.ltp-vol');
+        function show(i, push) {
+          for (var k = 0; k < 2; k++) {
+            vols[k].hidden = k !== i;
+            tabs[k].setAttribute('aria-selected', k === i ? 'true' : 'false');
+            tabs[k].tabIndex = k === i ? 0 : -1;
+          }
+          if (push) history.replaceState(null, '', '#vol' + (i + 1));
+        }
+        function byHash() { show(location.hash === '#vol2' ? 1 : 0); }
+        tabs.forEach(function (t, i) {
+          t.addEventListener('click', function () { show(i, true); });
+          t.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(1 - i, true); tabs[1 - i].focus(); }
+          });
+        });
+        window.addEventListener('hashchange', byHash);
+        bar.hidden = false; byHash();
+      })();
+      </script>
+      {% unless page.zh %}<div class="lt-note">{{ content | split: '<div class="lt-note">' | last }}{% endunless %}
 
     </div>
   </div>
@@ -77,3 +119,4 @@ layout: default
 .leighton-book .lt-conjtab .lt-grade { white-space: nowrap; color: #6f6f85; }
 @media (max-width: 767px) { .leighton-book .lt-conjtab { display: block; overflow-x: auto; } }
 </style>
+{% include leighton-print.html %}

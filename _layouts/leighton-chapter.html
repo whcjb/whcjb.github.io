@@ -21,12 +21,16 @@ layout: default
 {%- if page.zh -%}{%- assign lt_nav = site.data.leighton_1peter_zh[lt_ch] -%}
 {%- else -%}{%- assign lt_nav = site.data.leighton_1peter[lt_ch] -%}{%- endif -%}
 
-<div class="container leighton-wrap{% if page.zh %} lt-zh{% endif %}" style="padding-top: 70px;">
+{%- comment -%} 中英页都照 1693/94 印本版式：见 _includes/leighton-print.html {%- endcomment -%}
+{%- assign lt_slug = page.url | split: "/" | last -%}
+{%- assign lt_u = site.data.leighton_1peter_print.units[lt_slug] -%}
+{%- assign lt_v2 = false -%}{%- if page.chapter and page.chapter > 2 -%}{%- assign lt_v2 = true -%}{%- endif -%}{%- if lt_slug == "reader2" or lt_slug == "errata2" -%}{%- assign lt_v2 = true -%}{%- endif -%}
+<div class="container leighton-wrap lt-print{% if lt_v2 %} ltp-v2{% endif %}{% if page.zh %} lt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
       <div class="lt-chrome">
-        <a href="{{ site.baseurl }}/leighton/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
+        <a href="{{ site.baseurl }}/leighton/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}{% if lt_v2 or lt_slug == "title2" %}#vol2{% endif %}">&larr; {{ page.book_name }}</a>
         {% if page.zh %}{%- comment -%} 中文章节页不放英文入口：英文版只从书卷首页进（用户 2026-11-11 定，历代解经全部书卷通行）。{%- endcomment -%}
         {% else %}{% if page.zh_url %}<a class="lt-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
@@ -51,7 +55,10 @@ layout: default
       {% include compare-commentary-head.html self=cc_self content_class="lt-content" self_label="雷登" %}
       {% endif %}
       <div class="lt-content">
-        {{ content }}
+        {% if lt_slug == "title1" %}<div class="ltp-tp">{% include leighton-titlepage.html vol=1 %}</div>
+        {% elsif lt_slug == "title2" %}<div class="ltp-tp">{% include leighton-titlepage.html vol=2 %}</div>
+        {% elsif lt_slug.size == 1 %}<ul class="ltp-toc">{% include leighton-toc.html ch=lt_slug %}</ul>
+        {% else %}{{ content }}{% endif %}
       </div>
       {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
 
@@ -70,6 +77,7 @@ layout: default
   </div>
 </div>
 
+{% include leighton-print-js.html %}
 <script>
 // 章顶导航：本页自己的节号胶囊改成页内锚点（不重新加载），并标出本页范围。
 // 点被讲解的经文段（.lt-text）→ 展开胶囊、高亮该节、滚回导航条。
@@ -305,3 +313,4 @@ function closeLeightonVerseNav() {
   .leighton-wrap .lt-tp .s4, .leighton-wrap .lt-tp .s5 { font-size: 12.5px; }
 }
 </style>
+{% include leighton-print.html %}

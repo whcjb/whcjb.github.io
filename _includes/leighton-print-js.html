@@ -1,0 +1,107 @@
+<script>
+(function () {
+  var root = document.querySelector('.lt-print .lt-content');
+  if (!root) return;
+  var U = {{ lt_u | jsonify }}, SLUG = '{{ lt_slug }}', ZH = {% if page.zh %}true{% else %}false{% endif %};
+  function mk(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  // 智能引号把词首省字号排成了开引号：原书是 ’tis
+  (function () {
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), t;
+    while ((t = w.nextNode())) if (t.textContent.indexOf('‘') >= 0) t.textContent = t.textContent.replace(/‘(?=[Tt](?:is|was|were|will|would)\b|TIs\b)/g, '’');
+  })();
+
+  // 首字：取段首字母（'TIs 的撇号留在前面），原在斜体里也改正体
+  function dropcap(p, dc, ind) {
+    if (!p) return;
+    var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t;
+    while ((t = w.nextNode())) {
+      if (t.parentNode.closest('.lt-pb, .lt-margin')) continue;
+      if (t.textContent.trim()) break;
+    }
+    var m = t && (ZH ? /^\s*([“「『（]?)([\u4e00-\u9fff])/ : /^\s*(['’‘]?)([A-Za-z])/).exec(t.textContent);
+    if (!m) return;
+    t.textContent = t.textContent.slice(m[0].length);
+    var s = mk('span', 'ltp-dc', '<b>' + m[2] + '</b>');
+    s.style.setProperty('--dc', dc); s.style.setProperty('--ind', ZH ? dc : ind);
+    p.classList.add('ltp-first');
+    p.insertBefore(s, p.firstChild);
+    if (m[1]) p.insertBefore(mk('span', 'ltp-apos', ZH ? m[1] : '’'), s);
+  }
+
+  if (/^reader/.test(SLUG)) {
+    root.classList.add('ltp-reader');
+    var h = root.querySelector('h2');
+    if (SLUG === 'reader2') h.innerHTML = ZH ? '<span class="ltp-to">致</span>基督徒读者' : '<span class="ltp-to">TO THE</span>Christian Reader.';
+    else { root.insertBefore(mk('hr', 'ltp-rule ltp-rule2'), root.firstChild); root.insertBefore(mk('hr', 'ltp-rule ltp-rule2'), root.firstChild); }
+    dropcap(root.querySelector('h2 ~ p'), 2, SLUG === 'reader1' ? 3 : 2);
+  } else if (/^errata/.test(SLUG)) {
+    root.classList.add('ltp-err', SLUG === 'errata1' ? 'ltp-err1' : 'ltp-err2');
+    if (SLUG === 'errata2') { root.insertBefore(mk('hr', 'ltp-rule'), root.firstChild); dropcap(root.querySelector('h2 ~ p'), 2, 2); 
+      root.querySelectorAll('p').forEach(function (p) {     // 数字正体
+        Array.prototype.slice.call(p.childNodes).forEach(function (t) {
+          if (t.nodeType !== 3 || !/\d/.test(t.textContent)) return;
+          var x = mk('span', '', ''); x.innerHTML = t.textContent.replace(/&/g, '&amp;').replace(/\d+/g, '<em>$&</em>'); t.replaceWith(x);
+        });
+      });
+    }
+  }
+
+  if (U) {
+    var box = root.querySelector('.lt-text'), h2 = root.querySelector('h2'), lab = box.querySelector('.lt-vlabel');
+    // 页顶页码；节首自带的页码锚点不再重复显示
+    root.querySelectorAll('h2 .lt-pb, .lt-vlabel .lt-pb').forEach(function (x) { x.classList.add('ltp-hide'); });
+    var top = h2 || box, f = mk('div', 'ltp-folio', '( ' + U.pp + ' )');
+    if (U.pp !== U.p) f.title = ZH ? '原书误印，应作 ' + U.p : 'So printed; properly ' + U.p + '.';
+    top.parentNode.insertBefore(f, top);
+    for (var i = 0; i < U.rule; i++) top.parentNode.insertBefore(mk('hr', 'ltp-rule' + (U.rule === 2 ? ' ltp-rule2' : '')), top);
+    // 章题：第二卷章题与「Ver. 1.」同一行
+    if (h2 && SLUG === '2-1') h2.classList.add('ltp-big');
+    if (h2 && /^[345]/.test(SLUG)) {
+      var pb = h2.querySelector('.lt-pb');
+      h2.innerHTML = h2.textContent.trim().replace(/Peter|彼得/, '<em>$&</em>') + (ZH ? '　' : ' ') + lab.textContent.trim();
+      if (pb) h2.insertBefore(pb, h2.firstChild);
+      h2.classList.add('ltp-one'); lab.style.display = 'none';
+    }
+    ['small', 'gap', 'tight', 'flush'].forEach(function (k) { if (U[k]) box.classList.add('ltp-' + k); });
+
+    // 经文一节一段
+    var p = box.querySelector('.lt-v'), txt = p.textContent, cuts = [], m;
+    var re = ZH ? /(?:第\s*)?\b\d{1,2}(?:\s*节|\.)?\s+(?=[\u4e00-\u9fff])/g : /(?:(?:Verses?[.,]?|Ver\.)\s*)?\b\d{1,2}\.?\s+(?=[A-Z])/g;
+    while ((m = re.exec(txt))) if (txt.slice(0, m.index).trim()) cuts.push(m.index);
+    var sp = ZH ? U.split_zh : U.split;
+    if (sp && txt.indexOf(sp) > 0) cuts.push(txt.indexOf(sp));
+    function at(off) {
+      var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t, n = 0;
+      while ((t = w.nextNode())) { if (n + t.length > off) return [t, off - n]; n += t.length; }
+    }
+    cuts.sort(function (a, b) { return b - a; }).forEach(function (c) {
+      var a = at(c), r = document.createRange(), q = mk('p', 'lt-v');
+      r.setStart(a[0], a[1]); r.setEndAfter(p.lastChild); q.appendChild(r.extractContents()); p.after(q);
+    });
+    // 节号正体
+    box.querySelectorAll('.lt-v').forEach(function (q) {
+      if (ZH) {
+        var z = /^\s*(?:第\s*)?\d{1,2}(?:\s*节|\.)?\s+/.exec(q.textContent); if (!z) return;
+        p = q; var e = at(z[0].length), g = document.createRange(), n = mk('span', 'ltp-n');
+        g.setStart(q, 0); g.setEnd(e[0], e[1]); n.appendChild(g.extractContents()); n.textContent = n.textContent.trim();
+        q.insertBefore(n, q.firstChild); return;
+      }
+      var t = q.firstChild; while (t && t.nodeType !== 3) t = t.firstChild;
+      if (!t || t.parentNode !== q) return;
+      var k = /^\s*(\d{1,2}\.?)\s+/.exec(t.textContent);
+      if (k) { t.textContent = t.textContent.slice(k[0].length); q.insertBefore(mk('span', 'ltp-n', k[1]), t); }
+    });
+    var first = box.nextElementSibling;
+    while (first && first.tagName !== 'P') first = first.nextElementSibling;
+    dropcap(first, U.dc, U.ind);
+  }
+
+  // 旁注、页码放外侧：双数页左、单数页右
+  var cur = U ? U.p : 1;
+  root.querySelectorAll('.lt-pb, .lt-margin').forEach(function (x) {
+    if (x.classList.contains('lt-pb')) cur = +x.dataset.p || cur;
+    x.classList.toggle('ltp-l', cur % 2 === 0);
+  });
+})();
+</script>
