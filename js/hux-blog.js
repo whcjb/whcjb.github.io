@@ -106,3 +106,16 @@ jQuery(document).ready(function($) {
   }
   document.addEventListener('visibilitychange', go); go();
 })();
+
+/* 章首彩灯（用户 2026-12-28）：历代解经的章页（/作者/书卷/章/，含 *-lock 加密页）加载 js/lanterns.js。
+   书卷目录、经文索引、commentaries/ 选择页、日期开头的文章不挂。与上一段一样，两份脚本里各有一份。 */
+(function () {
+  var me = document.currentScript, base = me ? me.src.replace(/\/js\/hux-blog(\.min)?\.js.*$/, '') : '';
+  var seg = location.pathname.replace(/index\.html$/, '').split('/').filter(Boolean);
+  if (/^(zh|en)$/.test(seg[seg.length - 1])) seg.pop();
+  var essay = seg[0] === 'vos' && seg.length === 2;       // 魏司坚诗篇末世论：单篇，没有章
+  if (!essay && (seg.length < 3 || seg[0] === 'commentaries' || /^\d/.test(seg[0]) || seg.indexOf('verse-index') > 0)) return;
+  var s = document.createElement('script');
+  s.src = base + '/js/lanterns.js'; s.setAttribute('data-base', base);
+  document.body.appendChild(s);
+})();
