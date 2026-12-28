@@ -3,7 +3,7 @@
 2026-12-28 = 以西结书 13 章（用户定），此后按圣经次序每天一章，启示录后接创世记（1189 天一轮），按读者本机日期算。
 下面的表一行一卷：目录名|卷名|各章取第几节。读不到就整块不显示。
 版式：一本合上的圣经——书口按 66 卷章数排开（创世记在右），丝带书签从今天那一章的位置垂下，经文在丝带旁竖排、一句一行。
-「本章注释」列出全站已有该章注释的各家，取 assets/chapter-commentaries.json（build_home_data.py 生成，新书上站后重跑）。
+「本章注释」是一架书，每家一本，书脊用各家主题色（_c），点书脊进该章；列出全站已有该章注释的各家，取 assets/chapter-commentaries.json（build_home_data.py 生成，新书上站后重跑）。
 {%- endcomment -%}
 <section class="hv" id="hv" aria-label="每日经文" hidden>
   <div class="hv-k"><span>每日经文</span><span class="hv-p"></span></div>
@@ -12,7 +12,7 @@
     <div class="hv-rib"><span class="hv-r"></span></div>
     <blockquote class="hv-t"></blockquote>
   </div>
-  <div class="hv-c" hidden><span class="hv-n"></span></div>
+  <div class="hv-c" hidden><div class="hv-n"></div><ul class="hv-shelf"></ul></div>
 </section>
 <script type="text/plain" id="hv-tab">
 genesis|创世记|1 7 15 7 24 8 1 22 13 32 9 2 15 20 6 13 7 14 29 6 1 14 4 27 23 24 28 15 35 22 49 28 4 7 3 8 28 26 21 8 16 21 14 16 7 3 9 15 10 20
@@ -160,22 +160,29 @@ revelation|启示录|8 10 20 11 12 10 17 4 20 7 15 11 10 13 4 15 14 4 6 12 4 20
   x.send();
 
   // 本章注释：[名, 地址（@ 代章号）, 起章, 止章, 标记 0 中文 / 1 英文 / 2 凭访问码 / 3 英文且凭访问码]
+  var LOCK = '<svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M2.5 5V3.4a2.5 2.5 0 0 1 5 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="5" width="8" height="6.4" rx="1" fill="currentColor"/></svg>';
   var y = new XMLHttpRequest();
   y.open('GET', base + '/assets/chapter-commentaries.json');
   y.onload = function () {
     if (y.status !== 200) return;
-    var L; try { L = JSON.parse(y.responseText)[k.s]; } catch (e) { return; }
+    var L, C; try { L = JSON.parse(y.responseText); C = L._c; L = L[k.s]; } catch (e) { return; }
     L = L.filter(function (r) { return r[2] <= ch && ch <= r[3]; });
     if (!L.length) return;
-    var c = h.querySelector('.hv-c');
-    c.querySelector('.hv-n').textContent = '本章注释 · ' + L.length + ' 种';
-    c.querySelectorAll('a').forEach(function (a) { a.remove(); });
+    var c = h.querySelector('.hv-c'), u = h.querySelector('.hv-shelf'), lock = false;
+    u.textContent = '';
     L.forEach(function (r) {
-      var a = document.createElement('a'), g = ['', '英文', '凭访问码', '英文 · 凭访问码'][r[4]];
-      a.href = base + r[1].replace('@', ch); a.textContent = r[0];
-      if (g) { var i = document.createElement('i'); i.textContent = g; a.appendChild(i); }
-      c.appendChild(a);
+      var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), f = document.createElement('span');
+      var en = r[4] % 2, lk = r[4] > 1, sum = 0; lock = lock || lk;
+      for (var i = 0; i < r[0].length; i++) sum += r[0].charCodeAt(i);
+      a.href = base + r[1].replace('@', ch); a.style.backgroundColor = C[r[0]];
+      a.style.height = 134 + sum % 4 * 6 + 'px'; a.style.width = 42 + sum % 3 * 4 + 'px';      // 高矮厚薄随人名定，每天不变
+      a.setAttribute('aria-label', r[0] + '对本章的注释' + (en ? '，英文' : '') + (lk ? '，凭访问码' : ''));
+      b.textContent = r[0]; if (r[0].length > 5) b.className = 'long';
+      f.textContent = en ? '英文' : '';
+      if (lk) f.insertAdjacentHTML('beforeend', LOCK);
+      a.appendChild(b); a.appendChild(f); li.appendChild(a); u.appendChild(li);
     });
+    c.querySelector('.hv-n').innerHTML = '<b>本章注释</b> ' + L.length + ' 种' + (lock ? '<span>' + LOCK + ' 凭访问码阅读</span>' : '');
     c.hidden = false;
   };
   y.send();

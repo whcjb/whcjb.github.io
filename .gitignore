@@ -236,6 +236,10 @@ scripts/
 !/search/
 !/search.json
 !/index.html
+# 顶部菜单的三页
+!/about.html
+!/tags.html
+!/creation-debate.md
 !/alexander/
 /alexander/*
 !/alexander/psalms/

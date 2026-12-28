@@ -57,6 +57,7 @@
 {%- endcomment -%}
 {%- comment -%}
   经卷对照轴 = compare_sources.yml（目录扫描的公开书）+ compare_local.yml（登记表里只在本地读的书，gitignore，线上不存在）。
+  带 lec 的源按讲次分页（约翰斯通）：别家按 chmap 对章，自己的英文版对同一讲。
   本地源不带 url_tpl，带 chmap（章号 → 页面地址），章页命名随意（ch05-07、isa-01-10…）。
 {%- endcomment -%}
 {%- assign cc_key = cc_ch | append: '' -%}
@@ -143,7 +144,7 @@
           {%- if cc_selfen %}
           <!-- 本注释的英文版：图标与措辞照原实现（左右对开的书页，不是两根竖条） -->
           <button type="button" class="cmp-opt" data-source="{{ cc_selfen.key }}"
-                  data-url="{{ site.baseurl }}{% if cc_selfen.chmap %}{{ cc_selfen.chmap[cc_key] }}{% else %}{{ cc_selfen.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
+                  data-url="{{ site.baseurl }}{% if cc_selfen.lec %}{{ page.url | replace: '/zh/', '/' }}{% elsif cc_selfen.chmap %}{{ cc_selfen.chmap[cc_key] }}{% else %}{{ cc_selfen.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
                   data-label="{{ cc_selfen.label }}" data-tg="英文版"
                   data-msg="本章暂无英文版注释。">
             <svg class="cmp-ic" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">

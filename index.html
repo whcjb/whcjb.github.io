@@ -155,12 +155,23 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 .hv-r { display: block; writing-mode: vertical-rl; width: 34px; line-height: 34px; font-size: 15px; letter-spacing: .1em; color: #fff3d6; white-space: nowrap; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
 .hv blockquote.hv-t { writing-mode: vertical-rl; margin: 0; padding: 0; border: 0; font-style: normal; color: #2b2420; text-align: start; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
 .hv-t span { display: block; }
-.hv-c { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin-top: 16px; font-size: 14px; }
+.hv-c { margin-top: 26px; }
 .hv-c[hidden] { display: none; }
-.hv-n { color: #857659; font-size: 13px; }
-.hv-c a { padding: 5px 0; color: #7d1420 !important; text-decoration: underline !important; text-decoration-color: #d9b25a !important; text-underline-offset: 5px; }
-.hv-c a:hover, .hv-c a:focus { text-decoration-color: #7d1420 !important; }
-.hv-c i { font-style: normal; font-size: 11px; color: #857659; margin-left: 5px; }
+.hv-n { display: flex; align-items: baseline; gap: 8px; margin-bottom: 14px; font-size: 13px; color: #857659; }
+.hv-n b { font-size: 15px; color: #7d1420; }
+.hv-n span { margin-left: auto; }
+.hv-n svg { vertical-align: -1px; }
+/* 书架：每行高 166px，架板画在背景里，书多换行时每行都有架板 */
+.hv .hv-shelf { display: flex; flex-wrap: wrap; gap: 0 5px; margin: 0; padding: 0 12px; list-style: none; background: repeating-linear-gradient(transparent 0 154px, #8a5a2b 154px, #a9713a 156px, #6d431c 162px, rgba(70, 40, 15, .16) 162px, transparent 166px); }
+.hv-shelf li { display: flex; align-items: flex-end; height: 154px; margin-bottom: 12px; }
+.hv-shelf a { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; box-sizing: border-box; padding: 17px 0 13px; border-radius: 3px 3px 0 0; color: #fff3d6 !important; text-decoration: none !important; transition: transform .2s ease-out;
+  background-image: linear-gradient(transparent 8px, #d9b25a 8px 10px, transparent 10px calc(100% - 9px), #d9b25a calc(100% - 9px) calc(100% - 7px), transparent calc(100% - 7px)), linear-gradient(90deg, rgba(0, 0, 0, .34), rgba(255, 255, 255, .17) 24%, rgba(255, 255, 255, 0) 55%, rgba(0, 0, 0, .3)); }
+.hv-shelf b { writing-mode: vertical-rl; font-size: 16px; font-weight: 600; line-height: 1.2; letter-spacing: .06em; white-space: nowrap; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
+.hv-shelf b.long { font-size: 13px; letter-spacing: 0; }
+.hv-shelf span { display: flex; align-items: center; gap: 2px; height: 13px; font-size: 10.5px; line-height: 13px; color: #f3d592; }
+.hv-shelf a:hover, .hv-shelf a:focus-visible { transform: translateY(-9px); }
+.hv-shelf a:focus-visible { outline: 2px solid #7d1420; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .hv-shelf a { transition: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .hv-rib { animation: hv-drop .9s cubic-bezier(.2, .7, .3, 1) both; }
   @keyframes hv-drop { from { transform: translateY(-100%); } }

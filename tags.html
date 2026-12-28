@@ -1,0 +1,86 @@
+---
+title: 關於我們
+layout: default
+description: 加尔文改革宗信仰
+header-img: "img/psalm-bg-forest.jpg"
+---
+
+<!-- Page Header -->
+<header class="intro-header" style="background-image: url('{{ site.baseurl }}/{% if page.header-img %}{{ page.header-img }}{% else %}{{ site.header-img }}{% endif %}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading" id="tag-heading">
+                    <h1>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</h1>
+                    <span class="subheading">{{ page.description }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Main Content -->
+<div class="container">
+	<div class="row">
+		<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <!-- 教会介绍：文字取自信仰告白页（线上没有博文，下面的标签列表为空） -->
+            <div class="au-intro">
+                <p>「深圳南山圣约归正教会」是主耶稣基督的教会，毫不妥协传讲遵行圣经，持守表明宗教改革的福音真理。</p>
+                <a class="au-link" href="{{ site.baseurl }}/about/"><b>信仰告白</b><span>教会、圣经、圣约、圣灵、归正：五大基本信念</span></a>
+                <a class="au-link" href="{{ site.baseurl }}/creation-debate/"><b>创世年代之争</b><span>年轻地球论与古老地球说：双方论证与改革宗传统的立场</span></a>
+                <p class="au-mail">联系我们：872676704@qq.com</p>
+            </div>
+            <style>
+            .au-intro { margin: 10px 0 40px; color: #333; font-size: 17px; line-height: 1.95; }
+            .au-link { display: block; padding: 16px 0; border-top: 1px solid #e3dccb; color: #333 !important; text-decoration: none !important; }
+            .au-link b { display: block; font-size: 18px; color: #2C4A6E; }
+            .au-link span { font-size: 14px; color: #6d665a; }
+            .au-link:hover b, .au-link:focus b { text-decoration: underline; }
+            .au-mail { border-top: 1px solid #e3dccb; padding-top: 16px; font-size: 15px; }
+            </style>
+
+            <!-- 标签云 -->
+			<div id='tag_cloud' class="tags">
+				{% for tag in site.tags %}
+				<a href="#{{ tag[0] }}" title="{{ tag[0] }}" rel="{{ tag[1].size }}">{{ tag[0] }}</a>
+				{% endfor %}
+			</div>
+
+            <!--<blockquote class="tag-comments">
+                标签命名规范：
+                    <li>行业观察、职位、公司优先使用中文</li>
+                    <li>外国产品、术语优先使用英文</li>
+            </blockquote>-->
+
+            <!-- 标签列表 -->
+			{% for tag in site.tags %}
+			<div class="one-tag-list">
+			  	<span class="fa fa-tag listing-seperator" id="{{ tag[0] }}">
+                    <span class="tag-text">{{ tag[0] }}</span>
+                </span>
+				{% for post in tag[1] %}
+				  <!-- <li class="listing-item">
+				  <time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%Y-%m-%d" }}</time>
+				  <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a>
+				  </li> -->
+				 <div class="post-preview">
+				    <a href="{{ post.url | prepend: site.baseurl }}">
+				        <h2 class="post-title">
+                            {{ post.title }}
+				        </h2>
+				        {% if post.subtitle %}
+				        <h3 class="post-subtitle">
+				            {{ post.subtitle }}
+				        </h3>
+				        {% endif %}
+				    </a>
+				    <!-- <p class="post-meta">{{ post.date | date:"%Y-%m-%d" }}</p> -->
+				</div>
+				<hr>
+				{% endfor %}
+			</div>
+			{% endfor %}
+
+		</div>
+	</div>
+</div>

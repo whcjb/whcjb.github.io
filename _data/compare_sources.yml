@@ -224,8 +224,8 @@ sources:
     - {key: calvin-en, author: calvin, lang: en, label: "加尔文注释（英文版）", label_en: "John Calvin", url_tpl: "/calvin/philippians-en/__CH__/", accent: "#800000", ch_from: 1, ch_to: 4}
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/philippians/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 4}
     - {key: mhenry-en, author: mhenry, lang: en, label: "马太亨利注释（英文版）", label_en: "Matthew Henry", url_tpl: "/mhenry/philippians-en/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 4}
-    - {key: johnstone-en, author: johnstone, lang: en, label: "约翰斯通讲疏（英文版）", label_en: "Robert Johnstone", url_tpl: "/johnstone/philippians/__CH__/", accent: "#106ab2", ch_from: 1, ch_to: 30}
-    - {key: johnstone, author: johnstone, lang: zh, label: "约翰斯通讲疏", url_tpl: "/johnstone/philippians/zh/__CH__/", accent: "#106ab2", ch_from: 1, ch_to: 30}
+    - {key: johnstone-en, author: johnstone, lang: en, label: "约翰斯通讲疏（英文版）", label_en: "Robert Johnstone", lec: true, chmap: {"1": "/johnstone/philippians/1/", "2": "/johnstone/philippians/11/", "3": "/johnstone/philippians/18/", "4": "/johnstone/philippians/25/"}, accent: "#106ab2"}
+    - {key: johnstone, author: johnstone, lang: zh, label: "约翰斯通讲疏", lec: true, chmap: {"1": "/johnstone/philippians/zh/1/", "2": "/johnstone/philippians/zh/11/", "3": "/johnstone/philippians/zh/18/", "4": "/johnstone/philippians/zh/25/"}, accent: "#106ab2"}
   proverbs:
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/proverbs/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 31}
     - {key: bridges, author: bridges, lang: zh, label: "毕列志注释", url_tpl: "/bridges/proverbs/__CH__/", accent: "#96613F", ch_from: 1, ch_to: 31}
@@ -336,39 +336,65 @@ pages:
   "/bridges/proverbs/8/": {b: proverbs, c: 8, s: bridges}
   "/bridges/proverbs/9/": {b: proverbs, c: 9, s: bridges}
   "/johnstone/philippians/1/": {b: philippians, c: 1, s: johnstone-en}
-  "/johnstone/philippians/2/": {b: philippians, c: 2, s: johnstone-en}
-  "/johnstone/philippians/3/": {b: philippians, c: 3, s: johnstone-en}
-  "/johnstone/philippians/4/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/10/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/11/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/12/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/13/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/14/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/15/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/16/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/17/": {b: philippians, c: 2, s: johnstone-en}
+  "/johnstone/philippians/18/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/19/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/2/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/20/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/21/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/22/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/23/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/24/": {b: philippians, c: 3, s: johnstone-en}
+  "/johnstone/philippians/25/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/26/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/27/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/28/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/29/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/3/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/30/": {b: philippians, c: 4, s: johnstone-en}
+  "/johnstone/philippians/4/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/5/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/6/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/7/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/8/": {b: philippians, c: 1, s: johnstone-en}
+  "/johnstone/philippians/9/": {b: philippians, c: 1, s: johnstone-en}
   "/johnstone/philippians/zh/1/": {b: philippians, c: 1, s: johnstone}
-  "/johnstone/philippians/zh/10/": {b: philippians, c: 10, s: johnstone}
-  "/johnstone/philippians/zh/11/": {b: philippians, c: 11, s: johnstone}
-  "/johnstone/philippians/zh/12/": {b: philippians, c: 12, s: johnstone}
-  "/johnstone/philippians/zh/13/": {b: philippians, c: 13, s: johnstone}
-  "/johnstone/philippians/zh/14/": {b: philippians, c: 14, s: johnstone}
-  "/johnstone/philippians/zh/15/": {b: philippians, c: 15, s: johnstone}
-  "/johnstone/philippians/zh/16/": {b: philippians, c: 16, s: johnstone}
-  "/johnstone/philippians/zh/17/": {b: philippians, c: 17, s: johnstone}
-  "/johnstone/philippians/zh/18/": {b: philippians, c: 18, s: johnstone}
-  "/johnstone/philippians/zh/19/": {b: philippians, c: 19, s: johnstone}
-  "/johnstone/philippians/zh/2/": {b: philippians, c: 2, s: johnstone}
-  "/johnstone/philippians/zh/20/": {b: philippians, c: 20, s: johnstone}
-  "/johnstone/philippians/zh/21/": {b: philippians, c: 21, s: johnstone}
-  "/johnstone/philippians/zh/22/": {b: philippians, c: 22, s: johnstone}
-  "/johnstone/philippians/zh/23/": {b: philippians, c: 23, s: johnstone}
-  "/johnstone/philippians/zh/24/": {b: philippians, c: 24, s: johnstone}
-  "/johnstone/philippians/zh/25/": {b: philippians, c: 25, s: johnstone}
-  "/johnstone/philippians/zh/26/": {b: philippians, c: 26, s: johnstone}
-  "/johnstone/philippians/zh/27/": {b: philippians, c: 27, s: johnstone}
-  "/johnstone/philippians/zh/28/": {b: philippians, c: 28, s: johnstone}
-  "/johnstone/philippians/zh/29/": {b: philippians, c: 29, s: johnstone}
-  "/johnstone/philippians/zh/3/": {b: philippians, c: 3, s: johnstone}
-  "/johnstone/philippians/zh/30/": {b: philippians, c: 30, s: johnstone}
-  "/johnstone/philippians/zh/4/": {b: philippians, c: 4, s: johnstone}
-  "/johnstone/philippians/zh/5/": {b: philippians, c: 5, s: johnstone}
-  "/johnstone/philippians/zh/6/": {b: philippians, c: 6, s: johnstone}
-  "/johnstone/philippians/zh/7/": {b: philippians, c: 7, s: johnstone}
-  "/johnstone/philippians/zh/8/": {b: philippians, c: 8, s: johnstone}
-  "/johnstone/philippians/zh/9/": {b: philippians, c: 9, s: johnstone}
+  "/johnstone/philippians/zh/10/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/11/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/12/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/13/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/14/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/15/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/16/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/17/": {b: philippians, c: 2, s: johnstone}
+  "/johnstone/philippians/zh/18/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/19/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/2/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/20/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/21/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/22/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/23/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/24/": {b: philippians, c: 3, s: johnstone}
+  "/johnstone/philippians/zh/25/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/26/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/27/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/28/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/29/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/3/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/30/": {b: philippians, c: 4, s: johnstone}
+  "/johnstone/philippians/zh/4/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/5/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/6/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/7/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/8/": {b: philippians, c: 1, s: johnstone}
+  "/johnstone/philippians/zh/9/": {b: philippians, c: 1, s: johnstone}
   "/mhenry/1corinthians/1/": {b: 1corinthians, c: 1, s: mhenry}
   "/mhenry/1corinthians/10/": {b: 1corinthians, c: 10, s: mhenry}
   "/mhenry/1corinthians/11/": {b: 1corinthians, c: 11, s: mhenry}
