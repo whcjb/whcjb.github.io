@@ -50,6 +50,9 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 .res-card-owen    { background: linear-gradient(135deg,#14382f,#1f5a4b); color: #fff; }
 .res-card-bridges { background: linear-gradient(135deg,#5B3A29,#96613F); color: #fff; }
 .res-card-hodge   { background: linear-gradient(135deg,#16293f,#2b5080); color: #fff; }
+.res-card-hendriksen { background: linear-gradient(135deg,#46203f,#7a3f6c); color: #fff; }
+.res-card-young   { background: linear-gradient(135deg,#2c3f47,#567480); color: #fff; }
+.res-card-ages    { background: linear-gradient(135deg,#6b1720,#a83c3c); color: #fff; }
 .res-card-icon {
     font-size: 28px; margin-bottom: 10px; display: block; opacity: .9;
 }
@@ -112,6 +115,60 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 }
 .hc-date { flex-shrink: 0; font-size: 12px; color: #bbb; margin-top: 4px; }
 
+/* ── 按书卷找注释 ── */
+.hf { margin-bottom: 30px; }
+.hf summary { cursor: pointer; list-style: none; margin-bottom: 0; }
+.hf summary::-webkit-details-marker { display: none; }
+.hf summary::after { content: ''; width: 7px; height: 7px; margin: 0 5px 4px 0; border: solid #b08a3e; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+.hf[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.hf summary:hover { color: #9a6c14; }
+.hf[open] summary { margin-bottom: 14px; }
+.hf button { font-family: inherit; cursor: pointer; }
+.hf-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.hf-tabs button { border: 0; background: none; padding: 5px 14px; font-size: 14px; color: #777; border-radius: 4px; }
+.hf-tabs button[aria-pressed=true] { background: #f5ecd9; color: #7a5410; font-weight: bold; }
+.hf-books { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 6px; }
+.hf-books[hidden], .hf-out[hidden], .hv[hidden] { display: none; }
+.hf-books button { border: 1px solid #e6dfd2; background: #fff; border-radius: 4px; padding: 8px 2px; font-size: 13.5px; color: #444; line-height: 1.2; white-space: nowrap; }
+.hf-books button:hover { border-color: #C9922A; color: #9a6c14; }
+.hf-books button[aria-pressed=true] { background: #9a6c14; border-color: #9a6c14; color: #fff; }
+.hf-out { margin-top: 12px; padding: 14px 16px 8px; background: #fbf8f1; border: 1px solid #ece3d0; border-radius: 6px; }
+.hf-h { font-size: 13px; color: #8a7a5c; margin-bottom: 6px; }
+.hf-out a { display: flex; align-items: baseline; gap: 12px; padding: 8px 0; border-top: 1px solid #efe7d6; text-decoration: none !important; font-size: 14.5px; color: #333; }
+.hf-out a b { flex: 0 0 6em; color: #7a5410; }
+.hf-out a span { flex: 1; min-width: 0; }
+.hf-out a i, .hc-lock { flex: none; font-style: normal; font-size: 11px; color: #a08f6e; }
+.hf-out a:hover span { color: #9a6c14; }
+
+/* ── 每日经文 ── */
+/* 每日经文：合上的圣经（书口 + 丝带书签），经文竖排 */
+.hv { margin: 4px 0 40px; }
+.hv-k { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; font-size: 13px; color: #857659; }
+.hv-k span:first-child { font-weight: 700; color: #7d1420; font-size: 15px; }
+.hv-edge { position: relative; z-index: 2; height: 34px; padding: 5px 9px; background: linear-gradient(#5d1019, #7d1420 45%, #4a0c14); border-radius: 3px; box-shadow: 0 5px 9px -4px rgba(60, 20, 10, .45); }
+.hv-leaves { display: flex; height: 24px; position: relative; flex-direction: row-reverse; background: linear-gradient(#a9771c, #f0d58c 30%, #dcb554 60%, #9a6a16); }
+.hv-leaves::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(96, 60, 8, .28) 0 1px, transparent 1px 3px); }
+.hv-leaves i { flex: 1 1 0; min-width: 0; box-shadow: inset 1px 0 0 rgba(80, 45, 5, .6); }
+.hv-leaves i.on { background: rgba(255, 249, 220, .62); }
+.hv-stage { position: relative; min-height: 262px; padding: 30px 0 8px; }
+.hv-rib { position: absolute; top: -5px; bottom: 0; z-index: 1; width: 34px; padding: 26px 0 30px; background: linear-gradient(90deg, #8d1422, #b3202f 28%, #a81b2a 70%, #861220); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 15px), 0 100%); }
+.hv-r { display: block; writing-mode: vertical-rl; width: 34px; line-height: 34px; font-size: 15px; letter-spacing: .1em; color: #fff3d6; white-space: nowrap; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
+.hv blockquote.hv-t { writing-mode: vertical-rl; margin: 0; padding: 0; border: 0; font-style: normal; color: #2b2420; text-align: start; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
+.hv-t span { display: block; }
+.hv-c { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; margin-top: 16px; font-size: 14px; }
+.hv-c[hidden] { display: none; }
+.hv-n { color: #857659; font-size: 13px; }
+.hv-c a { padding: 5px 0; color: #7d1420 !important; text-decoration: underline !important; text-decoration-color: #d9b25a !important; text-underline-offset: 5px; }
+.hv-c a:hover, .hv-c a:focus { text-decoration-color: #7d1420 !important; }
+.hv-c i { font-style: normal; font-size: 11px; color: #857659; margin-left: 5px; }
+@media (prefers-reduced-motion: no-preference) {
+  .hv-rib { animation: hv-drop .9s cubic-bezier(.2, .7, .3, 1) both; }
+  @keyframes hv-drop { from { transform: translateY(-100%); } }
+}
+.hv-stage { overflow: hidden; margin-top: 0; }
+
+.badge-new { background: #f5ecd9; color: #8a5f10; min-width: 6.4em; text-align: center; }
+
 /* ── Pager ────────────────────────────────────────── */
 .home-pager {
     text-align: center; margin-top: 20px;
@@ -135,8 +192,18 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
            onfocus="this._ready=true">
 </div>
 
+{% if paginator.page == 1 %}
+{% include home-finder.html %}
+{% include home-verse.html %}
+{% endif %}
+
 <!-- Resource Cards -->
 <div class="home-resources">
+    <a class="res-card res-card-ages" href="{{ site.baseurl }}/commentaries/">
+        <span class="res-card-icon">❧</span>
+        <span class="res-card-name">历代解经</span>
+        <span class="res-card-sub">各家注释总目 · 按书卷排列</span>
+    </a>
     <a class="res-card res-card-calvin" href="{{ site.baseurl }}/calvin/">
         <span class="res-card-icon">✦</span>
         <span class="res-card-name">加尔文圣经注释</span>
@@ -147,20 +214,30 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
         <span class="res-card-name">马太亨利注释</span>
         <span class="res-card-sub">Matthew Henry Commentary</span>
     </a>
-    <a class="res-card res-card-owen" href="{{ site.baseurl }}/owen/hebrews/">
+    <a class="res-card res-card-owen" href="{{ site.baseurl }}/owen/">
         <span class="res-card-icon">❦</span>
         <span class="res-card-name">约翰欧文注释</span>
-        <span class="res-card-sub">John Owen · Hebrews</span>
+        <span class="res-card-sub">John Owen · Hebrews, Psalm 130</span>
     </a>
-    <a class="res-card res-card-bridges" href="{{ site.baseurl }}/bridges/proverbs/">
+    <a class="res-card res-card-bridges" href="{{ site.baseurl }}/bridges/">
         <span class="res-card-icon">✧</span>
-        <span class="res-card-name">毕列志箴言注释</span>
-        <span class="res-card-sub">Charles Bridges · Proverbs</span>
+        <span class="res-card-name">毕列志圣经注释</span>
+        <span class="res-card-sub">Charles Bridges · Psalm 119, Proverbs, Ecclesiastes</span>
     </a>
     <a class="res-card res-card-hodge" href="{{ site.baseurl }}/hodge/">
         <span class="res-card-icon">❖</span>
         <span class="res-card-name">贺智圣经注释</span>
         <span class="res-card-sub">Charles Hodge · Romans &amp; Corinthians</span>
+    </a>
+    <a class="res-card res-card-hendriksen" href="{{ site.baseurl }}/hendriksen-lock/">
+        <span class="res-card-icon">✥</span>
+        <span class="res-card-name">亨德里克森新约注释</span>
+        <span class="res-card-sub">William Hendriksen · New Testament</span>
+    </a>
+    <a class="res-card res-card-young" href="{{ site.baseurl }}/young-lock/">
+        <span class="res-card-icon">❈</span>
+        <span class="res-card-name">爱德华·杨旧约注释</span>
+        <span class="res-card-sub">Edward J. Young · Isaiah, Daniel, Genesis</span>
     </a>
 </div>
 
@@ -170,39 +247,15 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 </div>
 
 {% if paginator.page == 1 %}
-    {% assign calvin_pages  = site.pages | where: "layout", "calvin-chapter"  | where_exp: "p", "p.date" %}
-    {% assign mhenry_pages  = site.pages | where: "layout", "mhenry-chapter"  | where_exp: "p", "p.date" %}
-    {% assign reading_pages = site.pages | where: "layout", "reading-chapter" | where_exp: "p", "p.date" %}
-    {% assign hodge_all = site.pages | where: "layout", "hodge-chapter" | where: "zh", true | where_exp: "p", "p.date" | sort: "date" | reverse %}
-    {% assign hodge_pages = hodge_all | slice: 0, 3 %}
-    {% assign all_chapters = calvin_pages | concat: mhenry_pages | concat: reading_pages | concat: hodge_pages | sort: "date" | reverse %}
-    {% for item in all_chapters limit: 12 %}
-    <a class="home-card" href="{{ site.baseurl }}{{ item.url }}">
-        {% if item.layout == 'calvin-chapter' %}
-        <span class="hc-badge badge-calvin">加尔文</span>
-        {% elsif item.layout == 'mhenry-chapter' %}
-        <span class="hc-badge badge-mhenry">亨利</span>
-        {% elsif item.layout == 'hodge-chapter' %}
-        <span class="hc-badge badge-hodge">贺智</span>
-        {% else %}
-        <span class="hc-badge badge-reading">阅读</span>
-        {% endif %}
+    {%- comment -%} 每本书一条，数据由 scripts/site/build_home_data.py 生成；译完或上站一本后重跑。 {%- endcomment -%}
+    {% for u in site.data.home_updates %}
+    <a class="home-card" href="{{ site.baseurl }}{{ u.path }}">
+        <span class="hc-badge badge-new">{{ u.who }}</span>
         <div class="hc-body">
-            {% if item.layout == 'reading-chapter' %}
-            <div class="hc-title">{{ item.section_title }}</div>
-            {% if item.book_title %}<div class="hc-sub">{{ item.book_title }}{% if item.author_name %} · {{ item.author_name }}{% endif %}</div>{% endif %}
-            {% elsif item.layout == 'calvin-chapter' %}
-            <div class="hc-title">{{ item.book_name }} 第{{ item.chapter }}章</div>
-            <div class="hc-sub">加尔文圣经注释</div>
-            {% elsif item.layout == 'hodge-chapter' %}
-            <div class="hc-title">{{ item.book_name }} {{ item.title }}</div>
-            <div class="hc-sub">查尔斯·贺智</div>
-            {% else %}
-            <div class="hc-title">{{ item.book_name }} 第{{ item.chapter }}章</div>
-            <div class="hc-sub">马太亨利圣经注释</div>
-            {% endif %}
+            <div class="hc-title">《{{ u.title }}》</div>
+            <div class="hc-sub">{{ u.state }}{% if u.locked %} · 凭访问码阅读{% endif %}</div>
         </div>
-        <div class="hc-date">{{ item.date | date: "%m/%d" }}</div>
+        <div class="hc-date">{{ u.date | date: "%m/%d" }}</div>
     </a>
     {% endfor %}
 {% else %}

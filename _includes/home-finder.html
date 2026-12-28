@@ -1,0 +1,49 @@
+{%- comment -%}
+  首页「按书卷找注释」：默认收起，点标题展开；旧约在前。选一卷书，列出全站各家注释。加尔文、马太亨利取 _data/home_finder.yml；
+  其余各家直接读 commentaries.yml 与 locked_links.yml，新书登记后自动出现。
+{%- endcomment -%}
+<details class="hf" id="hf">
+  <summary class="home-section-title"><span>按书卷找注释</span></summary>
+  <div class="hf-tabs" role="group" aria-label="旧约或新约">
+    <button type="button" data-t="ot" aria-pressed="true">旧约</button><button type="button" data-t="nt" aria-pressed="false">新约</button>
+  </div>
+  {%- assign ts = "ot,nt" | split: "," -%}
+  {%- for t in ts %}
+  <div class="hf-books" data-t="{{ t }}"{% if t == "nt" %} hidden{% endif %}>
+    {%- assign bs = site.data.commentaries.books | where: "testament", t -%}
+    {%- for b in bs %}<button type="button" data-b="{{ b.id }}" aria-pressed="false">{{ b.name | replace: "帖撒罗尼迦", "帖撒" }}</button>{% endfor -%}
+  </div>
+  {%- endfor %}
+  <div class="hf-out" id="hfOut" aria-live="polite" hidden></div>
+</details>
+<script>
+(function () {
+  var D = { {%- for b in site.data.commentaries.books -%}{{ b.id | jsonify }}:[{{ b.name | jsonify }}
+    {%- for c in site.data.home_finder[b.id] -%},["加尔文",{{ c.t | jsonify }},{{ c.p | jsonify }}]{%- endfor -%}
+    ,["马太亨利",{{ b.name | append: "注释" | jsonify }},{{ "/mhenry/" | append: b.id | append: "/" | jsonify }}]
+    {%- for l in b.links -%}{%- assign au = site.data.commentaries.authors | where: "id", l.author | first -%},[{{ au.short | jsonify }},{{ l.title_cn | remove: "约翰欧文·" | jsonify }},{{ l.path | jsonify }}]{%- endfor -%}
+    {%- for l in site.data.locked_links[b.id] -%},[{{ l.name | jsonify }},{{ l.title_cn | jsonify }},{{ l.path | jsonify }},1]{%- endfor -%}
+    ]{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} };
+  var base = {{ site.baseurl | default: "" | jsonify }}, box = document.getElementById('hf'), out = document.getElementById('hfOut');
+  function press(sel, on) { box.querySelectorAll(sel).forEach(function (b) { b.setAttribute('aria-pressed', b === on); }); }
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.t) {
+      press('.hf-tabs button', b);
+      box.querySelectorAll('.hf-books').forEach(function (g) { g.hidden = g.dataset.t !== b.dataset.t; });
+      press('.hf-books button', null); out.hidden = true; return;
+    }
+    if (b.getAttribute('aria-pressed') === 'true') { press('.hf-books button', null); out.hidden = true; return; }
+    press('.hf-books button', b);
+    var d = D[b.dataset.b]; out.textContent = '';
+    var h = document.createElement('div'); h.className = 'hf-h'; h.textContent = d[0] + ' · ' + (d.length - 1) + ' 种'; out.appendChild(h);
+    d.slice(1).forEach(function (r) {
+      var a = document.createElement('a'), w = document.createElement('b'), t = document.createElement('span');
+      a.href = base + r[2]; w.textContent = r[0]; t.textContent = r[1]; a.appendChild(w); a.appendChild(t);
+      if (r[3]) { var k = document.createElement('i'); k.textContent = '凭访问码'; a.appendChild(k); }
+      out.appendChild(a);
+    });
+    out.hidden = false;
+  });
+})();
+</script>
