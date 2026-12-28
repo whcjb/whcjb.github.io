@@ -36,12 +36,12 @@ zh: true
 <div class="at-tpg-l s5">这福乃是赐给传道人纯正的讲道，与会众得救的</div>
 <div class="at-tpg-l s5">听道。</div>
 <hr class="at-tpg-rule">
-<div class="at-tpg-l s3">苏塞克斯<span class="at-orig">[Sussex]</span>伊斯菲尔德<span class="at-orig">[Isfield]</span>神之道的传道人</div>
-<div class="at-tpg-l s4 it">威廉·阿特索尔<span class="at-orig">[William Attersoll]</span>著。</div>
+<div class="at-tpg-l s3">苏塞克斯<span class="at-orig">（Sussex）</span>伊斯菲尔德<span class="at-orig">（Isfield）</span>神之道的传道人</div>
+<div class="at-tpg-l s4 it">威廉·阿特索尔<span class="at-orig">（William Attersoll）</span>著。</div>
 <hr class="at-tpg-rule">
 <div class="at-tpg-l s4">路加福音 17:3</div>
 <div class="at-tpg-l s5 it">¶ 你们要谨慎！若是你的弟兄得罪你，就劝戒他；他若懊悔，</div>
 <div class="at-tpg-l s5 it">就饶恕他。</div>
 <hr class="at-tpg-rule">
-<div class="at-tpg-l s3">¶ 伦敦<span class="at-orig">[London]</span>，威廉·贾加德<span class="at-orig">[William Iaggard]</span>印行，1612 年。</div>
+<div class="at-tpg-l s3">¶ 伦敦<span class="at-orig">（London）</span>，威廉·贾加德<span class="at-orig">（William Iaggard）</span>印行，1612 年。</div>
 </div>

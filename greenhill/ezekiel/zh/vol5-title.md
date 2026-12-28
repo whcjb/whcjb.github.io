@@ -26,12 +26,12 @@ zh: true
 <div class="gh-tp-l s3 ls">均系</div>
 <div class="gh-tp-l s2">分多次讲<span style="font-variant:small-caps">授</span>于<i>伦敦</i></div>
 <hr class="gh-tp-rule">
-<div class="gh-tp-l s3">著者：<i class="ls">威廉·格林希尔<span class="gh-orig">[WILLIAM GREENHIL]</span></i></div>
+<div class="gh-tp-l s3">著者：<i class="ls">威廉·格林希尔<span class="gh-orig">（WILLIAM GREENHIL）</span></i></div>
 <hr class="gh-tp-rule">
 <div class="gh-tp-l s4">箴言 23:26 你当买真理；就是智慧、训诲，和聪明也都不可卖。</div>
-<div class="gh-tp-motto"><p><i>Veritas est animæ Pabulum.</i>（真理是灵魂的食粮。）——拉克坦提乌斯<span class="gh-orig">[Lact.]</span><br><i>Sponsa intellectus.</i>（〔真理是〕理智的新妇。）——米兰多拉<span class="gh-orig">[Mirand.]</span><br><i>Cujus aures veritati sunt clausæ &amp; ab amico verum audire nequeat, hujus salus desperanda est.</i>（人若耳朵向真理关闭，连朋友说的真话也听不进去，他的得救就无望了。）——西塞罗<span class="gh-orig">[Cicer.]</span>《论友谊》<span class="gh-orig">[de Amiciti.]</span></p></div>
+<div class="gh-tp-motto"><p><i>Veritas est animæ Pabulum.</i>（真理是灵魂的食粮。）——拉克坦提乌斯<span class="gh-orig">（Lact.）</span><br><i>Sponsa intellectus.</i>（〔真理是〕理智的新妇。）——米兰多拉<span class="gh-orig">（Mirand.）</span><br><i>Cujus aures veritati sunt clausæ &amp; ab amico verum audire nequeat, hujus salus desperanda est.</i>（人若耳朵向真理关闭，连朋友说的真话也听不进去，他的得救就无望了。）——西塞罗<span class="gh-orig">（Cicer.）</span>《论友谊》<span class="gh-orig">（de Amiciti.）</span></p></div>
 <hr class="gh-tp-rule">
 <div class="gh-tp-l s4 it ls">伦敦</div>
-<div class="gh-tp-l s4">为<i>托马斯·帕克赫斯特</i><span class="gh-orig">[Thomas Parkhurst]</span>印行，书铺在<br><i>齐普赛街</i><span class="gh-orig">[Cheapside]</span>大水渠对面的三冠招牌处。1662年。</div>
+<div class="gh-tp-l s4">为<i>托马斯·帕克赫斯特</i><span class="gh-orig">（Thomas Parkhurst）</span>印行，书铺在<br><i>齐普赛街</i><span class="gh-orig">（Cheapside）</span>大水渠对面的三冠招牌处。1662年。</div>
 </div>
 

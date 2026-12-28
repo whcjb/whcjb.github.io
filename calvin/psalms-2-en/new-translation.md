@@ -1202,7 +1202,7 @@ For thou, O Jehovah! in safety hast placed me, [*though*] alone.
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">PSALM 36</span></p>
 
-<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*To the Chief Musician. Of the servant of Jehovah, [εςεν of David*</span></p>
+<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*To the Chief Musician. Of the servant of Jehovah, [even] of David*</span></p>
 
 <sup>1</sup> Ungodliness saith to the wicked man in the midst of my heart, There is no fear of God before his eyes.
 
@@ -1410,11 +1410,11 @@ For thou, O Jehovah! in safety hast placed me, [*though*] alone.
 
 <!-- PAGE 896 -->
 
-<sup>3</sup> And he hath put in my mouth a song [that ισ new, *Even* praise to our God: See shall many and shall fear, And shall trust in Jehovah.
+<sup>3</sup> And he hath put in my mouth a song [that is] new, *Even* praise to our God: See shall many and shall fear, And shall trust in Jehovah.
 
 <sup>4</sup> Blessed is the man who maketh Jehovah his confidence, And hath not respected the proud, Nor those who turn aside to lying.
 
-<sup>5</sup> Many, O Jehovah, my God! are thy wonderful works which thou hast done; And thy thoughts towards us it is impossible to reckon up in order to thee: I will declare and speak [*of them;*] [Βυτ they are more than can be told.
+<sup>5</sup> Many, O Jehovah, my God! are thy wonderful works which thou hast done; And thy thoughts towards us it is impossible to reckon up in order to thee: I will declare and speak [*of them;*] [But] they are more than can be told.
 
 <sup>6</sup> Sacrifice and oblation thou hast not taken pleasure in: *But* my ears hast thou made fit:  [^ff78] Burnt-offering and sin-offering thou hast not required.
 
@@ -2294,7 +2294,7 @@ And he shall feed thee; He shall not suffer for ever the righteous man to stagge
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">PSALM 68</span></p>
 
-<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*To the Chief Musician. A Psalm [ορ Song of David*</span></p>
+<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*To the Chief Musician. A Psalm [or] Song of David*</span></p>
 
 <sup>1</sup> Arise shall God: scattered shall be his enemies; And flee from before his face shall those who hate him.
 
@@ -2775,7 +2775,7 @@ And he shall feed thee; He shall not suffer for ever the righteous man to stagge
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">PSALM 78</span></p>
 
-<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A lesson of Instruction [οφ Asaph*</span></p>
+<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A lesson of Instruction [of] Asaph*</span></p>
 
 <sup>1</sup> Give ear, O my people! to my law: Incline your ears to the words of my month.
 
@@ -3052,7 +3052,7 @@ And he shall feed thee; He shall not suffer for ever the righteous man to stagge
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">PSALM 83</span></p>
 
-<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A Song [ορ Psalm, of Asaph*</span></p>
+<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A Song [or] Psalm, of Asaph*</span></p>
 
 <sup>1</sup> O God! keep not silence with thyself; Hold not thy peace, and be not still, O God!
 
@@ -3192,7 +3192,7 @@ And he shall feed thee; He shall not suffer for ever the righteous man to stagge
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">PSALM 87</span></p>
 
-<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A Psalm [ορ Song of the sons of Korah*</span></p>
+<p style="text-align:center; color:#000080; margin:14px 2em;" markdown="1"><span style="color:#000080">*A Psalm [or] Song of the sons of Korah*</span></p>
 
 <sup>1</sup> His foundations [*are*] in the holy mountains.
 
@@ -6078,7 +6078,7 @@ All Creatures, Rational and Irrational, Animate and Inanimate, are invited to Pr
 
 [^ff87]: In the French version the reading is — <span style="color:#000080">“And let men know even unto the ends of the earth,</span> <span style="color:#000080">That God ruleth in Jacob. SELAH.”</span>
 
-[^ff88]: The free translation of the French version is here adopted. The literal rendering of the Hebrew text is, “In the scales in going up they [*are λιγητερ* than vanity together.” To this Calvin strictly adheres in his Latin version.
+[^ff88]: The free translation of the French version is here adopted. The literal rendering of the Hebrew text is, “In the scales in going up they [*are lighter*] than vanity together.” To this Calvin strictly adheres in his Latin version.
 
 [^ff89]: Literally, “iniquities.”
 

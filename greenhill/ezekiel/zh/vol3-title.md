@@ -23,14 +23,14 @@ zh: true
 <div class="gh-tp-l s3">附诸多</div>
 <div class="gh-tp-l s2"><b>有益的观察</b></div>
 <div class="gh-tp-l s3 ls">皆就经文而发</div>
-<div class="gh-tp-l s3">于<i>伦敦</i><span class="gh-orig">[London]</span>历次讲座中宣讲</div>
-<div class="gh-tp-l s3"><i>著者</i> 威廉·格林希尔<span class="gh-orig">[WILLIAM GREENHILL]</span></div>
+<div class="gh-tp-l s3">于<i>伦敦</i><span class="gh-orig">（London）</span>历次讲座中宣讲</div>
+<div class="gh-tp-l s3"><i>著者</i> 威廉·格林希尔<span class="gh-orig">（WILLIAM GREENHILL）</span></div>
 <div class="gh-tp-l s4">路加福音 16:29，31</div>
 <div class="gh-tp-motto c"><p><i>他们有摩西和先知的话可以听从。<br>若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝。</i></p></div>
 <div class="gh-tp-l s4">罗马书 15:4</div>
 <div class="gh-tp-motto c"><p><i>从前所写的圣经都是为教训我们写的，叫我们因圣经所生的忍耐和安慰可以得着盼望。</i></p></div>
 <hr class="gh-tp-rule">
 <div class="gh-tp-l s4 ls">伦敦</div>
-<div class="gh-tp-l s4"><i>M. S.</i> 承印，<i>利维韦尔·查普曼</i><span class="gh-orig">[Livewell Chapman]</span>发行，店设<br>教皇头巷<span class="gh-orig">[Popes-head-Alley]</span>王冠招牌处，1651年。</div>
+<div class="gh-tp-l s4"><i>M. S.</i> 承印，<i>利维韦尔·查普曼</i><span class="gh-orig">（Livewell Chapman）</span>发行，店设<br>教皇头巷<span class="gh-orig">（Popes-head-Alley）</span>王冠招牌处，1651年。</div>
 </div>
 

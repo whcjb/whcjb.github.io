@@ -64,7 +64,7 @@ zh: true
 
 <p class="at-item" markdown="1">阿们。494</p>
 
-<p class="at-item" markdown="1">重洗派<span class="at-orig">[Anabaptists]</span>。265，367，387</p>
+<p class="at-item" markdown="1">重洗派<span class="at-orig">（Anabaptists）</span>。265，367，387</p>
 
 <p class="at-item" markdown="1">亚腓亚，腓利门的妻子。8</p>
 
@@ -104,7 +104,7 @@ Index entry.
 
 <p class="at-item" markdown="1">好的开端若不继续前进，便无益处。132</p>
 
-<p class="at-item" markdown="1">贝拉明<span class="at-orig">[Bellarmine]</span>论君王的教义。267</p>
+<p class="at-item" markdown="1">贝拉明<span class="at-orig">（Bellarmine）</span>论君王的教义。267</p>
 
 <p class="at-item" markdown="1">当寻求他人的益处，135。</p>
 
@@ -146,7 +146,7 @@ Index entry.
 
 <p class="at-item" markdown="1">信实的弟兄，331。弟兄理当彼此相爱，342。</p>
 
-<p class="at-item" markdown="1">布朗派<span class="at-orig">[Brownists]</span>。177</p>
+<p class="at-item" markdown="1">布朗派<span class="at-orig">（Brownists）</span>。177</p>
 
 <p class="at-lhead" markdown="1"></p>
 
@@ -378,7 +378,7 @@ Index entry.
 
 <p class="at-item" markdown="1">腓利门书的写作时间。466</p>
 
-<p class="at-item" markdown="1">伊壁鸠鲁派<span class="at-orig">[Epicures]</span>。299</p>
+<p class="at-item" markdown="1">伊壁鸠鲁派<span class="at-orig">（Epicures）</span>。299</p>
 
 <p class="at-item" markdown="1">信徒在基督里彼此平等，331</p>
 
@@ -574,7 +574,7 @@ Index entry.
 
 <p class="at-item" markdown="1">懒惰之人，其恩赐必减少，136。外邦人与天主教徒的偶像崇拜如出一辙，64。拿罪当作戏谑，72</p>
 
-<p class="at-item" markdown="1">耶稣会士<span class="at-orig">[Jesuits]</span>与君王为敌。266。他们是贪得无厌的鸬鹚。340</p>
+<p class="at-item" markdown="1">耶稣会士<span class="at-orig">（Jesuits）</span>与君王为敌。266。他们是贪得无厌的鸬鹚。340</p>
 
 <p class="at-item" markdown="1">耶稣，从中当学什么。495</p>
 
@@ -640,7 +640,7 @@ Looks like an index entry: "Kindred must be respected. 338, 340" — page number
 
 <p class="at-item" markdown="1">给逼迫人者的教训。17</p>
 
-<p class="at-item" markdown="1">放纵派<span class="at-orig">[Libertines]</span>。106，199</p>
+<p class="at-item" markdown="1">放纵派<span class="at-orig">（Libertines）</span>。106，199</p>
 
 <p class="at-item" markdown="1">对犯错之人睁一眼闭一眼的宽纵，176</p>
 
@@ -762,7 +762,7 @@ Index entry.
 
 <p class="at-item" markdown="1">证明人没有信心的标记，108</p>
 
-<p class="at-item" markdown="1">诺洼田派<span class="at-orig">[Novatians]</span>。317</p>
+<p class="at-item" markdown="1">诺洼田派<span class="at-orig">（Novatians）</span>。317</p>
 
 <p class="at-lhead" markdown="1"></p>
 
@@ -1086,7 +1086,7 @@ This looks like an index entry: "Stir up the gifts of God. See Gifts."
 
 <p class="at-item" markdown="1">英格兰的叛国者被奉为罗马教的圣徒。19</p>
 
-<p class="at-item" markdown="1">土耳其人<span class="at-orig">[Turks]</span>的国家。376</p>
+<p class="at-item" markdown="1">土耳其人<span class="at-orig">（Turks）</span>的国家。376</p>
 
 <p class="at-lhead" markdown="1"></p>
 

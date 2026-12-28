@@ -27,14 +27,14 @@ zh: true
 <hr class="ad-tp-rule">
 <div class="ad-tp-l s3 it">第二卷</div>
 <hr class="ad-tp-rule">
-<div class="ad-tp-l s3"><i>作者</i> 托马斯·亚当斯<span class="ad-orig">[Thomas Adams]</span><span class="sc"></span><span class="sc"></span></div>
+<div class="ad-tp-l s3"><i>作者</i> 托马斯·亚当斯<span class="ad-orig">（Thomas Adams）</span><span class="sc"></span><span class="sc"></span></div>
 <hr class="ad-tp-rule">
 <div class="ad-tp-l s4">彼得前书<span class="sc"></span> 5:10</div>
 <div class="ad-tp-l s5 it">那赐诸般恩典的神曾在基督里召你们，得享他永远的荣耀，等你们暂受苦难之后，必要亲自成全你们，坚固你们，赐力量给你们。愿权能归给他，直到永永远远。阿们！</div>
 <hr class="ad-tp-rule">
 <div class="ad-tp-dev"><img src="{{ site.baseurl }}/img/adams/device2.jpg" alt="Printer's device of Felix Kyngston: caduceus with clasped hands, motto PAX OPVLENTIAM SAPIENTIA PACEM"></div>
 <hr class="ad-tp-rule">
-<div class="ad-tp-l s3 ls">伦敦<span class="ad-orig">[London]</span><span class="sc"></span>，</div>
-<div class="ad-tp-l s4">费利克斯·金斯顿<span class="ad-orig">[Felix Kyngston]</span><span class="sc"></span><span class="sc"></span>受</div>
-<div class="ad-tp-l s5 ls">雅各·布卢姆<span class="ad-orig">[Jacob Bloome]</span><span class="sc"></span><span class="sc"></span>委托印行。1633 年。</div>
+<div class="ad-tp-l s3 ls">伦敦<span class="ad-orig">（London）</span><span class="sc"></span>，</div>
+<div class="ad-tp-l s4">费利克斯·金斯顿<span class="ad-orig">（Felix Kyngston）</span><span class="sc"></span><span class="sc"></span>受</div>
+<div class="ad-tp-l s5 ls">雅各·布卢姆<span class="ad-orig">（Jacob Bloome）</span><span class="sc"></span><span class="sc"></span>委托印行。1633 年。</div>
 </div>

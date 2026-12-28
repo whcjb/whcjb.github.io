@@ -64,7 +64,7 @@ zh: true
 
 <p class="ty-item" markdown="1">神为何容许诱惑人的在他百姓中间。*228*</p>
 
-<p class="ty-item" markdown="1">保罗为何称埃庇米尼得斯<span class="ty-orig">[Epimenides]</span>为先知。*235*</p>
+<p class="ty-item" markdown="1">保罗为何称埃庇米尼得斯<span class="ty-orig">（Epimenides）</span>为先知。*235*</p>
 
 <p class="ty-item" markdown="1">神的先知如何与外邦人的先知相区别。*236*</p>
 
@@ -106,7 +106,7 @@ zh: true
 
 <p class="ty-item" markdown="1">基督短暂的死，何以能救人脱离无穷永远的祸患。*510*</p>
 
-<p class="ty-item" markdown="1">论官长之职在今日是否合法，驳重洗派<span class="ty-orig">[Anabaptists]</span>。*545*</p>
+<p class="ty-item" markdown="1">论官长之职在今日是否合法，驳重洗派<span class="ty-orig">（Anabaptists）</span>。*545*</p>
 
 <p class="ty-item" markdown="1">末底改不向哈曼致敬，是否做得对。*553*</p>
 
@@ -126,7 +126,7 @@ zh: true
 
 <p class="ty-item" markdown="1">婴孩的信心是什么。*643*</p>
 
-<p class="ty-item" markdown="1">洗礼中的水本身是否带有洗净灵魂的能力与功效；此处并考查贝拉明<span class="ty-orig">[Bellarmine]</span>所举的例证。*650*</p>
+<p class="ty-item" markdown="1">洗礼中的水本身是否带有洗净灵魂的能力与功效；此处并考查贝拉明<span class="ty-orig">（Bellarmine）</span>所举的例证。*650*</p>
 
 <p class="ty-item" markdown="1">在天主教徒与我们的争论中，所谓称义是指什么，所谓恩典又是指什么。*665、666……*</p>
 

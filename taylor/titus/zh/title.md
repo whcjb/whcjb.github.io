@@ -20,8 +20,8 @@ zh: true
 <div class="ty-tpg-l s2">之</div>
 <div class="ty-tpg-l s3 it ls">注释</div>
 <hr class="ty-tpg-rule">
-<div class="ty-tpg-l s2">*讲于剑桥<span class="ty-orig">[Cambridge]</span>*，讲者托马斯·</div>
-<div class="ty-tpg-l s3">泰勒<span class="ty-orig">[Thomas Taylor]</span>；今付梓刊行，以进一步</div>
+<div class="ty-tpg-l s2">*讲于剑桥<span class="ty-orig">（Cambridge）</span>*，讲者托马斯·</div>
+<div class="ty-tpg-l s3">泰勒<span class="ty-orig">（Thomas Taylor）</span>；今付梓刊行，以进一步</div>
 <div class="ty-tpg-l s3 it">供神的教会使用。</div>
 <div class="ty-tpg-l s3" style="margin-top:8px">书末附简表三份，便于查检</div>
 <div class="ty-tpg-l s3">书中所载之一、*教义*；二、*观察*；三、*问题*</div>
@@ -31,6 +31,6 @@ zh: true
 <div class="ty-tpg-l s4 it">我们各人蒙恩，都是照</div>
 <div class="ty-tpg-l s4 it">基督所量给各人的恩赐。</div>
 <div class="ty-tpg-dev"><img src="{{ site.baseurl }}/img/taylor/device.jpg" alt="Printer's device: fleur-de-lis with the motto IN DOMINO CONFIDO"></div>
-<div class="ty-tpg-l s1">为格林<span class="ty-orig">[L. Greene]</span>印行。</div>
+<div class="ty-tpg-l s1">为格林<span class="ty-orig">（L. Greene）</span>印行。</div>
 <div class="ty-tpg-l s3 ls">1612 年</div>
 </div>

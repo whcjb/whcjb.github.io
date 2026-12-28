@@ -132,8 +132,8 @@ layout: default
     toc.hidden = false;
   }
 
-  // 括注里的西文（原名、拉丁书名）改成方括号、小一号、浅色：只动文本节点，<em> 书名与链接不碰
-  // 2026-10-19 用户：「（Dr. Alexander Leighton）这种注释文字需要方括号并且英文字体要小一级」
+  // 括注里的西文（原名、拉丁书名）小一号、浅色，圆括号：只动文本节点，<em> 书名与链接不碰
+  // 2026-10-19 用户：「（Dr. Alexander Leighton）这种注释文字……英文字体要小一级」；2026-12-28 用户：方括号全站改圆括号
   var re = /（([A-Za-zÀ-ÿ][^（）㐀-鿿]*)）/g;
   var walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, null);
   var nodes = [];
@@ -148,7 +148,7 @@ layout: default
     re.lastIndex = 0;
     while ((m = re.exec(s))) {
       frag.appendChild(document.createTextNode(s.slice(last, m.index)));
-      var sp = document.createElement('span'); sp.className = 'cb-latin'; sp.textContent = '[' + m[1] + ']';
+      var sp = document.createElement('span'); sp.className = 'cb-latin'; sp.textContent = '（' + m[1] + '）';
       frag.appendChild(sp);
       last = re.lastIndex;
     }
