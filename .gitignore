@@ -220,6 +220,7 @@ scripts/
 !/_data/
 !/_includes/
 !/_layouts/
+!/_plugins/
 !/css/
 !/js/
 !/fonts/
