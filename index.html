@@ -182,7 +182,8 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 .home-pager a:hover { background: #C9922A; color: #fff !important; }
 </style>
 
-{% if paginator.page == 1 %}{% include newyear-2027.html %}{% endif %}
+{%- comment -%} 线上没有 _posts（不入库），paginator 为空；所以判断「不是第 2 页以后」，不能写 page == 1 {%- endcomment -%}
+{% unless paginator.page > 1 %}{% include newyear-2027.html %}{% endunless %}
 
 <!-- Search -->
 <div class="home-search">
@@ -192,10 +193,10 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
            onfocus="this._ready=true">
 </div>
 
-{% if paginator.page == 1 %}
+{% unless paginator.page > 1 %}
 {% include home-finder.html %}
 {% include home-verse.html %}
-{% endif %}
+{% endunless %}
 
 <!-- Resource Cards -->
 <div class="home-resources">
@@ -246,7 +247,7 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
     <span>最新内容</span>
 </div>
 
-{% if paginator.page == 1 %}
+{% unless paginator.page > 1 %}
     {%- comment -%} 每本书一条，数据由 scripts/site/build_home_data.py 生成；译完或上站一本后重跑。 {%- endcomment -%}
     {% for u in site.data.home_updates %}
     <a class="home-card" href="{{ site.baseurl }}{{ u.path }}">
@@ -271,7 +272,7 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
         <div class="hc-date">{{ post.date | date: "%m/%d" }}</div>
     </a>
     {% endfor %}
-{% endif %}
+{% endunless %}
 
 {% if paginator.total_pages > 1 %}
 <div class="home-pager">
