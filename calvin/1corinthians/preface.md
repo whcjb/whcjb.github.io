@@ -376,7 +376,7 @@ next_label: "第一章"
 [^f28]: "Bonnes matieres, et points de doctrine;"——"美好的主题与教义要点。"
 
 
-[^f29]: 斯特拉波（Strabo）形容穆米乌斯（Mummius）为"<span style="color:#0000d4">megalafrwn mallon ἠ</span> <span style="color:#0000d4">filotecnov</span>"——"一个气度恢宏却非艺术爱好者的人。"——*编者注*。
+[^f29]: 斯特拉波（Strabo）形容穆米乌斯（Mummius）为"<span style="color:#0000d4">μεγαλαφρων μαλλον ἠ</span> <span style="color:#0000d4">φιλοτεχνος</span>"——"一个气度恢宏却非艺术爱好者的人。"——*编者注*。
 
 
 [^f30]: "Ces habiles docteurs, et plaisans harangueurs;"——"那些精明的教师和悦耳的演说家。"

@@ -45,7 +45,7 @@ next_label: "弥迦书 1"
 
 <p class="title-block-h2" style="text-align:center; font-size:16px; font-weight:bold; margin:18px 0 12px;" markdown="1"><span style="color:#006411">第八十一讲</span></p>
 
-[^f1]: 名字的混淆源于七十士译本，其中约在一百年前的音拉之子*米该雅*（*Michaiah*）被译作 <span style="color:#0000d4">Micaiav</span>，与本书的先知相同。音拉之子在希伯来文中作 <span style="color:#008080">מיכיה</span>，而我们这位先知则作 <span style="color:#008080">מיכה</span>。—*编者*
+[^f1]: 名字的混淆源于七十士译本，其中约在一百年前的音拉之子*米该雅*（*Michaiah*）被译作 <span style="color:#0000d4">Μιχαιας</span>，与本书的先知相同。音拉之子在希伯来文中作 <span style="color:#008080">מיכיה</span>，而我们这位先知则作 <span style="color:#008080">מיכה</span>。—*编者*
 
 [^f2]: *Henderson* 说：「本书可分为两部分；第一部分包括第一至五章；第二部分为其余两章，其性质更为一般性与教导性。」
 

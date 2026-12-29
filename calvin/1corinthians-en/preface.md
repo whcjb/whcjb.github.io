@@ -375,7 +375,7 @@ Hence we may gather, as I stated in the outset, that the Epistle is replete with
 [^f28]: “Bonnes matieres, et points de doctrine;” — “Good subjects and points of doctrines.”
 
 
-[^f29]: Strabo describes Mummius as “<span style="color:#0000d4">megalafrwn mallon ἠ</span> <span style="color:#0000d4">filotecnov</span>,” — “a man of magnanimity rather than a lover of the arts.” — *Ed*.
+[^f29]: Strabo describes Mummius as “<span style="color:#0000d4">μεγαλαφρων μαλλον ἠ</span> <span style="color:#0000d4">φιλοτεχνος</span>,” — “a man of magnanimity rather than a lover of the arts.” — *Ed*.
 
 
 [^f30]: “Ces habiles docteurs, et plaisans harangueurs;” — “Those expert teachers and pleasant orators.”
