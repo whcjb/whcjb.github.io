@@ -177,10 +177,6 @@ _layouts/robertson-chapter.html
 hendriksen_raw/
 hendriksen/
 _layouts/hendriksen-chapter.html
-# 亨德里克森腓立比、歌罗西、腓利门（Baker 1962–1968）：选择页只在本地（2026-12-23）
-commentaries/philippians/
-commentaries/colossians/
-commentaries/philemon/
 
 # book_pdf 渲染端依赖
 scripts/book_pdf/node_modules/
@@ -390,6 +386,17 @@ scripts/
 !/commentaries/2timothy/**
 !/commentaries/titus/
 !/commentaries/titus/**
+# 亨德里克森腓立比书（Baker 1962）、歌罗西书与腓利门书（Baker 1964）：2026-12-29 加密上站，壳页 hendriksen-lock/{philippians,colossians}/；选择页随之提交
+!/hendriksen-lock/philippians/
+!/hendriksen-lock/philippians/**
+!/hendriksen-lock/colossians/
+!/hendriksen-lock/colossians/**
+!/commentaries/philippians/
+!/commentaries/philippians/**
+!/commentaries/colossians/
+!/commentaries/colossians/**
+!/commentaries/philemon/
+!/commentaries/philemon/**
 # 基斯特马克希伯来书（Baker 1984）：2026-12-26 已译部分加密上站，壳页 kistemaker-lock/hebrews/；选择页 commentaries/hebrews/ 随之提交
 !/kistemaker-lock/
 /kistemaker-lock/*

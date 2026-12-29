@@ -65,3 +65,10 @@ acts:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/pastorals/zh/#2tim", title_cn: "教牧书信注释", title_en: "Exposition of the Pastoral Epistles (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
 titus:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/pastorals/zh/#titus", title_cn: "教牧书信注释", title_en: "Exposition of the Pastoral Epistles (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 亨德里克森腓立比书（Baker 1962）、歌罗西书与腓利门书（Baker 1964，两卷合一本）：版权期内，2026-12-29 中译全书完成后用户定加密上站（共用一个码）；入口指中文版；线上三卷各走选择页
+philippians:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/philippians/zh/", title_cn: "腓立比书注释", title_en: "Exposition of Philippians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+colossians:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/colossians/zh/", title_cn: "歌罗西书、腓利门书注释", title_en: "Exposition of Colossians and Philemon (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+philemon:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/colossians/zh/philemon/", title_cn: "歌罗西书、腓利门书注释", title_en: "Exposition of Colossians and Philemon (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
