@@ -393,6 +393,16 @@ scripts/
 !/kistemaker-lock/acts/**
 !/commentaries/acts/
 !/commentaries/acts/**
+# 基斯特马克哥林多前书（Baker 1993）：2026-12-29 加密上站，壳页 kistemaker-lock/1corinthians/；选择页 commentaries/1corinthians/ 随之提交
+!/kistemaker-lock/1corinthians/
+!/kistemaker-lock/1corinthians/**
+!/commentaries/1corinthians/
+!/commentaries/1corinthians/**
+# 基斯特马克哥林多后书（Baker 1997）：2026-12-29 加密上站，壳页 kistemaker-lock/2corinthians/；选择页 commentaries/2corinthians/ 随之提交
+!/kistemaker-lock/2corinthians/
+!/kistemaker-lock/2corinthians/**
+!/commentaries/2corinthians/
+!/commentaries/2corinthians/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -603,8 +613,13 @@ scripts/
 kistemaker_raw/
 kistemaker/
 _layouts/kistemaker-chapter.html
-/commentaries/1corinthians/
-/commentaries/2corinthians/
 /commentaries/1timothy/
 /commentaries/2timothy/
 /commentaries/titus/
+/commentaries/james/
+/commentaries/1john/
+/commentaries/2john/
+/commentaries/3john/
+/commentaries/1peter/
+/commentaries/2peter/
+/commentaries/jude/

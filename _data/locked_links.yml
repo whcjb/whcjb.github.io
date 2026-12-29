@@ -52,3 +52,9 @@ acts:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/thessalonians/zh/#1thess", title_cn: "帖撒罗尼迦前后书注释", title_en: "Exposition of I and II Thessalonians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
 2thessalonians:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/thessalonians/zh/#2thess", title_cn: "帖撒罗尼迦前后书注释", title_en: "Exposition of I and II Thessalonians (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 基斯特马克哥林多前书注释：版权期内（Baker 1993），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；入口指中文首页；线上哥林多前书走选择页（贺智 / 基斯特马克）
+1corinthians:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/1corinthians/zh/", title_cn: "哥林多前书注释", title_en: "Exposition of the First Epistle to the Corinthians (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 基斯特马克哥林多后书注释：版权期内（Baker 1997），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；入口指中文首页；线上哥林多后书走选择页（贺智 / 基斯特马克）
+2corinthians:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/2corinthians/zh/", title_cn: "哥林多后书注释", title_en: "Exposition of the Second Epistle to the Corinthians (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
