@@ -3,7 +3,7 @@ layout: bonar-chapter
 ---
 {%- comment -%}
   博纳尔《利未记注释》章节页（英文）。套 bonar-chapter 的外框（返回条、上下章、对照抽屉、.bn-print 字体），只加本书样式 .bl-print。
-  章题的英式黑体是从影印逐词描的 SVG（scripts/bonar/bonar_lev_titles.py → titles.json），不用现成字体。
+  章题用 Old London（Dieter Steffmann，2000 年版，fonts/OldLondon.woff；用户 12-29 定）。影印描摹版在提交 76f6ecb465，数据 titles.json 仍在。
   正文由 scripts/bonar/publish_bonar_lev_en.py 生成。版式照用户给的影印（Baker 1978 影印 1852 第三版，bonar_raw/leviticus/scan/baker1978.pdf，PDF 页 = 书页 + 12）。
   量得（栏宽约 535 单位，正文字号约 21、行距 28）：段首缩进 1.24em；经文 .86、首行缩 1.9em、续行 3.7em；脚注 .74、与正文间无横线；
   题词 .86 夹在两条短线之间；章次、章题、小标题末尾无句点；诗行 .85、左缩约 3.4em；索引 .8、两栏中有竖线、续行缩 2.4em。
@@ -16,9 +16,8 @@ layout: bonar-chapter
 .bonar-wrap.bl-print .bn-content p.bl-a { font-size: .75em; margin-bottom: .8em; }
 .bonar-wrap.bl-print .bn-ptitle.bl-big { font-size: 1.44em; margin: 0 0 .9em; }
 .bonar-wrap.bl-print .bn-ptitle.bl-pt { font-size: 1.12em; margin: 1em 0 1em; }
-.bl-print h1.bl-bk { font-family: inherit; font-weight: normal; color: inherit; font-size: 1em; line-height: 1.75; text-align: center; letter-spacing: 0; word-spacing: .26em; margin: 0 0 1.1em; }
-.bl-print h1.bl-bk svg { fill: currentColor; overflow: visible; max-width: none; display: inline-block; }
-.bl-print .bl-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@font-face { font-family: "Old London"; src: url("{{ site.baseurl }}/fonts/OldLondon.woff") format("woff"); font-display: swap; }
+.bl-print h1.bl-bk { font-family: "Old London", serif; font-weight: normal; color: inherit; font-size: 1.5em; line-height: 1.25; text-align: center; letter-spacing: 0; margin: 0 0 .75em; text-wrap: balance; }
 .bl-print h1.bl-bk sup { font-family: "Old Standard TT", serif; }
 .bl-print hr.bl-r, .bl-print hr.bl-orn { width: 5.4em; border: 0; border-top: 1px solid currentColor; margin: .5em auto .7em; }
 .bl-print hr.bl-orn { margin: 0 auto 1.8em; }
