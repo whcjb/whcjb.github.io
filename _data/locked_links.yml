@@ -58,3 +58,10 @@ acts:
 # 基斯特马克哥林多后书注释：版权期内（Baker 1997），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；入口指中文首页；线上哥林多后书走选择页（贺智 / 基斯特马克）
 2corinthians:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/2corinthians/zh/", title_cn: "哥林多后书注释", title_en: "Exposition of the Second Epistle to the Corinthians (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 亨德里克森教牧书信注释：版权期内（Baker 1957），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；三卷合一本，入口各指中文首页的提前 / 提后 / 提多（英文版从首页进）；线上三卷各走选择页
+1timothy:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/pastorals/zh/#1tim", title_cn: "教牧书信注释", title_en: "Exposition of the Pastoral Epistles (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+2timothy:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/pastorals/zh/#2tim", title_cn: "教牧书信注释", title_en: "Exposition of the Pastoral Epistles (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+titus:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/pastorals/zh/#titus", title_cn: "教牧书信注释", title_en: "Exposition of the Pastoral Epistles (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}

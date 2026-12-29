@@ -381,6 +381,15 @@ scripts/
 !/commentaries/1thessalonians/**
 !/commentaries/2thessalonians/
 !/commentaries/2thessalonians/**
+# 亨德里克森教牧书信（Baker 1957）：2026-12-29 加密上站，壳页 hendriksen-lock/pastorals/；选择页 commentaries/{1timothy,2timothy,titus}/ 随之提交
+!/hendriksen-lock/pastorals/
+!/hendriksen-lock/pastorals/**
+!/commentaries/1timothy/
+!/commentaries/1timothy/**
+!/commentaries/2timothy/
+!/commentaries/2timothy/**
+!/commentaries/titus/
+!/commentaries/titus/**
 # 基斯特马克希伯来书（Baker 1984）：2026-12-26 已译部分加密上站，壳页 kistemaker-lock/hebrews/；选择页 commentaries/hebrews/ 随之提交
 !/kistemaker-lock/
 /kistemaker-lock/*
@@ -613,9 +622,6 @@ scripts/
 kistemaker_raw/
 kistemaker/
 _layouts/kistemaker-chapter.html
-/commentaries/1timothy/
-/commentaries/2timothy/
-/commentaries/titus/
 /commentaries/james/
 /commentaries/1john/
 /commentaries/2john/

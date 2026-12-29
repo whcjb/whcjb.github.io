@@ -1,10 +1,10 @@
 # 由 scripts/site/build_home_data.py 生成，勿手改。
 - {who: "基斯特马克", title: "哥林多后书注释", book: "哥林多后书", path: "/kistemaker-lock/2corinthians/zh/", state: "中译全本", date: "2026-12-29 04:09", locked: true}
 - {who: "基斯特马克", title: "哥林多前书注释", book: "哥林多前书", path: "/kistemaker-lock/1corinthians/zh/", state: "中译全本", date: "2026-12-28 23:47", locked: true}
+- {who: "亨德里克森", title: "教牧书信注释", book: "教牧书信", path: "/hendriksen-lock/pastorals/zh/", state: "中译全本", date: "2026-12-28 18:28", locked: true}
 - {who: "亨德里克森", title: "帖撒罗尼迦前后书注释", book: "帖撒罗尼迦前后书", path: "/hendriksen-lock/thessalonians/zh/", state: "中译全本", date: "2026-12-28 11:53", locked: true}
 - {who: "基斯特马克", title: "使徒行传注释", book: "使徒行传", path: "/kistemaker-lock/acts/zh/", state: "中译全本", date: "2026-12-27 13:11", locked: true}
 - {who: "基斯特马克", title: "希伯来书注释", book: "希伯来书", path: "/kistemaker-lock/hebrews/zh/", state: "中译全本", date: "2026-12-26 15:21", locked: true}
-- {who: "亨德里克森", title: "罗马书注释", book: "罗马书", path: "/hendriksen-lock/romans/zh/", state: "中译全本", date: "2026-12-26 03:32", locked: true}
 - {who: "史密斯", title: "大卫的有福之人（诗篇 1 篇）", book: "诗篇", path: "/smith/psalm1/zh/", state: "中译全本", date: "2026-12-14 05:31", locked: false}
 - {who: "史密斯", title: "摩西的祷告（诗篇 90 篇）", book: "诗篇", path: "/smith/psalm90/zh/", state: "中译全本", date: "2026-12-14 04:00", locked: false}
 - {who: "史密斯", title: "大卫的悔改（诗篇 51 篇）", book: "诗篇", path: "/smith/psalm51/zh/", state: "中译全本", date: "2026-12-13 23:34", locked: false}
