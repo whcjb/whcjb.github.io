@@ -16,9 +16,9 @@ matthew:
 # 杨但以理书注释：版权期内（Eerdmans 1949），2026-12-19 用户定照以赛亚书加访问码上站（共用一个码）；12-22 中译完成后入口改指中文首页
 daniel:
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/daniel/zh/", title_cn: "但以理书注释", title_en: "The Prophecy of Daniel", c0: "#4a3d28", c1: "#6b5a3e"}
-# 杜吉德《以西结书》：版权期内（NIVAC, Zondervan 1999），2026-12-19 用户定加访问码上站（共用一个码）；线上以西结书改走选择页（格林希尔 / 杜吉德）
+# 杜吉德《以西结书》：版权期内（NIVAC, Zondervan 1999），2026-12-19 用户定加访问码上站（共用一个码）；线上以西结书改走选择页（格林希尔 / 杜吉德）；12-29 中译全书完成，入口改指中文首页
 ezekiel:
-  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/ezekiel/", title_cn: "以西结书（英文）", title_en: "Ezekiel (NIV Application Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
+  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/ezekiel/zh/", title_cn: "以西结书注释", title_en: "Ezekiel (NIV Application Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
 # 杨创世记三本：版权期内（Banner of Truth 1966 / 1976、P&R 1964），2026-12-22 用户定照但以理书加访问码上站（共用一个码）；线上创世记走选择页；2026-12-29 中译全书完成，入口指中文首页
 genesis:
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/genesis3/zh/", title_cn: "创世记第三章", title_en: "Genesis 3: A Devotional & Expository Study", c0: "#4a3d28", c1: "#6b5a3e"}
