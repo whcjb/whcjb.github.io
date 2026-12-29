@@ -1,0 +1,85 @@
+{%- comment -%}
+  坎德利什《约翰一书讲解》中英文首页照 1870 第二版：书名页（卷一 jp2 0007，已读）+ 原书目录 + 英文首页的按章检索与文本说明（中文首页不放，用户 2026-12-29）。两卷用标签页分开，各有书名页与本卷目录。
+  书名页各行基线、行宽、字高由 OCR 词框量得（em = 正文字号）；字距由脚本按原书行宽撑开。
+{%- endcomment -%}
+{%- assign cbp = content | split: '<h2 class="cd-group">By Chapter</h2>' -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<div class="cdb{% if page.zh %} cdb-zh{% endif %}">
+{%- assign rows = 'THE|0.7|.73|1.65;FIRST EPISTLE OF JOHN|4.3|1.77|25.3;EXPOUNDED IN|7.7|.58|5.3;A SERIES OF LECTURES|11.7|1.35|17.2;BY|18.85|.62|.95;ROBERT S. CANDLISH, D.D.|21.4|1.23|18.5;PRINCIPAL OF THE NEW COLLEGE, AND MINISTER OF FREE ST. GEORGE’S CHURCH,|23.2|.47|24.35;EDINBURGH|24.15|.47|3.35;<i>SECOND EDITION</i>|28.75|.8|7.7;VOL. I.|31.65|.89|3.05;EDINBURGH|40.5|1|7;ADAM AND CHARLES BLACK|42.2|1.02|16.9;1870|43.95|1.02|2.1' | split: ';' -%}
+{%- if page.zh -%}{%- assign rows = '约翰一书讲解|4.5|2.3|18;系列讲章|11.7|1.4|9;神学博士|18.9|.72|;罗伯特·坎德利什　著|21.4|1.3|;爱丁堡新学院院长、自由圣乔治堂牧师|23.4|.72|;<i>第二版</i>|28.75|.95|;第一卷|31.65|.95|;爱丁堡|40.5|1|5;亚当与查尔斯·布莱克书局|42.3|1.02|;1870|44.05|1.02|' | split: ';' -%}{%- endif -%}
+<div class="cdb-tabs" role="tablist" aria-label="{% if page.zh %}分卷{% else %}Volumes{% endif %}" hidden>
+<button type="button" role="tab" id="cdb-tab-1" aria-controls="cdb-vol-1">{% if page.zh %}<b>第一卷</b><small>第 1–23 讲 · 1:1–3:8</small>{% else %}<b>Vol. I.</b><small>Lectures I–XXIII · i. 1—iii. 8</small>{% endif %}</button>
+<button type="button" role="tab" id="cdb-tab-2" aria-controls="cdb-vol-2">{% if page.zh %}<b>第二卷</b><small>第 24–46 讲 · 3:10–5:21</small>{% else %}<b>Vol. II.</b><small>Lectures XXIV–XLVI · iii. 10—v. 21</small>{% endif %}</button>
+</div>
+{%- for v in (1..2) %}
+<section class="cdb-vol" id="cdb-vol-{{ v }}" role="tabpanel" aria-labelledby="cdb-tab-{{ v }}">
+<div class="cdb-tp">
+{%- for r in rows -%}{%- assign c = r | split: '|' %}{%- assign lb = c[0] -%}{%- if v == 2 -%}{%- assign lb = lb | replace: 'VOL. I.', 'VOL. II.' | replace: '第一卷', '第二卷' -%}{%- endif %}
+<div class="cdb-l" style="top:calc({{ c[1] }} * var(--cdp-fs));font-size:{{ c[2] }}em" data-w="{{ c[3] }}"><span>{{ lb }}</span></div>
+{%- endfor %}
+</div>
+{% include candlish-contents.html vol=v %}
+</section>
+{%- endfor %}
+</div>
+{% unless page.zh %}<div class="cdb-site">
+<h2 class="cd-group">By Chapter</h2>
+{{ cbp | last }}
+<div class="cd-note"><strong>About the layout.</strong> The pages are set after the second edition (Edinburgh: A. &amp; C. Black, 1870, 2 vols.). On screen, Scripture references are shown in that edition's form (1 John ii. 3), and its italics have been restored from the page images; the wording is that of the text described above.<br>
+<strong>版式说明。</strong>版式照 1870 年第二版（两卷）；页面上的经文出处换回该版写法（1 John ii. 3），斜体据该版影像恢复，文字仍据上述录入本。</div>
+</div>{% endunless %}
+<style>
+.cdb { --cdp-fs: clamp(13px, calc((100vw - 34px) / 25.4), 22px); font-family: "Old Standard TT", "Times New Roman", serif; font-size: var(--cdp-fs); color: #1d1c1a; }
+.cdb-zh { --cdp-fs: clamp(14px, calc((100vw - 34px) / 25.4), 21.5px); font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.cdb-tabs { display: flex; max-width: 25.4em; margin: 1.2em auto 1.6em; border-bottom: 1px solid #1d1c1a; }
+.cdb-tabs[hidden], .cdb-vol[hidden] { display: none; }
+.cdb-tabs button { flex: 1 1 0; min-width: 0; appearance: none; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px;
+  padding: .4em .3em .45em; font-family: inherit; font-size: 1em; color: #77726a; cursor: pointer; }
+.cdb-tabs b { display: block; font-weight: 400; line-height: 1.25; }
+.cdb-tabs small { display: block; font-size: .7em; line-height: 1.4; }
+.cdb-tabs button:hover, .cdb-tabs button[aria-selected="true"] { color: #1d1c1a; }
+.cdb-tabs button[aria-selected="true"] { border-bottom-color: #1d1c1a; }
+.cdb-tabs button:focus-visible { outline: 2px solid #8a5462; outline-offset: -2px; }
+.cdb-tp { position: relative; width: 25.4em; max-width: 100%; height: 45em; margin: 1.5em auto 5em; }
+.cdb-l { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; line-height: 1; transform: translateY(-.84em); }
+.cdb-l span { display: inline-block; }
+.cdp-sc { font-variant: small-caps; }
+.cdp-orn { display: block; width: 2.65em; height: .34em; margin: 0 auto 1em; color: #1d1c1a; }
+.cdb-site { margin-top: 5em; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function fit() { document.querySelectorAll('.cdb-tp').forEach(fitOne); }
+  function fitOne(tp) {
+    if (!tp.clientWidth) return;   // 收起的那一卷，切换时再排
+    var em = parseFloat(getComputedStyle(tp).fontSize);
+    tp.querySelectorAll('.cdb-l').forEach(function (l) {
+      if (!l.dataset.w) return;
+      var s = l.firstElementChild, n = s.textContent.length; s.style.letterSpacing = '0'; s.style.marginRight = '0';
+      var ls = (Math.min(l.dataset.w * em, tp.clientWidth) - s.offsetWidth) / (n - 1); s.style.letterSpacing = ls + 'px'; s.style.marginRight = -ls + 'px';
+    });
+  }
+  // ── 分卷标签 ──：#vol-2 可直达第二卷；没有脚本时两卷依次排开
+  var bar = document.querySelector('.cdb-tabs'), tabs = bar.querySelectorAll('button'), vols = document.querySelectorAll('.cdb-vol');
+  function show(i, push) {
+    vols.forEach(function (v, k) {
+      v.hidden = k !== i;
+      tabs[k].setAttribute('aria-selected', k === i ? 'true' : 'false');
+      tabs[k].tabIndex = k === i ? 0 : -1;
+    });
+    if (push) history.replaceState(null, '', '#vol-' + (i + 1));
+    fit();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(i, true); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(1 - i, true); tabs[1 - i].focus(); }
+    });
+  });
+  bar.hidden = false; show(location.hash === '#vol-2' ? 1 : 0);
+  addEventListener('hashchange', function () { if (/^#vol-[12]$/.test(location.hash)) show(+location.hash.slice(-1) - 1); });
+  fit(); if (document.fonts) document.fonts.ready.then(fit); addEventListener('resize', fit);
+});
+</script>

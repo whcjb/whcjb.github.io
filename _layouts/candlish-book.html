@@ -14,13 +14,8 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="cd-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="cd-hero-author">{{ page.author }}</p>
-        <p class="cd-hero-meta">{{ page.edition }}</p>
-      </div>
-
-      {{ content }}
+      {%- comment -%} 中英首页都照 1870 第二版书名页 + 原书目录 {%- endcomment -%}
+      {% include candlish-book-print.html %}
 
     </div>
   </div>

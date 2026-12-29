@@ -1,0 +1,224 @@
+{%- comment -%}
+  坎德利什《约翰一书讲解》中英文页照 1870 第二版印本版式（Edinburgh: A. & C. Black，两卷；2026-12-29）。
+  candlish-chapter 中英页都加 .cd-print（中文页另有 .cdp-zh）。md 不动——英文 md 是 translate_candlish 的底本。
+  文字据人工录入本（用户 2026-10-27 定，不用扫描件文字）；扫描件只用来量版式。
+  底本影像 candlish_raw/1john/src/ia1870/（IA firstepistleofjo01cand / 02cand，400ppi）。
+    ⚠️ jp2 编号 = djvu.xml 里 OBJECT 的 usemap 号，不是序号；第二卷中途有不入册的页，偏移 +1 → +4 → +6。
+  已读影像（jp2 编号，别再读）：卷一 0006–0009、0012–0015、0024、0025（第一讲）、0060、0061（PART FIRST）、0075、0076（第四讲）、
+    0174（双栏引文）、0249（讲末附注）、0275（PART SECOND）；卷二 0007 书名页、0112（PART THIRD）、第 276 页诗句、斜体各行。
+  参数（以正文字号 em 计，由 OCR 词框与大写字高量得）：
+    · Old Standard TT（与印本字形逐字对过）；栏 24.65em、行高 1.40（新版序 1.565）、段缩 1.6em；段间不空，原书空一行处照空。
+    · 首段顶格，首词小型大写；原书没有下沉首字，也没有花饰首字。
+    · 讲号居中；讲题 .89em，一行排得下居中，排不下首行顶格、次行起缩 1.6em。
+    · 题记 .8em、行距 1.12，悬挂缩进 1.6em；出处 John 小型大写、章用罗马数字。
+    · 部题 PART FIRST. 1.21em；副题 1.02em。序言题 1.23em，下有细线星花。
+    · 脚注 .8em、首行缩、星号，无线无标题；网站集中排在讲末。
+    · 经文出处：录入本作 John 15:11，原书作 John xv. 11，页面上换回原书写法（只改显示）。
+  中文页（2026-12-29）：参数同英文页，汉字用 GH Han（正体朱雀仿宋、斜体处文鼎楷体），行高放到 1.55、段缩 2 字；经文出处仍用 15:11。
+    引号：译稿混用「」、“”、直引号（kramdown 转弯引号后方向常反），页面上统一成“”，内层用‘’。md 不动。
+  斜体（电子本全丢）：全书逐词测倾斜度找出 16 处，逐行对图核过。没做：书眉与分页。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.cd-print { --cdp-fs: clamp(14px, calc((100vw - 34px) / 24.65), 22px); --cdp-ink: #1d1c1a; }
+.cd-print.cdp-hide .cd-title, .cd-print.cdp-hide .cd-subtitle { display: none; }
+.cd-print .cd-title { font-family: "Old Standard TT", "Times New Roman", serif; font-size: calc(var(--cdp-fs) * 1.21); color: var(--cdp-ink); letter-spacing: .06em; text-transform: uppercase; margin: 1.2em 0 .6em; }
+.cd-print .cd-content { font-family: "Old Standard TT", "GFS Didot", "Times New Roman", serif; font-size: var(--cdp-fs);
+  line-height: 1.4; color: var(--cdp-ink); max-width: 24.65em; margin: 0 auto; }
+.cd-print .cd-content p { margin: 0; text-indent: 1.6em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.cd-print .cd-content p.cdp-first, .cd-print .cd-content p.cdp-flush { text-indent: 0; }
+.cd-print .cd-content p.cdp-gap { margin-top: 1.4em; }
+.cd-print .cd-content a { color: inherit; }
+.cdp-sc { font-variant: small-caps; }
+.cdp-lead15 .cd-content { line-height: 1.565; }
+.cdp-orn { display: block; width: 2.65em; height: .34em; margin: 0 auto; color: #1d1c1a; }
+
+/* 部题、讲号、讲题 */
+.cd-print .cd-part { border: 0; padding: 0; margin: 1em 0 0; font-family: inherit; color: inherit; font-size: 1em; letter-spacing: 0; text-align: center; }
+.cd-print .cdp-pt { font-size: 1.21em; letter-spacing: .065em; line-height: 1; margin: 0 0 1.05em; }
+.cd-print .cdp-ps { font-size: 1.02em; letter-spacing: .055em; line-height: 1.54; text-wrap: balance; }
+.cd-print .cdp-no { text-align: center; font-size: .9em; line-height: 1; margin: 1.5em 0 .8em; }
+.cd-print .cd-content h2.cd-head { font-family: inherit; font-size: .88em; line-height: 1.49; letter-spacing: 0; color: inherit;
+  margin: 0 0 .75em; text-align: justify; padding-left: 1.8em; text-indent: -1.8em; font-weight: 400; -webkit-hyphens: auto; hyphens: auto; }
+.cd-print .cd-content h2.cd-head.cdp-one { text-align: center; padding-left: 0; text-indent: 0; }
+.cd-print .cd-content h2.cdp-ft { font-family: inherit; font-size: 1.23em; font-weight: 400; letter-spacing: .066em; line-height: 1.2; text-align: center; color: inherit; margin: 1.2em 0 .95em; }
+.cd-print .cdp-ft + .cdp-orn { margin-bottom: 1.5em; }
+
+/* 题记经文 */
+.cd-print .cd-text { background: none; border: 0; padding: 0; margin: 0 0 .95em; color: inherit; font-size: .8em; line-height: 1.4; }
+.cd-print .cd-content .cd-text p { text-align: justify; padding-left: 2em; text-indent: -2em; margin: 0; }
+
+/* 双栏小字引文（第十一讲）、诗句（第四十二讲） */
+.cd-print .cdp-two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1em; font-size: .8em; line-height: 1.4; margin: .5em 0 1.75em; }
+.cd-print .cd-content .cdp-two p { text-indent: 1em; }
+.cd-print .cd-content p.cdp-verse { font-size: .8em; line-height: 1.55; text-indent: 0; padding-left: 7.9em; text-align: left; }
+.cd-print .cd-content p.cdp-v1 { text-indent: -.45em; margin-top: .4em; }
+.cd-print .cd-content p.cdp-v2 { margin-bottom: .5em; }
+
+/* 脚注 */
+.cd-print .cd-content sup { font-size: 1em; vertical-align: baseline; }
+.cd-print .cd-content a.footnote { font-size: 1em; padding: 0; }
+.cd-print .cd-content .footnotes { margin: 2.2em 0 0; padding: 0; border: 0; font-size: .8em; line-height: 1.4; color: inherit; }
+.cd-print .cd-content .footnotes ol { list-style: none; padding: 0; margin: 0; }
+.cd-print .cd-content .footnotes li { margin: 0 0 .5em; }
+.cd-print .cd-content .footnotes p { margin: 0; text-indent: 1.6em; }
+.cd-print .cd-content .footnotes a.cdp-star { text-decoration: none; margin-right: .3em; }
+.cd-print .cd-content p.cdp-nh { text-align: center; text-indent: 0; font-variant: small-caps; margin: .8em 0 .3em; font-size: 1.05em; }
+.cd-print .cd-ed { color: inherit; background: none; border-bottom: 1px dotted #8a8578; padding: 0; }
+
+/* 章目录页（网站自设） */
+.cd-print .cd-chtoc a { border: 0; background: none; padding: 0 0 0 1.6em; text-indent: -1.6em; line-height: 1.3; }
+.cd-print .cd-chtoc a:hover { color: inherit; text-decoration: underline; }
+.cd-print .cd-chtoc li { margin: 0 0 .6em; }
+.cd-print .cd-chtoc .cd-ref { display: inline; font-size: .85em; color: inherit; margin-left: .6em; white-space: nowrap; }
+.cd-print .cd-contents { display: none; }
+
+/* 中文页 */
+.cd-print.cdp-zh { --cdp-fs: clamp(16px, calc((100vw - 34px) / 25), 21.5px); }
+.cd-print.cdp-zh .cd-content, .cd-print.cdp-zh .cd-title { font-family: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.cd-print.cdp-zh .cd-content { max-width: 25em; line-height: 1.55; }
+.cd-print.cdp-zh.cdp-lead15 .cd-content { line-height: 1.7; }
+.cdp-zh .cd-content p { text-indent: 2em; }
+.cd-print.cdp-zh .cd-content p.cdp-gap { margin-top: 1.55em; }
+.cd-print.cdp-zh .cdp-pt { letter-spacing: .3em; text-indent: .3em; }
+.cd-print.cdp-zh .cdp-ps { letter-spacing: .08em; }
+.cd-print.cdp-zh .cdp-no { letter-spacing: .15em; text-indent: .15em; }
+.cd-print.cdp-zh .cd-content h2.cd-head { font-size: 1em; padding-left: 2em; text-indent: -2em; }
+.cd-print.cdp-zh .cd-content h2.cd-head.cdp-one { padding-left: 0; text-indent: 0; }
+.cd-print.cdp-zh .cd-content h2.cdp-ft { letter-spacing: .4em; text-indent: .4em; }
+.cd-print.cdp-zh .cd-text { font-size: .86em; line-height: 1.5; }
+.cd-print.cdp-zh .cdp-two { font-size: .86em; line-height: 1.5; }
+.cd-print.cdp-zh .cd-content .cdp-two p { text-indent: 2em; }
+.cd-print.cdp-zh .cd-content p.cdp-verse { font-size: .86em; }
+.cd-print.cdp-zh .cd-content .footnotes { font-size: .86em; line-height: 1.5; }
+.cd-print.cdp-zh .cd-content .footnotes p { text-indent: 2em; }
+.cd-print.cdp-zh .cd-content .footnotes p.cdp-nh { text-indent: 0; }
+.cd-print.cdp-zh .cd-orig { font-size: .8em; color: #8a8478; white-space: nowrap; }
+.cd-print.cdp-zh .cd-edit { font-style: normal; }
+</style>
+{%- assign cdp_slug = page.url | split: '/' | last %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var wrap = document.querySelector('.cd-print'), all = wrap ? wrap.querySelectorAll('.cd-content') : [], root = all[all.length - 1];   // 对照组件外面还套一层同名容器，取里层
+  if (!root) return;
+  var SLUG = {{ cdp_slug | jsonify }}, D = {{ site.data.candlish_1john_print.pages[cdp_slug] | jsonify }} || {};
+  function el(tag, cls, html) { var e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; }
+  function texts(n) { var w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT), a = [], t; while ((t = w.nextNode())) a.push(t); return a; }
+  var ZH = {% if page.zh %}true{% else %}false{% endif %};
+  function curl(s) { return s.replace(/(^|[\s(\[—])"/g, '$1“').replace(/"/g, '”').replace(/'/g, '’'); }
+
+  // ── 斜体 ──（先于出处换写）
+  var nq = function (s) { return ZH ? s.replace(/[“”「」"]/g, '"') : s; };
+  ((ZH ? D.itz : D.it) || []).forEach(function (r) {
+    var key = ZH ? nq(r[0] + r[1] + (r[2] || '')) : curl(r[0]) + curl(r[1]);
+    texts(root).some(function (t) {
+      var i = nq(t.data).indexOf(key); if (i < 0) return false;
+      var a = t.splitText(i + r[0].length); a.splitText(r[1].length);
+      var e = document.createElement('i'); a.parentNode.replaceChild(e, a); e.appendChild(a); return true;
+    });
+  });
+
+  // ── 中文引号统一 ──：「」方向可靠；双引号按段内先后交替定开闭；套在里层的用单引号
+  if (ZH) root.querySelectorAll('p, h2, .cd-part, .cd-chtoc li').forEach(function (p) {
+    if (p.querySelector('p')) return;
+    var depth = 0, open = false, ts = texts(p), all = ts.map(function (t) { return t.data; }).join('');
+    var nQ = (all.match(/[“”"]/g) || []).length, native = /原文作“种”/.test(all);
+    ts.forEach(function (t) {
+      t.data = t.data.replace(/[「」『』“”"]/g, function (c, i) {
+        var o = c === '「' || c === '『' || c === '“' && native;
+        if (!native && /[“”"]/.test(c)) { o = nQ === 1 ? all.trim().charAt(0) === c : !open; open = o; }
+        if (o) { depth++; return depth > 1 ? '‘' : '“'; }
+        var r = depth > 1 ? '’' : '”'; depth = Math.max(0, depth - 1); return r;
+      });
+    });
+  });
+
+  // ── 出处换回原书写法：15:11 → xv. 11 ──
+  function rom(n) { var o = ''; [[100, 'c'], [90, 'xc'], [50, 'l'], [40, 'xl'], [10, 'x'], [9, 'ix'], [5, 'v'], [4, 'iv'], [1, 'i']].forEach(function (p) { while (n >= p[0]) { o += p[1]; n -= p[0]; } }); return o; }
+  function refs(s) {
+    return s.replace(/(\d)\s?[–-]\s?(?=\d+:\s?\d)/g, '$1—')
+      .replace(/\b(\d{1,3}):\s?(\d{1,3})/g, function (_, c, v) { return rom(+c) + '. ' + v; })
+      .replace(/(\d)– ?(?=\d)/g, '$1-')
+      .replace(/\b((?:John|Rom\.|Ps\.|Psalm) )(\d{1,3})(?=\))/gi, function (_, b, c) { return b + rom(+c) + '.'; });
+  }
+  if (!ZH) texts(root).forEach(function (t) { var s = refs(t.data); if (s !== t.data) t.data = s; });
+
+  // ── 部题 ──
+  var part = root.querySelector('.cd-part');
+  if (part && ZH) {
+    var sm = part.querySelector('small').textContent, pt = part.firstChild.data, rg = {'lecture-3': '（1:5；2:17）', 'lecture-18': '（2:28—4:6）'}[SLUG] || '';
+    part.innerHTML = SLUG === 'lecture-1' ? '<div class="cdp-ps">' + pt + '——' + sm + '</div>' : '<div class="cdp-pt">' + pt + '</div><div class="cdp-ps">' + sm + rg + '</div>';
+  } else if (part && D.part) part.innerHTML = (D.part[0] ? '<div class="cdp-pt">' + D.part[0] + '</div>' : '') + '<div class="cdp-ps">' + D.part[1] + '</div>';
+
+  // ── 讲号、讲题 ──
+  var head = root.querySelector('h2.cd-head'), m = /^(?:Lecture )?([IVXL]+|第.+讲)$/.exec({{ page.title | jsonify }});
+  if (head && m) {
+    wrap.classList.add('cdp-hide');
+    head.before(el('div', 'cdp-no', m[1] + (ZH ? '' : '.')));
+    var h = curl(head.textContent.trim());
+    if (ZH) {} else if (/\(PSALM /.test(h)) head.innerHTML = h.replace(/\(PSALM .*$/, '(<span class="cdp-sc">Psalm xxxii.</span>)');
+    else head.textContent = h + '.';
+    // 全大写词浏览器不自动断字，长词按音节埋软连字符（原书讲题也断词，如 RIGHT-/EOUSNESS）
+    if (!ZH) texts(head).forEach(function (t) { t.data = t.data.replace(/[A-Z]{8,}/g, function (w) {
+      return w.replace(/(RIGHT)(EOUS)/, '$1\u00ad$2').replace(/(FATHER|BROTHER|CHILD)(HOOD|LY)/, '$1\u00ad$2').replace(/(FELLOW)(SHIP)/, '$1\u00ad$2')
+        .replace(/(COM)(MAND)(MENT)/, '$1\u00ad$2\u00ad$3').replace(/([A-Z]{3})(NESS|MENT|TION|SION|LESS|ING)/g, '$1\u00ad$2'); }); });
+    var fit = function () { head.classList.add('cdp-one'); head.style.hyphens = head.style.webkitHyphens = 'none'; var lh = parseFloat(getComputedStyle(head).lineHeight); if (head.clientHeight > lh * 1.5) head.classList.remove('cdp-one'); head.style.hyphens = head.style.webkitHyphens = ''; };
+    fit(); if (document.fonts) document.fonts.ready.then(fit); addEventListener('resize', fit);
+  }
+
+  // ── 题记出处小型大写 ──
+  root.querySelectorAll('.cd-text p').forEach(function (p) {
+    if (!ZH) p.innerHTML = p.innerHTML.replace(/1 JOHN\b/, SLUG === 'lecture-18' ? '1 John' : '1 <span class="cdp-sc">John</span>')
+      .replace(/ACTS\b/, '<span class="cdp-sc">Acts</span>');
+    if (/\d$/.test(p.textContent.trim())) p.append(ZH ? '。' : '.');
+  });
+
+  // ── 首段顶格、首词小型大写 ──
+  var ps = Array.prototype.filter.call(root.children, function (e) { return e.tagName === 'P'; }), f = ps[0];
+  if (f && (head || /^preface/.test(SLUG))) {
+    f.classList.add('cdp-first');
+    var t0 = texts(f)[0], mm = !ZH && /^(\s*[“"‘]?)([A-Za-z]+)/.exec(t0.data);
+    if (mm && !ZH) {
+      var w = t0.splitText(mm[1].length); w.splitText(mm[2].length);
+      var sc = el('span', 'cdp-sc', ''); sc.textContent = mm[2].charAt(0).toUpperCase() + mm[2].slice(1).toLowerCase(); w.replaceWith(sc);
+    }
+  }
+  // ── 原书空一行处 ──
+  var key = function (p) { return p.textContent.replace(ZH ? /[^\u4e00-\u9fff0-9]+/g : /\W+/g, ''); };
+  ((ZH ? D.gapz : D.gap) || []).forEach(function (g) { g = (ZH ? g : refs(g)).slice(0, 18); ps.some(function (p) { if (key(p).indexOf(g) !== 0) return false; p.classList.add('cdp-gap'); return true; }); });
+
+  // ── 序言题 ──
+  if (/^preface/.test(SLUG)) {
+    wrap.classList.add('cdp-hide'); if (SLUG === 'preface-2') wrap.classList.add('cdp-lead15');
+    f.before(el('h2', 'cdp-ft', ZH ? (SLUG === 'preface-2' ? '第二版序' : '初版序') : SLUG === 'preface-2' ? 'PREFACE TO NEW EDITION.' : 'PREFACE TO FIRST EDITION.'));
+    f.insertAdjacentHTML('beforebegin', '<svg class="cdp-orn" viewBox="0 0 78 10" aria-hidden="true"><path d="M0 5H78" stroke="currentColor" stroke-width="1"/><path d="M39 0Q40 4 44 5Q40 6 39 10Q38 6 34 5Q38 4 39 0Z" fill="currentColor"/></svg>');
+  }
+  if (SLUG === 'contents') wrap.classList.add('cdp-hide');
+
+  // ── 第十一讲：双栏小字对照 ──
+  if (SLUG === 'lecture-11') {
+    var i0 = ps.findIndex(function (p) { return /^(I\. “I write unto you, little|一、.小子们哪，我写信给你们)/.test(p.textContent); });
+    if (i0 > 0) { var two = el('div', 'cdp-two', ''); ps[i0].before(two); ps.slice(i0, i0 + 6).forEach(function (p) { two.appendChild(p); }); }
+  }
+  // ── 第四十二讲：诗句 ──
+  if (SLUG === 'lecture-42') ps.forEach(function (p, i) {
+    if (!/^“(Between the stirrup|在马镫)/.test(p.textContent)) return;
+    p.classList.add('cdp-verse', 'cdp-v1'); ps[i + 1].classList.add('cdp-verse', 'cdp-v2'); ps[i + 2].classList.add('cdp-flush');
+  });
+
+  // ── 脚注：星号 ──
+  root.querySelectorAll('a.footnote').forEach(function (a) { a.textContent = '*'; });
+  root.querySelectorAll('.footnotes li').forEach(function (li) {
+    li.querySelectorAll('a.reversefootnote').forEach(function (a) { a.remove(); });
+    var p = li.querySelector('p'); if (!p) return;
+    var star = el('a', 'cdp-star', '*'); star.href = '#fnref:' + li.id.replace('fn:', '');
+    var nh = p.querySelector('.cd-notehead');
+    if (nh) {   // 讲末附注：标题独占一行居中，无星号
+      var hp = el('p', 'cdp-nh', ''); star.textContent = nh.textContent.replace(/\bpage\b/, 'Page'); hp.appendChild(star); nh.remove(); p.before(hp);
+      var t1 = texts(p)[0]; if (t1) t1.data = t1.data.replace(/^\s+/, '');
+    } else p.prepend(star);
+  });
+});
+</script>

@@ -1,0 +1,55 @@
+{%- comment -%} 坎德利什约翰一书原书目录（1870 第二版第一卷 xi–xx）：首页与 contents 页共用。数据 _data/candlish_1john_print.json。序言两行原书目录不列，网站加作入口。参数 vol=1/2 只出该卷（首页标签页用），不传出全书。 {%- endcomment -%}
+{%- assign cb = site.baseurl | append: '/candlish/1john/' -%}{%- if page.zh -%}{%- assign cb = cb | append: 'zh/' -%}{%- endif -%}
+<div class="cdc{% if page.zh %} cdc-zh{% endif %}">
+<div class="cdc-h">{% if page.zh %}目录{% else %}CONTENTS.{% endif %}</div>
+<svg class="cdp-orn" viewBox="0 0 78 10" aria-hidden="true"><path d="M0 5H78" stroke="currentColor" stroke-width="1"/><path d="M39 0Q40 4 44 5Q40 6 39 10Q38 6 34 5Q38 4 39 0Z" fill="currentColor"/></svg>
+{% unless include.vol == 2 %}<a class="cdc-pre" href="{{ cb }}preface-2/"><span>{% if page.zh %}第二版序{% else %}Preface to New Edition{% endif %}</span><b>v</b></a>
+<a class="cdc-pre" href="{{ cb }}preface-1/"><span>{% if page.zh %}初版序{% else %}Preface to First Edition{% endif %}</span><b>vii</b></a>
+<div class="cdc-vol">{% if page.zh %}第一卷{% else %}VOLUME FIRST.{% endif %}</div>
+<div class="cdc-sub">{% if page.zh %}绪论诸章——本书总旨{% else %}Preliminary Chapters—General Aim of the Book.{% endif %}</div>
+<div class="cdc-page">{% if page.zh %}页{% else %}PAGE{% endif %}</div>
+{%- endunless -%}
+{%- for e in site.data.candlish_1john_print.contents -%}
+{%- if include.vol == 1 and e.k > 23 -%}{%- continue -%}{%- endif -%}{%- if include.vol == 2 and e.k < 24 -%}{%- continue -%}{%- endif -%}
+{%- case e.k -%}
+{%- when 3 -%}<div class="cdc-part">{% if page.zh %}第一部分{% else %}PART FIRST.{% endif %}</div><div class="cdc-sub">{% if page.zh %}与神相交的首要条件——光{% else %}Primary Condition of the Divine Fellowship—Light.{% endif %}</div>
+{%- when 18 -%}<div class="cdc-part">{% if page.zh %}第二部分{% else %}PART SECOND.{% endif %}</div><div class="cdc-sub">{% if page.zh %}与神相交的居中条件——义{% else %}Intermediate Condition of the Divine Fellowship—Righteousness.{% endif %}</div>
+{%- when 24 -%}<div class="cdc-vol">{% if page.zh %}第二卷{% else %}SECOND VOLUME.{% endif %}</div><div class="cdc-page">{% if page.zh %}页{% else %}PAGE{% endif %}</div>
+{%- when 31 -%}<div class="cdc-part">{% if page.zh %}第三部分{% else %}PART THIRD.{% endif %}</div><div class="cdc-sub">{% if page.zh %}与神相交的终极条件——爱{% else %}Ultimate Condition of the Divine Fellowship—Love.{% endif %}</div>
+{%- when 36 -%}<div class="cdc-part">{% if page.zh %}第四部分{% else %}PART FOURTH.{% endif %}</div><div class="cdc-sub">{% if page.zh %}光、义与爱的属神相交，胜过世界和世界的王{% else %}The Divine Fellowship of Light, Righteousness, and Love, overcoming the World and its Prince.{% endif %}</div>
+{%- endcase %}
+<a class="cdc-e" href="{{ cb }}lecture-{{ e.k }}/"><span class="cdc-n">{% if page.zh %}{{ e.nz }}{% else %}{{ e.n }}.{% endif %}</span><span class="cdc-t">{% if page.zh %}{{ e.tz }}：<small>{{ e.vz }}&#8288;——约翰一书&nbsp;{{ e.refz }}</small>{% else %}{{ e.t }}:&#8288;—<wbr><small>{{ e.v }}&#8288;—1 <span class="cdp-sc">John</span> {{ e.ref | replace: '. ', '.&nbsp;' }}</small>{% endif %}</span><span class="cdc-p">{{ e.pg }}</span></a>
+{%- endfor %}
+</div>
+{% unless include.vol == 2 %}<style>
+.cdc { max-width: 24.65em; margin: 0 auto; line-height: 1.02; }
+.cdc a { color: inherit; text-decoration: none; }
+.cdc a:hover .cdc-t, .cdc-pre:hover span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.cdc-h { text-align: center; font-size: 1.21em; letter-spacing: .13em; text-indent: .13em; line-height: 1; margin: 0 0 .75em; }
+.cdc .cdp-orn { margin: 0 auto 1em; }
+.cdc-vol, .cdc-part { text-align: center; line-height: 1; }
+.cdc-vol { font-size: .89em; margin: 2em 0 .95em; }
+.cdc-part { font-size: .82em; margin: 1.6em 0 1em; }
+.cdc-sub { text-align: center; font-variant: small-caps; font-size: .95em; line-height: 1.25; margin: 0 0 .75em; }
+.cdc-page { text-align: right; font-size: .5em; line-height: 1; margin: 0 0 -.4em; }
+.cdc-pre { display: flex; justify-content: center; gap: 1.2em; font-size: .85em; line-height: 1.5; }
+.cdc-pre b { font-weight: 400; }
+.cdc-e { display: grid; grid-template-columns: 1.95em minmax(0, 1fr) 2.2em; margin: 0 0 .72em; }
+.cdc-n { white-space: nowrap; justify-self: end; font-size: .9em; }
+.cdc-t { position: relative; overflow: hidden; text-align: justify; -webkit-hyphens: auto; hyphens: auto;
+  padding-left: 1.75em; text-indent: -1.15em; font-size: .9em; }
+.cdc-t small { font-size: .85em; line-height: 1; }
+.cdc-t small::after { content: ".\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.\2003\2003\2002.";
+  position: absolute; white-space: nowrap; padding-left: 2.2em; text-indent: 0; margin-top: .12em; }
+.cdc-p { align-self: end; text-align: right; font-size: .85em; }
+.cdc-zh { max-width: 25em; line-height: 1.32; }
+.cdc-zh .cdc-h { letter-spacing: 1em; text-indent: 1em; }
+.cdc-zh .cdc-vol, .cdc-zh .cdc-part { letter-spacing: .3em; text-indent: .3em; font-size: .95em; }
+.cdc-zh .cdc-page { font-size: .75em; }
+.cdc-zh .cdc-pre { letter-spacing: .05em; }
+.cdc-zh .cdc-e { grid-template-columns: 4.7em minmax(0, 1fr) 2.2em; margin-bottom: .6em; }
+.cdc-zh .cdc-n { justify-self: start; }
+.cdc-zh .cdc-t { padding-left: 1em; text-indent: -1em; }
+.cdc-zh .cdc-t small { font-size: .86em; }
+.cdc-zh .cdc-t small::after { margin-top: 0; }
+</style>{% endunless %}

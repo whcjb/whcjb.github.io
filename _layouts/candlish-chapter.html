@@ -16,7 +16,7 @@ layout: default
   - 作者脚注（录入本只剩 * / †，正文从 e-Sword 本取回）→ kramdown 脚注；两份录入本都缺文的 → `.cd-lost`。
 {%- endcomment -%}
 
-<div class="container candlish-wrap{% if page.zh %} cd-zh{% endif %}" style="padding-top: 70px;">
+<div class="container candlish-wrap cd-print{% if page.zh %} cdp-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -45,6 +45,7 @@ layout: default
       {% endif %}
       <div class="cd-content">
         {{ content }}
+        {% if page.url contains '/contents/' %}{% include candlish-contents.html %}{% endif %}
       </div>
       {% if page.chapter %}{% include compare-commentary-foot.html %}{% endif %}
 
@@ -181,19 +182,11 @@ layout: default
 }
 .candlish-wrap :target { background: #fff6cc; transition: background .4s; }
 
-/* 中文页 */
-.candlish-wrap.cd-zh .cd-content {
-  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
-}
-.candlish-wrap.cd-zh .cd-title { font-family: "Songti SC", STSong, Georgia, serif; }
-.candlish-wrap.cd-zh .cd-text { font-family: "Kaiti SC", STKaiti, KaiTi, "Songti SC", serif; }
-
 @media (max-width: 767px) {
   .candlish-wrap .cd-title { font-size: 24px; }
   .candlish-wrap .cd-content { font-size: 16px; line-height: 1.8; }
   .candlish-wrap .cd-contents p { padding-left: 0; text-indent: 0; }
 }
-/* 中文页：音译专名后的原名对照，小一号灰字（publish_candlish_zh 的 ORIG_NAME / sect_names 产出） */
-.candlish-wrap.cd-zh .cd-orig { font-size: .82em; color: #8a7f84; margin: 0 1px;
-  font-family: Georgia, "Times New Roman", serif; white-space: nowrap; }
 </style>
+{%- comment -%} 中英文页都照 1870 第二版印本版式（须在本 layout 的 <style> 之后） {%- endcomment -%}
+{% include candlish-print.html %}
