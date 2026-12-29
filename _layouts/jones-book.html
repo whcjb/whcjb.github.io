@@ -13,6 +13,7 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+{% if page.book_id == "2john" or page.book_id == "3john" %}{% include jones-book-print.html %}{% else %}
       <div class="jw-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="jw-hero-author">{{ page.author }}</p>
@@ -20,6 +21,7 @@ layout: default
       </div>
 
       {{ content }}
+{% endif %}
 
     </div>
   </div>
@@ -73,3 +75,59 @@ layout: default
   .jones-book .jw-conjtab { display: block; overflow-x: auto; }
 }
 </style>
+{% if page.book_id == "2john" or page.book_id == "3john" %}<style>
+/* 书名页（同章节页 .jw-tpg） */
+.jones-book .jw-tpg { max-width: 600px; margin: 10px auto 30px; padding: 6px 26px 18px;
+  border: 1.5px solid #2b2a24; background: #fff; text-align: center;
+  font-family: Georgia, "Times New Roman", serif; color: #1f1d16; line-height: 1.2; }
+.jones-book .jw-tpg-l { margin: 0 0 5px; text-align: center; }
+.jones-book .jw-tpg .s0 { font-size: 44px; letter-spacing: .02em; line-height: 1.05; }
+.jones-book .jw-tpg .s0b { font-size: 34px; letter-spacing: .03em; line-height: 1.1; }
+.jones-book .jw-tpg .s1 { font-size: 22px; }
+.jones-book .jw-tpg .s2 { font-size: 18px; }
+.jones-book .jw-tpg .s3 { font-size: 15.5px; }
+.jones-book .jw-tpg .s4 { font-size: 14px; }
+.jones-book .jw-tpg .it, .jones-book .jw-tpg i { font-style: italic; }
+.jones-book .jw-tpg .ls { letter-spacing: .14em; }
+.jones-book .jw-tpg .sc { font-variant: small-caps; text-transform: lowercase; letter-spacing: .06em; }
+.jones-book .jw-tpg sup { font-size: .6em; }
+.jones-book .jw-tpg-by { margin-top: 12px; }
+.jones-book .jw-tpg-left { text-align: left; }
+.jones-book .jw-tpg-ind { padding-left: 2.2em; }
+.jones-book .jw-tpg-gap { margin-top: 12px; }
+.jones-book .jw-tpg-rule { border: 0; border-top: 1.5px solid #2b2a24; margin: 12px -14px; }
+.jones-book .jw-tpg-dev { margin: 14px 0; }
+.jones-book .jw-tpg-dev img { width: 22%; max-width: 130px; height: auto; display: inline-block; mix-blend-mode: multiply; }
+@media (max-width: 600px) {
+  .jones-book .jw-tpg { padding: 6px 10px 14px; }
+  .jones-book .jw-tpg .s0 { font-size: 28px; }
+  .jones-book .jw-tpg .s0b { font-size: 22px; }
+  .jones-book .jw-tpg .s1 { font-size: 16px; }
+  .jones-book .jw-tpg .s2 { font-size: 14px; }
+  .jones-book .jw-tpg .s3 { font-size: 12.5px; }
+  .jones-book .jw-tpg .s4 { font-size: 11.5px; }
+}
+
+/* 底本里读不出的字、未录的希腊文 */
+.jones-book .jw-gap { color: #c0392b; background: #fdecea; border-radius: 2px; padding: 0 2px; cursor: help; }
+/* 编者推补：方括号 + 另色，与原文区分 */
+.jones-book .jw-conj { font-family: "Helvetica Neue", Arial, "PingFang SC", sans-serif; font-size: .9em;
+  color: #8a5a00; background: #fff6e0; border-radius: 2px; padding: 0 1px; cursor: help; font-style: normal; }
+
+.jones-book .jw-stamp {
+  margin-top: 32px; font-size: 12px; color: #a3a08c; text-align: right;
+  font-family: Georgia, "Times New Roman", serif; letter-spacing: .03em;
+}
+.jones-book :target { background: #f1eee0; transition: background .4s; }
+
+/* 中文页 */
+.jones-book.jw-zh .jw-content {
+  font-family: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+}
+.jones-book.jw-zh .jw-title { font-family: "Songti SC", STSong, Georgia, serif; }
+
+@media (max-width: 767px) {
+  .jones-book .jw-title { font-size: 24px; }
+  .jones-book .jw-content { font-size: 16px; line-height: 1.8; }
+}
+</style>{% endif %}

@@ -1,0 +1,41 @@
+{%- comment -%}
+  琼斯《约翰二书简释》《约翰三书简释》中英文首页照 1635 初版：书名页（title 手排页的文字）+ 按原书分节与印本页码的点线目录（原书无目录）。
+  文本说明与校勘表只放英文首页，中文首页不放说明（用户 2026-12-29）。数据 _data/jones_print.json 的 toc。2026-12-29
+{%- endcomment -%}
+{%- assign B = site.baseurl | append: '/jones/' | append: page.book_id | append: '/' -%}{%- if page.zh -%}{%- assign B = B | append: 'zh/' -%}{%- endif -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+{%- capture tu %}/jones/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}title/{% endcapture -%}
+{%- assign tp = site.pages | where: 'url', tu | first -%}{%- assign bu = '{' | append: '{ site.baseurl }' | append: '}' %}
+<div class="jwb{% if page.zh %} jwb-zh{% endif %}">
+<div class="jwb-tp">{{ tp.content | replace: bu, site.baseurl | markdownify }}</div>
+<div class="jwb-sheet">
+<img class="jwb-hp" src="{{ site.baseurl }}/img/jones/head-1.png" alt="">
+<p class="jwb-row"><a href="{{ B }}dedication/"><span class="jwb-e">{% if page.zh %}献辞{% else %}The Epistle Dedicatory.{% endif %}</span></a></p>
+<p class="jwb-row"><a href="{{ B }}to-the-reader/"><span class="jwb-e">{% if page.zh %}致基督徒读者{% else %}To the Christian Reader.{% endif %}</span></a></p>
+<h2>{% if page.zh %}圣约翰第{% if page.book_id == '3john' %}三{% else %}二{% endif %}封书信注释{% else %}A Commentarie vpon the {% if page.book_id == '3john' %}third{% else %}second{% endif %} Epistle of S<sup>t</sup>. Iohn.{% endif %}</h2>
+{%- for e in site.data.jones_print[page.book_id].toc %}
+<p class="jwb-row"><a href="{{ B }}1-{{ e.n }}/"><span class="jwb-v">{% if page.zh %}第 {{ e.v | replace: ', ', '、' }} 节{% else %}Verse {{ e.v }}.{% endif %}</span><span class="jwb-e">{% if page.zh %}{{ e.z | truncate: 20, '……' }}{% else %}{{ e.e | truncatewords: 8, ' &amp;c.' }}{% endif %}</span><span class="jwb-p">{{ e.p }}</span></a></p>
+{%- endfor %}
+<p class="jwb-row jwb-last"><a href="{{ B }}errata/"><span class="jwb-e">{% if page.zh %}勘误表{% else %}Errata.{% endif %}</span></a></p>
+</div>
+</div>
+{% unless page.zh %}<div class="jw-note"><p><b>About the layout.</b> The pages are set after the edition of 1635: ruled frame and side column, running heads, woodcut head-pieces and initials, the rule and heading before each verse, and the blank lines between some paragraphs follow the page images. The original has no table of contents; the list above follows its own verse divisions and page numbers. Signatures and catchwords are not reproduced, and the side column is kept on the right throughout.</p>
+<p class="jw-note-zh"><b>版式说明。</b>版式照 1635 年印本：单线版框与旁注栏、书眉、木刻花饰与首字、每节前的横线与节题、部分段落间的空行，都取自原书影像。原书没有目录，上面的目录按原书分节与印本页码列出。书帖号与接页词不录；原书左页旁注栏在左，本页一律在右。</p></div>
+<div class="jw-note">{{ content | split: '<div class="jw-note">' | last }}{% endunless %}
+<style>
+.jwb { --k: #1b1a17; font-family: "IM Fell English", Georgia, serif; font-size: clamp(16px, 2.6vw, 20px); line-height: 1.25; color: var(--k); max-width: 32em; margin: 0 auto; }
+.jwb-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.jones-book .jwb .jw-tpg { font-family: inherit; margin-bottom: 2.4em; }
+.jwb-sheet { border: 1.5px solid var(--k); padding: .8em .8em 1em; margin-bottom: 2em; }
+.jwb-hp { display: block; width: 100%; height: auto; margin: 0 0 .8em; }
+.jwb-sheet h2 { font-family: inherit; font-weight: 400; font-size: 1.35em; text-align: center; color: inherit; margin: .7em -.6em .6em; padding-top: .7em; border-top: 1.5px solid var(--k); } .jwb-sheet h2 sup { font-size: .55em; }
+.jwb-row { margin: 0 0 .32em; } .jwb-last { margin-top: .9em; }
+.jwb-row a { display: flex; align-items: baseline; color: inherit; text-decoration: none; } .jwb-row a:hover .jwb-e { text-decoration: underline; text-decoration-thickness: 1px; }
+.jwb-v { flex: 0 0 5.4em; font-family: "IM Fell English SC", "IM Fell English", "GH Han", serif; letter-spacing: .04em; } .jwb-e { font-style: italic; } .jwb-zh .jwb-e { font-style: normal; }
+.jwb-p { flex: 1 0 3.4em; display: flex; } .jwb-p::before { content: ""; flex: 1; border-bottom: 1.5px dotted currentColor; margin: 0 .4em .22em .5em; }
+</style>
+{% if page.zh %}<script>
+document.querySelectorAll('.jwb-tp .jw-tpg-l').forEach(function (l) { if (/\*[^*]+\*/.test(l.innerHTML)) l.innerHTML = l.innerHTML.replace(/\*([^*]+)\*/g, '<i>$1</i>'); });
+</script>{% endif %}
