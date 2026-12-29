@@ -21,7 +21,7 @@ layout: default
 {%- if page.zh -%}{%- assign lt_nav = site.data.adams_2peter_zh[lt_ch] -%}
 {%- else -%}{%- assign lt_nav = site.data.adams_2peter[lt_ch] -%}{%- endif -%}
 
-<div class="container adams-wrap{% if page.zh %} ad-zh{% endif %}" style="padding-top: 70px;">
+<div class="container adams-wrap ad-print{% if page.zh %} ad-zh adp-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -314,3 +314,4 @@ function closeAdamsVerseNav() {
   .adams-wrap .ad-tp .s5 { font-size: 12px; }
 }
 </style>
+{% include adams-print.html %}

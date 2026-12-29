@@ -1,0 +1,223 @@
+{%- comment -%}
+  亚当斯《彼得后书注释》中英文章节页照 1633 伦敦初版印本排（.ad-print；中文另有 .adp-zh）。2026-12-29
+  依据：archive.org bim_early-english-books-1475-1640_a-commentary-upon-the-se_adams-thomas_1632 的 PDF/影像（叶号见记忆与 PROVENANCE.md）。
+  量得：正文栏宽约 31.4em、行距 1.15em、正文栏:旁注栏 = 86.7:13.3；整页单线框，书眉下横线；节间花带按原书逐节登记（_data/adams_2peter_print.json 的 band）。
+  md 不动（翻译底本）：旁注号、大括号列表、花带、起始页码由 scripts/adams/adams_print_data.py 生成，本文件的脚本套上去。
+{%- endcomment -%}
+{%- assign adp_slug = page.url | split: '/' | last -%}
+{%- assign adp = site.data.adams_2peter_print.pages[adp_slug] -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.ad-print { --k: #1b1a17; --col: 86.7cqw; --gap: 1.3cqw; --lh: 1.15; }
+.ad-print #cmpCol, .ad-print .ad-content.cmp-calvin { container-type: inline-size; }
+.ad-print .ad-title, .ad-print .ad-subtitle { display: none; }
+.ad-print .ad-content:not(.cmp-calvin) { font-family: "IM Fell English", Georgia, serif; font-size: calc(var(--col) / 32.4); line-height: var(--lh); color: var(--k); }
+.ad-print .adp-sheet { display: flow-root; position: relative; border: 1.5px solid var(--k); padding: 0 calc(100cqw - var(--col) + var(--gap)) .8em var(--gap);
+  background: linear-gradient(var(--k), var(--k)) no-repeat calc(var(--col) - 1.5px) 0 / 1.5px 100%; }
+.ad-print .adp-sheet.adp-plain { padding-right: var(--gap); background: none; }
+.ad-print .ad-content p { margin: 0; text-indent: 1.3em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.ad-print .ad-content a { color: inherit; }
+.ad-print .ad-gap { font-size: .85em; }
+.adams-wrap.ad-print .ad-pb, .adams-wrap.ad-print .ad-pb::before { background: none; border: 0; box-shadow: none; padding: 0; } .adams-wrap.ad-print .ad-pb::before { font: normal 10px/1 "IM Fell English", serif; color: #b9b2a6; margin: 0 1px; letter-spacing: 0; vertical-align: 2px; }
+.adams-wrap.ad-print h2 .ad-pb::before, .adams-wrap.ad-print .ad-vlabel .ad-pb::before { content: none; }
+.adp-sc { font-family: "IM Fell English SC", "IM Fell English", Georgia, serif; font-style: normal; }
+/* 书眉 */
+.adp-rh { display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; border-bottom: 1.5px solid var(--k); line-height: 1.5;
+  margin: 0 calc(-1 * var(--gap)) .35em; padding: .15em var(--gap) 0; font-size: 1.05em; min-height: 1.6em; }
+.adp-rh .adp-t { font-style: italic; font-size: 1.12em; } .adp-rh .adp-t span { font-style: normal; } .adp-rh > :last-child { text-align: right; }
+.adp-open > .adp-rh, .adp-plain > .adp-rh.adp-none { border-bottom: 0; min-height: .4em; }
+.adp-pn { position: absolute; top: 0; right: 0; width: calc(100cqw - var(--col)); text-align: center; line-height: 1.6; font-size: 1.05em; }
+.adp-pn span { display: block; margin: 0 14%; border-bottom: 1.5px solid var(--k); }
+/* 花带、标题 */
+.ad-print .ad-content img { display: block; width: 100%; height: auto; box-shadow: none; border: 0; border-radius: 0; padding: 0; max-width: none; }
+.ad-print .ad-content .ad-tp-dev img { display: inline-block; width: 46%; max-width: 230px; }
+.ad-print .ad-content img.adp-head { margin: .5em 0 .7em; }
+.ad-print .ad-content img.adp-band { margin: 1.5em 0 1.1em; }
+.adp-sheet > .adp-rh + img.adp-band { margin-top: .8em !important; }
+.ad-print .ad-content h2 { font-family: inherit; font-weight: 400; color: inherit; text-align: center; border: 0; padding: 0; margin: .5em 0; font-size: 1.7em; line-height: 1.12; }
+.ad-print .ad-content h2 > b { display: block; font-weight: 400; white-space: nowrap; }
+.ad-print .ad-content h2.adp-exp { font-size: 1em; margin: 0 calc(-1 * var(--gap)); padding-bottom: .8em; border-bottom: 1.5px solid var(--k); }
+.ad-print .ad-content h3 { font-family: inherit; font-weight: 400; font-style: italic; color: inherit; text-align: center; font-size: 1.15em; line-height: 1.2; margin: .5em 0 .3em; padding: 0; border: 0; }
+.ad-print .adp-chv { text-align: center; font-size: 1.25em; letter-spacing: .12em; margin: .75em 0 .35em; }
+/* 经文 */
+.ad-print .ad-text { background: none; border: 0; padding: 0; margin: 0 0 .9em; font-size: 1.32em; line-height: 1.18; color: inherit; }
+.ad-print .ad-text p.ad-v { font-style: italic; font-size: 1em; line-height: inherit; color: inherit; padding-left: 1.6em; text-indent: -1.6em; margin: 0; }
+.ad-print .ad-text p.ad-v em { font-style: normal; }
+.ad-print .ad-text p.ad-vlabel { font-size: 1em; line-height: inherit; color: inherit; margin: 0; text-indent: 0; font-style: normal; text-align: left; white-space: nowrap; letter-spacing: 0; }
+.ad-print .ad-text p.ad-vlabel em { font-style: normal; }
+.ad-print .ad-text.adp-inl { display: flex; gap: .55em; align-items: baseline; }
+.ad-print .ad-text.adp-inl p.ad-v { padding-left: 1em; text-indent: -1em; flex: 1; }
+.ad-print .ad-text.adp-one { justify-content: center; } .ad-print .ad-text.adp-one p.ad-v { flex: 0 1 auto; padding: 0; text-indent: 0; }
+.ad-print .ad-text.adp-ctr p.ad-vlabel { text-align: center; font-size: .8em; letter-spacing: .14em; margin: 0 0 .35em; }
+/* 首字 */
+.ad-print .ad-content p.adp-first { text-indent: 0; }
+.ad-print .ad-content img.adp-wc { float: left; width: auto; height: calc(var(--n) * var(--lh) * 1em - .2em); margin: .15em .5em .05em 0; }
+.adp-cap { float: left; font-size: calc(3 * var(--lh) * 1em + .25em); line-height: .8; margin: .03em .05em 0 0; font-style: normal; }
+.adp-zc { float: left; position: relative; height: calc(var(--n) * var(--lh) * 1em - .3em); aspect-ratio: 520 / 510; margin: .25em .5em .05em 0; background: url("{{ site.baseurl }}/img/adams/initial-frame.png") 0 0 / 100% 100% no-repeat; }
+.adp-zc span { position: absolute; left: 36%; top: 35%; width: 28%; height: 29%; display: flex; align-items: center; justify-content: center; font-size: calc(var(--n) * var(--lh) * .22em); line-height: 1; text-indent: 0; }
+/* 旁注 */
+.ad-print .ad-margin { float: right; clear: right; width: calc(100cqw - var(--col) - 1.4 * var(--gap)); margin: .1em calc(var(--col) - 100cqw - .3 * var(--gap)) .25em var(--gap);
+  font-size: .68em; line-height: 1.15; text-indent: 0; text-align: left; color: inherit; background: none; border: 0; padding: 0; font-style: normal; hyphens: auto; overflow-wrap: anywhere; }
+.adp-nm { font-style: italic; font-size: .68em; line-height: 0; vertical-align: .45em; margin-right: .1em; }
+.ad-margin .adp-nm { font-size: 1em; vertical-align: 0; margin-right: .25em; }
+/* 大括号列表 */
+.adp-br { display: flex; align-items: center; margin: .1em 0; text-indent: 0; }
+.adp-br .adp-br { margin: 0; flex: 1 1 0; min-width: 0; }
+.adp-ld { flex: 0 1 auto; max-width: 9.5em; padding-left: 1.3em; } .adp-br .adp-br .adp-ld, .adp-it > .adp-ld { padding-left: 0; }
+.adp-bc { flex: 0 0 .6em; align-self: stretch; margin: .1em .2em; min-height: 1em; background: var(--k);
+  -webkit-mask: var(--b) 0 0 / 100% 100% no-repeat; mask: var(--b) 0 0 / 100% 100% no-repeat;
+  --b: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'%3E%3Cpath d='M9 1C4 2 5 8 5 20V38C5 46 4 49 1 50C4 51 5 54 5 62V80C5 92 4 98 9 99' fill='none' stroke='%23000' stroke-width='1.4' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); }
+.adp-its { flex: 1 1 0; min-width: 0; } .adp-it { padding-left: 1em; text-indent: -1em; } .adp-it.adp-sub { display: flex; align-items: center; padding: 0; text-indent: 0; }
+.adp-its.adp-2c { display: grid; grid-auto-flow: column; grid-template-columns: 1fr 1fr; column-gap: .6em; }
+/* 献辞、结语、索引、书名页 */
+.ad-print.adp-ded .adp-sheet { --lh: 1.95; } .ad-print.adp-ded .adp-body { font-size: 1.35em; line-height: 1.5; --lh: 1.5; }
+.ad-print .ad-salute { color: inherit; text-indent: 0 !important; font-size: 1.1em; margin: .5em 0 .6em !important; } .ad-print .ad-closer { color: inherit; text-align: right !important; text-indent: 0 !important; margin: .6em 0 0 !important; font-style: normal; }
+.adp-idx .adp-cols { column-count: 2; column-gap: 2.2em; column-rule: 1.5px solid var(--k); padding: 0 .3em; }
+.ad-print.adp-idx .adp-cols p { font-style: italic; text-align: left; padding-left: 1.4em; text-indent: -1.4em; hyphens: none; } .ad-print.adp-idx .adp-cols p em { font-style: normal; }
+.ad-print.adp-idx .adp-cols h3 { font-style: normal; font-size: 1.7em; margin: .6em 0 .2em; break-after: avoid; }
+.adams-wrap.ad-print .ad-tp { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", serif; }
+/* 中文 */
+.ad-print.adp-zh { --lh: 1.5; }
+.ad-print.adp-zh .ad-content:not(.cmp-calvin) { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; font-size: calc(var(--col) / 34); }
+.ad-print.adp-zh .ad-content p { text-indent: 2em; } .ad-print.adp-zh .ad-content p.adp-first, .ad-print.adp-zh .ad-text p { text-indent: 0; }
+.ad-print.adp-zh .ad-text { font-size: 1.22em; line-height: 1.45; } .ad-print.adp-zh .ad-text p.ad-v { padding-left: 2em; text-indent: -2em; } .ad-print.adp-zh .adp-inl p.ad-v { padding-left: 0; text-indent: 0; }
+.ad-print.adp-zh .ad-text.adp-one p.ad-v { padding: 0; text-indent: 0; }
+.ad-print.adp-zh .adp-cap { font-size: calc(2 * var(--lh) * 1em - .15em); line-height: 1; margin: .04em .1em 0 0; }
+.ad-print.adp-zh .adp-exp > b { letter-spacing: .12em; text-indent: .12em; white-space: normal; }
+.ad-print.adp-zh .ad-orig { font-size: .8em; color: #8a8478; }
+.ad-print.adp-zh.adp-idx .adp-cols p { font-style: normal; } .ad-print.adp-zh.adp-ded .adp-body { font-size: 1.2em; line-height: 1.8; --lh: 1.8; }
+.ad-print.adp-zh .ad-margin { line-height: 1.3; }
+@media (max-width: 767px) {
+  .ad-print .ad-content:not(.cmp-calvin) { font-size: 17px !important; }
+  .ad-print .adp-sheet { padding: 0 .6em .7em; background: none; --gap: .6em; }
+  .adp-rh { margin-right: -.6em; padding-right: 3.4em; font-size: .92em; } .adp-pn { width: 3em; font-size: .92em; }
+  .ad-print .ad-margin { float: none; clear: none; display: inline; width: auto; margin: 0 .2em; font-size: .76em; color: #7a7266; } .ad-margin::before { content: "["; } .ad-margin::after { content: "]"; }
+  .ad-print .ad-text { font-size: 1.18em; } .ad-print .ad-content h2.adp-exp { font-size: .56em; } .adp-ld { max-width: 6em; padding-left: 0; }
+  .ad-print .ad-text.adp-inl { display: block; } .ad-print .ad-text.adp-inl p { display: inline !important; padding: 0 !important; }
+  .adp-idx .adp-cols { column-count: 1; }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var ZH = {% if page.zh %}true{% else %}false{% endif %}, SLUG = {{ adp_slug | jsonify }}, D = {{ adp | jsonify }} || {}, IMG = '{{ site.baseurl }}/img/adams/';
+  var wrap = document.querySelector('.adams-wrap'), all = wrap.querySelectorAll('.ad-content'), C = all[all.length - 1];
+  if (!C || C.querySelector('.ad-chtoc')) { wrap.classList.remove('ad-print'); return; }
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function img(n, c) { var i = el('img', c); i.src = IMG + n + '.png'; i.alt = ''; return i; }
+  var m = /^(\d)-(\d+)/.exec(SLUG), R = ['', 'I', 'II', 'III'];
+  // ── 旁注号 ──
+  C.querySelectorAll('.ad-margin').forEach(function (s, i) {
+    var k = (D.m || [])[i]; if (!k) return;
+    s.insertBefore(el('span', 'adp-nm', k), s.firstChild);
+    var t = s.nextSibling; if (t && t.nodeType === 3) t.data = t.data.replace(/^\s+/, '');
+    s.after(el('span', 'adp-nm', k));
+  });
+  // ── 大括号列表（英文；中文译文已连写成句，不拆）──
+  function letters(p) {
+    var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), n, r = [];
+    while ((n = w.nextNode())) { if (n.parentNode.closest('.adp-nm')) continue; for (var i = 0; i < n.data.length; i++) if (/[a-z]/i.test(n.data[i]) || n.data[i] === 'ſ') r.push([n, i]); }
+    return r;
+  }
+  if (!ZH && D.l) D.l.forEach(function (L) {
+    var hit = null, pos;
+    C.querySelectorAll('p').forEach(function (p) { if (hit) return; var r = letters(p); if (r.length === L.n && r.slice(0, 24).map(function (x) { return x[0].data[x[1]]; }).join('').toLowerCase() === L.k) { hit = p; pos = r; } });
+    if (!hit) { C.dataset.miss = (C.dataset.miss || '') + L.k + ' '; return; }
+    var out = document.createDocumentFragment(), notes = [];
+    function seg(a, b) {
+      var g = document.createRange(); if (a <= 0) g.setStart(hit, 0); else g.setStart(pos[a][0], pos[a][1]);
+      if (b >= pos.length) g.setEnd(hit, hit.childNodes.length); else g.setEnd(pos[b][0], pos[b][1]);
+      var f = g.cloneContents(); f.querySelectorAll('.ad-margin').forEach(function (x) { notes.push(x); x.remove(); });
+      f.querySelectorAll('em').forEach(function (x) { if (!x.textContent) x.remove(); }); return f;
+    }
+    function brace(t, lead) {
+      var b = el('div', 'adp-br'), its = el('div', 'adp-its');
+      if (lead) { var l = el('div', 'adp-ld'); l.append(lead); b.append(l); }
+      b.append(el('div', 'adp-bc'), its);
+      t[1].forEach(function (x, i) {
+        var e = i + 1 < t[1].length ? t[1][i + 1][0] : t[2], d = el('div', 'adp-it');
+        if (x[1]) { d.classList.add('adp-sub'); d.append(brace(x[1], x[1][0] > x[0] ? seg(x[0], x[1][0]) : null)); if (e > x[1][2]) d.append(seg(x[1][2], e)); } else d.append(seg(x[0], e));
+        its.append(d);
+      });
+      var K = [].slice.call(its.children), h = K.length / 2, it = function (d) { return d.children.length === 1 && d.firstElementChild.tagName === 'EM' && d.textContent.trim().length - d.firstElementChild.textContent.length < 3; };
+      if (h >= 2 && h % 1 === 0 && K.slice(h).every(it) && !K.slice(0, h).some(it)) { its.classList.add('adp-2c'); its.style.gridTemplateRows = 'repeat(' + h + ', auto)'; }
+      return b;
+    }
+    var cur = 0;
+    L.t.forEach(function (t) {
+      var a = t[0], cut = a;
+      for (var i = a - 1; i >= cur; i--) { var q = pos[i], nx = pos[i + 1], g = document.createRange(); if (!nx) break; g.setStart(q[0], q[1] + 1); g.setEnd(nx[0], nx[1]); if (a - i > 33) { if (/[.;:,?!]/.test(g.toString())) cut = Math.min(cut, i + 1); break; } if (/[.;:,?!]/.test(g.toString())) cut = i + 1; if (/[.?!]/.test(g.toString())) break; if (i === cur) cut = i; }
+      if (cut > cur) { var p = el('p', cur ? 'adp-cont' : ''); p.append(seg(cur, cut)); out.append(p); }
+      var B = brace(t, a > cut ? seg(cut, a) : null); notes.splice(0).forEach(function (n) { out.append(n); }); out.append(B); cur = t[2];
+    });
+    if (cur < pos.length) { var p2 = el('p'); p2.append(seg(cur, pos.length)); notes.splice(0).forEach(function (n) { out.append(n); }); out.append(p2); }
+    hit.replaceWith(out);
+  });
+  // ── 版框、书眉 ──
+  var S = el('div', 'adp-sheet'), pb = C.querySelector('.ad-pb'), pn = D.p || (pb && pb.dataset.p), open = /^[123]-1$/.test(SLUG), rh = el('div', 'adp-rh');
+  while (C.firstChild) S.append(C.firstChild);
+  C.append(S);
+  if (S.querySelector('.ad-tp')) { S.replaceWith.apply(S, S.childNodes); return; }
+  if (open || SLUG === 'dedication') { S.classList.add('adp-open'); S.prepend(img({ '2-1': 'head-2', '3-1': 'head-3' }[SLUG] || 'head-1', 'adp-head')); }
+  if (m && !open) {
+    var odd = pn % 2;
+    rh.innerHTML = ZH ? (odd ? '<span>第 ' + m[2] + ' 节</span><span class="adp-t"><span>圣彼得书信</span></span><span></span>' : '<span></span><span class="adp-t"><span>第二封大公书信注释</span></span><span>第 ' + m[1] + ' 章</span>')
+      : (odd ? '<span class="adp-sc">Ver. ' + m[2] + '.</span><span class="adp-t">Epistle Generall of <span>S. Peter.</span></span><span></span>' : '<span></span><span class="adp-t">An Exposition upon the Second</span><span class="adp-sc">Chap. ' + m[1] + '.</span>');
+  } else if (SLUG === 'alphabetical-index') rh.innerHTML = ZH ? '<span></span><span>索　引</span><span></span>' : '<span></span><span class="adp-sc" style="letter-spacing:.12em">The Table.</span><span></span>';
+  S.prepend(rh);
+  if (m && pn) S.prepend(el('div', 'adp-pn', '<span>' + pn + '</span>'));
+  // ── 开章大标题 ──
+  if (open) {
+    var hs = S.querySelectorAll('h2'), h = hs[0], k = h.querySelector('.ad-pb'), n = +m[1], z = h.textContent.split('　')[0].trim();
+    h.className = 'adp-exp';
+    h.innerHTML = ZH ? '<b style="font-size:2.3em">' + z.replace(/(第二封)/, '</b><b style="font-size:2.3em">$1') + '</b>'
+      : '<b style="font-size:2.9em">AN</b><b style="font-size:4.75em">EXPOSITION</b><b style="font-size:3em">VPON THE SECOND</b><b style="font-size:2.15em">EPISTLE GENERALL OF</b><b style="font-size:1.75em;letter-spacing:.09em">THE HOLY APOSTLE,</b><b style="font-size:1.6em"><i>Saint</i> <span class="adp-sc" style="letter-spacing:.1em">Peter.</span></b>';
+    if (k) h.prepend(k);
+    if (hs[1]) hs[1].remove();
+    h.after(el('div', 'adp-chv adp-sc', ZH ? '第' + '一二三'[n - 1] + '章　第一节' : 'Chap. ' + R[n] + '. Ver. I.'));
+  }
+  if (SLUG === 'dedication') {
+    wrap.classList.add('adp-ded'); S.classList.add('adp-plain');
+    var d = S.querySelector('h2'), dk = d.querySelector('.ad-pb'); 
+    if (!ZH) d.innerHTML = '<b style="font-size:1.5em">TO</b><b style="font-size:2.7em;letter-spacing:.06em">THE TRULY</b><b style="font-size:1.9em">NOBLE, AND WOR-</b><b style="font-size:1.9em">THILY HONOVRED,</b><b style="font-size:2.1em">S<sup style="font-size:.5em">IR</sup> HENRY MARTEN</b><b style="font-size:1.7em"><i>KNIGHT;</i></b><b style="font-size:1.05em">IVDGE OF HIS MAIESTIES HIGH</b><b style="font-size:1.2em"><i>Court of the Admiraltie, and Deane of the</i></b><b style="font-size:1.2em"><i>Arches Court of</i> Canterbury.</b>';
+    d.className = 'adp-exp'; if (dk) d.prepend(dk);
+    if (ZH) d.style.fontSize = '1.45em';
+    var bd = el('div', 'adp-body'); while (d.nextSibling) bd.append(d.nextSibling); S.append(bd);
+  }
+  if (SLUG === 'alphabetical-index') {
+    wrap.classList.add('adp-idx'); S.classList.add('adp-plain'); rh.after(img('band-index', 'adp-band'));
+    var ih = S.querySelector('h2'); if (!ZH) { ih.className = 'adp-exp'; ih.style.borderBottom = 0;
+      ih.innerHTML = '<b style="font-size:1.6em">AN</b><b style="font-size:2.6em">ALPHABETICALL DI-</b><b style="font-size:1.9em">RECTION TO THE PRINCIPALL</b><b style="font-size:1.5em">points of Doctrine contained in this</b><b style="font-size:1.6em"><i>EXPOSITION.</i></b>'; }
+    var co = el('div', 'adp-cols'); while (ih.nextSibling) co.append(ih.nextSibling); S.append(co);
+  }
+  if (SLUG === 'errata') { S.classList.add('adp-plain'); rh.classList.add('adp-none'); }
+  // ── 经文、花带、首字 ──
+  S.querySelectorAll('.ad-text').forEach(function (T) {
+    var lab = T.querySelector('.ad-vlabel'), v = T.querySelector('.ad-v'), lk = lab && lab.querySelector('.ad-pb');
+    if (!open) T.before(img(D.band || 'dot4', 'adp-band'));
+    if (open && lab) lab.remove();
+    else if (lab) {
+      var s = lab.textContent.replace(/\s+/g, ' ').trim(), two = !ZH ? /PET/i.test(s) : /彼得/.test(s);
+      if (!ZH) { lab.textContent = s.toLowerCase().replace(/(^|\s)([a-z])/g, function (a, b, c) { return b + c.toUpperCase(); }); lab.classList.add('adp-sc'); if (lk) lab.prepend(lk); }
+      if (/^\s*$/.test(s)) lab.remove(); else T.classList.add(two ? 'adp-ctr' : 'adp-inl');
+      if (!two && v.textContent.length < (ZH ? 22 : 45)) T.classList.add('adp-one');
+    }
+    // 1:20–21 两节同列：第二节另起一行
+    if (!open && /^\s*(VERSE 20|第 20 节)/.test(v.textContent)) { [].slice.call(v.querySelectorAll('em')).forEach(function (e, i) { if (/^(VERSE|第) 2/.test(e.textContent)) { if (i) { e.before(document.createElement('br')); e.style.marginLeft = ZH ? '-2em' : '-1.6em'; } e.classList.add('adp-sc'); if (!ZH) e.textContent = e.textContent.replace('VERSE', 'Verse'); } }); }
+    var p = T.nextElementSibling; while (p && !(p.tagName === 'P' && p.textContent.trim())) p = p.nextElementSibling;
+    if (p) cap(p, open);
+  });
+  if (SLUG === 'dedication') { var dp = S.querySelector('.ad-dropcap'); if (dp) cap(dp.closest('p'), true); }
+  function cap(p, big) {
+    var o = p.querySelector('.ad-dropcap'); if (o && !ZH) p.prepend.apply(p, o.childNodes); if (o) o.remove(); p.normalize();
+    var w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT), t; while ((t = w.nextNode())) if (t.data.trim() && !t.parentNode.closest('.adp-nm, .ad-margin')) break;
+    if (!t) return; var a = /^\s*([“"(（《‘]?.)/.exec(t.data); t.data = t.data.slice(a[0].length); p.classList.add('adp-first');
+    var N = { '3-1': 7, 'dedication': 6 }[SLUG] || 11, e;
+    if (big && !ZH) { e = img({ '3-1': 'initial-T-leaf', 'dedication': 'initial-T-ship' }[SLUG] || 'initial-T-mermaid', 'adp-wc'); e.alt = a[1]; }
+    else if (big) { e = el('span', 'adp-zc', '<span>' + a[1] + '</span>'); N = SLUG === 'dedication' ? 5 : 8; }
+    else e = el('span', 'adp-cap', a[1]);
+    e.style.setProperty('--n', N); p.prepend(e);
+  }
+});
+</script>

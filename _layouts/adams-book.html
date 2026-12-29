@@ -14,6 +14,7 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
+{% if page.book_id == "2peter" %}{% include adams-book-print.html %}{% else %}
       <div class="ad-hero">
         <h1>{{ page.book_name }}</h1>
         <p class="ad-hero-author">{{ page.author }}</p>
@@ -21,6 +22,7 @@ layout: default
       </div>
 
       {{ content }}
+{% endif %}
 
     </div>
   </div>
@@ -76,4 +78,35 @@ layout: default
 .adams-book .ad-conjtab code { font-size: 12px; white-space: nowrap; }
 .adams-book .ad-conjtab .ad-grade { white-space: nowrap; color: #6f6f85; }
 @media (max-width: 767px) { .adams-book .ad-conjtab { display: block; overflow-x: auto; } }
+</style>
+<style>
+/* 书名页（同章节页 .ad-tp） */
+.adams-book .ad-tp { max-width: 520px; margin: 10px auto 30px; padding: 26px 30px 22px;
+  border: 1px solid #3a3a40; outline: 1px solid #3a3a40; outline-offset: 5px;
+  text-align: center; font-family: Georgia, "Times New Roman", serif; color: #1f1f24; line-height: 1.15; }
+.adams-book .ad-tp-l { margin: 0 0 6px; text-align: center; }
+.adams-book .ad-tp .s0 { font-size: 46px; letter-spacing: .02em; }
+.adams-book .ad-tp .s1 { font-size: 30px; }
+.adams-book .ad-tp .s2b { font-size: 30px; letter-spacing: .03em; }
+.adams-book .ad-tp .s2 { font-size: 22px; letter-spacing: .03em; }
+.adams-book .ad-tp .s3 { font-size: 20px; }
+.adams-book .ad-tp .s4 { font-size: 16px; }
+.adams-book .ad-tp .s5 { font-size: 14px; line-height: 1.45; margin: 4px 6px 6px; }
+.adams-book .ad-tp .it { font-style: italic; }
+.adams-book .ad-tp .ls { letter-spacing: .18em; }
+.adams-book .ad-tp .ls2, .adams-book .ad-tp .ls2 .sc { letter-spacing: .22em; }
+.adams-book .ad-tp .sc { font-variant: small-caps; text-transform: lowercase; letter-spacing: .06em; }
+.adams-book .ad-tp sup { font-size: .5em; vertical-align: .9em; }
+.adams-book .ad-tp-rule { border: 0; border-top: 1.5px solid #3a3a40; margin: 12px 0; }
+.adams-book .ad-tp-dev { margin: 6px 0; }
+.adams-book .ad-tp-dev img { width: 46%; max-width: 230px; height: auto; display: inline-block; }
+@media (max-width: 600px) {
+  .adams-book .ad-tp { padding: 18px 12px 16px; }
+  .adams-book .ad-tp .s0 { font-size: 30px; }
+  .adams-book .ad-tp .s1, .adams-book .ad-tp .s2b { font-size: 22px; }
+  .adams-book .ad-tp .s2 { font-size: 17px; }
+  .adams-book .ad-tp .s3 { font-size: 16px; }
+  .adams-book .ad-tp .s4 { font-size: 13px; }
+  .adams-book .ad-tp .s5 { font-size: 12px; }
+}
 </style>

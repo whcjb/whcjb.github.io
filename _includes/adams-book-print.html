@@ -1,0 +1,74 @@
+{%- comment -%}
+  亚当斯《彼得后书注释》中英文首页照 1633 初版：两卷用标签分开，各有书名页（同 title1 / title2 手排页的文字）+ 本卷各节点线目录（原书无目录，按原书分节与印本页码列）。
+  数据 _data/adams_2peter_print.json 的 toc（scripts/adams/adams_print_data.py）。文本说明只放英文首页。2026-12-29
+{%- endcomment -%}
+{%- assign B = site.baseurl | append: '/adams/2peter/' -%}{%- if page.zh -%}{%- assign B = B | append: 'zh/' -%}{%- endif -%}
+{%- assign R = ',I,II,III' | split: ',' -%}{%- assign Z = '〇,一,二,三' | split: ',' -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<div class="adb{% if page.zh %} adb-zh{% endif %}">
+<div class="adb-tabs" role="tablist" aria-label="{% if page.zh %}分卷{% else %}Volumes{% endif %}" hidden>
+<button type="button" role="tab" id="adb-tab-1" aria-controls="adb-vol-1">{% if page.zh %}<b>第一卷</b><small>1:1–2:10 上</small>{% else %}<b>Volume I.</b><small>i. 1 – ii. 10</small>{% endif %}</button>
+<button type="button" role="tab" id="adb-tab-2" aria-controls="adb-vol-2">{% if page.zh %}<b>第二卷</b><small>2:10 下–3:18</small>{% else %}<b>Volume II.</b><small>ii. 10 – iii. 18</small>{% endif %}</button>
+</div>
+{%- for v in (1..2) %}{%- assign vk = v | append: '' %}
+<section class="adb-vol" id="adb-vol-{{ v }}" role="tabpanel" aria-labelledby="adb-tab-{{ v }}">
+{%- capture tu %}/adams/2peter/{% if page.zh %}zh/{% endif %}title{{ v }}/{% endcapture -%}
+{%- assign tp = site.pages | where: 'url', tu | first %}
+<div class="adb-tp">{%- assign bu = '{' | append: '{ site.baseurl }' | append: '}' -%}{{ tp.content | replace: bu, site.baseurl | markdownify }}</div>
+<div class="adb-sheet">
+<img class="adb-hp" src="{{ site.baseurl }}/img/adams/{% if v == 1 %}head-1{% else %}head-3{% endif %}.png" alt="">
+{%- assign ch = 0 -%}
+{% if v == 1 %}<p class="adb-row"><a href="{{ B }}dedication/"><span class="adb-e">{% if page.zh %}献辞{% else %}The Epistle Dedicatory.{% endif %}</span></a></p>{% endif %}
+{%- for e in site.data.adams_2peter_print.toc[vk] -%}
+{%- if e.c != ch %}{% assign ch = e.c %}
+<h2>{% if page.zh %}第{{ Z[ch] }}章{% else %}Chap. {{ R[ch] }}.{% endif %}</h2>{% endif %}
+<p class="adb-row"><a href="{{ B }}{{ e.s }}"><span class="adb-v">{% if page.zh %}第 {{ e.v }} 节{% else %}Ver. {{ e.v }}.{% endif %}</span><span class="adb-e">{% if page.zh %}{{ e.z | truncate: 34, '……' }}{% else %}{{ e.e | truncatewords: 8, ' &amp;c.' }}{% endif %}</span><span class="adb-p">{{ e.p }}</span></a>
+{%- if e.k.size > 0 %}<span class="adb-k">{% if page.zh %}续：{% else %}continued at {% endif %}{% for k in e.k %}<a href="{{ B }}{{ k.s }}/">{% if page.zh %}第 {{ k.p }} 页{% else %}p. {{ k.p }}{% endif %}</a>{% unless forloop.last %}{% if page.zh %}、{% else %}, {% endif %}{% endunless %}{% endfor %}</span>{% endif %}</p>
+{%- endfor %}
+{% if v == 2 %}<img class="adb-hp adb-band" src="{{ site.baseurl }}/img/adams/band-index.png" alt="">
+<p class="adb-row"><a href="{{ B }}alphabetical-index/"><span class="adb-e">{% if page.zh %}要目索引{% else %}An Alphabeticall Direction to the principall points of Doctrine.{% endif %}</span></a></p>
+<p class="adb-row"><a href="{{ B }}errata/"><span class="adb-e">{% if page.zh %}勘误表{% else %}Errata.{% endif %}</span></a></p>{% endif %}
+</div>
+</section>
+{%- endfor %}
+{% unless page.zh %}<div class="ad-note">{{ content | split: '<div class="ad-note">' | last }}
+<div class="ad-note"><p><b>About the layout.</b> The pages are set after the first edition (London, 1633): the ruled page with its side column, running heads, woodcut head-pieces and initials, and the band of ornament before each verse are taken from the page images. Marginal note letters and bracketed divisions are restored from the TCP transcription. The original has no table of contents; the list above follows its own verse divisions and page numbers. Signatures and catchwords are not reproduced, and the side column is kept on the right throughout.</p>
+<p class="ad-note-zh"><b>版式说明。</b>版式照 1633 年初版：单线版框与旁注栏、书眉、木刻花饰与首字、节间花带都取自原书影像；旁注号与大括号分列据 TCP 录入本恢复。原书没有目录，上面的目录按原书分节与印本页码列出。书帖号与接页词不录；原书左页旁注栏在左，本页一律在右。</p></div>{% endunless %}
+</div>
+<style>
+.adb { --k: #1b1a17; font-family: "IM Fell English", Georgia, serif; font-size: clamp(16px, 2.6vw, 20px); color: var(--k); max-width: 34em; margin: 0 auto; }
+.adb-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
+.adb-tabs { display: flex; margin: .8em 0 1.4em; border-bottom: 1.5px solid var(--k); }
+.adb-tabs[hidden], .adb-vol[hidden] { display: none; }
+.adb-tabs button { flex: 1 1 0; appearance: none; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: .35em .3em .4em; font-family: inherit; font-size: 1em; color: #77726a; cursor: pointer; }
+.adb-tabs b { display: block; font-weight: 400; font-size: 1.1em; line-height: 1.25; } .adb-tabs small { display: block; font-size: .75em; line-height: 1.4; }
+.adb-tabs button:hover, .adb-tabs button[aria-selected="true"] { color: var(--k); } .adb-tabs button[aria-selected="true"] { border-bottom-color: var(--k); }
+.adb-tabs button:focus-visible { outline: 2px solid #66666c; outline-offset: -2px; }
+.adams-book .adb .ad-tp { font-family: inherit !important; margin-bottom: 2.6em; }
+.adb-sheet { border: 1.5px solid var(--k); padding: .5em .7em 1em; margin-bottom: 2.5em; }
+.adb-hp { display: block; width: 100%; height: auto; margin: 0 0 .6em; } .adb-band { margin: 1.3em 0 .6em; }
+.adb-sheet h2 { font-family: "IM Fell English SC", "IM Fell English", "GH Han", "LXGW Neo ZhiSong", serif; font-weight: 400; font-size: 1.5em; letter-spacing: .1em; text-align: center; color: inherit; margin: .7em -.47em .4em; padding-top: .5em; border-top: 1.5px solid var(--k); }
+.adb-sheet .adb-hp + h2 { border-top: 0; padding-top: 0; margin-top: .3em; }
+.adb-row { margin: 0 0 .28em; line-height: 1.25; }
+.adb-row > a:first-child { display: flex; align-items: baseline; color: inherit; text-decoration: none; } .adb-row > a:first-child:hover .adb-e { text-decoration: underline; text-decoration-thickness: 1px; }
+.adb-v { flex: 0 0 5em; font-family: "IM Fell English SC", "IM Fell English", "GH Han", serif; } .adb-e { font-style: italic; flex: 0 1 auto; } .adb-zh .adb-e { font-style: normal; }
+.adb-p { flex: 1 0 3.4em; display: flex; justify-content: flex-end; } .adb-p::before { content: ""; flex: 1; border-bottom: 1.5px dotted currentColor; margin: 0 .4em .22em .5em; min-width: .6em; }
+.adb-k { display: block; margin-left: 5em; font-size: .82em; color: #6d675d; } .adb-k a { color: inherit; text-decoration: none; border-bottom: 1px dotted #9b948a; }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var bar = document.querySelector('.adb-tabs'), tabs = bar.querySelectorAll('button'), vols = document.querySelectorAll('.adb-vol');
+  function show(i, push) {
+    vols.forEach(function (v, k) { v.hidden = k !== i; tabs[k].setAttribute('aria-selected', k === i ? 'true' : 'false'); tabs[k].tabIndex = k === i ? 0 : -1; });
+    if (push) history.replaceState(null, '', '#vol-' + (i + 1));
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(i, true); });
+    t.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); show(1 - i, true); tabs[1 - i].focus(); } });
+  });
+  bar.hidden = false; show(location.hash === '#vol-2' ? 1 : 0);
+  addEventListener('hashchange', function () { if (/^#vol-[12]$/.test(location.hash)) show(+location.hash.slice(-1) - 1); });
+});
+</script>
