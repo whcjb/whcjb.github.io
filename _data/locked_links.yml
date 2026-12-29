@@ -19,11 +19,11 @@ daniel:
 # 杜吉德《以西结书》：版权期内（NIVAC, Zondervan 1999），2026-12-19 用户定加访问码上站（共用一个码）；线上以西结书改走选择页（格林希尔 / 杜吉德）
 ezekiel:
   - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/ezekiel/", title_cn: "以西结书（英文）", title_en: "Ezekiel (NIV Application Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
-# 杨创世记三本：版权期内（Banner of Truth 1966 / 1976、P&R 1964），2026-12-22 用户定照但以理书加访问码上站（共用一个码）；线上创世记走选择页
+# 杨创世记三本：版权期内（Banner of Truth 1966 / 1976、P&R 1964），2026-12-22 用户定照但以理书加访问码上站（共用一个码）；线上创世记走选择页；2026-12-29 中译全书完成，入口指中文首页
 genesis:
-  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/genesis3/", title_cn: "创世记第三章（英文）", title_en: "Genesis 3: A Devotional & Expository Study", c0: "#4a3d28", c1: "#6b5a3e"}
-  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/beginning/", title_cn: "太初：创世记一至三章与圣经的权威（英文）", title_en: "In the Beginning: Genesis Chapters 1 to 3 and the Authority of Scripture", c0: "#4a3d28", c1: "#6b5a3e"}
-  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/studies/", title_cn: "创世记第一章研究（英文）", title_en: "Studies in Genesis One", c0: "#4a3d28", c1: "#6b5a3e"}
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/genesis3/zh/", title_cn: "创世记第三章", title_en: "Genesis 3: A Devotional & Expository Study", c0: "#4a3d28", c1: "#6b5a3e"}
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/beginning/zh/", title_cn: "太初：创世记一至三章与圣经的权威", title_en: "In the Beginning: Genesis Chapters 1 to 3 and the Authority of Scripture", c0: "#4a3d28", c1: "#6b5a3e"}
+  - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/studies/zh/", title_cn: "创世记第一章研究", title_en: "Studies in Genesis One", c0: "#4a3d28", c1: "#6b5a3e"}
 # 亨德里克森约翰福音注释两卷：版权期内（Baker 1953/1954），2026-12-22 用户定照马太福音加访问码上站（共用一个码）；线上约翰福音走选择页；12-25 起陆续中译，入口指中文首页（未译篇灰显）
 john:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/john/zh/", title_cn: "约翰福音注释（两卷）", title_en: "Exposition of the Gospel According to John (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
