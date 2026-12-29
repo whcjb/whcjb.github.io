@@ -1,0 +1,61 @@
+---
+layout: bonar-chapter
+---
+{%- comment -%}
+  博纳尔《利未记注释》章节页（英文）。套 bonar-chapter 的外框（返回条、上下章、对照抽屉、.bn-print 字体），只加本书样式 .bl-print。
+  章题的英式黑体是从影印逐词描的 SVG（scripts/bonar/bonar_lev_titles.py → titles.json），不用现成字体。
+  正文由 scripts/bonar/publish_bonar_lev_en.py 生成。版式照用户给的影印（Baker 1978 影印 1852 第三版，bonar_raw/leviticus/scan/baker1978.pdf，PDF 页 = 书页 + 12）。
+  量得（栏宽约 535 单位，正文字号约 21、行距 28）：段首缩进 1.24em；经文 .86、首行缩 1.9em、续行 3.7em；脚注 .74、与正文间无横线；
+  题词 .86 夹在两条短线之间；章次、章题、小标题末尾无句点；诗行 .85、左缩约 3.4em；索引 .8、两栏中有竖线、续行缩 2.4em。
+{%- endcomment -%}
+{{ content }}
+<style>
+.bl-print .bl-open { text-align: center; margin: .6em 0 1.5em; }
+.bonar-wrap.bl-print .bn-content .bl-open p { text-align: center; text-indent: 0; }
+.bonar-wrap.bl-print .bn-content p.bl-ch { font-size: 1.12em; letter-spacing: .03em; margin-bottom: .75em; }
+.bonar-wrap.bl-print .bn-content p.bl-a { font-size: .75em; margin-bottom: .8em; }
+.bonar-wrap.bl-print .bn-ptitle.bl-big { font-size: 1.44em; margin: 0 0 .9em; }
+.bonar-wrap.bl-print .bn-ptitle.bl-pt { font-size: 1.12em; margin: 1em 0 1em; }
+.bl-print h1.bl-bk { font-family: inherit; font-weight: normal; color: inherit; font-size: 1em; line-height: 1.75; text-align: center; letter-spacing: 0; word-spacing: .26em; margin: 0 0 1.1em; }
+.bl-print h1.bl-bk svg { fill: currentColor; overflow: visible; max-width: none; display: inline-block; }
+.bl-print .bl-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bl-print h1.bl-bk sup { font-family: "Old Standard TT", serif; }
+.bl-print hr.bl-r, .bl-print hr.bl-orn { width: 5.4em; border: 0; border-top: 1px solid currentColor; margin: .5em auto .7em; }
+.bl-print hr.bl-orn { margin: 0 auto 1.8em; }
+.bonar-wrap.bl-print .bn-content p.bl-epi { font-size: .86em; line-height: 1.36; margin: 0; text-wrap: balance; }
+.bonar-wrap.bl-print .bn-content p.bl-ep { text-align: justify; text-indent: 1.4em; text-wrap: wrap; }
+.bonar-wrap.bl-print .bn-content p.bl-sub { font-size: .8em; letter-spacing: .02em; margin: 0 0 1.6em; }
+.bl-print h2.bl-h { font-family: inherit; font-weight: normal; color: inherit; font-size: .9em; letter-spacing: .04em; line-height: 1.4;
+  text-align: center; margin: 1.5em 1em .8em; }
+.bonar-wrap.bl-print .bn-content p.bl-first { text-indent: 0; }
+.bonar-wrap.bl-print .bn-content p.bl-v { font-size: .86em; line-height: 1.36; margin: .7em 0 .55em 4.3em; padding: 0; text-indent: -2.1em; }
+.bl-print .bl-poem { margin: .35em 0 .35em 3.4em; font-size: .85em; line-height: 1.36; }
+.bonar-wrap.bl-print .bn-content .bl-poem p { text-indent: 0; text-align: left; }
+.bonar-wrap.bl-print .bn-content .bl-poem i { font-style: italic; }
+.bonar-wrap.bl-print .bn-content p.bl-date { text-indent: 1.6em; font-size: .84em; margin: 1.6em 0 4em; }
+.bonar-wrap.bl-print .bn-notes { border-top: 0; margin-top: 1.4em; padding-top: 0; font-size: .74em; line-height: 1.36; }
+.bonar-wrap.bl-print .bn-notes p.bl-nq { text-indent: 0; margin-left: 3em; text-align: left; }
+.bl-print .bl-pg { scroll-margin-top: 80px; }
+.bl-print .bl-pg:target { box-shadow: -4px 0 0 #a95c56; padding-left: 2px; }
+/* 两索引：双栏 */
+.bl-print .bl-idx { columns: 2; column-gap: 1.8em; column-rule: 1px solid #8d8683; font-size: .8em; line-height: 1.36; }
+.bonar-wrap.bl-print .bn-content .bl-idx p { text-align: left; hyphens: manual; }
+.bonar-wrap.bl-print .bn-content .bl-idx p.bl-i0 { padding-left: 2.6em; text-indent: -2.6em; }
+.bonar-wrap.bl-print .bn-content .bl-idx p.bl-i1 { padding-left: 2.6em; text-indent: -1em; }
+.bonar-wrap.bl-print .bn-content .bl-idx p.bl-gap { margin-top: 1.2em; }
+.bl-print .bl-idx a { color: inherit; }
+.bl-print .bl-idx a:hover { color: #a95c56; }
+.bl-print h2.bl-ib { font-family: inherit; font-weight: normal; color: inherit; font-size: 1em; text-align: left; line-height: 1.36;
+  margin: 1.2em 0 0; break-after: avoid; }
+.bl-print .bl-tx h2.bl-ib:first-child { margin-top: 0; }
+.bonar-wrap.bl-print .bn-content p.bl-tx2 { text-align: center; text-indent: 0; font-size: .86em; letter-spacing: .03em; margin-bottom: 1.6em; }
+.bonar-wrap.bl-print .bn-ptitle.bl-tx1 { letter-spacing: .1em; margin-bottom: .7em; }
+.bl-print .bl-ld { flex: 1; min-width: 1em; margin: 0 .5em; height: .8em; background: radial-gradient(circle, currentColor .06em, transparent .075em) 0 100% / .85em .3em repeat-x; }
+.bonar-wrap.bl-print .bn-content .bl-tx p.bl-t { display: flex; align-items: baseline; text-indent: 0; padding-left: 1.8em; break-inside: avoid; }
+@media (max-width: 767px) {
+  .bonar-wrap.bl-print .bn-content p.bl-v { margin-left: 3em; text-indent: -1.8em; }
+  .bl-print .bl-poem { margin-left: 1.2em; }
+  .bl-print .bl-idx { column-gap: 1.3em; }
+  .bl-print .bl-idx:not(.bl-tx) { columns: 1; }
+}
+</style>

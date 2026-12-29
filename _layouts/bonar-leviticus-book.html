@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{%- comment -%} 博纳尔《利未记注释》书卷首页（英文）：书名页（Baker 1978 影印本扉页描成 SVG）+ 版权页文字 + 照印本 CONTENTS 的点线目录，由 publish_bonar_lev_en.py 的 write_index 生成内容。 {%- endcomment -%}
+<div class="container bl-book" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+      <div class="bl-bar"><a href="{{ site.baseurl }}/commentaries/">&larr; Commentaries</a></div>
+      {{ content }}
+    </div>
+  </div>
+</div>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital@0;1&display=swap" media="print" onload="this.media='all'">
+<style>
+body:has(.bl-book) { background: #fbf9f7; }
+.bl-book { font-family: "Old Standard TT", Georgia, "Times New Roman", serif; color: #1e1c1a; }
+.bl-book .bl-bar { margin: 18px 0 22px; font: 13.5px Georgia, serif; }
+.bl-book .bl-bar a { color: #a95c56; text-decoration: none; }
+.bl-book .bl-page { max-width: 430px; margin: 0 auto 26px; padding: 44px 46px 40px; background: #f1ede2; box-shadow: 0 1px 4px rgba(0,0,0,.14); color: #17130f; }
+.bl-book .bl-page svg { display: block; width: 100%; height: auto; }
+.bl-book .bl-reissue { text-align: center; font-size: 12px; line-height: 1.5; margin: 0 0 40px; }
+.bl-book .bl-front { text-align: center; font-size: 15px; margin: 0 0 34px; }
+.bl-book .bl-front a { color: inherit; }
+.bl-book .bl-toc + .bl-front { margin: 26px 0 0; }
+.bl-book .bl-ct { font: inherit; font-size: 20px; letter-spacing: .08em; text-align: center; color: inherit; margin: 0 0 1.2em; }
+.bl-book .bl-toc { list-style: none; margin: 0; padding: 0; font-size: 17px; line-height: 1.4; }
+.bl-book .bl-toc li { margin: 0 0 .42em; }
+.bl-book .bl-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.bl-book .bl-toc a:hover { color: #a95c56; }
+.bl-book .bl-ta { max-width: 82%; padding-left: 2em; text-indent: -2em; }
+.bl-book .bl-dots { flex: 1; min-width: 1.5em; margin: 0 .5em; border-bottom: 1.5px dotted #a79d98; }
+.bl-book .bl-tp { font-variant-numeric: tabular-nums; }
+.bl-book .bl-sub .bl-ta { padding-left: 4em; }
+.bl-book .bl-note { margin: 48px 0 30px; padding-top: 18px; border-top: 1px solid #e6d3cf; font-size: 14.5px; line-height: 1.6; color: #4b4644; }
+.bl-book .bl-note h2 { font: inherit; letter-spacing: .1em; font-size: 13px; color: #a95c56; margin: 0 0 .8em; }
+.bl-book .bl-note p { margin: 0 0 .8em; }
+@media (max-width: 767px) { .bl-book .bl-toc { font-size: 15.5px; } }
+</style>
