@@ -419,6 +419,17 @@ scripts/
 !/kistemaker-lock/2corinthians/**
 !/commentaries/2corinthians/
 !/commentaries/2corinthians/**
+# 基斯特马克雅各书、约翰一二三书（Baker 1986）：2026-12-29 加密上站，壳页 kistemaker-lock/james-john/；选择页 commentaries/{james,1john,2john,3john}/ 随之提交
+!/kistemaker-lock/james-john/
+!/kistemaker-lock/james-john/**
+!/commentaries/james/
+!/commentaries/james/**
+!/commentaries/1john/
+!/commentaries/1john/**
+!/commentaries/2john/
+!/commentaries/2john/**
+!/commentaries/3john/
+!/commentaries/3john/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -629,10 +640,6 @@ scripts/
 kistemaker_raw/
 kistemaker/
 _layouts/kistemaker-chapter.html
-/commentaries/james/
-/commentaries/1john/
-/commentaries/2john/
-/commentaries/3john/
 /commentaries/1peter/
 /commentaries/2peter/
 /commentaries/jude/

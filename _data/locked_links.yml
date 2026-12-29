@@ -72,3 +72,12 @@ colossians:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/colossians/zh/", title_cn: "歌罗西书、腓利门书注释", title_en: "Exposition of Colossians and Philemon (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
 philemon:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/colossians/zh/philemon/", title_cn: "歌罗西书、腓利门书注释", title_en: "Exposition of Colossians and Philemon (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
+# 基斯特马克雅各书、约翰一二三书注释：版权期内（Baker 1986），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；四卷合一本，入口各指中文版相应处；线上四卷各走选择页
+james:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/#james", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+1john:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/#1john", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+2john:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/2john/", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+3john:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/3john/", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
