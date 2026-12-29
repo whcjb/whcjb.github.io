@@ -81,3 +81,10 @@ james:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/2john/", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
 3john:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/james-john/zh/3john/", title_cn: "雅各书、约翰一二三书注释", title_en: "Exposition of the Epistle of James and the Epistles of John (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 基斯特马克彼得前后书、犹大书注释：版权期内（Baker 1987），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；三卷合一本，入口各指中文版相应处；线上三卷各走选择页
+1peter:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#1peter", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+2peter:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#2peter", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+jude:
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#jude", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}

@@ -430,6 +430,15 @@ scripts/
 !/commentaries/2john/**
 !/commentaries/3john/
 !/commentaries/3john/**
+# 基斯特马克彼得前后书、犹大书（Baker 1987）：2026-12-29 加密上站，壳页 kistemaker-lock/peter-jude/；选择页 commentaries/{1peter,2peter,jude}/ 随之提交
+!/kistemaker-lock/peter-jude/
+!/kistemaker-lock/peter-jude/**
+!/commentaries/1peter/
+!/commentaries/1peter/**
+!/commentaries/2peter/
+!/commentaries/2peter/**
+!/commentaries/jude/
+!/commentaries/jude/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -640,6 +649,3 @@ scripts/
 kistemaker_raw/
 kistemaker/
 _layouts/kistemaker-chapter.html
-/commentaries/1peter/
-/commentaries/2peter/
-/commentaries/jude/
