@@ -84,6 +84,8 @@ james:
 # 基斯特马克彼得前后书、犹大书注释：版权期内（Baker 1987），2026-12-29 中译全书完成后用户定加密上站（共用一个码）；三卷合一本，入口各指中文版相应处；线上三卷各走选择页
 1peter:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#1peter", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+  # 克罗尼《彼得前书的信息》（IVP 1988，BST）：版权期内，2026-12-29 用户定英文版加密上站（共用一个码）
+  - {name: "克罗尼", en: "Edmund P. Clowney", path: "/clowney-lock/1peter/", title_cn: "彼得前书的信息", title_en: "The Message of 1 Peter: The Way of the Cross (BST)", c0: "#5a3b5c", c1: "#7c5a7e"}
 2peter:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#2peter", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
 jude:

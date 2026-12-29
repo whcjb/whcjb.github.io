@@ -439,6 +439,9 @@ scripts/
 !/commentaries/2peter/**
 !/commentaries/jude/
 !/commentaries/jude/**
+# 克罗尼《彼得前书的信息》（IVP 1988）：2026-12-29 英文版加密上站，壳页 clowney-lock/1peter/
+!/clowney-lock/
+!/clowney-lock/**
 !/young-lock/
 /young-lock/*
 !/young-lock/genesis3/
@@ -650,7 +653,7 @@ kistemaker_raw/
 kistemaker/
 _layouts/kistemaker-chapter.html
 
-# 克罗尼《彼得前书的信息》（BST, IVP 1988）：版权期内，只在本地（2026-12-29）
+# 克罗尼《彼得前书的信息》（BST, IVP 1988）：版权期内，明文只在本地（2026-12-29）
 clowney_raw/
 clowney/
 _layouts/clowney-chapter.html
