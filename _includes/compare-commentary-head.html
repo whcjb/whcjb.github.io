@@ -51,6 +51,8 @@
   {%- assign cc_lang = 'en' -%}
   {%- assign cc_author = include.self | replace: '-en', '' -%}
 {%- endif -%}
+{%- comment -%} 中文页一律按中文算，不管 layout 传来的 self 写没写对（费尔贝恩、霍尔丹两个 layout 漏判过，中文页列的全是英文注释） {%- endcomment -%}
+{%- if page.zh or page.url contains '/zh/' -%}{%- assign cc_lang = 'zh' -%}{%- endif -%}
 {%- comment -%}
   界面文案按语种切换（用户 2026-11-17：英文版界面按钮全是中文）。
   cc_lang 在 foot 里也要用——Jekyll 的 include 与宿主共享上下文，assign 会带过去。
@@ -108,7 +110,26 @@
     {%- endif -%}
   {%- endif -%}
 {%- endfor -%}
+{%- comment -%}
+  本注释英文版的地址：page.cmp_en 由 _plugins/compare_axis.rb 按站里真有的页算出（分段页对同一段，序言、导论也有）。
+  后面几支只在插件没载入时兜底。没有任何可对照的（cc_has 为假）整个抽屉不出，不留点开是空的热区。
+{%- endcomment -%}
+{%- assign cc_en_url = nil -%}
+{%- if cc_lang == 'zh' -%}
+  {%- if page.cmp_en -%}{%- assign cc_en_url = page.cmp_en -%}
+  {%- elsif cc_selfen -%}
+    {%- if page.url contains '/zh/' -%}{%- assign cc_en_url = page.url | replace: '/zh/', '/' -%}
+    {%- elsif cc_selfen.chmap -%}{%- assign cc_en_url = cc_selfen.chmap[cc_key] -%}
+    {%- else -%}{%- assign cc_en_url = cc_selfen.url_tpl | replace: '__CH__', cc_ch -%}{%- endif -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign cc_en_key = cc_author | append: '-en' -%}
+{%- assign cc_en_label = cc_selfen.label | default: '英文版' -%}
+{%- assign cc_en_accent = cc_selfen.accent | default: '#6b5a3e' -%}
+{%- assign cc_has = false -%}
+{%- if cc_list.size > 0 or cc_en_url -%}{%- assign cc_has = true -%}{%- endif -%}
 
+      {%- if cc_has %}
       <!-- 顶部空白 = 隐形触控区（无悬浮效果）：点击后从其下边线滑出对照卡片。
            原实现里它挂在 .cmp-topbar 内；组件化后直挂 #cmpCol（同样 position:relative），
            CSS 的 top 已按 topbar 的 margin-top 补偿，落位与原来一致。
@@ -141,21 +162,22 @@
             <span>{{ cc_t_cmp }}{% if cc_lang == 'en' and s.label_en %}{{ s.label_en }}{% else %}{{ s.label }}{% endif %}</span>
           </button>
           {%- endfor %}
-          {%- if cc_selfen %}
+          {%- if cc_en_url %}
           <!-- 本注释的英文版：图标与措辞照原实现（左右对开的书页，不是两根竖条） -->
-          <button type="button" class="cmp-opt" data-source="{{ cc_selfen.key }}"
-                  data-url="{{ site.baseurl }}{% if cc_selfen.lec %}{{ page.url | replace: '/zh/', '/' }}{% elsif cc_selfen.chmap %}{{ cc_selfen.chmap[cc_key] }}{% else %}{{ cc_selfen.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
-                  data-label="{{ cc_selfen.label }}" data-tg="英文版"
+          <button type="button" class="cmp-opt" data-source="{{ cc_en_key }}"
+                  data-url="{{ site.baseurl }}{{ cc_en_url }}"
+                  data-label="{{ cc_en_label }}" data-tg="英文版"
                   data-msg="本章暂无英文版注释。">
             <svg class="cmp-ic" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
-              <path d="M3 4h6a2 2 0 0 1 2 2v10a2 2 0 0 0-2-2H3z" fill="{{ cc_selfen.accent }}"></path>
-              <path d="M17 4h-6a2 2 0 0 0-2 2v10a2 2 0 0 1 2-2h6z" fill="{{ cc_selfen.accent }}" opacity=".55"></path>
+              <path d="M3 4h6a2 2 0 0 1 2 2v10a2 2 0 0 0-2-2H3z" fill="{{ cc_en_accent }}"></path>
+              <path d="M17 4h-6a2 2 0 0 0-2 2v10a2 2 0 0 1 2-2h6z" fill="{{ cc_en_accent }}" opacity=".55"></path>
             </svg>
             <span>对比英文版注释</span>
           </button>
           {%- endif %}
         </div>
       </div>
+      {%- endif %}
 
       <div class="cmp-stage" id="cmpStage">
         <!-- 手机端整屏二选一切换条（桌面隐藏，窄屏 split 时显示） -->

@@ -15,10 +15,14 @@
     {%- assign cc_pg = nil -%}
     {%- if site.data.compare_local and site.data.compare_local.pages -%}{%- assign cc_pg = site.data.compare_local.pages[page.url] -%}{%- endif -%}
     {%- unless cc_pg -%}{%- assign cc_pg = site.data.compare_sources.pages[page.url] -%}{%- endunless -%}
-    {%- if cc_pg -%}{%- if content contains 'id="cmpHotspot"' -%}{%- assign cc_pg = nil -%}{%- endif -%}{%- endif -%}
-    {%- if cc_pg %}
+    {%- if cc_pg -%}{%- if content contains 'class="cmp-stage"' -%}{%- assign cc_pg = nil -%}{%- endif -%}{%- endif -%}
+    {%- unless cc_pg -%}{%- if page.cmp_auto -%}{%- unless content contains 'class="cmp-stage"' -%}
+      {%- comment -%} 没有别家可对照、但有英文对应页（序言、导论、附录，及不按章编排的书）：只出「对比英文版」 {%- endcomment -%}
+      {%- assign cc_only_en = true -%}
+    {%- endunless -%}{%- endif -%}{%- endunless -%}
+    {%- if cc_pg or cc_only_en %}
     <div id="cmpCol" class="cmp-auto">
-    {% include compare-commentary-head.html book=cc_pg.b chapter=cc_pg.c self=cc_pg.s content_class="cmp-auto-body" %}
+    {% if cc_only_en %}{% include compare-commentary-head.html book='-' chapter='0' self=page.cmp_auto content_class="cmp-auto-body" %}{% else %}{% include compare-commentary-head.html book=cc_pg.b chapter=cc_pg.c self=cc_pg.s content_class="cmp-auto-body" %}{% endif %}
     {{ content }}
     {% include compare-commentary-foot.html %}
     </div>

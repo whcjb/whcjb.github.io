@@ -159,14 +159,10 @@
   frame.addEventListener('load',function(){
     try{
       var d=frame.contentDocument; if(!d){return;}
-      // 「这页有没有注释正文」——认组件自己注入的 .cmp-calvin（凡是接了本组件的
-      // 作者页都有），外加马太亨利的 #mhenry-col（它没接组件）。
-      // ⚠️ 原来写死 .calvin-en-content / #mhenry-col 两种，欧文(.owen-content)
-      // 与贺智(.hodge-content) 一律落进「本章暂无」分支——新增作者别再往这里加类名。
-      // 单篇专书（欧文论诗 130、曼顿 / 布里奇斯论诗 119）对比时打开书的目录页，再在框里点进各章；
-      // 这些页不挂组件，由目录页和章节页的 layout 在容器上标 [data-cmp-body]。
-      var hasBody=d.querySelector('.cmp-calvin, #mhenry-col, [data-cmp-body]');
-      if(!hasBody){frame.style.display='none';msg.hidden=false;return;}
+      // 只有落到 404 页（404.html 里的 [data-cmp-none]）才说「本章暂无」。
+      // 不要反过来列「哪些页算有正文」：名单总会漏，漏了就把有注释的页误报成没有
+      //（诗篇单篇专书、亨德里克森马可后几章、加密壳页都误报过，2026-12-30）。
+      if(d.querySelector('[data-cmp-none]')){frame.style.display='none';msg.hidden=false;return;}
       frame.style.display='';msg.hidden=true;
       var s=d.createElement('style');
       // 隐藏被嵌页 chrome：导航/页脚/TTS，加尔文英文版另隐对比热区与章导航（避免嵌套对比）

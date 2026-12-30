@@ -4,7 +4,8 @@
 # 改了书目（locked_links.yml 等），页面不会重出。这里把「提到 site.data.X 的文件」登记为依赖 _data/X，
 # 其余交给 Jekyll 自己的依赖判断（页面 → layout / include → _data）。
 module DataDependencies
-  # 全站页面都经 default.html 读这两份对照数据，登记了等于每加一本书就全站重建；要刷新对照抽屉请全量构建。
+  # 全站页面都经 default.html 读这两份对照数据，登记了等于每加一本书就全站重建；
+  # 改由 compare_axis.rb 按页比对，只重出抽屉有变的页。
   SKIP = %w(compare_sources compare_local).freeze
   EXTS = %w(yml yaml json csv tsv).freeze
 
