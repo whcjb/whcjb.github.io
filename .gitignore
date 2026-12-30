@@ -657,3 +657,9 @@ _layouts/kistemaker-chapter.html
 clowney_raw/
 clowney/
 _layouts/clowney-chapter.html
+
+# 基斯特马克启示录（Baker 2001）：2026-12-30 英文版加密上站，壳页 kistemaker-lock/revelation/；选择页 commentaries/revelation/ 随之提交
+!/kistemaker-lock/revelation/
+!/kistemaker-lock/revelation/**
+# 亨德里克森《得胜有余》（Baker 1939/2015）：同日加密上站，壳页 hendriksen-lock/more-than-conquerors/；明文与本 layout 只在本地
+/_layouts/hendriksen-mtc.html

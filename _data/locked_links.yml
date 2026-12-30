@@ -90,3 +90,7 @@ james:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#2peter", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
 jude:
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/peter-jude/zh/#jude", title_cn: "彼得前后书、犹大书注释", title_en: "Exposition of the Epistles of Peter and of the Epistle of Jude (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 启示录两本：版权期内（亨德里克森 Baker 1939/2015、基斯特马克 Baker 2001），2026-12-30 用户定英文版加密上站（共用一个码）；线上启示录走选择页 commentaries/revelation/
+revelation:
+  - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/more-than-conquerors/", title_cn: "得胜有余：启示录解释（英文）", title_en: "More Than Conquerors: An Interpretation of the Book of Revelation", c0: "#4a3b28", c1: "#6e5a3f"}
+  - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/revelation/", title_cn: "启示录注释（英文）", title_en: "Exposition of the Book of Revelation (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
