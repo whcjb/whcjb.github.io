@@ -17,7 +17,7 @@ layout: default
   - 经文与译文页：希腊文 / 英文左右两栏 `.fb-par`，手机上上下排。
 {%- endcomment -%}
 
-<div class="container fairbairn-wrap{% if page.zh %} fb-zh{% endif %}" style="padding-top: 70px;">
+<div class="container fairbairn-wrap{% if page.zh %} fb-zh vt-zh{% endif %} vt-print vt-fairbairn" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -216,3 +216,6 @@ layout: default
   .fairbairn-wrap .fb-par { grid-template-columns: 1fr; gap: 12px; }
 }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="fairbairn" p="fb" %}

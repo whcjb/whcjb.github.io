@@ -1,0 +1,27 @@
+{%- comment -%} 19 世纪新约注释八种首页主体：书名页（逐行位置、字高、行宽照影像量）＋点线目录。参数 key、dir（章节页所在目录，末带 /）、suf（中文页网址尾缀，曼顿为 1）。样式与说明见 victorian-print.html。
+  目录：曼顿、费尔贝恩、司布真照原书目录页；亚历山大两种、霍尔丹、贺智原书没有目录，只列章与原书起页。 {%- endcomment -%}
+{%- assign vd = site.data.victorian[include.key] -%}{%- assign zs = '' -%}{%- if page.zh -%}{%- assign zs = 'zh/' -%}{%- endif -%}
+<div class="vt-page"><div class="vt-sheet">
+<div class="vt-tp">
+{%- for l in vd.title -%}{%- if page.zh -%}{%- assign t = l[4] -%}{%- else -%}{%- assign t = l[3] -%}{%- endif -%}{%- if t != '' -%}
+{%- assign fs = l[1] | times: 1.42 -%}{%- if page.zh -%}{%- assign fs = l[1] | times: 1.15 | plus: 0.12 -%}{%- endif -%}
+<div class="{{ l[5] }}" style="top:{{ l[0] }}em"><span data-w="{{ l[2] }}" style="font-size:{{ fs }}em">{{ t }}</span></div>
+{%- endif -%}{%- endfor -%}
+</div>
+{%- assign tab = false -%}{%- if include.key == 'spurgeon' -%}{%- assign tab = true -%}{%- endif -%}
+<div class="vt-toch">{% if page.zh %}目　录{% elsif tab %}TABLE OF CONTENTS.{% else %}CONTENTS.{% endif %}</div>
+<svg class="vt-orn" viewBox="0 0 92 11" aria-hidden="true"><path d="M0 5.5H40M52 5.5H92" stroke="currentColor" stroke-width="1"/><path d="M46 1.6L50.4 5.5L46 9.4L41.6 5.5Z" fill="currentColor"/></svg>
+<div class="vt-toc{% if tab %} vt-tab{% endif %}">
+{%- if tab -%}<div class="hd">{% if page.zh %}<span>章</span><span>节</span><span>题目</span><span>页</span>{% else %}<span>Chap.</span><span>Verses.</span><span>Subject.</span><span>Page</span>{% endif %}</div>{%- endif -%}
+{%- for r in vd.toc -%}
+{%- assign t = r[0] -%}{%- assign s = r[2] -%}{%- if page.zh -%}{%- assign t = r[1] -%}{%- assign s = r[3] -%}{%- endif -%}
+{%- if r[2] == 'h' and r.size == 3 -%}<div class="g">{{ t }}</div>
+{%- else -%}
+{%- if r[4] contains '%' -%}{%- assign u = r[4] | replace: '%', zs -%}{%- elsif include.suf -%}{%- assign u = include.dir | append: r[4] | append: '/' | append: zs -%}{%- else -%}{%- assign u = include.dir | append: zs | append: r[4] | append: '/' -%}{%- endif -%}
+{%- unless u contains '/title-1/' %}{%- assign kk = 'k' -%}{%- else -%}{%- assign kk = '' -%}{%- endunless -%}
+{%- if u contains '%' or r[4] contains '%' -%}{%- assign sl = u | split: '/' | last | plus: 0 -%}{%- if sl == 0 and u contains '/introduction' -%}{%- assign kk = 'k' -%}{%- elsif sl == 0 -%}{%- assign kk = '' -%}{%- endif -%}{%- endif -%}
+{%- if tab and r[6] -%}<a href="{{ site.baseurl }}{{ u }}"><span>{% if page.zh and r[1] != '' %}{{ r[1] }}{% else %}{{ r[0] }}{% endif %}</span><span>{{ r[6] }}</span><span class="q"><span class="x">{{ s }}</span><span class="d"></span></span><span>{{ r[5] }}</span></a>
+{%- elsif tab -%}<a href="{{ site.baseurl }}{{ u }}" style="display:flex"><span class="t">{{ t }}</span></a>
+{%- else -%}<a class="{{ kk }}" href="{{ site.baseurl }}{{ u }}"><span class="t">{{ t }}</span>{% if s != '' %}<span class="s">{{ s }}</span>{% endif %}<span class="d"{% if r[5] == '' %} style="border:0"{% endif %}></span><span>{{ r[5] }}</span></a>
+{%- endif -%}{%- endif -%}{%- endfor -%}
+</div></div></div>

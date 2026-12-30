@@ -18,7 +18,7 @@ layout: default
   - 编者推补 → `.dk-conj`（方括号另色）；待定的缺字 → `.dk-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container dickson-wrap{% if page.zh %} dk-zh{% endif %}" style="padding-top: 70px;">
+<div class="container dickson-wrap{% if page.zh %} dk-zh dp-zh{% endif %} dp1651" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -241,3 +241,7 @@ layout: default
   .dickson-wrap .dk-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+
+{%- comment -%} 照 1651 印本排，须在上面的样式之后 {%- endcomment -%}
+{% if page.url contains "/title/" %}<template id="dp-title-src">{% include dickson-title.html %}</template>{% endif %}
+{% include dickson-print.html %}

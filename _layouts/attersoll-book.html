@@ -5,7 +5,7 @@ layout: default
   威廉·阿特索尔《腓利门书注释》书卷首页。配色与章节页同源（灰紫 #8e8cbd）。
 {%- endcomment -%}
 
-<div class="container attersoll-book" style="padding-top: 70px;">
+<div class="container attersoll-book attersoll-wrap eb-print eb-attersoll{% if page.zh %} eb-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -13,13 +13,7 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="at-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="at-hero-author">{{ page.author }}</p>
-        <p class="at-hero-meta">{{ page.edition }}</p>
-      </div>
-
-      {{ content }}
+      {% include eebo-book.html key="attersoll" p="at" body=content %}
 
     </div>
   </div>
@@ -74,3 +68,4 @@ layout: default
   .attersoll-book .at-conjtab { display: block; overflow-x: auto; }
 }
 </style>
+{% include eebo-print.html key="attersoll" p="at" %}

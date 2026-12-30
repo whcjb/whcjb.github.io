@@ -16,7 +16,7 @@ layout: default
 {%- assign spurgeon_ink_dark = '#16293f' -%}
 {%- assign spurgeon_rule = '#cfd8e4' -%}
 
-<div class="container spurgeon-wrap" style="padding-top: 70px;">
+<div class="container spurgeon-wrap{% if page.book_id == "matthew" %} vt-print vt-spurgeon{% if page.zh %} vt-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -31,8 +31,9 @@ layout: default
         {% else %}<a class="spurgeon-lang" href="{{ site.baseurl }}/spurgeon/{{ page.book_id }}/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
+      {% if page.book_id == "matthew" %}{% include victorian-book.html key="spurgeon" dir="/spurgeon/matthew/" %}{% endif %}
       <h1 class="spurgeon-title">{{ page.book_name }}</h1>
-      <div class="spurgeon-sub">Charles Haddon Spurgeon · 1834–1892 · London</div>
+      <div class="spurgeon-sub"{% if page.book_id == "matthew" %} hidden{% endif %}>Charles Haddon Spurgeon · 1834–1892 · London</div>
 
       {%- assign zh_seg = '' -%}{% if page.zh %}{% assign zh_seg = 'zh/' %}{% endif %}
 
@@ -50,7 +51,7 @@ layout: default
       {%- comment -%} 已生成的中文页清单，用来决定中文版里哪些章可点 {%- endcomment -%}
       {%- assign zh_pages = site.pages | where_exp: "p", "p.path contains 'spurgeon/'" | map: "path" | join: "," -%}
 
-      {% if page.has_preface %}
+      {% unless page.book_id == "matthew" %}{% if page.has_preface %}
       {%- assign kp = 'spurgeon/' | append: page.book_id | append: '/zh/preface.md' -%}
       {%- assign pre_zh = false -%}
       {%- if zh_pages contains kp %}{% assign pre_zh = true %}{% endif -%}
@@ -79,7 +80,7 @@ layout: default
         </a>
         {% endif %}
         {% endfor %}
-      </div>
+      </div>{% endunless %}
 
     </div>
   </div>
@@ -145,3 +146,6 @@ layout: default
     .spurgeon-tile { height: 58px; font-size: 18px; }
   }
 </style>
+{% if page.book_id == "matthew" %}
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="spurgeon" p="spurgeon" %}{% endif %}

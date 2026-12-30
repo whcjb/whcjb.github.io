@@ -11,7 +11,7 @@ en_url: "/davenant/colossians/indexes/general/"
 ---
 
 <p class="dv-idx-lead">总索引 · 原书页码指 <strong>1831 年 Allport 英译本</strong>的印本页码，不是本站的章节编号。</p>
-<p class="dv-idx">Ape，基督为其元首，卷一 212。</p>
+<p class="dv-idx">亚伯（Abel），基督为其元首，卷一 212。</p>
 <p class="dv-idx">亚伯拉罕的怀<span class="dv-orig">（Abraham’s bosom）</span>，乃天上之所与福乐，471。</p>
 <p class="dv-idx">节制<span class="dv-orig">（Abstinence）</span>，见禁食；见食物。</p>
 <p class="dv-idx">宝拉<span class="dv-orig">（Paula）</span>之节制，541；节制当有分寸，543。</p>

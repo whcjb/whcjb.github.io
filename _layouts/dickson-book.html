@@ -12,7 +12,7 @@ layout: default
   底本 EEBO-TCP A35949，见 dickson_raw/matthew/PROVENANCE.md。
 {%- endcomment -%}
 
-<div class="container dickson-book" style="padding-top: 70px;">
+<div class="container dickson-book dickson-wrap dp1651{% if page.zh %} dp-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -20,13 +20,21 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="dk-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="dk-hero-author">{{ page.author }}</p>
-        <p class="dk-hero-meta">{{ page.edition }}</p>
-        {% if page.author2 %}<p class="dk-hero-author dk-hero-author2"><a href="{{ site.baseurl }}{{ page.author2_url }}">{{ page.author2 }}</a></p>
-        <p class="dk-hero-meta">{{ page.edition2 }}</p>{% endif %}
-      </div>
+      <div class="dp-page"><div class="dp-sheet">
+      {% include dickson-title.html zh=page.zh %}
+      <img class="dp-band" src="{{ site.baseurl }}/img/dickson/band-titles.png" alt="">
+      {%- comment -%} 原书无目录，导航仿书内体例；页码为原书起页（第 25 章的 260 是原书排误） {%- endcomment -%}
+      {%- assign pg = "3,10,21,30,38,59,74,82,93,107,122,137,155,171,178,189,199,208,217,226,234,249,260,273,260,300,325,347" | split: "," -%}
+      {%- assign rm = "I,II,III,IV,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIV,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII,XXIII,XXIV,XXV,XXVI,XXVII,XXVIII" | split: "," -%}
+      {%- assign cn = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二,二十三,二十四,二十五,二十六,二十七,二十八" | split: "," -%}
+      {%- assign zps = site.pages | where: "book_id", "matthew" | where: "layout", "dickson-chapter" | where: "zh", true | map: "url" | join: " " -%}
+      <div class="dp-toc">
+        {% unless page.zh %}<a href="{{ site.baseurl }}/dickson/matthew/dedication/"><span><i>The Epistle Dedicatory.</i></span><span class="d"></span><span>A2</span></a>
+        <a href="{{ site.baseurl }}/dickson/matthew/to-the-reader/"><span><i>To the honest-hearted Reader.</i></span><span class="d"></span><span>A5</span></a>
+        <a href="{{ site.baseurl }}/dickson/matthew/titles/"><span><i>The Titles prefixed to this Evangel.</i></span><span class="d"></span><span>1</span></a>{% endunless %}
+        {% for i in (1..28) %}{% assign k = forloop.index0 %}{% capture zu %}/dickson/matthew/zh/{{ i }}/{% endcapture %}{% assign hz = false %}{% if page.zh and zps contains zu %}{% assign hz = true %}{% endif %}
+        <a href="{{ site.baseurl }}/dickson/matthew/{% if hz %}zh/{% endif %}{{ i }}/"><span>{% if page.zh %}第{{ cn[k] }}章{% else %}CHAP. {{ rm[k] }}.{% endif %}</span>{% if page.zh and hz == false %}<small>英文</small>{% endif %}<span class="d"></span><span>{{ pg[k] }}</span></a>{% endfor %}
+      </div></div></div>
 
       {{ content }}
 
@@ -91,3 +99,5 @@ layout: default
   .dickson-book .dk-conjtab { display: block; overflow-x: auto; }
 }
 </style>
+
+{% include dickson-print.html %}

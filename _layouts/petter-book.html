@@ -20,15 +20,10 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="pt-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="pt-hero-author">{{ page.author }}</p>
-        <p class="pt-hero-meta">{{ page.edition }}</p>
-        {% if page.author2 %}<p class="pt-hero-author pt-hero-author2"><a href="{{ site.baseurl }}{{ page.author2_url }}">{{ page.author2 }}</a></p>
-        <p class="pt-hero-meta">{{ page.edition2 }}</p>{% endif %}
-      </div>
-
-      {{ content }}
+      {%- comment -%} 2026-12-30 首页照印本：书名页 + 点线目录（_includes/home/，scripts/site/home_print.py 生成）；md 里的旧格子不显示，只留文本说明 {%- endcomment -%}
+      {% if page.zh %}{% include home/petter-zh.html %}{% else %}{% include home/petter-en.html %}{% endif %}
+      <div class="oh-notes">{{ content }}</div>
+      <style>.oh-notes > :not(.pt-note):not(.oh-fold) { display: none !important; }</style>
 
     </div>
   </div>
@@ -128,3 +123,16 @@ layout: default
   .petter-book * { transition: none !important; }
 }
 </style>
+
+{% unless page.zh %}
+<style>.petter-book .pt-note { background: none; box-shadow: none; border-top: 1px solid #ccc; border-radius: 0; padding: 18px 0 0; font-family: "Old Standard TT", Georgia, "Songti SC", serif; font-size: 14.5px; }
+.petter-book .oh-fold { margin: 14px 0; } .petter-book .oh-fold summary { cursor: pointer; display: list-item; }</style>
+<script>
+// 逐条说明表很长（千余行），收进折叠
+document.querySelectorAll('.petter-book .pt-conjtab').forEach(function (t) {
+  var h = t.previousElementSibling; while (h && !/pt-conjhead/.test(h.className)) h = h.previousElementSibling;
+  var d = document.createElement('details'), s = document.createElement('summary'); d.className = 'oh-fold';
+  s.textContent = h ? h.textContent : '逐条说明'; if (h) h.remove(); t.parentNode.insertBefore(d, t); d.appendChild(s); d.appendChild(t);
+});
+</script>
+{% endunless %}

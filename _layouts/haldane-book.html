@@ -11,7 +11,7 @@ layout: default
   前面放 commentary-anchor；脚注全书连号 [^fN]，录入本缺正文的 7 条注明。
 {%- endcomment -%}
 
-<div class="container haldane-book{% if page.zh %} hd-zh{% endif %}" style="padding-top: 70px;">
+<div class="container haldane-book{% if page.zh %} hd-zh{% endif %} vt-print vt-haldane{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -23,9 +23,7 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a class="hd-blang" href="{{ site.baseurl }}{{ page.en_url }}">English &rarr;</a>{% endif %}
         {% elsif page.zh_url %}<a class="hd-blang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}
       </div>
-      <h1 class="hd-btitle">{{ page.book_name }}</h1>
-      <div class="hd-bsub">{{ page.sub }}</div>
-
+      {% include victorian-book.html key="haldane" dir="/haldane/romans/" %}
       {{ content }}
 
     </div>
@@ -158,3 +156,6 @@ body:has(.haldane-book) { background: #fbfaf9; }
   .haldane-book .hd-tile { height: 58px; font-size: 18px; }
 }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="haldane" p="hd" %}

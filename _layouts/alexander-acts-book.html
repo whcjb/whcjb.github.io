@@ -14,7 +14,7 @@ layout: default
   页面要紧凑：不放大色块横幅（用户 2026-10-19 定）。
 {%- endcomment -%}
 
-<div class="container alexander-acts-wrap" style="padding-top: 70px;">
+<div class="container alexander-acts-wrap vt-print vt-alexander-acts{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -24,29 +24,7 @@ layout: default
         {% else %}<a href="{{ site.baseurl }}/alexander/acts/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
-      <h1 class="aa-title">{{ page.title }}</h1>
-      <div class="aa-sub">Joseph Addison Alexander · 1809–1860 · New York: Charles Scribner, 1857 · 2 vols.</div>
-
-      {%- assign zseg = "" -%}{% if page.zh %}{% assign zseg = "zh/" %}{% endif %}
-      <div class="aa-extra">
-        <a href="{{ site.baseurl }}/alexander/acts/{{ zseg }}title-1/"><span class="aa-extra-cn">扉页</span><span class="aa-extra-en">Title Page</span></a>
-        <a href="{{ site.baseurl }}/alexander/acts/{{ zseg }}preface/"><span class="aa-extra-cn">著者序</span><span class="aa-extra-en">Preface</span></a>
-        <a href="{{ site.baseurl }}/alexander/acts/{{ zseg }}introduction/"><span class="aa-extra-cn">导论</span><span class="aa-extra-en">Introduction</span></a>
-      </div>
-
-      {% assign groups = "1,12,卷一|13,28,卷二" | split: "|" %}
-      {% for g in groups %}
-        {% assign gp = g | split: "," %}
-        {% assign lo = gp[0] | times: 1 %}
-        {% assign hi = gp[1] | times: 1 %}
-        <h2 class="aa-grp">{{ gp[2] }}<span>Acts {{ lo }}–{{ hi }} · Vol. {% if lo == 1 %}I{% else %}II{% endif %}</span></h2>
-        <div class="aa-ch-grid">
-          {% for i in (lo..hi) %}
-          <a class="aa-ch" href="{{ site.baseurl }}/alexander/acts/{{ zseg }}{{ i }}/">{{ i }}</a>
-          {% endfor %}
-        </div>
-      {% endfor %}
-
+      {% include victorian-book.html key="alexander-acts" dir="/alexander/acts/" %}
       <div class="aa-blurb">
         <p>约瑟·亚历山大（Joseph Addison Alexander）是普林斯顿神学院教授。
         这部使徒行传注释 1857 年在纽约分两卷出版。
@@ -107,3 +85,6 @@ layout: default
   .aa-ed table { display: block; overflow-x: auto; }
 }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="alexander-acts" p="aa" %}

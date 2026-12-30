@@ -34,7 +34,12 @@ layout: default
         {% elsif all_paths contains zh_index_path %}<a class="durham-lang" href="{{ site.baseurl }}/durham/{{ page.book_id }}/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
-      {% if page.book_id == 'revelation' and page.zh != true %}
+      {% if page.book_id == 'revelation' and page.zh %}
+      {%- comment -%} 中文首页 2026-12-30 起同英文首页：书名页 + 逐讲点线目录 {%- endcomment -%}
+      <link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
+      {% include durham-rev-titlepage-zh.html %}
+      {% elsif page.book_id == 'revelation' and page.zh != true %}
       {%- comment -%} 英文首页照 1658 初版书名页（用户 2026-12-11「严格按照 pdf」） {%- endcomment -%}
       {% include durham-rev-titlepage.html %}
       {% elsif page.book_id == 'songofsolomon' %}
@@ -54,7 +59,7 @@ layout: default
         不用格子按钮与浮框——致读者序居中；每章「CHAP. N.」一行，下面逐讲「Lecture I. …… 1:1–4」直达讲论页；末行经文索引。
         数据同浮框：_data/durham_revelation_lectures.json。中文首页仍是格子 + 浮框。
       {%- endcomment -%}
-      {% assign rev_en = false %}{% if page.book_id == 'revelation' and page.zh != true %}{% assign rev_en = true %}{% endif %}
+      {% assign rev_en = false %}{% if page.book_id == 'revelation' %}{% assign rev_en = true %}{% endif %}
       {% assign song_en = false %}{% if page.book_id == 'songofsolomon' %}{% assign song_en = true %}{% endif %}
       {% if song_en %}
       {%- comment -%}
@@ -92,15 +97,17 @@ layout: default
       {% elsif rev_en %}
       {%- assign lecs = site.data.durham_revelation_lectures -%}
       {%- assign rom = "I,II,III,IIII,V,VI,VII,VIII,IX,X,XI,XII,XIII,XIIII,XV,XVI,XVII,XVIII,XIX,XX,XXI,XXII" | split: "," -%}
-      <ul class="rtoc">
-        <li class="rtoc-c"><a href="{{ site.baseurl }}/durham/revelation/preface/">To the Reader</a></li>
+      {%- assign han22 = "一,二,三,四,五,六,七,八,九,十,十一,十二,十三,十四,十五,十六,十七,十八,十九,二十,二十一,二十二" | split: "," -%}
+      {%- assign rb = site.baseurl | append: '/durham/revelation/' -%}{% if page.zh %}{% assign rb = rb | append: 'zh/' %}{% endif %}
+      <ul class="rtoc{% if page.zh %} stoc-zh rtoc-zh{% endif %}">
+        <li class="rtoc-c"><a href="{{ rb }}preface/">{% if page.zh %}致读者{% else %}To the Reader{% endif %}</a></li>
         {% for n in (1..page.chapters) %}{% assign key = n | append: '' %}
-        <li class="rtoc-ch">Chap. {{ rom[forloop.index0] }}</li>
+        <li class="rtoc-ch">{% if page.zh %}第{{ han22[forloop.index0] }}章{% else %}Chap. {{ rom[forloop.index0] }}{% endif %}</li>
         {% for l in lecs[key] %}
-        <li><a href="{{ site.baseurl }}/durham/revelation/{{ n }}/lecture-{{ forloop.index }}/"><span class="rtoc-no">Lecture {{ rom[forloop.index0] }}</span><span class="rtoc-v">{{ l.v | replace: '–', '—' }}</span></a></li>
+        <li><a href="{{ rb }}{{ n }}/lecture-{{ forloop.index }}/"><span class="rtoc-no">{% if page.zh %}第{{ han22[forloop.index0] }}讲{% else %}Lecture {{ rom[forloop.index0] }}{% endif %}</span><span class="rtoc-v">{{ l.v | replace: '–', '—' }}</span></a></li>
         {% endfor %}
         {% endfor %}
-        <li class="rtoc-c rtoc-end"><a href="{{ site.baseurl }}/durham/revelation/verse-index/">Index of Verses</a></li>
+        <li class="rtoc-c rtoc-end"><a href="{{ rb }}verse-index/">{% if page.zh %}经文索引{% else %}Index of Verses{% endif %}</a></li>
       </ul>
       {% endif %}
       {% if song_en or rev_en %}
@@ -130,7 +137,8 @@ layout: default
         .stoc .stoc-ch ~ li .rtoc-no { padding-left: 1.2em; }
         .stoc-zh { font-family: "IM Fell English", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, serif; font-synthesis-style: none; }
         .stoc-zh .rtoc-c a, .stoc-zh .rtoc-ch { letter-spacing: .3em; }
-        .stoc-zh .rtoc-c a::after, .stoc-zh .rtoc-ch a::after { content: ""; }
+        .stoc-zh .rtoc-c a::after, .stoc-zh .rtoc-ch a::after, .rtoc-zh .rtoc-ch::after, .rtoc-zh .rtoc-no::after { content: ""; }
+        .rtoc-zh { line-height: 1.55; }
       </style>
       {% else %}
       {%- comment -%}

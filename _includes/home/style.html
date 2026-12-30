@@ -1,0 +1,77 @@
+{%- comment -%}
+  佩特马可、欧文希伯来书首页共用样式（书名页 + 点线目录）；内容由 scripts/site/home_print.py 生成。
+  · 佩特：书名页照 1661 原书影像 bim_0002（2026-12-30 已重读，别再读），行位、字高、行宽逐行量得，全用 IM Fell。
+  · 欧文：书名页照 Goold 1854 本卷 18（IA worksofjohnowend0018owen 叶 8；出版社徽取卷 23 叶 6，无藏书章），SVG 坐标 = 1484px 宽页图；
+    目录照卷 18 叶 10–11、卷 19 叶 8（以上各叶已读，别再读）：题名行大写居中、Exerc. 号右对齐「I.—」、折行缩进、疏点线、页码靠右。
+    编者附注、安息日专论的致读者未收入本站，不列；卷 22、24 无扫描，第 6–7、11–13 章不标页码。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
+<style>
+.oh { --han: "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif; --f: "Old Standard TT", Georgia; --fell: "IM Fell English", Georgia;
+  color: #1b1a18; font-family: var(--f), var(--han); font-synthesis-style: none; -webkit-font-smoothing: auto; }
+.oh-pt { font-family: var(--fell), var(--han); }
+.oh .sc { font-variant: small-caps; letter-spacing: .03em; }
+/* 目录 */
+.oh-toc { list-style: none; max-width: 30em; margin: 0 auto 44px; padding: 0; font-size: 17px; line-height: 1.38; }
+.oh-toc li { margin: 0; }
+.oh-toc a { display: flex; align-items: flex-end; padding: .1em 0; color: #1b1a18; text-decoration: none; }
+.oh-toc a:hover { color: #8a5a2a; }
+.oh-t { flex: 0 1 auto; }
+.oh-d { flex: 1 0 1.4em; height: 1.38em; margin: 0 .3em; background: radial-gradient(circle at 50% 50%, #57514b .8px, transparent 1.2px) right 0 bottom .32em / .5em 3px repeat-x; }
+.oh-p { flex: none; min-width: 1.9em; text-align: right; }
+.oh .oh-toc .oh-np .oh-d { background: none; }
+.oh-c, .oh-ch, .oh-h, .oh-s, .oh-note { text-align: center; }
+.oh-c a, .oh-ch a { justify-content: center; }
+.oh-c a { letter-spacing: .06em; }
+.oh-gap { margin-top: 1em !important; }
+.oh-ch { letter-spacing: .14em; text-transform: uppercase; margin: 1.1em 0 .2em !important; }
+.oh-note { font-style: italic; font-size: .9em; margin: 1.4em 0 1em !important; }
+.oh-zh .oh-toc { line-height: 1.55; }
+.oh-zh .oh-d { height: 1.55em; }
+.oh-zh .oh-c a, .oh-zh .oh-ch { letter-spacing: .25em; }
+/* 佩特书名页：英文桌面用 SVG（逐行照影像），手机与中文用 HTML，字号按影像字高 ÷ 框宽换算 */
+  text-align: center; font-family: var(--fell), var(--han); line-height: 1.12; }
+.oh .pt-tp-rule { border: 0; border-top: 1.5px solid #22241f; margin: 12px 0; }
+.oh .pt-tp { margin: 14px auto 46px; border: 1px solid #22241f; outline: 1px solid #22241f; outline-offset: 5px; background: #fff; text-align: center; font-family: var(--fell), var(--han); }
+.oh .pt-tp-rule { border: 0; border-top: 1.5px solid #22241f; margin: 12px 0; }
+.oh-psvg { display: block; width: 100%; max-width: 620px; height: auto; margin: 14px auto 50px; background: #fff; }
+.oh-psvg text { font-family: var(--fell); fill: #1b1a18; } .oh-psvg .i { font-style: italic; }
+.oh-pt .oh-psvg + .pt-tp { display: none; }
+.oh .pt-tp { max-width: 620px; padding: 3.5% 3.5% 3%; line-height: 1.25; container-type: inline-size; }
+.oh .pt-tp > * { --q: 1.06cqw; }
+.oh .pt-tp-l { margin: 0 0 .28em; }
+.oh .pt-tp .s00 { font-size: calc(17.5 * var(--q)); letter-spacing: .5em; margin-right: -.5em; line-height: 1.1; } .oh .pt-tp .s0 { font-size: calc(10 * var(--q)); line-height: 1.2; }
+.oh .pt-tp .s2, .oh .pt-tp .s3 { font-size: max(4.6 * var(--q), 16px); } .oh .pt-tp .s4 { font-size: max(3.7 * var(--q), 15px); } .oh .pt-tp .s5 { font-size: max(2.7 * var(--q), 14.5px); }
+.oh .pt-tp .it { font-style: italic; } .oh .pt-tp .ls { letter-spacing: .5em; }
+.oh .pt-tp sup { font-size: .5em; vertical-align: .7em; line-height: 0; }
+.oh .pt-tp-motto { font-size: max(2.6 * var(--q), 14px); line-height: 1.3; }
+.oh .pt-tp-motto p { margin: 0 0 4px; text-align: justify; text-indent: 1.4em; }
+.oh .pt-tp-motto.c p { text-align: center; text-indent: 0; }
+.oh .pt-orig { font-size: .84em; color: #7d766e; }
+.oh-zh .pt-tp-l, .oh-zh .pt-tp-motto { line-height: 1.5; } .oh-zh .pt-tp .s00, .oh-zh .pt-tp .s0 { line-height: 1.25; }
+@media (max-width: 600px) { .oh-pt .oh-psvg { display: none; } .oh-pt .oh-psvg + .pt-tp { display: block; } .oh-pt:not(.oh-zh) .pt-tp .s0 { font-size: calc(13.4 * var(--q)); } .oh-pt:not(.oh-zh) .pt-tp .s00 { letter-spacing: .2em; margin-right: -.2em; } }
+/* 佩特逐讲：两栏 */
+@media (min-width: 560px) { .oh-pt .oh-toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.6em; max-width: 34em; }
+  .oh-pt .oh-toc > li:not(.oh-v) { grid-column: 1 / -1; } }
+/* 欧文 */
+.oh-svg { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto 54px; }
+.oh-svg text { text-anchor: middle; fill: #1b1a18; font-family: var(--f), var(--han); }
+.oh-ow .oh-toc { max-width: 34em; }
+.oh-ow .oh-d { background-size: 2.5em 3px; background-image: radial-gradient(circle at 50% 50%, #57514b .8px, transparent 1.2px); }
+.oh-h { margin: 1.5em 0 .5em !important; letter-spacing: .06em; }
+.oh-big { font-size: 1.7em; letter-spacing: .16em; margin: 0 0 .5em !important; }
+.oh-mid { font-size: 1.2em; margin: 1.7em 0 .7em !important; }
+.oh-rule { width: 3.6em; margin: 0 auto !important; border-top: 1px solid #1b1a18; }
+.oh-s { font-size: .74em; letter-spacing: .06em; margin: 0 auto .8em !important; max-width: 34em; }
+.oh-l { margin-top: .5em !important; }
+.oh-x a { align-items: flex-end; }
+.oh-x .oh-n { flex: none; width: 4em; text-align: right; align-self: flex-start; }
+.oh-x .oh-t { padding-left: 2.2em; text-indent: -2.2em; }
+.oh-zh .oh-x .oh-n { width: 3.2em; margin-right: 1em; } .oh-zh .oh-x .oh-t { padding-left: 0; text-indent: 0; }
+.oh-zh .oh-h, .oh-zh .oh-big { letter-spacing: .3em; } .oh-zh .oh-s { font-size: .9em; letter-spacing: .1em; }
+@media (max-width: 600px) {
+  .oh-toc { font-size: 15.5px; } .oh-x .oh-n { width: 3.5em; }
+}
+</style>

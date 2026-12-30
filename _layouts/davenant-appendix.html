@@ -22,7 +22,7 @@ layout: default
     dense                  索引页用：改窄行距 + 等宽数字，见 .dv-dense
 {%- endcomment -%}
 
-<div class="container davenant-wrap{% if page.en_url %} dv-zh{% endif %}" style="padding-top: 70px;">
+<div class="container davenant-wrap dva{% if page.en_url %} dv-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -218,3 +218,4 @@ layout: default
 </style>
 {% endif %}
 {% if page.en_url %}{% include scripture-popup.html container_selector=".dv-content" accent="#556b2f" vnum="#8a9b6a" slide="down" %}{% endif %}
+{% include davenant-appendix-print.html %}

@@ -105,7 +105,7 @@ zh: true
 <p class="jh-note" id="fn-47" markdown="span"><a class="jh-back" href="#fnref-47">47</a>士每拿人。</p>
 <p class="jh-note" id="fn-48" markdown="span"><a class="jh-back" href="#fnref-48">48</a>译本作「*Him*」（他）。</p>
 <p class="jh-note" id="fn-49" markdown="span"><a class="jh-back" href="#fnref-49">49</a>此处拉丁文译本的文本似有讹误。不过，按照上文所补的字句（这是依照雅各布森的提议），文意便可通顺。</p>
-ⓘ<p class="jh-note" id="fn-50" markdown="span"><a class="jh-back" href="#fnref-50">50</a>前一条诫命见于诗篇 4:4（据七十士译本与武加大译本），亦见于以弗所书 4:26——而后一条诫命则唯独见于后者。从这种引用方式可以清楚看出：无论我们认为两句都引自以弗所书，还是认为其中一句引自诗篇，坡旅甲以及他写信的对象腓立比人，都认定新约诸书在最完全的意义上属于「圣经」。</p>
+<p class="jh-note" id="fn-50" markdown="span"><a class="jh-back" href="#fnref-50">50</a>前一条诫命见于诗篇 4:4（据七十士译本与武加大译本），亦见于以弗所书 4:26——而后一条诫命则唯独见于后者。从这种引用方式可以清楚看出：无论我们认为两句都引自以弗所书，还是认为其中一句引自诗篇，坡旅甲以及他写信的对象腓立比人，都认定新约诸书在最完全的意义上属于「圣经」。</p>
 <p class="jh-note" id="fn-51" markdown="span"><a class="jh-back" href="#fnref-51">51</a>使徒行传 8:21。</p>
 <p class="jh-note" id="fn-52" markdown="span"><a class="jh-back" href="#fnref-52">52</a>腓立比书 3:18。</p>
 <p class="jh-note" id="fn-53" markdown="span"><a class="jh-back" href="#fnref-53">53</a>或作「在一切事上」。</p>

@@ -1,5 +1,5 @@
 {%- comment -%}
-  中文首页 /davenant/colossians/ 同套（2026-12-16 用户要求）：书名页同位置排中译、不撑宽；目录有中译的指 zh/，论基督之死与索引无中译指英文页。
+  中文首页 /davenant/colossians/ 同套（2026-12-16 用户要求）：书名页同位置排中译、不撑宽；目录有中译的指 zh/，其余逐页查，有中文页指 zh/、没有才指英文页并注明。
   达文南特《歌罗西书注释》英文首页 /davenant/colossians/en/ 照 1831 Allport 英译本（2026-12-16，配合 _includes/davenant-print.html）。
   书名页照卷一 pdf 11（已读，220dpi，别再读）：各行中心位置、字号、行宽都由该图量得，正文栏 638px = 25.4em（与章节页同一栏）。
     top 是该行中心距书名页顶（以基准字号 --dvb-fs 计，不能用 em——em 会跟着该行字号变）；data-w 是该行在原书里的宽度（em），
@@ -81,7 +81,7 @@
 </div>
 
 <div class="dvb-orn"></div>
-{%- comment -%} 中文页：有中译的（四章、补注、法国教会之争）指 zh/，其余指英文页 {%- endcomment -%}
+{%- comment -%} 中文页：有中文页的指 zh/，没有的指英文页并注「英文」 {%- endcomment -%}
 {%- if page.en -%}{%- assign z = '' -%}{%- else -%}{%- assign z = 'zh/' -%}{%- endif -%}
 <div class="dvb-toc-h">{% if page.en %}CONTENTS.{% else %}目　录{% endif %}</div>
 <ul class="dvb-toc">
@@ -92,7 +92,7 @@
   <li class="dvb-vol">{% if page.en %}VOL. II.{% else %}卷　二{% endif %}</li>
   <li><a href="{{ b }}/3/{{ z }}"><span class="dvb-no">{% if page.en %}EXPOSITION. CHAP. III.{% else %}注释　第三章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">3</span></a></li>
   <li><a href="{{ b }}/4/{{ z }}"><span class="dvb-no">{% if page.en %}CHAP. IV.{% else %}第四章{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">214</span></a></li>
-  <li class="dvb-grp">{% if page.en %}A DISSERTATION ON THE DEATH OF CHRIST.{% else %}论基督之死（英文）{% endif %}</li>
+  <li class="dvb-grp">{% if page.en %}A DISSERTATION ON THE DEATH OF CHRIST.{% else %}论基督之死{% endif %}</li>
   {%- assign dvb_ps = '313,317,340,366,401,440,473,513' | split: ',' -%}
   {%- assign dvb_rom = ',I,II,III,IV,V,VI,VII' | split: ',' -%}
   {%- assign appx = site.data.davenant_appendix[page.book_id] | first -%}
@@ -100,15 +100,17 @@
   {%- assign k = 'davenant/' | append: page.book_id | append: '/dissertation/' | append: forloop.index0 | append: '.md' -%}
   {%- assign pg = site.pages | where: "path", k | first -%}
   {%- assign j = forloop.index0 %}
-  <li class="dvb-sub"><a href="{{ site.baseurl }}{{ it.url }}"><span class="dvb-no">{% if page.en %}{% if j == 0 %}To the Kind Reader{% else %}Chap. {{ dvb_rom[j] }}.{% endif %}{% else %}{{ it.cn | split: ' · ' | first }}{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">{{ dvb_ps[j] }}</span></a>
+  {%- assign lu = it.url -%}{%- assign noz = false -%}{%- unless page.en -%}{%- assign zu = it.url | append: "zh/" -%}{%- assign zp = site.pages | where: "url", zu | first -%}{%- if zp -%}{%- assign lu = zu -%}{%- else -%}{%- assign noz = true -%}{%- endif -%}{%- endunless -%}
+  <li class="dvb-sub"><a href="{{ site.baseurl }}{{ lu }}"><span class="dvb-no">{% if page.en %}{% if j == 0 %}To the Kind Reader{% else %}Chap. {{ dvb_rom[j] }}.{% endif %}{% else %}{{ it.cn | split: ' · ' | first }}{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">{{ dvb_ps[j] }}</span></a>
     {%- if page.en and pg.subtitle %}<p class="dvb-arg">{{ pg.subtitle | downcase | capitalize | replace: 'christ', 'Christ' }}.</p>{% elsif page.en != true and it.cn contains ' · ' %}<p class="dvb-arg">{{ it.cn | split: ' · ' | last }}</p>{% endif %}</li>
   {%- endfor %}
   <li><a href="{{ b }}/gallican/{{ z }}"><span class="dvb-no">{% if page.en %}ON THE GALLICAN CONTROVERSY.{% else %}论法国教会之争{% endif %}</span><span class="dvb-dots"></span><span class="dvb-p">561</span></a></li>
   {%- assign idxs = site.data.davenant_indexes[page.book_id] -%}
   {%- for grp in idxs %}
-  <li class="dvb-grp">{% if page.en %}INDEXES.{% else %}原书索引（英文）{% endif %}</li>
+  <li class="dvb-grp">{% if page.en %}INDEXES.{% else %}原书索引{% endif %}</li>
   {%- for it in grp.items %}
-  <li class="dvb-sub dvb-nopg"><a href="{{ site.baseurl }}{{ it.url }}"><span class="dvb-no">{% if page.en %}{{ it.label }}{% else %}{{ it.cn }}{% endif %}</span></a></li>
+  {%- assign lu = it.url -%}{%- assign noz = false -%}{%- unless page.en -%}{%- assign zu = it.url | append: "zh/" -%}{%- assign zp = site.pages | where: "url", zu | first -%}{%- if zp -%}{%- assign lu = zu -%}{%- else -%}{%- assign noz = true -%}{%- endif -%}{%- endunless -%}
+  <li class="dvb-sub dvb-nopg"><a href="{{ site.baseurl }}{{ lu }}"><span class="dvb-no">{% if page.en %}{{ it.label }}{% else %}{{ it.cn }}{% if noz %}（英文）{% endif %}{% endif %}</span></a></li>
   {%- endfor %}
   {%- endfor %}
 </ul>

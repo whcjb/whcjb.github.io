@@ -1,0 +1,77 @@
+{%- comment -%}
+  达文南特附卷页（《论基督之死》致读者＋七章、法国教会之争、卷一补注、六种索引）照 1831/32 Allport 英译本排（2026-12-30），中英共用；md 不动。
+  已看影像（别再读）：卷二 pdf 319 321 323 327 340 376 571 581 597 600 605，卷一 pdf 633。
+  体例：正文与注释正文同号同栏（25.4em、行高 1.17、段首缩 1em）；首词小型大写；章题 CHAPTER III. ＋ 小号大写副题；第一章前另有 A DISSERTATION / ON THE / DEATH OF CHRIST. ＋ 短线；
+    引诗缩 4em 斜体，出处 Cap. 13. 靠右；补注小一号，「For Note *, p. 14.」居中斜体；总索引、传略双栏小字悬挂缩进，问题索引与经文索引单栏、页码靠右。脚注原书在页底，网站集中在篇末。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if page.en_url %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.dva { --f: "Old Standard TT", "GFS Didot", "Times New Roman", serif; --fs: clamp(14px, calc((100vw - 34px) / 25.4), 20px); --ink: #1c1b19; }
+.dva.dv-zh { --f: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif; }
+.dva .dv-kicker, .dva .dv-title, .dva .dv-subtitle { display: none; }
+.dva .dv-chrome a, .dva .dv-nav a { color: #55514a; } .dva .dv-lang:hover { background: none; color: var(--ink) !important; }
+.dva .dv-content, .dva .dva-t { font-family: var(--f); font-size: var(--fs); line-height: 1.17; color: var(--ink); max-width: 25.4em; margin-left: auto; margin-right: auto; font-synthesis-style: none; }
+.dva .dva-t { text-align: center; margin-bottom: 1.5em; } .dva .dva-t div { letter-spacing: .06em; line-height: 1.25; } .dva .dva-t sup { font-size: .7em; font-style: italic; }
+.dva hr.dva-r { border: 0; border-top: 1px solid var(--ink); width: 3em; margin: 1.4em auto; } .dva .dva-q { font-size: .58em; text-align: justify; text-indent: 1em; margin: .3em 0 0; }
+.dva .dv-content p, .dva.dv-zh .dv-content > p:not([class]) { margin: 0; text-indent: 1em; text-align: justify; color: inherit; -webkit-hyphens: auto; hyphens: auto; }
+.dva .dv-content > p, .dva .dv-content > .dv-verse { contain-intrinsic-size: auto 120px; }
+.dva .dv-content a, .dva .dv-content strong { color: inherit; } .dva .dv-content .dv-enum { font-weight: 400; color: inherit; }
+.dva .dva-c { font-variant-caps: small-caps; }
+.dva .dv-content h2, .dva.dv-zh .dv-content h2 { font-family: inherit; font-size: .95em; font-weight: 400; color: inherit; text-align: center; letter-spacing: .04em; margin: 1.5em 0 .8em; }
+.dva .dv-content .dv-verse { margin: 0; padding-left: 4em; } .dva .dv-content .dv-verse p { font-size: 1em; font-style: italic; text-indent: 0; text-align: left; color: inherit; }
+.dva .dv-content .dv-cite { font-size: 1em; color: inherit; margin: 0 2.4em .2em 0 !important; text-align: right; }
+.dva .dv-content .dv-subhead { font-size: 1.1em; color: inherit; margin: 1.4em 0 .5em; text-indent: 0; text-align: center; font-style: italic; }
+.dva .dv-content .dv-end { font-size: .75em; color: inherit; margin: 2em 0 0; text-indent: 0; text-align: center; }
+.dva .dv-content p.dv-thesis { text-align: center; text-indent: 0; margin: 0 0 .8em; } .dva .dv-content p.dv-thesis-hang { text-align: left; padding-left: 2em; text-indent: -1em; }
+.dva .dv-content .dv-orig { font-size: 1em; color: inherit; margin: 0; }
+.dva .dv-content .footnotes { font-size: .8em; line-height: 1.19; color: inherit; border: 0; margin-top: 2em; padding: 0; } .dva .dv-content .footnotes::before { content: ""; display: block; width: 5em; border-top: 1px solid #6b675f; margin-bottom: .7em; }
+.dva .dv-content .footnotes hr { display: none; } .dva .dv-content .footnotes li { margin: 0 0 .3em; } .dva .dv-content .footnotes li p { text-indent: 0; } .dva .dv-content .dv-fn-page { color: inherit; font-size: 1em; }
+.dva .dv-content sup { font-size: .66em; line-height: 0; }
+.dva .dva-small > p { font-size: .84em; }
+/* 索引 */
+.dva .dv-dense { font-size: calc(var(--fs) * .72); line-height: 1.17; max-width: 35em; } .dva .dva-g { columns: 2; column-gap: 1.6em; }
+.dva .dv-dense p.dv-idx, .dva .dv-dense p.dv-idx-2 { margin: 0; padding-left: 1.3em; text-indent: -1.3em; text-align: left; content-visibility: visible; } .dva .dv-dense p.dv-idx-2 { margin-left: 1.3em; }
+.dva .dv-dense p.dv-idx-letter { font-size: 1em; font-weight: 400; color: inherit; border: 0; text-align: center; text-indent: 0; margin: 1em 0 .4em; break-after: avoid; } .dva .dv-dense p.dv-idx-caption { font-size: .85em; color: inherit; text-align: right; text-indent: 0; letter-spacing: 0; margin: .4em 0; }
+.dva .dv-dense p.dv-idx-lead, .dva .dv-dense p.dv-idx-note { font-size: .9em; color: inherit; background: none; border: 0; padding: 0; margin: 0 0 1em; text-indent: 0; column-span: all; font-style: normal; } .dva .dv-dense h2 { text-align: center; font-size: 1.15em; column-span: none; } .dva .dv-idx-b { color: inherit; }
+.dva .dva-pg, .dva .dv-idx-b { float: right; margin-left: 1em; text-indent: 0; }
+.dva.dv-zh .dv-content { line-height: 1.5; } .dva.dv-zh .dv-content p, .dva.dv-zh .dv-content > p:not([class]) { text-indent: 2em; } .dva.dv-zh .dv-content .footnotes { line-height: 1.45; } .dva.dv-zh .dv-content .footnotes p { text-indent: 0; }
+.dva.dv-zh .dva-t div { line-height: 1.5; } .dva.dv-zh .dv-dense { font-size: calc(var(--fs) * .8); line-height: 1.4; }
+.dva.dv-zh .dv-dense p.dv-idx, .dva.dv-zh .dv-dense p.dv-idx-2 { text-indent: -1.3em; } .dva.dv-zh .dv-dense p.dv-idx-letter, .dva.dv-zh .dv-dense p.dv-idx-lead, .dva.dv-zh .dv-dense p.dv-idx-note, .dva.dv-zh .dv-dense p.dv-idx-caption { text-indent: 0; }
+@media (max-width: 767px) { .dva .dv-content, .dva .dva-t { font-size: 16px; } .dva .dv-dense, .dva.dv-zh .dv-dense { font-size: 13.5px; } .dva .dva-g { columns: 1; } .dva .dva-t div { letter-spacing: .02em; } }
+</style>
+<script>
+(function () {
+  var W = document.querySelector('.dva'), C = W && W.querySelector('.dv-content'); if (!C) return;
+  var ZH = {% if page.en_url %}true{% else %}false{% endif %}, K = location.pathname.replace(/^.*\/colossians\//, '').replace(/zh\/$/, '').replace(/\/$/, ''), S = {{ page.subtitle | default: '' | jsonify }}, T = {{ page.title | jsonify }}, R = 'R';
+  var D = ZH ? {
+    'dissertation/0': [[1, '论文'], [.6, '论'], [1.5, '基督之死'], [.8, '论其范围与特别的益处'], [.55, '内含'], [.85, '伯拉纠主义简史'], [.6, '并表明'], [.9, '英格兰教会'], [.6, '论普遍救赎、拣选与预定的教义，合乎'], [.85, '基督教会早期教父'], [.6, '尤其合乎'], [.95, '圣经'], R, [1.1, '约翰·达文南特主教　著'], [.6, '多特会议代表'], R, [.55, '一八三二年'], R, [.6, '致'], [1.25, '仁慈的读者'], R],
+    'dissertation/1': [[1, '论文'], [.6, '论'], [1.3, '基督之死'], R, [1, T], [.85, S]]
+    , 'indexes/notes': [[1.1, '注中人事索引'], [.8, '注释中顺带论及的论题与著作'], R], 'indexes/general': [[1.1, '总索引'], [.8, '注释中的论题'], R]
+  } : {
+    'dissertation/0': [[1, 'A DISSERTATION'], [.55, 'ON THE'], [1.45, 'DEATH OF CHRIST,'], [.68, 'AS TO ITS EXTENT AND SPECIAL BENEFITS:'], [.52, 'CONTAINING A SHORT'], [.82, 'HISTORY OF PELAGIANISM,'], [.58, 'AND SHEWING THE AGREEMENT OF THE DOCTRINES OF THE'], [.9, 'CHURCH OF ENGLAND'], [.58, 'ON GENERAL REDEMPTION, ELECTION, AND PREDESTINATION,'], [.5, 'WITH THE'], [.72, 'PRIMITIVE FATHERS OF THE CHRISTIAN CHURCH,'], [.5, 'AND ABOVE ALL, WITH THE'], [.95, 'HOLY SCRIPTURES.'], R, [.52, 'BY THE'], [1, 'RIGHT REVEREND JOHN DAVENANT, D.D.'], [.55, 'DEPUTY TO THE SYNOD OF DORT, &c. &c.'], R, [.58, 'MDCCCXXXII.'], R, [.55, 'TO THE'], [1.2, 'KIND READER.'], R],
+    'dissertation/1': [[.9, 'A DISSERTATION'], [.55, 'ON THE'], [1.1, 'DEATH OF CHRIST.'], R, [.88, 'CHAP. I.'], [.76, S + '.']],
+    'gallican': [[1, 'ON THE CONTROVERSY'], [.55, 'AMONG THE'], [.86, 'FRENCH DIVINES OF THE REFORMED CHURCH,'], [.52, 'CONCERNING'], [.74, '<sup>a</sup>THE GRACIOUS AND SAVING WILL OF GOD TOWARDS<br>SINFUL MEN.'], R],
+    'addenda': [[.95, 'ADDENDA TO VOL. I.'], R],
+    'indexes/general': [[1.05, 'GENERAL INDEX'], [.5, 'OF'], [.95, 'SUBJECTS IN THE EXPOSITION.'], R],
+    'indexes/questions': [[.95, 'INDEX OF QUESTIONS'], [.72, 'INCIDENTALLY AND BRIEFLY DETERMINED IN THE WORK.'], R],
+    'indexes/contents': [[1, 'CONTENTS'], [.5, 'OF THE'], [.95, 'DISSERTATION'], [.72, 'ON THE EXTENT OF THE DEATH OF CHRIST.'], R],
+    'indexes/biographical': [[1, 'INDEX'], [.5, 'TO'], [1.05, 'THE BIOGRAPHICAL SKETCHES'], [.5, 'OF'], [.8, 'FATHERS, HERESIARCHS, SCHOOLMEN, &c.'], [.6, 'APPENDED BY THE TRANSLATOR.'], R],
+    'indexes/scripture': [[1, 'INDEX'], [.5, 'OF'], [.98, 'PASSAGES OF SCRIPTURE'], [.68, 'EXPLAINED BY THE WAY.'], R]
+  };
+  var L = D[K]; if (!L) { L = [[/^diss/.test(K) ? .88 : 1, ZH || !/^diss/.test(K) ? (ZH ? T.replace(/^(第.章).*$/, '$1') : T.toUpperCase() + '.') : T.toUpperCase() + '.']]; if (S) L.push([.76, ZH ? S : S.toUpperCase().replace(/\.?$/, '.')]); if (!/^diss/.test(K)) L.push(R); }
+  var H = document.createElement('div'); H.className = 'dva-t';
+  L.forEach(function (x) { var e = document.createElement(x === R ? 'hr' : 'div'); if (x === R) e.className = 'dva-r'; else { e.style.fontSize = x[0] + 'em'; e.style.margin = (.95 / x[0]).toFixed(2) + 'em 0 0'; e.innerHTML = x[1]; } H.appendChild(e); });
+  C.parentNode.insertBefore(H, C);
+  if (K === 'addenda') C.classList.add('dva-small');
+  // 原书双栏；整篇分两栏要来回翻，改成按字母分组各自双栏
+  if (/general|biographical|notes/.test(K)) { var g = null; [].slice.call(C.children).forEach(function (e) { if (/^dv-idx(-2)?$/.test(e.className)) { if (!g) { g = document.createElement('div'); g.className = 'dva-g'; C.insertBefore(g, e); } g.appendChild(e); } else g = null; }); }
+  // 页码靠右；原书点线在电子本里识别成 occ、000、ET 一类乱码，去掉
+  if (/questions|contents|scripture/.test(K)) C.querySelectorAll('.dv-idx, .dv-idx-2').forEach(function (p) { var t = p.lastChild; if (!t || t.nodeType !== 3) return; var m = t.data.match(/\s((?:[IVX]+\.\s*)?(?:\d{1,3}(?:\s*[,—–-]\s*\d{1,3})*|ibid\.?|ib\.)[\s.,]*)$/), x = m ? t.data.slice(0, m.index) : t.data, w = x.trim().split(/\s+/);
+    if (/questions|contents/.test(K)) while (w.length > 3 && (/^[^A-Za-z]+$/.test(w[w.length - 1]) || /^[ceosvu]{2,4}\.?$/i.test(w[w.length - 1]) || /^[A-Z]{1,2}$/.test(w[w.length - 1]))) w.pop();
+    t.data = w.join(' '); if (m) { var s = document.createElement('span'); s.className = 'dva-pg'; s.textContent = m[1].trim().replace(/[.,]$/, function (c) { return /ib/.test(m[1]) ? c : ''; }); p.insertBefore(s, p.firstChild); } });
+  // 首词小型大写
+  if (!ZH && !C.classList.contains('dv-dense') && K !== 'addenda') { var p = C.querySelector(':scope > p'), n = p && p.firstChild, m = n && n.nodeType === 3 && n.data.match(/^\s*([A-Z][A-Za-z]*)/); if (m) { var s = document.createElement('span'); s.className = 'dva-c'; s.textContent = m[1].charAt(0) + m[1].slice(1).toLowerCase(); n.data = n.data.slice(m[0].length); p.insertBefore(s, n); } }
+})();
+</script>

@@ -14,12 +14,12 @@ layout: default
   所以色值在这个文件里出现两处（CSS 与 include），改主题色要一起改。
 {%- endcomment -%}
 
-<div class="container" style="padding-top: 70px;">
+<div class="container{% if page.book_id == "james" %} vt-print vt-manton{% if page.zh %} vt-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="manton-chrome" style="margin: 16px 0 20px; font-size:13px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
-        <a href="{{ site.baseurl }}/manton/{{ page.book_id }}/">&larr; {{ page.book_name }}</a>
+        <a href="{{ site.baseurl }}/manton/{{ page.book_id }}/{% if page.zh and page.book_id == "james" %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
         <span>
           {%- comment -%}
             中英切换：英文页有 zh_url 时给「中文版」，中文页给回英文原著。
@@ -57,7 +57,7 @@ layout: default
       {%- endcomment -%}
       {% assign cc_self = "manton-en" %}{% if page.zh %}{% assign cc_self = "manton" %}{% endif %}
       {% include compare-commentary-head.html self=cc_self content_class="manton-content" self_label="曼顿" %}
-        {{ content }}
+        {% if page.book_id == "james" %}<div class="manton-content">{{ content }}</div>{% else %}{{ content }}{% endif %}
       {% include compare-commentary-foot.html %}
 
       {% if page.date %}
@@ -237,3 +237,6 @@ function closeMantonVerseNav() {
 </script>
 
 {% include scripture-popup.html container_selector=".manton-content" accent="#5b2f4a" vnum="#8a4a6d" slide="down" %}
+{% if page.book_id == "james" %}
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="manton" p="manton" %}{% endif %}

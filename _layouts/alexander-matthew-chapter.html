@@ -16,7 +16,7 @@ layout: default
   - 新书规矩（2026-10-16 起）：章顶不放「跳到某节」下拉；副标题作者写英文原名。
 {%- endcomment -%}
 
-<div class="container alexander-matthew-wrap{% if page.zh %} am-zh{% endif %}" style="padding-top: 70px;">
+<div class="container alexander-matthew-wrap{% if page.zh %} am-zh vt-zh{% endif %} vt-print vt-alexander-matthew" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -128,3 +128,6 @@ layout: default
   （Jekyll 3 的 include 参数不接受变量）——与上面 --am-ink 同值，改色要一起改。
 {%- endcomment -%}
 {% if page.zh %}{% include scripture-popup.html container_selector=".am-content" accent="#7d2f2f" vnum="#a8736b" slide="down" %}{% endif %}
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="alexander-matthew" p="am" %}

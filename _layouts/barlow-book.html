@@ -18,7 +18,7 @@ layout: default
   - 编者推补 → `.bl-conj`（方括号另色）；待定的缺字 → `.bl-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container barlow-book" style="padding-top: 70px;">
+<div class="container barlow-book barlow-wrap eb-print eb-barlow{% if page.zh %} eb-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -26,15 +26,7 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="bl-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="bl-hero-author">{{ page.author }}</p>
-        <p class="bl-hero-meta">{{ page.edition }}</p>
-        {% if page.author2 %}<p class="bl-hero-author bl-hero-author2"><a href="{{ site.baseurl }}{{ page.author2_url }}">{{ page.author2 }}</a></p>
-        <p class="bl-hero-meta">{{ page.edition2 }}</p>{% endif %}
-      </div>
-
-      {{ content }}
+      {% include eebo-book.html key="barlow" p="bl" body=content %}
 
     </div>
   </div>
@@ -97,3 +89,4 @@ layout: default
   .barlow-book .bl-conjtab { display: block; overflow-x: auto; }
 }
 </style>
+{% include eebo-print.html key="barlow" p="bl" %}

@@ -58,7 +58,7 @@ zh: true
 
 <p class="ty-item" markdown="1">传道的职分是受托付的职分。*第 52 页*</p>
 
-生成回复：<p class="ty-item" markdown="1">凡进入传道职分的人，必须确知自己是受了神的呼召和命令所催逼。*第 53 页*</p>
+<p class="ty-item" markdown="1">凡进入传道职分的人，必须确知自己是受了神的呼召和命令所催逼。*第 53 页*</p>
 
 <p class="ty-item" markdown="1">传道人表明自己职分之尊贵，可多可少，当视会众的性情与需要而定。*第 55 页*</p>
 
@@ -70,7 +70,6 @@ zh: true
 
 <p class="ty-item" markdown="1">人人举荐别人都当谨慎：*第一*，举荐的是谁；*第二*，举荐他做什么；*第三*，举荐到什么地步。*第 65 页*</p>
 
-lg Text: "All are not naturall sonnes that are so accounted." Likely a marginal note. "*66*" italic page number? Keep italic.
 
 <p class="ty-item" markdown="1">凡被算作亲生儿子的，并非都是亲生的。<span class="ty-pb" data-facs="386"></span> *66*</p>
 

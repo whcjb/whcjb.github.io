@@ -39,20 +39,33 @@ layout: default
       {{ content }}
       </div>
       {%- else -%}
-      <div class="ft-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="ft-hero-author">{{ page.author }}</p>
-        <p class="ft-hero-meta">{{ page.edition }}</p>
+      {%- comment -%} 英文首页（2026-12-30）同一做法：第一卷书名页（title-1）+ 点线目录，卷题链到各卷书名页；文本说明与错字表留在末尾 {%- endcomment -%}
+      {%- comment -%} 桌面 SVG：卷一 PDF 第 6 页（200dpi）逐行量得行位、字高、行宽，已读，别再读；手机用下面的 HTML {%- endcomment -%}
+      <svg class="ft-tpsvg" viewBox="126 170 680 1200" role="img" aria-label="Title page"><text x="327" y="224" font-size="47.1" font-weight="700" textLength="277" lengthAdjust="spacingAndGlyphs">LECTURES</text><text x="437" y="342" font-size="14.3" textLength="61">ON THE</text><text x="140" y="490" font-size="45.7" font-weight="700" textLength="652" lengthAdjust="spacingAndGlyphs">GOSPEL ACCORDING TO LUKE.</text><text x="439" y="646" font-size="14.3" textLength="61">BY THE</text><text x="294" y="696" font-size="30.0" font-weight="700" textLength="348" lengthAdjust="spacingAndGlyphs">REV. JAMES FOOTE, A.M.,</text><text x="265" y="724" font-size="14.3" textLength="405">MINISTER OF THE FREE EAST CHURCH, ABERDEEN.</text><text x="427" y="886" font-size="22.9" textLength="78">VOL. I.</text><text x="384" y="1059" font-size="17.1" textLength="161">SECOND EDITION.</text><text x="347" y="1231" font-size="25.7" textLength="238">JOHN JOHNSTONE,</text><text x="246" y="1269" font-size="20.0" textLength="444">15 PRINCES STREET, EDINBURGH; AND</text><text x="298" y="1297" font-size="18.6" textLength="334">26 PATERNOSTER ROW, LONDON.</text><text x="404" y="1348" font-size="17.1" textLength="126">M.DCCC.XLIX.</text><path d="M439 1316H497" stroke="#1b1a18" stroke-width="1.6"/></svg>
+      <div class="ft-tp ft-tp-en">
+        <div class="ft-tp-l s1 ls">LECTURES</div>
+        <div class="ft-tp-l s5">ON THE</div>
+        <div class="ft-tp-l s0 ls1">GOSPEL ACCORDING TO LUKE.</div>
+        <div class="ft-tp-l s5 gap">BY THE</div>
+        <div class="ft-tp-l s2">REV. JAMES FOOTE, A.M.,</div>
+        <div class="ft-tp-l s5">MINISTER OF THE FREE EAST CHURCH, ABERDEEN.</div>
+        <div class="ft-tp-l s3 gap">VOL. I.</div>
+        <div class="ft-tp-l s5 gap">SECOND EDITION.</div>
+        <div class="ft-tp-l s3 gap">JOHN JOHNSTONE,</div>
+        <div class="ft-tp-l s4">15 PRINCES STREET, EDINBURGH; AND</div>
+        <div class="ft-tp-l s4">26 PATERNOSTER ROW, LONDON.</div>
+        <hr class="ft-tp-rule">
+        <div class="ft-tp-l s4">M.DCCC.XLIX.</div>
       </div>
-
+      <div class="ft-etoc-src" data-pages='{{ site.data.foote_luke_pages | jsonify }}'>
       {{ content }}
+      </div>
       {%- endif %}
 
     </div>
   </div>
 </div>
 
-{% if page.zh %}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">
@@ -74,8 +87,18 @@ layout: default
 .foote-book .ft-tp .ls1 { letter-spacing: .3em; padding-left: .3em; }
 .foote-book .ft-tp-rule { width: 70px; margin: 8px auto; border: 0; border-top: 1px solid #1b1a18; }
 .foote-book .ft-tp .ft-orig { font-size: .8em; color: #8a7f84; font-weight: normal; margin: 0 1px; }
+.foote-book .ft-etoc-src .ft-note { background: none; box-shadow: none; border-top: 1px solid #ccc; border-radius: 0; padding: 18px 0 0; font-family: "Old Standard TT", Georgia, "Songti SC", serif; font-size: 14.5px; }
+.foote-book .ft-note summary { display: list-item; cursor: pointer; }
+/* 英文：小型行距、讲号栏照最长「Lecture CXXXVIII.」 */
+.foote-book .ft-tpsvg { display: block; width: 100%; max-width: 600px; margin: 10px auto 60px; } .foote-book .ft-tpsvg text { font-family: "Old Standard TT", Georgia, serif; fill: #1b1a18; }
+.foote-book .ft-tp.ft-tp-en { max-width: none; display: none; } @media (max-width: 600px) { .foote-book .ft-tpsvg { display: none; } .foote-book .ft-tp.ft-tp-en { display: block; } }
+.foote-book .ft-tp-en .s0 { font-size: 30px; letter-spacing: .08em; padding: 0; } .foote-book .ft-tp-en .s1 { font-size: 35px; letter-spacing: .32em; padding-left: .32em; }
+.foote-book .ft-tp-en .s2 { font-size: 22px; } .foote-book .ft-tp-en .s4 { font-size: 16px; } .foote-book .ft-tp-en .s5 { font-size: 12.5px; }
+.foote-book .ft-tp-en ~ .ft-etoc-src .ft-etoc-no { width: auto; padding-left: 0; } .foote-book .ft-tp-en ~ .ft-etoc-src .ft-etoc-l .ft-etoc-no { width: 9.6em; }
+.foote-book .ft-tp-en ~ .ft-etoc-src .ft-etoc-h { letter-spacing: .14em; padding-left: .14em; } .foote-book .ft-etoc-h a { justify-content: center; } .foote-book .ft-etoc-h a::before { display: none; }
+@media (max-width: 767px) { .foote-book .ft-tp.ft-tp-en .s0 { font-size: min(4.4vw, 26px); letter-spacing: 0; white-space: nowrap; } .foote-book .ft-tp.ft-tp-en .s1 { font-size: 27px; } .foote-book .ft-tp.ft-tp-en .s2 { font-size: 18px; } .foote-book .ft-tp.ft-tp-en .s4 { font-size: 14px; } .foote-book .ft-tp.ft-tp-en .s5 { font-size: 11px; } }
 /* 点线目录（JS 生成后才藏起原来的格子） */
-.foote-book .ft-etoc-src.ft-done > :not(.ft-etoc) { display: none; }
+.foote-book .ft-etoc-src.ft-done > :not(.ft-etoc):not(.ft-note) { display: none; }
 .foote-book .ft-etoc { list-style: none; max-width: 30em; margin: 0 auto 40px; padding: 0; font-size: 17px; line-height: 1.4; }
 .foote-book .ft-etoc li { margin: 0; }
 .foote-book .ft-etoc a { display: flex; align-items: baseline; padding: .1em 0; color: #1b1a18; text-decoration: none; }
@@ -110,34 +133,37 @@ layout: default
     if (n) items.push({ n: n, href: a.getAttribute('href'), lect: t[0], ref: t[1] || '' });
   });
   items.sort(function (x, y) { return x.n - y.n; });
-  var vols = ['', '第一卷', '第二卷', '第三卷'];
+  var zh = {{ page.zh | default: false }};
+  var vols = zh ? ['', '第一卷', '第二卷', '第三卷'] : ['', 'VOL. I.', 'VOL. II.', 'VOL. III.'];
   var ul = document.createElement('ul'); ul.className = 'ft-etoc';
   var vol = 0;
   items.forEach(function (it) {
     var pg = pages[it.n] || {};
     if (pg.vol && pg.vol !== vol) {
       vol = pg.vol;
-      var h = document.createElement('li'); h.className = 'ft-etoc-h'; h.textContent = vols[vol]; ul.appendChild(h);
+      var h = document.createElement('li'); h.className = 'ft-etoc-h'; 
+      if (zh) h.textContent = vols[vol];
+      else { var ha = document.createElement('a'); ha.href = '{{ site.baseurl }}/foote/luke/title-' + vol + '/'; ha.textContent = vols[vol]; h.appendChild(ha); }
+      ul.appendChild(h);
       if (vol === 1) {   // 卷一书名页后的两篇序（原书罗马数字页码）
-        [['preface-2', '第二版序', 'iii'], ['preface-1', '初版序', 'v']].forEach(function (f) {
+        (zh ? [['preface-2', '第二版序', 'iii'], ['preface-1', '初版序', 'v']] : [['preface-2', 'Preface to the Second Edition', 'iii'], ['preface-1', 'Preface to the First Edition', 'v']]).forEach(function (f) {
           var li = document.createElement('li'), a = document.createElement('a');
-          a.href = '{{ site.baseurl }}/foote/luke/zh/' + f[0] + '/';
+          a.href = '{{ site.baseurl }}/foote/luke/' + (zh ? 'zh/' : '') + f[0] + '/';
           a.innerHTML = '<span class="ft-etoc-no"></span><span class="ft-etoc-p"></span>';
           a.children[0].textContent = f[1]; a.children[1].textContent = f[2];
           li.appendChild(a); ul.appendChild(li);
         });
       }
     }
-    var li = document.createElement('li'), a = document.createElement('a'); a.href = it.href;
+    var li = document.createElement('li'), a = document.createElement('a'); a.className = 'ft-etoc-l'; a.href = it.href;
     a.innerHTML = '<span class="ft-etoc-no"></span><span class="ft-etoc-ref"></span><span class="ft-etoc-p"></span>';
-    a.children[0].textContent = it.lect; a.children[1].textContent = it.ref; a.children[2].textContent = pg.p || '';
+    a.children[0].textContent = zh ? it.lect : it.lect + '.'; a.children[1].textContent = it.ref; a.children[2].textContent = pg.p || '';
     li.appendChild(a); ul.appendChild(li);
   });
   src.insertBefore(ul, src.firstChild);
   src.classList.add('ft-done');
 })();
 </script>
-{% endif %}
 <style>
 /* 2026-12-04 改现代前端风格（同佩特书首页）：无衬线、圆角白卡片、细阴影、悬停浮起；仍不用大色块横幅（用户 2026-10-22）。
    讲次页仍是第 2 版印本版式，与这里是两回事。 */

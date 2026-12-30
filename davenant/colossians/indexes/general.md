@@ -15,7 +15,7 @@ zh_url: "/davenant/colossians/indexes/general/zh/"
 ---
 
 <p class="dv-idx-lead">总索引 · 原书页码指 <strong>1831 年 Allport 英译本</strong>的印本页码，不是本站的章节编号。</p>
-<p class="dv-idx">Ape, Christ the head of, I. 212.</p>
+<p class="dv-idx">Abel, Christ the head of, I. 212.</p>
 <p class="dv-idx">Abraham’s bosom, a celestial place and happiness, 471.</p>
 <p class="dv-idx">Abstinence, see Fastings, see Meats.</p>
 <p class="dv-idx">Abstinence of Paula, 541; should be moderated, 543.</p>

@@ -13,7 +13,7 @@ layout: default
   小型大写；Times 字体左对齐。另有卷首 PREFACE / INTRODUCTION、卷末 CONCLUSION 三页。
 {%- endcomment -%}
 
-<div class="container haldane-wrap{% if page.zh %} hd-zh{% endif %}" style="padding-top: 70px;">
+<div class="container haldane-wrap{% if page.zh %} hd-zh vt-zh{% endif %} vt-print vt-haldane" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -341,3 +341,6 @@ function closeHdVerseNav() {
 .haldane-wrap .hd-content .fn-backref-num { display: inline-block; min-width: 2.4em; color: #800000; text-decoration: none;
   font-size: 13px; }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="haldane" p="hd" %}

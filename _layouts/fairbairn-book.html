@@ -6,18 +6,14 @@ layout: default
   目录按原书：序言、导论四节 → 本卷经文与译文 → 逐章注释 → 附录 A–C。
 {%- endcomment -%}
 
-<div class="container fairbairn-book{% if page.zh %} fb-zh{% endif %}" style="padding-top: 70px;">
+<div class="container fairbairn-book{% if page.zh %} fb-zh{% endif %} vt-print vt-fairbairn{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
       {% if page.zh %}{% if page.en_url %}<p class="fb-booklang"><a href="{{ site.baseurl }}{{ page.en_url }}">English &rarr;</a></p>{% endif %}
       {% elsif page.zh_url %}<p class="fb-booklang"><a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a></p>{% endif %}
 
-      <div class="fb-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="fb-hero-author">{{ page.author }}</p>
-        <p class="fb-hero-meta">{{ page.edition }}</p>
-      </div>
+      
 
       {%- comment -%} 三卷切换：原书一部书分三卷出页，各卷首页之间原先没有互链（用户 2026-11-11 问
         「怎么没有提摩太后书及提多书的入口」）。顺序按圣经书卷：提前 → 提后 → 提多（用户 2026-11-11 定，不照原书卷序）；中文页指中文首页。{%- endcomment -%}
@@ -29,6 +25,7 @@ layout: default
         {%- endfor -%}
       </nav>
 
+      {% include victorian-book.html key="fairbairn" dir="/fairbairn/1timothy/" %}
       {{ content }}
 
     </div>
@@ -101,3 +98,6 @@ layout: default
 .fairbairn-book .fb-siblings a { color: var(--fb-ink-dark); margin-right: 10px; }
 .fairbairn-book .fb-siblings b { color: var(--fb-ink-dark); margin-right: 10px; font-weight: normal; border-bottom: 2px solid var(--fb-ink); }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="fairbairn" p="fb" %}

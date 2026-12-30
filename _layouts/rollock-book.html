@@ -5,8 +5,8 @@ layout: default
   罗洛克《帖撒罗尼迦前后书讲章》书卷首页（帖前、帖后各一页）。配色与章节页同源（赭金 #786000）。
 {%- endcomment -%}
 
-{%- assign rl_print = false -%}{%- if page.book_id == '1thessalonians' -%}{%- assign rl_print = true -%}{%- endif %}
-<div class="container rollock-book{% if rl_print %} rollock-wrap rl-print{% if page.zh %} rl-zh{% endif %}{% endif %}" style="padding-top: 70px;">
+{%- assign rl_print = true -%}
+<div class="container rollock-book{% if rl_print %} rollock-wrap rl-print{% if page.zh %} rl-zh{% endif %}{% endif %}" data-book="{{ page.book_id }}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -16,11 +16,11 @@ layout: default
       </div>
       {% if rl_print %}
       {%- comment -%} 首页照原书：书名页取 title 页同一段，下接点线目录（JS 改排）；页码 = 该讲第一个页码锚点，锚点前已有正文（从上一页中间起讲）则减一 {%- endcomment -%}
-      {%- assign rl_tu = "/rollock/1thessalonians/title/" -%}{%- if page.zh -%}{%- assign rl_tu = "/rollock/1thessalonians/zh/title/" -%}{%- endif -%}
+      {%- assign rl_tu = "/rollock/" | append: page.book_id | append: "/title/" -%}{%- if page.zh -%}{%- assign rl_tu = "/rollock/" | append: page.book_id | append: "/zh/title/" -%}{%- endif -%}
       {%- assign rl_t = site.pages | where: "url", rl_tu | first -%}
       {%- capture rl_bb -%}{% raw %}{{ site.baseurl }}{% endraw %}{%- endcapture %}
       <div class="rl-pbox">{{ rl_t.content | replace: rl_bb, site.baseurl }}</div>
-      <div class="rl-pbox"><div class="rl-tocsrc" data-pages="{%- for pg in site.pages -%}{%- if pg.layout == 'rollock-chapter' and pg.book_id == '1thessalonians' and pg.zh != true and pg.chapter -%}{%- assign s = pg.url | split: '/' | last -%}{%- if s.size > 1 -%}{%- assign h = pg.content | split: 'data-p="' -%}{%- assign n = h[1] | split: '"' | first | plus: 0 -%}{%- unless h[0] contains 'THE' -%}{%- else -%}{%- assign n = n | minus: 1 -%}{%- endunless -%}{{ s }}={{ n }};{%- endif -%}{%- endif -%}{%- endfor -%}">
+      <div class="rl-pbox"><div class="rl-tocsrc" data-pages="{%- for pg in site.pages -%}{%- if pg.layout == 'rollock-chapter' and pg.book_id == page.book_id and pg.zh != true and pg.chapter -%}{%- assign s = pg.url | split: '/' | last -%}{%- if s.size > 1 -%}{%- assign h = pg.content | split: 'data-p="' -%}{%- assign n = h[1] | split: '"' | first | plus: 0 -%}{%- unless h[0] contains 'THE' -%}{%- else -%}{%- assign n = n | minus: 1 -%}{%- endunless -%}{{ s }}={{ n }};{%- endif -%}{%- endif -%}{%- endfor -%}">
       {{ content }}
       </div></div>
       {% else %}

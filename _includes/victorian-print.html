@@ -1,0 +1,270 @@
+{%- comment -%}
+  19 世纪新约注释八种照印本排：章节页与书卷首页共用（2026-12-30）。参数 key（_data/victorian.json 的键）、p（该书类名前缀）。
+  md 不动（中译底本），版式全在这里；数据由 scripts/site/victorian_data.py 生成。首页主体见 victorian-book.html。
+  底本影像（IA 叶号都已看过，别再读）：
+    亚历山大马太 1861 gospelaccordin00alex 2–20、47、48；使徒行传 1858 actsofapostlese01alex 2–28、30、60；
+    霍尔丹 1874 第九版 expositionofthee00halduoft 4–24、60、61、90、91、658、716；曼顿全集四 1871 completeworksoft04mantuoft 0–30、188、189；
+    司布真 1893 cu31924029340720 4–24、48；费尔贝恩 1874 pastoralepistles00fair 4–30、53、54、85–87、270、321、420、421；
+    贺智罗马书 1873 本地 commentaryon1873hodg.pdf 第 1–24 页（PDF 页 = 书页 + 6）。
+  量法：每行字数（全书 OCR 众数）定栏宽，影像行距 ÷ 栏宽定行高，经文行字数比定经文字号。
+  体例：
+    亚历山大：书眉居中「MATTHEW 5, 48.」；经文大一号正体、节号不加粗；分析段与注释同号，首段平排；菱形线。
+    霍尔丹：章题「CHAPTER I.—PART I.」下「ROMANS i. 1–15.」，章首段两行大写首字；经文小一号斜体，上下空行。
+    曼顿：书眉两行交替，「[JAS. II. 1.」在内侧；经文斜体与正文同号；脚注小字无线。首字不放大。
+    司布真：书眉下横线、小型大写段题；「CHAPTER I. 1—17.」「[The Pedigree of the King.]」；段间短横线、段间有空。
+    费尔贝恩：行疏；书眉左「THE PASTORAL EPISTLES.」右「1 TIMOTHY V. 1.」；「Ver. 1.」正体；序、导论、附录首字两行大写。
+    贺智：CONTENTS. / ANALYSIS. / COMMENTARY. / DOCTRINE. / REMARKS. 居中同号大写；「VERSE 1.」正体接注释。
+  颜色：AGES 底本三种（霍尔丹、司布真、贺智）的经文红、希腊文蓝、标题色照旧保留（同贺智哥林多前后书，用户 2026-12-16 定）；其余全黑。
+  没做：逐页分页（书眉只印章首所在页）；中文页汉字用 GH Han，行距放宽、段缩二字，余同英文页。
+{%- endcomment -%}
+{%- assign p = include.p -%}{%- assign vd = site.data.victorian[include.key] -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&family=UnifrakturCook:wght@700&display=swap">
+{% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.vt-print { --vk: #1c1b19; --vw: {{ vd.w }}; --vf: "Old Standard TT", "GFS Didot", "Times New Roman", serif; }
+.vt-print.vt-zh { --vf: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif; }
+.vt-print #cmpCol, .vt-print .vt-page { container-type: inline-size; }
+.vt-print .{{p}}-title, .vt-print .{{p}}-subtitle { display: none; }
+.vt-print .{{p}}-content:not(.cmp-calvin), .vt-print .vt-sheet { font-family: var(--vf); font-size: clamp(15px, calc(98cqw / var(--vw)), 20px); line-height: {{ vd.lh }}; color: var(--vk);
+  max-width: calc(var(--vw) * 1em); margin-left: auto; margin-right: auto; font-synthesis-style: none; font-variant-ligatures: common-ligatures; }
+.vt-print .{{p}}-content:not(.cmp-calvin) p { margin: 0; text-indent: 1.4em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; content-visibility: visible; font-size: 1em; line-height: inherit; color: inherit; padding: 0; border: 0; background: none; }
+.vt-print .{{p}}-content:not(.cmp-calvin) em, .vt-print .{{p}}-content:not(.cmp-calvin) i { font-style: italic; color: inherit; letter-spacing: 0; }
+.vt-print .{{p}}-content:not(.cmp-calvin) b, .vt-print .{{p}}-content:not(.cmp-calvin) strong { font-weight: normal; color: inherit; }
+.vt-print .{{p}}-content:not(.cmp-calvin) a { color: inherit; }
+.vt-print .{{p}}-content:not(.cmp-calvin) p.vt-flat { text-indent: 0; }
+.vt-print .vt-hide { display: none !important; }
+.vt-print .{{p}}-content:not(.cmp-calvin) sup { font-size: .68em; line-height: 0; }
+.vt-print .{{p}}-content:not(.cmp-calvin) ol, .vt-print .{{p}}-content:not(.cmp-calvin) ul { margin: .2em 0; }
+
+/* 书眉 */
+.vt-print .vt-rh { display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; text-indent: 0; line-height: 1.2; margin: .2em 0 1.1em; white-space: nowrap; }
+.vt-print .vt-rh > :last-child { text-align: right; }
+.vt-print .vt-rh .m { font-size: .92em; letter-spacing: .09em; }
+.vt-print.vt-spurgeon .vt-rh { border-bottom: 1px solid var(--vk); padding-bottom: .18em; }
+.vt-print.vt-spurgeon .vt-rh .m { font-variant: small-caps; letter-spacing: .02em; font-size: 1em; }
+.vt-print.vt-spurgeon .vt-rh .e, .vt-print.vt-manton .vt-rh .e { font-size: .82em; }
+.vt-print.vt-manton .vt-rh .m, .vt-print.vt-fairbairn .vt-rh .m { font-size: .8em; }
+
+/* 篇首：书题、菱形线、章题 */
+.vt-print .vt-l { white-space: nowrap; text-align: center; text-indent: 0; line-height: 1.1; margin: 0 0 .55em; letter-spacing: .05em; }
+.vt-print .vt-bk { padding: 2.2em 0 .2em; }
+.vt-print svg.vt-orn { display: block; width: 4.6em; height: .55em; margin: 1.1em auto 1.4em; color: var(--vk); }
+.vt-print hr.vt-sr { border: 0; border-top: 1px solid var(--vk); width: 3.6em; margin: 1.2em auto 1.3em; }
+.vt-print .{{p}}-content:not(.cmp-calvin) h2.vt-ch, .vt-print .vt-toch { font: inherit; font-size: 1.12em; color: inherit; text-align: center; letter-spacing: .07em; line-height: 1.2; margin: .5em 0 .9em; padding: 0; border: 0; text-transform: none; display: block; }
+.vt-print .{{p}}-content:not(.cmp-calvin) p.vt-sub { text-align: center; text-indent: 0; font-size: .82em; letter-spacing: .03em; margin: 0 0 1.1em; }
+.vt-print .{{p}}-content:not(.cmp-calvin) p.vt-sec { text-align: center; text-indent: 0; letter-spacing: .07em; margin: 1.15em 0 .75em; }
+.vt-print .vt-sc { font-variant: small-caps; }
+.vt-print .vt-cap { float: left; font-size: 2.55em; line-height: .8; padding: .05em .06em 0 0; }
+.vt-print.vt-zh .vt-cap { font-size: 2.5em; line-height: 1.12; padding: 0 .1em 0 0; font-style: normal; }
+
+.vt-print .{{p}}-content:not(.cmp-calvin) .enum-num { font-weight: normal; color: inherit; }
+.vt-print .{{p}}-content:not(.cmp-calvin) > h2:not(.vt-ch), .vt-print .{{p}}-content:not(.cmp-calvin) > h3:not(.vt-ch), .vt-print .{{p}}-content:not(.cmp-calvin) > h4:not(.vt-ch) { font: inherit; font-variant: small-caps; color: inherit; text-align: center; margin: 1em 0 .7em; padding: 0; border: 0; letter-spacing: .04em; text-transform: none; }
+
+/* 被讲解的经文 */
+.vt-print .{{p}}-content:not(.cmp-calvin) p.vt-v { font-size: {{ vd.vf }}em; margin: .85em 0 .6em; text-align: justify !important; line-height: {{ vd.lh }}; }
+.vt-print .{{p}}-vn { color: inherit; font-weight: normal; margin: 0; }
+.vt-haldane .{{p}}-content:not(.cmp-calvin) p.vt-v { margin: 1.15em 0; }
+.vt-spurgeon .{{p}}-content:not(.cmp-calvin) p { margin: 0 0 .5em; }
+.vt-spurgeon .{{p}}-content:not(.cmp-calvin) p.vt-v { font-size: .95em; margin: .75em 0 .6em; }
+.vt-spurgeon .{{p}}-content:not(.cmp-calvin) p.vt-pt { text-align: center; text-indent: 0; margin: 0 0 1.1em; }
+.vt-manton .{{p}}-content:not(.cmp-calvin) p.vt-v { margin: 1.2em 0 1em; }
+.vt-manton .{{p}}-content:not(.cmp-calvin) p.manton-ver--center { text-align: justify !important; text-indent: -1.4em; padding: 0 0 0 1.4em; }
+.vt-fairbairn .{{p}}-content:not(.cmp-calvin) p.vt-v { margin: .75em 0 0; }
+
+/* 脚注：小字、无线 */
+.vt-print .{{p}}-notes, .vt-print .{{p}}-content:not(.cmp-calvin) .footnotes { border: 0; margin: 2.2em 0 0; padding: 0; font-size: {{ vd.fn }}em; line-height: 1.15; color: inherit; }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes { font-family: var(--vf); }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes hr { display: none; }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes li { margin: 0 0 .25em; font-size: 1em; }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes a { color: inherit; font-weight: normal; }
+
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes li > p { text-indent: 0; }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes li > p:first-of-type { display: inline; }
+.vt-print .{{p}}-content:not(.cmp-calvin) .footnotes .fn-backref-num { min-width: 0; margin-right: .5em; }
+
+/* 费尔贝恩原文与译文 */
+.vt-fairbairn .fb-par { border: 0; background: none; padding: 0; margin: 0 0 1.6em; }
+.vt-fairbairn .{{p}}-content:not(.cmp-calvin) .fb-gk, .vt-fairbairn .{{p}}-content:not(.cmp-calvin) .fb-en { font: inherit; color: inherit; border: 0; background: none; padding: 0; text-align: justify; text-indent: 1.4em; }
+.vt-fairbairn .{{p}}-content:not(.cmp-calvin) .fb-gk { font-family: "GFS Didot", serif; font-size: .95em; line-height: 1.35; margin: 0 0 1em; }
+.vt-fairbairn .{{p}}-content:not(.cmp-calvin) h3 { font: inherit; text-align: center; letter-spacing: .07em; color: inherit; margin: .6em 0 .8em; border: 0; }
+.vt-fairbairn .{{p}}-content:not(.cmp-calvin) sup.fb-vn { color: inherit; font-weight: normal; }
+
+/* 原书希腊文在左页、译文在右页对开，网页并列两栏 */
+.vt-fairbairn .vt-wide .fb-par { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.6em; }
+.vt-fairbairn .vt-wide .fb-par > h3 { grid-column: 1 / -1; }
+@media (max-width: 700px) { .vt-fairbairn .vt-wide .fb-par { display: block; } }
+
+/* 中文页 */
+.vt-zh .{{p}}-content:not(.cmp-calvin) { line-height: {{ vd.lh | times: 0.35 | plus: 1.25 }}; }
+.vt-zh .{{p}}-content:not(.cmp-calvin) p, .vt-zh .{{p}}-content:not(.cmp-calvin) p.vt-v { text-indent: 2em; line-height: inherit; text-align: justify; }
+.vt-zh .{{p}}-content:not(.cmp-calvin) p.vt-flat { text-indent: 0; }
+.vt-manton.vt-zh .{{p}}-content:not(.cmp-calvin) p.manton-ver--center { text-indent: -2em; padding-left: 2em; }
+.vt-zh .{{p}}-content:not(.cmp-calvin) h2.vt-ch, .vt-zh .{{p}}-content:not(.cmp-calvin) p.vt-sec { letter-spacing: .3em; text-indent: .3em; text-align: center; }
+.vt-zh .{{p}}-content:not(.cmp-calvin) p.vt-sub, .vt-zh .{{p}}-content:not(.cmp-calvin) p.vt-pt { text-indent: 0; text-align: center; }
+.vt-zh .vt-bk .vt-l { letter-spacing: .3em; text-indent: .3em; }
+.vt-zh .{{p}}-notes, .vt-zh .{{p}}-content:not(.cmp-calvin) .footnotes { line-height: 1.5; }
+
+/* 首页：书名页与点线目录 */
+.vt-print .vt-tp { position: relative; height: calc({{ vd.h }} * 1em); margin-top: 1.4em; margin-bottom: 0; }
+.vt-print .vt-tp div { position: absolute; left: 0; right: 0; display: flex; justify-content: center; white-space: nowrap; line-height: 1; }
+.vt-print .vt-tp span { flex: none; transform-origin: 50% 50%; }
+.vt-print .vt-tp .bl span { font-family: "UnifrakturCook", serif; font-weight: 700; }
+.vt-print.vt-zh .vt-tp .bl span { font-family: inherit; font-weight: 400; }
+.vt-print .vt-tp .it { font-style: italic; }
+.vt-print .vt-tp .b { font-weight: 700; }
+.vt-print .vt-toc { line-height: 1.32; padding-bottom: 1.5em; }
+.vt-print .vt-toch { font-size: 1.25em; margin: 2.2em 0 0; }
+.vt-print .vt-toc a { display: flex; align-items: last baseline; color: inherit; text-decoration: none; margin: 0 0 .32em; }
+.vt-print .vt-toc a:hover .t { text-decoration: underline; }
+.vt-print .vt-toc .t { letter-spacing: .04em; }
+.vt-print .vt-toc .s { margin-left: .5em; }
+.vt-print .vt-toc .d { flex: 1; min-width: 1.4em; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); }
+.vt-print .vt-toc .g { margin: .9em 0 .4em; letter-spacing: .04em; }
+.vt-print .vt-toc .g ~ a.k { padding-left: 1.4em; }
+.vt-print .vt-toc.vt-tab a, .vt-print .vt-toc.vt-tab .hd { display: grid; grid-template-columns: 4.1em 3.9em 1fr auto; align-items: end; }
+.vt-print .vt-toc.vt-tab a > span:first-child, .vt-print .vt-toc.vt-tab a > span:nth-child(2) { align-self: start; }
+.vt-print .vt-toc.vt-tab .hd { font-size: .78em; margin-bottom: .5em; grid-template-columns: 5.25em 5em 1fr auto; }
+.vt-print .vt-toc.vt-tab .q { display: flex; align-items: last baseline; padding-left: 1em; text-indent: -1em; }
+.vt-print .vt-toc.vt-tab .q .x { text-indent: -1em; }
+.vt-print .vt-toc .sm { font-size: .8em; }
+.vt-print .hd-tgrid, .vt-print .hd-wide2, .vt-print .fb-toc, .vt-print .fb-chgrid, .vt-print .fb-group, .vt-print .fb-siblings, .vt-print .fb-hero { display: none; }
+@media (max-width: 480px) { .vt-print .vt-rh .m { letter-spacing: 0; font-size: .78em; } .vt-print .vt-toc.vt-tab a { grid-template-columns: 3em 3.4em 1fr auto; } }
+</style>
+<script>
+(function () {
+  var root = document.querySelector('.vt-print'); if (!root) return;
+  var KEY = '{{ include.key }}', P = '{{ p }}-', ZH = {% if page.zh %}true{% else %}false{% endif %}, BID = '{{ page.book_id }}';
+  var D = {{ vd | jsonify }};
+  var ROM = ' I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII XXVIII'.split(' ');
+  function CN(n) { var d = '一二三四五六七八九'; return (n > 19 ? d[(n / 10 | 0) - 1] : '') + (n > 9 ? '十' : '') + (n % 10 ? d[n % 10 - 1] : ''); }
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function orn() { var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('class', 'vt-orn'); s.setAttribute('viewBox', '0 0 92 11'); s.setAttribute('aria-hidden', 'true');
+    s.innerHTML = '<path d="M0 5.5H40M52 5.5H92" stroke="currentColor" stroke-width="1"/><path d="M46 1.6L50.4 5.5L46 9.4L41.6 5.5Z" fill="currentColor"/>'; return s; }
+
+  // ── 首页书名页：按原书行宽调字距或压窄 ──
+  var tp = root.querySelector('.vt-tp');
+  if (tp) {
+    var fit = function () { var em = parseFloat(getComputedStyle(tp).fontSize), box = tp.clientWidth;
+      tp.querySelectorAll('span[data-w]').forEach(function (s) { s.style.letterSpacing = '0'; s.style.marginRight = '0'; s.style.transform = '';
+        var t = Math.min(s.dataset.w * em, box), w = s.getBoundingClientRect().width, n = s.textContent.length - 1;
+        if (ZH) { if (w > box) s.style.transform = 'scale(' + box / w + ')'; return; }
+        if (w > t) s.style.transform = 'scaleX(' + (t / w).toFixed(4) + ')'; else if (n > 0) { var l = (t - w) / n; s.style.letterSpacing = l + 'px'; s.style.marginRight = -l + 'px'; } }); };
+    fit(); if (document.fonts) { document.fonts.ready.then(fit); document.fonts.addEventListener('loadingdone', fit); } addEventListener('resize', fit); return;
+  }
+
+  var C = root.querySelector('.' + P + 'content:not(.cmp-calvin)'); if (!C) return;
+  var S = location.pathname.split('/').filter(function (x) { return x && x !== 'zh'; }).pop(), N = /^\d+$/.test(S) ? +S : 0;
+  var hd = D.multi ? (D.multi[BID] || {})[S] : (D.heads || {})[S], H = document.createDocumentFragment(), kids = [].slice.call(C.children);
+  function ink(e) { var c = e && e.querySelector('span[style*="color"]'); return c ? c.style.color : (e && e.style.color) || ''; }
+  function ps(sel) { return [].slice.call(C.querySelectorAll(':scope > ' + sel)); }
+  function chap(t, c) { var h = el('h2', 'vt-ch', t); if (c) h.style.color = c; return h; }
+  function txt(e) { return e.textContent.replace(/\s+/g, ' ').trim(); }
+  // 首字两行大写
+  function cap(par) { if (!par) return; var w = document.createTreeWalker(par, NodeFilter.SHOW_TEXT), t, m; while ((t = w.nextNode())) { m = t.data.match(/^(\s*[“‘「『]?)([A-Z\u4e00-\u9fff])/); if (m) { t.data = t.data.slice(m[0].length); par.insertBefore(el('span', 'vt-cap', m[2]), par.firstChild); par.classList.add('vt-flat');
+      if (!ZH) { var r = par.childNodes[1]; if (r && r.nodeType === 3) r.data = r.data.replace(/^[a-z]+/, function (x) { return x.toUpperCase(); }); } return; } if (t.data.trim()) return; } }
+  function first() { return ps('p').filter(function (x) { return !/vt-|center/.test(x.className + (x.getAttribute('style') || '')) && txt(x).length > 60; })[0]; }
+
+  // 注号去掉电子本的 f 前缀
+  C.querySelectorAll('sup a, a.footnote, .fn-backref-num').forEach(function (x) { if (x.children.length === 0) x.textContent = x.textContent.replace(/^(\[?)f(\d)/, '$1$2'); });
+  // ── 书眉 ──
+  var bn = { '1timothy': ['1 TIMOTHY', '提摩太前书'], titus: ['TITUS', '提多书'], '2timothy': ['2 TIMOTHY', '提摩太后书'] }[BID] || [D.rh, D.zh];
+  if (hd) {
+    var pno = hd[0], odd = pno % 2, c = String(hd[1]), v = hd[2].replace('-', '–'), a = '&nbsp;', m, z;
+    var en = D.rom ? ROM[+c] + '.' + (v ? ' ' + v + '.' : '') : c + (v ? ', ' + v : '') + '.', cz = ZH && bn[1] + ' ' + c.replace('. ', '、') + (v ? ':' + v.replace(/\. /g, '、') : '');
+    if (KEY === 'manton') { a = '<span class="e">' + (odd ? 'JAS. ' + en + ']' : '[JAS. ' + en) + '</span>'; m = odd ? 'UPON THE EPISTLE OF JAMES.' : 'AN EXPOSITION, WITH NOTES,'; if (ZH) { a = '<span class="e">' + (odd ? cz + '］' : '［' + cz) + '</span>'; m = odd ? '雅各书' : '注释'; } }
+    else if (KEY === 'spurgeon') { var tr = D.toc.filter(function (x) { return x[4] === S; })[0] || []; a = '<span class="e">' + (ZH ? (odd ? '第' + CN(N) + '章］' : '［第' + CN(N) + '章') : (odd ? 'CHAP. ' + ROM[N] + '.]' : '[CHAP. ' + ROM[N] + '.')) + '</span>'; m = tr[ZH ? 3 : 2] || ''; if (m.length > (ZH ? 22 : 40)) m = ZH ? '天国的福音' : 'The Gospel of the Kingdom.'; }
+    else if (KEY === 'fairbairn') m = odd ? (ZH ? cz : bn[0] + ' ' + en) : (ZH ? D.zh : D.rh);
+    else m = ZH ? cz : D.rh + ' ' + en;
+    H.appendChild(el('div', 'vt-rh', odd ? '<span>' + a + '</span><span class="m">' + m + '</span><span>' + pno + '</span>' : '<span>' + pno + '</span><span class="m">' + m + '</span><span>' + a + '</span>'));
+  }
+  // ── 篇首书题（第一章） ──
+  function book() { var b = el('div', 'vt-bk'); if (ZH) b.appendChild(el('div', 'vt-l', D.zbook)).style.fontSize = '1.5em'; else D.book.forEach(function (x) { b.appendChild(el('div', 'vt-l', x[0])).style.fontSize = x[1] + 'em'; }); H.appendChild(b); }
+  var FRONT = { preface: ['PREFACE.', '序'], introduction: ['INTRODUCTION.', '导论'], conclusion: ['CONCLUSION.', '结语'] };
+
+  if (KEY === 'alexander-matthew' || KEY === 'alexander-acts') {
+    if (C.querySelector('.aa-tp')) return;
+    if (N === 1) { book(); H.appendChild(orn()); }
+    if (KEY === 'alexander-acts' && N === 13) { book(); H.appendChild(orn()); }
+    if (N) H.appendChild(chap(ZH ? '第' + CN(N) + '章' : 'CHAPTER ' + ROM[N] + '.'));
+    else if (FRONT[S]) { H.appendChild(el('div', 'vt-l vt-bk', FRONT[S][ZH ? 1 : 0])).style.fontSize = '1.3em'; H.appendChild(orn()); ps('h1,h2').forEach(function (x) { if (/^(preface|introduction|序|导论|著者序)\.?$/i.test(txt(x))) x.classList.add('vt-hide'); }); }
+    C.querySelectorAll('.' + P + 'head').forEach(function (x) { x.classList.add('vt-v'); });
+    var f0 = first(); if (f0) f0.classList.add('vt-flat');
+  }
+
+  else if (KEY === 'haldane') {
+    var tb = ps('p.title-block-h1, p.title-block-h2');
+    if (N === 1) { book(); H.appendChild(orn()); }
+    if (FRONT[S]) { H.appendChild(el('div', 'vt-l vt-bk', FRONT[S][ZH ? 1 : 0])).style.cssText = 'font-size:1.3em;color:' + ink(tb[0]); H.appendChild(orn()); tb.forEach(function (x) { x.classList.add('vt-hide'); }); cap(first()); }
+    var ch = null, seen = 0;
+    if (N) tb.forEach(function (x) { var t = txt(x), q;
+      x.classList.add('vt-hide');
+      if ((q = t.match(/^CHAPTER (\d+)/i))) { ch = chap('CHAPTER ' + ROM[+q[1]] + '.', ink(x)); if (seen++) C.insertBefore(ch, x); else H.appendChild(ch); }
+      else if ((q = t.match(/^PART (\d)/i))) { if (!ch || ch.dataset.p) { ch = chap('CHAPTER ' + ROM[N] + '.', ''); C.insertBefore(ch, x); } ch.dataset.p = 1; ch.innerHTML += '—PART ' + ROM[+q[1]] + '.'; }
+      else if ((q = t.match(/^ROMANS (\d+):([\d\-–]+)/i))) { var s = el('p', 'vt-sub', '<span class="vt-sc">Romans</span> ' + ROM[+q[1]].toLowerCase() + '. ' + q[2].replace('-', '–') + '.'); if (seen > 1 || (ch && ch.parentNode === C)) C.insertBefore(s, x); else H.appendChild(s); x.dataset.n = 1; } });
+    if (N && ZH && !tb.length) H.appendChild(chap('第' + CN(N) + '章'));
+    C.querySelectorAll('.hd-intro-h').forEach(function (x) { x.classList.add('vt-hide'); });
+    C.querySelectorAll('.hd-lemma').forEach(function (x) { x.classList.add('vt-v'); });
+    if (N) { if (ZH) cap(C.querySelector('.hd-intro p:not(.hd-intro-h)') || first()); else cap(first()); var ro = C.querySelector('.hd-intro'); if (ro) ro.style.cssText = 'border:0;background:none;padding:0;margin:0;font-size:1em;color:inherit;line-height:inherit'; }
+  }
+
+  else if (KEY === 'fairbairn') {
+    var sec = C.querySelector(':scope > h2.fb-sec');
+    if (N === 1) { H.appendChild(el('div', 'vt-l vt-bk', ZH ? '保罗达' : 'THE')).style.fontSize = '.75em'; H.appendChild(el('div', 'vt-l', ZH ? bn[1] : { '1timothy': 'FIRST EPISTLE TO TIMOTHY.', titus: 'EPISTLE OF PAUL TO TITUS.', '2timothy': 'SECOND EPISTLE TO TIMOTHY.' }[BID])).style.fontSize = '1.25em'; H.appendChild(orn()); }
+    var im = S.match(/^introduction-(\d)$/), ap = S.match(/^appendix-([a-c])$/), q1 = C.querySelector(':scope > p > b.fb-ver');
+    if (N) { var hh = chap(ZH ? '第' + CN(N) + '章' : 'CHAPTER ' + ROM[N] + '.'), lead = N === 1 && first(), v1 = q1 && q1.parentNode;
+      // 卷首引言在章题之前，中隔横线（提多、提后）
+      if (lead && v1 && lead !== v1 && lead.compareDocumentPosition(v1) & 4) { var hr = el('hr', 'vt-sr'); hr.style.width = '7em'; var bf = v1; while (bf.previousElementSibling && bf.previousElementSibling.classList.contains('commentary-anchor')) bf = bf.previousElementSibling; C.insertBefore(hr, bf); C.insertBefore(hh, bf); lead.classList.add('vt-flat'); } else H.appendChild(hh); }
+    else if (im) { if (im[1] === '1') { H.appendChild(el('div', 'vt-l vt-bk', ZH ? '教牧书信' : 'THE PASTORAL EPISTLES.')).style.fontSize = '1.25em'; H.appendChild(orn()); H.appendChild(chap(ZH ? '导论' : 'INTRODUCTION.')); }
+      H.appendChild(el('p', 'vt-sub', ZH ? '第' + CN(+im[1]) + '节　' + txt(sec) : '<span class="vt-sc">Section</span> ' + ROM[+im[1]] + '.—<i>' + txt(sec) + '.</i>')).style.fontSize = '1em'; if (sec) sec.classList.add('vt-hide'); if (im[1] === '1') cap(first()); }
+    else if (ap) { if (ap[1] === 'a') { H.appendChild(el('div', 'vt-l vt-bk', ZH ? '附录' : 'APPENDIX.')).style.fontSize = '1.25em'; H.appendChild(orn()); }
+      var pg = { a: 119, b: 138, c: 230 }[ap[1]]; H.appendChild(el('p', 'vt-sub', ZH ? '附录' + { a: '一', b: '二', c: '三' }[ap[1]] : 'APPENDIX ' + ap[1].toUpperCase() + '.' + (ap[1] === 'a' ? '—<span class="vt-sc">Page</span> ' + pg + '.' : ''))).style.fontSize = '.95em'; if (sec) { sec.replaceWith(el('p', 'vt-sub', ZH ? txt(sec) : txt(sec).toUpperCase())); } cap(first()); }
+    else if (S === 'preface') { H.appendChild(el('div', 'vt-l vt-bk', ZH ? '序言' : 'PREFACE.')).style.fontSize = '1.25em'; H.appendChild(orn()); if (sec) sec.classList.add('vt-hide'); cap(first()); }
+    else if (S === 'text') { root.style.setProperty('--vw', 46); C.classList.add('vt-wide'); H.appendChild(el('div', 'vt-l vt-bk', { '1timothy': 'ΠΡΟΣ ΤΙΜΟΘΕΟΝ Α΄.', titus: 'ΠΡΟΣ ΤΙΤΟΝ.', '2timothy': 'ΠΡΟΣ ΤΙΜΟΘΕΟΝ Β΄.' }[BID])); H.lastChild.style.cssText = 'font-family:"GFS Didot",serif;font-size:1.1em'; H.appendChild(el('div', 'vt-l', ZH ? bn[1] : { '1timothy': 'THE FIRST EPISTLE TO TIMOTHY.', titus: 'THE EPISTLE TO TITUS.', '2timothy': 'THE SECOND EPISTLE TO TIMOTHY.' }[BID])); H.appendChild(orn()); C.querySelectorAll('h3').forEach(function (x) { if (!ZH) x.textContent = txt(x).replace(/\.?$/, '.'); }); }
+    C.querySelectorAll('b.fb-ver').forEach(function (b) { if (!b.previousSibling || !b.previousSibling.textContent.trim()) b.parentNode.classList.add('vt-v'); });
+  }
+
+  else if (KEY === 'manton') {
+    ps('h1, h2, h4').forEach(function (x) { if (!/END OF VOL|卷.*完|完.*卷/.test(x.textContent)) x.classList.add('vt-hide'); else { x.className = 'vt-ch'; } });
+    if (N === 1) { book(); H.appendChild(el('hr', 'vt-sr')); }
+    if (N) H.appendChild(chap(ZH ? '第' + CN(N) + '章' : 'CHAPTER ' + ROM[N] + '.'));
+    else { var mt = { dedicatory: ['THE EPISTLE DEDICATORY.', '献　辞'], advertisement: ['AN ADVERTISEMENT TO THE READER.', '谨告读者'], preface: ['ΠΡΟΛΕΓΟΜΕΝΑ,', '绪　论'] }[S]; if (mt) { H.appendChild(el('div', 'vt-l vt-bk', mt[ZH ? 1 : 0])).style.fontSize = '1.3em'; if (S === 'preface' && !ZH) { H.lastChild.style.fontFamily = '"GFS Didot",serif'; H.appendChild(el('div', 'vt-l', 'OR,')).style.fontSize = '.7em'; H.appendChild(el('div', 'vt-l', 'A PREFACE TO THE WHOLE EPISTLE.')); } H.appendChild(el('hr', 'vt-sr')); } }
+    C.querySelectorAll('p.manton-ver').forEach(function (x) { x.classList.add('vt-v'); x.innerHTML = x.innerHTML.replace(/^\s*VER\./i, '<span class="vt-sc">Ver</span>.'); });
+    var f1 = first(); if (f1) f1.classList.add('vt-flat');
+  }
+
+  else if (KEY === 'spurgeon') {
+    var rows = D.toc.filter(function (x) { return x[4] === S; }), hs = ps('p[style*="center"]').filter(function (x) { var s = x.querySelector('span[style*="color"]'); return s && /006411|0, 100, 17/.test(s.getAttribute('style')); }), key = function (s) { return s.toLowerCase().replace(/[^a-z\u4e00-\u9fff]/g, ''); };
+    if (N === 1) { book(); H.appendChild(el('hr', 'vt-sr')); }
+    if (N) hs.forEach(function (x, i) { var t = txt(x), r = rows.filter(function (y) { return key(y[ZH ? 3 : 2]).slice(0, 14) === key(t).slice(0, 14); })[0], sub = ZH ? t.replace(/。$/, '') : r ? r[2] : t.toLowerCase().replace(/(^|\s)([a-z])/g, function (a) { return a.toUpperCase(); });
+      var c = ink(x), g = document.createDocumentFragment(); if (i) g.appendChild(el('hr', 'vt-sr'));
+      if (r) g.appendChild(chap(ZH ? '第' + CN(N) + '章　' + r[6].replace('—', '–') + ' 节' : 'CHAPTER ' + ROM[N] + '. ' + r[6] + '.', c));
+      var q = el('p', 'vt-pt', ZH ? '［' + sub + '］' : '[<span class="vt-sc">' + sub.replace(/\.$/, '') + '.</span>]'); q.style.color = c; g.appendChild(q); x.replaceWith(g); });
+    else { ps('p.title-block-h2').forEach(function (x, i) { var y = el('div', 'vt-l' + (i ? '' : ' vt-bk'), txt(x).replace(/\.?$/, ZH ? '' : '.')); y.style.cssText = 'font-size:1.2em;color:' + ink(x); x.replaceWith(y); y.after(el('hr', 'vt-sr')); }); }
+    ps('p').forEach(function (x) { var s = x.firstElementChild; if (s && s.tagName === 'STRONG' && /^[\d,，、\s.\-–]+$/.test(s.textContent)) x.classList.add('vt-v'); });
+  }
+
+  else if (KEY === 'hodge') {
+    var NM = /\b(god|christ|jesus|paul|lord|holy|spirit|ghost|jews?|jewish|gentiles?|israel\w*|abraham|adam|moses|isaac|jacob|esau|rome|romans?|old|new|testament|scriptures?|david|pharaoh|phebe|phoebe|cenchrea|corinth\w*|jerusalem|macedonia|achaia|spain|christians?|elijah|elias|sarah|isaiah|hosea|saviour|savior|redeemer)\b/g;
+    if (N === 1) { book(); H.appendChild(orn()); }
+    var done = 0;
+    ps('p[style*="center"]').forEach(function (x) { var t = txt(x).replace(/\*/g, ''), c = ink(x), q;
+      if (/^(CHAPTER [IVXL]+|第.+章)\.?$/i.test(t) && N) { x.classList.add('vt-hide'); if (!done++) H.appendChild(chap(ZH ? '第' + CN(N) + '章' : 'CHAPTER ' + ROM[N] + '.', c)); return; }
+      if (!N) { if (/^(PREFACE|INTRODUCTION|序\s*言?|导\s*[论言])$/.test(t)) { var y = el('div', 'vt-l vt-bk', t + (ZH ? '' : '.')); y.style.cssText = 'font-size:1.3em;color:' + c; x.replaceWith(y); y.after(el('hr', 'vt-sr')); return; }
+        if (/^(THE|EPISTLE TO THE ROMANS|—+|罗马书(注释)?)$/.test(t)) { x.classList.add('vt-hide'); return; }
+        if (x.querySelector('strong') && !ZH) { x.removeAttribute('style'); x.className = 'vt-sec'; x.style.color = c; x.innerHTML = '<span class="vt-sc">' + t.toLowerCase().replace(/(^|\s)(?!of|the|and|at|its)([a-z])/g, function (a) { return a.toUpperCase(); }).replace(/^t/, 'T').replace(/\.?$/, '.') + '</span>'; return; }
+        if (!x.querySelector('strong') && !/title-block/.test(x.className)) { x.removeAttribute('style'); return; } }      // AGES 把段尾短行误排居中
+      if (/^—+$/.test(t)) { x.classList.add('vt-hide'); return; }
+      if ((q = t.match(/^ROMANS (\d+):([\d\-–, ]+)\.?$/i))) t = 'ROMANS ' + ROM[+q[1]] + '. ' + q[2].replace(/[-–]/g, '—') + '.';
+      else if (!ZH && t === t.toUpperCase()) t = t.replace(/\.?$/, '.'); else if (ZH) t = t.replace(/(\S)\s+(?=[\u4e00-\u9fff])/g, '$1');
+      if (t.length > 60) { x.removeAttribute('style'); return; }
+      x.removeAttribute('style'); x.className = 'vt-sec'; x.textContent = t; x.style.color = c; });
+    // 章首提要：AGES 全改成大写，原书是普通大小写
+    if (!ZH) ps('p').forEach(function (x) { var t = txt(x); if (t.length > 80 && t === t.toUpperCase()) x.textContent = t.toLowerCase().replace(NM, function (w) { return w[0].toUpperCase() + w.slice(1); }).replace(/(^|[.:?]\s+)([a-z])/g, function (a, b, c, i, s) { return /\b(vers?|vs|v|chap|comp)\.\s+$/.test(s.slice(Math.max(0, i - 6), i + b.length)) ? a : b + c.toUpperCase(); }); });
+  }
+
+  // 希腊、希伯来文单独换字体由 --vf 回落；空段不占行
+  ps('p').forEach(function (x) { if (/^[\s<>]*$/.test(x.textContent) && !x.querySelector('img')) x.classList.add('vt-hide'); });
+  C.insertBefore(H, C.firstChild);
+})();
+</script>

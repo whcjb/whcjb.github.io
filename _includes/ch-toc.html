@@ -1,0 +1,64 @@
+{%- comment -%}
+  历代解经新约各书的章目录页（列出本章各节／各讲的页）：格子按钮改排成点线目录，2026-12-30。
+  只在正文含 *-chtoc／ow-vgrid／dp-ltoc 的页生效；md 不动，由 JS 就地改排。页码 = 原书页码，取 _data/ch_pages.json（scripts/site/ch_pages.py 生成）；查不到的不标。
+  原书并无逐章目录，这是仿印本体例的导航。参数 face：fell（17 世纪）或 std（19 世纪）。
+{%- endcomment -%}
+{%- if content contains '-chtoc"' or content contains 'ow-vgrid"' or content contains 'dp-ltoc"' -%}
+{%- assign ct_key = page.url | replace: '/zh/', '/' -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+{% if page.url contains '/zh/' %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.ct { max-width: 27em; margin: 26px auto 34px; font-size: 18px; line-height: 1.4; color: #1b1a18; font-synthesis-style: none;
+  font-family: {% if include.face == 'std' %}"Old Standard TT"{% else %}"IM Fell English"{% endif %}, Georgia{% if page.url contains '/zh/' %}, "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong{% endif %}, serif; }
+.ct-p { text-align: center; margin: 30px auto 0 !important; border: 0 !important; font-weight: normal !important; color: #1b1a18 !important; }
+.ct-p + .ct { margin-top: 10px; }
+.ct .ct-h { font: inherit; font-size: 1.3em; text-align: center; letter-spacing: .14em; margin: 0 0 1em; color: #1b1a18 !important; font-weight: normal !important; }
+.ct-zh .ct-h { letter-spacing: .3em; } .ct-zh { line-height: 1.6; }
+.ct a, .ct a:visited { display: flex; align-items: baseline; padding: .06em 0; color: #1b1a18 !important; text-decoration: none !important; border: 0; background: none; }
+.ct a:hover { color: #8a5a2a !important; }
+.ct .ct-r { margin-left: .8em; } .ct .ct-s { font-size: .82em; margin-left: .8em; font-style: italic; }
+.ct .ct-d { flex: 1 0 1.2em; height: 0; margin: 0 .35em; border-bottom: 1.5px dotted #6b645e; }
+.ct .ct-n { flex: none; text-align: right; min-width: 1.6em; }
+.ct .ct-x { font-size: .82em; padding-left: 1.6em; font-style: italic; line-height: 1.4; }
+.ct-on .jk-rh, .ct-on [class$="-title"]:not(.ct *), .ct-on [class$="-subtitle"], .ct-on .ow-ch, .ct-on #verse-nav, .ct-on .durham-content > h1 { display: none !important; }
+@media (max-width: 767px) { .ct { font-size: 16.5px; } }
+</style>
+<script>
+(function () {
+  var LS = document.querySelectorAll('ul[class$="-chtoc"], .ow-vgrid, .dp-ltoc'); if (!LS.length) return;
+  var zh = {% if page.url contains '/zh/' %}true{% else %}false{% endif %}, pg = {{ site.data.ch_pages[ct_key] | jsonify | default: 'null' }} || {};
+  var ch = +(location.pathname.replace(/\/zh\/?$/, '').match(/(\d+)\/?$/) || [0, 0])[1];
+  var han = function (n) { var d = '零一二三四五六七八九'; return n < 10 ? d[n] : (n < 20 ? '' : d[n / 10 | 0]) + '十' + (n % 10 ? d[n % 10] : ''); };
+  var rom = function (n) { var r = ''; [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; };
+  var el = function (t, c, s) { var e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
+  var ver = function (s) { return zh ? '第 ' + s + ' 节' : 'Ver. ' + s + '.'; };
+  LS.forEach(function (L, li) {
+  var box = el('nav', 'ct' + (zh ? ' ct-zh' : ''));
+  if (ch && LS.length === 1) box.appendChild(el('h1', 'ct-h', zh ? '第' + han(ch) + '章' : {% if include.face == 'std' %}'CHAPTER '{% else %}'CHAP. '{% endif %} + rom(ch) + '.'));
+  L.querySelectorAll('a').forEach(function (a) {
+    var c = a.cloneNode(true), sub = '', extra = [];
+    c.querySelectorAll('.dp-ldig').forEach(function (x) { extra.push(x.textContent); x.remove(); });
+    c.querySelectorAll('small, .ft-ref, .dp-lv').forEach(function (x) { sub = x.textContent.trim(); x.remove(); });
+    if (L.className === 'ow-vgrid') { var sp = c.querySelector('span'); if (sp) sp.remove(); }
+    var t = c.textContent.trim(), m, ref = '', note = '';
+    if (L.className === 'ow-vgrid') t = ver(t);
+    else if ((m = t.match(/^(?:.*\s)?\d+:([\d–\-, 、]+)(.*)$/))) { t = ver(m[1].trim()) + m[2]; if (/·/.test(sub)) note = sub.split('·').slice(1).join('·').trim(); else if (/讲/.test(sub)) note = sub; }
+    else if ((m = t.match(/^(\d+(?:[–-]\d+)?)(-\d)?$/))) { var part = c.querySelector('.ad-pn'); if (part) { var k = part.textContent.replace(/\D/g, ''); t = ver(t.slice(0, -part.textContent.length)) + (zh ? '（' + han(+k) + '）' : ' (' + k + ')'); } else t = ver(t); }
+    else if ((m = t.match(/^(?:犹大书|Jude) ([\d–-]+)(?: 节)?(.*)$/))) t = ver(m[1]) + m[2];
+    else { if (/^Lecture/.test(t)) t += '.'; if (/^Lecture|讲$/.test(t)) ref = sub; }
+    var slug = a.getAttribute('href').replace(/\/zh\/?$/, '').replace(/\/$/, '').split('/').pop();
+    var n = el('a'); n.href = a.getAttribute('href'); if (a.title) n.title = a.title;
+    n.appendChild(el('span', '', t)); if (ref) n.appendChild(el('span', 'ct-r', ref)); if (note) n.appendChild(el('span', 'ct-s', note));
+    if (pg[slug]) { n.appendChild(el('i', 'ct-d')); n.appendChild(el('span', 'ct-n', pg[slug])); }
+    box.appendChild(n);
+    extra.forEach(function (x) { box.appendChild(el('div', 'ct-x', x)); });
+  });
+  var mk = el('span', L.className); mk.hidden = true; mk.style.display = 'none';   // 各书印本脚本靠这个类名认出目录页，留个空标记
+  L.replaceWith(box); box.appendChild(mk);
+  if (LS.length > 1) { var pv = box.previousElementSibling; if (pv && /^H\d$/.test(pv.tagName)) pv.className = 'ct ct-p'; }
+  var w = box.closest('.container'); if (w) { w.classList.add('ct-on'); w.classList.remove('jk-print', 'eb-print', 'eb-frame'); }
+  });
+})();
+</script>
+{%- endif -%}

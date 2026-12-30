@@ -15,7 +15,7 @@ layout: default
   英文版只从中文目录右上角「English edition →」进，中文章节页不放英文入口（用户 2026-11-11 定）。
 {%- endcomment -%}
 
-<div class="container alexander-matthew-wrap" style="padding-top: 70px;">
+<div class="container alexander-matthew-wrap vt-print vt-alexander-matthew{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -25,29 +25,7 @@ layout: default
         {% else %}<a href="{{ site.baseurl }}/alexander/matthew/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
-      <h1 class="am-title">{{ page.title }}</h1>
-      <div class="am-sub">Joseph Addison Alexander · 1809–1860 · New York: Charles Scribner, 1861</div>
-
-      <div class="am-extra">
-        <a href="{{ site.baseurl }}/alexander/matthew/{% if page.zh %}zh/{% endif %}preface/"><span class="am-extra-cn">序</span><span class="am-extra-en">Preface</span></a>
-      </div>
-
-      {%- assign zh_paths = site.pages | where_exp: "p", "p.path contains 'alexander/matthew/zh/'" | map: "path" | join: "," -%}
-      {% assign groups = "1,16,逐节详注,Notes|17,28,各章纲要,Analysis only" | split: "|" %}
-      {% for g in groups %}
-        {% assign gp = g | split: "," %}
-        {% assign lo = gp[0] | times: 1 %}
-        {% assign hi = gp[1] | times: 1 %}
-        <h2 class="am-grp">{{ gp[2] }}<span>Matthew {{ lo }}–{{ hi }} · {{ gp[3] }}</span></h2>
-        <div class="am-ch-grid">
-          {% for i in (lo..hi) %}
-          {%- assign zk = "alexander/matthew/zh/" | append: i | append: ".md" -%}
-          {%- assign has_zh = false -%}{% if page.zh and zh_paths contains zk %}{% assign has_zh = true %}{% endif %}
-          <a class="am-ch{% if page.zh and has_zh == false %} am-en-only{% endif %}" href="{{ site.baseurl }}/alexander/matthew/{% if has_zh %}zh/{% endif %}{{ i }}/"{% if page.zh and has_zh == false %} title="暂只有英文"{% endif %}>{{ i }}</a>
-          {% endfor %}
-        </div>
-      {% endfor %}
-
+      {% include victorian-book.html key="alexander-matthew" dir="/alexander/matthew/" %}
       <div class="am-blurb">
         <p>约瑟·亚历山大（Joseph Addison Alexander）是普林斯顿神学院教授，这是他的最后一部著作，
         1860 年 1 月他去世时刚刚完稿，次年在纽约出版。体例与他的马可福音、使徒行传注释相同：
@@ -109,3 +87,6 @@ layout: default
   .am-ed table { display: block; overflow-x: auto; }
 }
 </style>
+
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="alexander-matthew" p="am" %}

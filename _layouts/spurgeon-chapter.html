@@ -22,7 +22,7 @@ layout: default
 {%- assign spurgeon_ink_dark = '#16293f' -%}
 {%- assign spurgeon_rule = '#cfd8e4' -%}
 
-<div class="container spurgeon-wrap" style="padding-top: 70px;">
+<div class="container spurgeon-wrap{% if page.book_id == "matthew" %} vt-print vt-spurgeon{% if page.zh %} vt-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -63,7 +63,7 @@ layout: default
 
       {% assign cc_self = "spurgeon-en" %}{% if page.zh %}{% assign cc_self = "spurgeon" %}{% endif %}
       {% include compare-commentary-head.html self=cc_self content_class="spurgeon-content" self_label="司布真" %}
-        {{ content }}
+        {% if page.book_id == "matthew" %}<div class="spurgeon-content">{{ content }}</div>{% else %}{{ content }}{% endif %}
       {% include compare-commentary-foot.html %}
 
       {% if page.date %}
@@ -254,3 +254,6 @@ function closeSpurgeonVerseNav() {
   spurgeon_ink 是两处同值，改主题色要一起改。
 {%- endcomment -%}
 {% include scripture-popup.html container_selector=".spurgeon-content" accent="#4a3b22" vnum="#5f4a2a" slide="down" %}
+{% if page.book_id == "matthew" %}
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="spurgeon" p="spurgeon" %}{% endif %}

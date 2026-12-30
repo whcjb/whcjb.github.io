@@ -17,7 +17,7 @@ layout: default
 {%- assign hodge_rule = '#cfd8e4' -%}
 
 {%- assign hb_print = false -%}{%- if page.book_id == "2corinthians" or page.book_id == "1corinthians" or page.book_id == "ephesians" -%}{%- assign hb_print = true -%}{%- endif -%}
-<div class="container hodge-wrap{% if hb_print %} hodge-book-print{% if page.book_id == "ephesians" %} hb-eph{% endif %}{% if page.zh %} hb-zh{% endif %}{% endif %}" style="padding-top: 70px;">
+<div class="container hodge-wrap{% if page.book_id == "romans" %} vt-print vt-hodge{% if page.zh %} vt-zh{% endif %}{% endif %}{% if hb_print %} hodge-book-print{% if page.book_id == "ephesians" %} hb-eph{% endif %}{% if page.zh %} hb-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -46,7 +46,7 @@ layout: default
       </div>
 
       {%- comment -%} 哥林多后书（1862）、前书（1860）、以弗所书（1856）首页照印本：书名页 + 点线目录（_includes/hodge-book-print.html），不出页题与按钮格子 {%- endcomment -%}
-      {% unless hb_print %}
+      {% unless hb_print or page.book_id == "romans" %}
       <h1 class="hodge-title">{{ page.book_name }}</h1>
       <div class="hodge-sub">Charles Hodge · 1797–1878 · Princeton</div>
       {% endunless %}
@@ -67,7 +67,7 @@ layout: default
       {%- comment -%} 已生成的中文页清单，用来决定中文版里哪些章可点 {%- endcomment -%}
       {%- assign zh_pages = site.pages | where_exp: "p", "p.path contains 'hodge/'" | map: "path" | join: "," -%}
 
-      {% if hb_print %}{% include hodge-book-print.html %}{% else %}
+      {% if hb_print %}{% include hodge-book-print.html %}{% elsif page.book_id == "romans" %}{% include victorian-book.html key="hodge" dir="/hodge/romans/" %}{% else %}
       {% if page.has_preface %}
       {%- assign kp = 'hodge/' | append: page.book_id | append: '/zh/preface.md' -%}
       {%- assign pre_zh = false -%}
@@ -164,3 +164,6 @@ layout: default
     .hodge-tile { height: 58px; font-size: 18px; }
   }
 </style>
+{% if page.book_id == "romans" %}
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="hodge" p="hodge" %}{% endif %}

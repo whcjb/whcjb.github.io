@@ -1,0 +1,9 @@
+{%- comment -%} 四本 17 世纪书的书卷首页主体：书名页取 title 页同一段，下接点线目录（eebo-print.html 的 JS 改排）；页码 = 该节第一个页码锚点，锚点前已有正文则减一。参数 key、p {%- endcomment -%}
+{%- assign eb_dir = "/" | append: include.key | append: "/" | append: page.book_id -%}
+{%- assign eb_tu = eb_dir | append: "/title/" -%}{%- if page.zh -%}{%- assign eb_tu = eb_dir | append: "/zh/title/" -%}{%- endif -%}
+{%- assign eb_t = site.pages | where: "url", eb_tu | first -%}{%- assign eb_lay = include.key | append: "-chapter" -%}
+{%- capture eb_bb -%}{% raw %}{{ site.baseurl }}{% endraw %}{%- endcapture %}
+<div class="eb-pbox">{{ eb_t.content | replace: eb_bb, site.baseurl }}</div>
+<div class="eb-pbox"><div class="eb-tocsrc" data-pages="{%- for pg in site.pages -%}{%- if pg.layout == eb_lay and pg.book_id == page.book_id and pg.zh != true and pg.chapter -%}{%- assign s = pg.url | split: '/' | last -%}{%- if s.size > 1 and pg.content contains 'data-p="' -%}{%- assign h = pg.content | split: 'data-p="' -%}{%- assign n = h[1] | split: '"' | first | plus: 0 -%}{%- if h[0] contains 'commentary-anchor' -%}{%- assign n = n | minus: 1 -%}{%- endif -%}{{ s }}={{ n }};{%- endif -%}{%- endif -%}{%- endfor -%}">
+{{ include.body }}
+</div></div>

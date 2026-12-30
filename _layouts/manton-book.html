@@ -8,12 +8,14 @@ layout: default
   主题色说明见 _layouts/manton-chapter.html 顶部注释。
 {%- endcomment -%}
 
-<div class="container" style="padding-top: 70px;">
+<div class="container{% if page.book_id == "james" %} vt-print vt-manton{% if page.zh %} vt-zh{% endif %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="manton-content manton-book">
 
+        {% if page.book_id == "james" %}<p style="text-align:right;margin:0 0 8px">{% if page.zh %}<a class="mt-lang" href="{{ site.baseurl }}/manton/{{ page.book_id }}/">English &harr;</a>{% else %}<a class="mt-lang" href="{{ site.baseurl }}/manton/{{ page.book_id }}/zh/">中文版 &harr;</a>{% endif %}</p>
+        {% include victorian-book.html key="manton" dir="/manton/james/" suf=1 %}{% else %}
         <div class="mt-hero">
           <p class="mt-eyebrow">历代解经</p>
           {% if page.zh %}
@@ -35,6 +37,7 @@ layout: default
           {% else %}<a class="mt-lang" href="{{ site.baseurl }}/manton/{{ page.book_id }}/zh/">中文版 &harr;</a>{% endif %}
         </p>
 
+        {% endif %}
         <p class="mt-blurb">
           曼顿是威斯敏斯特会议的三位书记之一，1658 年受命为《威斯敏斯特信条》
           第二版作序。这部雅各书注释 1657 年成书，底本是他在伦敦近郊
@@ -44,6 +47,7 @@ layout: default
           如何并立，是改革宗回应罗马天主教这一诘难的经典长篇论述。
         </p>
 
+        {% unless page.book_id == "james" %}
         {% if page.has_preface %}
         {%- assign zseg = "" -%}{% if page.zh %}{% assign zseg = "zh/" %}{% endif %}
         <div class="mt-front">
@@ -69,6 +73,7 @@ layout: default
           </a></li>
           {% endfor %}
         </ul>
+        {% endunless %}
 
         <a href="{{ site.baseurl }}/manton/{{ page.book_id }}/verse-index/" class="mt-verse-index-link">
           📖 经文索引 <span>按章逐节检索曼顿注释</span>
@@ -139,3 +144,6 @@ layout: default
 .mt-colophon code{background:#f6eef2;color:#5b2f4a;padding:0 4px;border-radius:3px;
   font-size:12px}
 </style>
+{% if page.book_id == "james" %}
+{%- comment -%} 照印本排版，须在上面的样式之后 {%- endcomment -%}
+{% include victorian-print.html key="manton" p="manton" %}{% endif %}

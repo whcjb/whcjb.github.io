@@ -196,9 +196,9 @@ Index entry.
 
 <p class="at-item" markdown="1">当常赴教会的聚会。30</p>
 
-要 marginal note probably: "Church and Commonwealth compared to man." plus page 36.<p class="at-item" markdown="1">教会与国家比作人。36</p>
+<p class="at-item" markdown="1">教会与国家比作人。36</p>
 
-0<p class="at-item" markdown="1">罗马教会教导说，信心可以没有爱。104。它是一个暴君。177</p>
+<p class="at-item" markdown="1">罗马教会教导说，信心可以没有爱。104。它是一个暴君。177</p>
 
 <p class="at-item" markdown="1">我们的教会有许多圣徒。120</p>
 
@@ -210,7 +210,7 @@ Index entry.
 
 <p class="at-item" markdown="1">外表正派的世人。97，503</p>
 
-><p class="at-item" markdown="1">割礼 392</p>
+<p class="at-item" markdown="1">割礼 392</p>
 
 <p class="at-item" markdown="1">新旧偶像崇拜之比较。63，64</p>
 
@@ -224,7 +224,7 @@ Index entry.
 
 <p class="at-item" markdown="1">相交既是与基督相交，也是彼此相交。149</p>
 
-ↅ<p class="at-item" markdown="1">彼此相通，所教导的是什么。348，357</p>
+<p class="at-item" markdown="1">彼此相通，所教导的是什么。348，357</p>
 
 <p class="at-item" markdown="1">与基督相交，其实质何在。349</p>
 
@@ -262,7 +262,7 @@ Index entry.
 
 <p class="at-item" markdown="1">藐视祷告。454</p>
 
-ↄ<p class="at-item" markdown="1">贪心，354、372、409、504。其种类，同上。贪财是万恶之根，同上。</p>
+<p class="at-item" markdown="1">贪心，354、372、409、504。其种类，同上。贪财是万恶之根，同上。</p>
 
 Index entry.
 
@@ -728,7 +728,7 @@ Index entry.
 
 <p class="at-item" markdown="1">传道职分是尊贵的呼召，165</p>
 
-ﾠ<p class="at-item" markdown="1">传道人是神的使者，171；当如何敬重他们，171。他们必须用温和与柔顺，172、173</p>
+<p class="at-item" markdown="1">传道人是神的使者，171；当如何敬重他们，171。他们必须用温和与柔顺，172、173</p>
 
 <p class="at-item" markdown="1">须从轻看待他人的过犯，363；与此相关的三条规则，同上。</p>
 

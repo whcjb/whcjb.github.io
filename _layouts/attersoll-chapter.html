@@ -19,7 +19,8 @@ layout: default
   - 编者推补 → `.at-conj`（方括号另色）；待定的缺字 → `.at-gap`（标红）。
 {%- endcomment -%}
 
-<div class="container attersoll-wrap{% if page.zh %} at-zh{% endif %}" style="padding-top: 70px;">
+{%- assign eb_slug = page.url | split: '/' | last -%}
+<div class="container attersoll-wrap{% if page.zh %} at-zh eb-zh{% endif %} eb-print eb-attersoll eb-frame" data-slug="{{ eb_slug }}" lang="{% if page.zh %}zh-Hans{% else %}en{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
@@ -295,3 +296,7 @@ layout: default
   .attersoll-wrap .at-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+{%- comment -%} 照印本排版（字号、缩进、题头、花饰、书眉），须在上面的样式之后 {%- endcomment -%}
+{% include eebo-print.html key="attersoll" p="at" %}
+
+{% include ch-toc.html face="fell" %}
