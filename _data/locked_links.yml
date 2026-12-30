@@ -94,3 +94,6 @@ jude:
 revelation:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/more-than-conquerors/", title_cn: "得胜有余：启示录解释（英文）", title_en: "More Than Conquerors: An Interpretation of the Book of Revelation", c0: "#4a3b28", c1: "#6e5a3f"}
   - {name: "基斯特马克", en: "Simon J. Kistemaker", path: "/kistemaker-lock/revelation/", title_cn: "启示录注释（英文）", title_en: "Exposition of the Book of Revelation (NTC)", c0: "#3d4a2e", c1: "#5f6f4a"}
+# 赖肯《出埃及记：为神的荣耀得救》：版权期内（Crossway 2005），2026-12-30 用户定英文版加密上站（共用一个码）；线上出埃及记走选择页 commentaries/exodus/
+exodus:
+  - {name: "赖肯", en: "Philip Graham Ryken", path: "/ryken-lock/exodus/", title_cn: "出埃及记（英文）", title_en: "Exodus: Saved for God’s Glory (Preaching the Word)", c0: "#6b2a2a", c1: "#8c4540"}

@@ -1,4 +1,4 @@
-# 由 scripts/build_commentaries_index.py 生成，勿手改。
+# 由 scripts/site/build_commentaries_index.py 生成，勿手改。
 # 新增注释家改脚本里的 AUTHORS，新增书卷改 BOOKS，然后重跑。
 
 authors:
@@ -352,7 +352,7 @@ authors:
     work_cn: "诗篇中的基督与教会"
     work_en: "Christ and His Church in the Book of Psalms"
     no_bio: false
-    books: 1
+    books: 2
   - id: vos
     name: "霍志恒"
     short: "霍志恒"
@@ -391,6 +391,7 @@ books:
     testament: ot
     chapters: 27
     links:
+      - {author: bonar, path: "/bonar/leviticus/", url_tpl: "/bonar/leviticus/__CH__/", title_cn: "利未记注释（英文）", title_en: "A Commentary on the Book of Leviticus", c0: "#a95c56", c1: "#d2776f"}
   - id: numbers
     name: "民数记"
     en: "Numbers"

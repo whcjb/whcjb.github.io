@@ -184,6 +184,8 @@ scripts/book_pdf/node_modules/
 duguid_raw/
 duguid/
 _layouts/duguid-chapter.html
+_layouts/duguid-er-chapter.html
+_layouts/duguid-nu-chapter.html
 
 # 柯里德《创世记》两卷（EP Study Commentary, Evangelical Press 2003/2015）：版权期内，只在本地，不推送、不做加密上站
 currid_raw/
@@ -663,3 +665,14 @@ _layouts/clowney-chapter.html
 !/kistemaker-lock/revelation/**
 # 亨德里克森《得胜有余》（Baker 1939/2015）：同日加密上站，壳页 hendriksen-lock/more-than-conquerors/；明文与本 layout 只在本地
 /_layouts/hendriksen-mtc.html
+
+# 赖肯《出埃及记》（Preaching the Word, Crossway 2005）：版权期内，明文只在本地；2026-12-30 英文版加密上站，壳页 ryken-lock/exodus/，选择页 commentaries/exodus/ 随之提交
+ryken_raw/
+/ryken/
+!/ryken-lock/
+!/ryken-lock/**
+
+# 钟马田《登山宝训》（IVP/Eerdmans 1959–60）：版权期内，只在本地（2026-12-30）
+lloydjones_raw/
+lloydjones/
+_layouts/lloydjones-chapter.html
