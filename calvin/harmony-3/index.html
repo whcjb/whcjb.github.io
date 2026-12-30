@@ -11,8 +11,7 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
 
 {% include calvin_intros/_styles.html %}
 
-{% assign ctsk = "harmony-3" %}{% assign cts = site.data.cts[ctsk] %}
-<div class="container cts cts-zh" style="padding-top: 70px;">
+<div class="container" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -20,8 +19,9 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
         <a href="{{ site.baseurl }}/calvin/">&larr; 返回书卷列表</a>
       </div>
 
-      {% include calvin-cts-book.html zh=true %}
-      <div class="cts-page"><div class="cts-sheet cts-more">
+      <h2 style="border-bottom: 2px solid #0085a1; padding-bottom:8px; margin-bottom:18px;">
+        共观福音（卷三）
+      </h2>
 
       {% include calvin_intros/harmony-3.html %}
 
@@ -29,7 +29,17 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
         📖 经文索引 <span>按马太/马可/路加逐节检索</span>
       </a>
 
-      </div></div>
+      <div class="ch-pills">
+        <a href="{{ site.baseurl }}/calvin/harmony-3/1/" class="ch-pill" data-title="马太福音 21 —— 圣殿中的争辩">第 1 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/2/" class="ch-pill" data-title="马太福音 22 —— 与宗教领袖的冲突">第 2 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/3/" class="ch-pill" data-title="马太福音 23 —— 八祸">第 3 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/4/" class="ch-pill" data-title="马太福音 24 —— 橄榄山讲论">第 4 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/5/" class="ch-pill" data-title="马太福音 25 —— 末世国度比喻">第 5 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/6/" class="ch-pill" data-title="马太福音 26（上）—— 最后晚餐与客西马尼">第 6 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/7/" class="ch-pill" data-title="马太福音 26-27 —— 耶稣受审">第 7 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/8/" class="ch-pill" data-title="马太福音 27 —— 钉十字架与埋葬">第 8 章</a>
+        <a href="{{ site.baseurl }}/calvin/harmony-3/9/" class="ch-pill" data-title="马太福音 28；马可福音 16；路加福音 24 —— 复活与升天">第 9 章</a>
+      </div>
 
     </div>
   </div>
@@ -114,5 +124,3 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
   opacity: 1;
 }
 </style>
-
-{% include calvin-cts.html %}

@@ -1,10 +1,8 @@
 ---
 layout: default
 ---
-{%- comment -%} 新约各卷照 CTS 初版排，见 _includes/calvin-cts.html {%- endcomment -%}
-{%- assign ctsk = page.book_id | remove: "-en" -%}{%- assign cts = site.data.cts[ctsk] -%}
 
-{% if cts %}<div style="height:60px"></div>{% elsif page.header_style == "gradient" %}
+{% if page.header_style == "gradient" %}
 <!-- Gradient Header (no image) -->
 <div class="calvin-gradient-header">
     <div class="calvin-gh-label">Calvin Commentary · 加尔文圣经注释</div>
@@ -57,7 +55,7 @@ layout: default
 </header>
 {% endif %}
 
-<div id="calvin-outer" class="container{% if cts %} cts cts-zh{% endif %}">
+<div id="calvin-outer" class="container">
     <div class="row" id="calvin-row">
         <div id="calvin-col" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 post-container">
 
@@ -103,10 +101,7 @@ layout: default
                 </div>
             </div>
 
-            {% if cts %}<div class="cts-page"><div class="cts-body">
-<h1>{{ page.section_title | default: page.title }}</h1>
-{{ content }}
-</div></div>{% else %}{{ content }}{% endif %}
+            {{ content }}
 
             <hr>
             {% if page.sections_list %}
@@ -805,4 +800,3 @@ function ttsUpdateUI(s){ var p=document.getElementById('ttsPlayBtn'),a=document.
 <link rel="stylesheet" href="{{ site.baseurl }}/css/typo-marker.css">
 <script src="{{ site.baseurl }}/js/typo-marker.js"></script>
 {% include reading-progress.html %}
-{% if cts %}{% include calvin-cts.html %}{% endif %}
