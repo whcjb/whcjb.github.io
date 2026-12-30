@@ -672,7 +672,9 @@ ryken_raw/
 !/ryken-lock/
 !/ryken-lock/**
 
-# 钟马田《登山宝训》（IVP/Eerdmans 1959–60）：版权期内，只在本地（2026-12-30）
+# 钟马田《登山宝训》（IVP/Eerdmans 1959–60）：版权期内，明文只在本地；2026-12-30 英文版加密上站，壳页 lloydjones-lock/sermon-mount/
 lloydjones_raw/
-lloydjones/
+/lloydjones/
+!/lloydjones-lock/
+!/lloydjones-lock/**
 _layouts/lloydjones-chapter.html
