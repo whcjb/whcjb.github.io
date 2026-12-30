@@ -7,18 +7,24 @@ layout: default
   配色取诺克斯作者色青蓝 #0f4c5c / #16697d。`zh: true` 为中文首页（publish_knox_psalm6_zh.py），右上角互链中英文版。
 {%- endcomment -%}
 
-<div class="container knoxps-book" style="padding-top:80px; max-width:840px;">
+<div class="container knoxps-book eb-print eb-ot eb-knox{% if page.zh %} eb-zh{% endif %}" style="padding-top:80px; max-width:840px;">
   <div class="kx-booklang">
     {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
     {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
   </div>
-  <div class="kx-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="kx-tagline">{{ page.tagline }}</div>
-    <div class="kx-edition">{{ page.edition }}</div>
-  </div>
 
-  {{ content }}
+  {% capture eb_tp %}{% include titlepage-css.html %}<div class="tpg-frame" style="aspect-ratio: 672 / 1116; max-width: 440px; background-image: url('{{ site.baseurl }}/img/knox/psalm6-title-frame.png');"><div class="tpg-frame-in" style="left: 20%; top: 13%; width: 59%; height: 74%; justify-content: space-between;">
+{% if page.zh %}<div class="tpg-l" style="font-size:9.4cqw;line-height:1.2">苦难者的<br>堡垒</div>
+<div class="tpg-l" style="font-size:4.4cqw;line-height:1.45">内供许多美好上佳的药方，<br>抵挡患难的风暴</div>
+<div class="tpg-l" style="font-size:4.2cqw;line-height:1.45">主要为安慰基督的小群、<br>就是那为数不多的忠信之人而写<br>约翰·诺克斯 著</div>
+<div class="tpg-l" style="font-size:3.5cqw;line-height:1.5">约翰福音 16:33<br>在世上你们有苦难；但你们可以放心，<br>我已经胜了世界。</div>
+<div class="tpg-l" style="font-size:4.4cqw;line-height:1.45">伦敦，葡萄酒码头三鹤屋<br>托马斯·道森 印　一五八〇年</div>
+{% else %}<div><div class="tpg-l" style="font-size:5.6cqw;line-height:1">A</div><div class="tpg-l it" style="font-size:8.2cqw;line-height:1">Fort for the affli-</div><div class="tpg-l" style="font-size:5.6cqw">cted.</div><div class="tpg-l" style="font-size:4.9cqw">Wherin are ministred ma-<br>ny notable &amp; excellent reme-</div><div class="tpg-l" style="font-size:4.6cqw"><span class="bl">dies against the stormes of</span><br>tribulation.</div></div>
+<div><div class="tpg-l" style="font-size:4.8cqw">Written chiefly for the com-<br><i>forte of Christes little flocke,</i><br><span class="bl">which is the smal num-</span><br>ber of the Faithfull, by<br>Iohn Knoxe.</div></div>
+<div class="tpg-l it" style="font-size:3.6cqw;">Iohn. 16. 33<br>In the vvorlde yee shall haue affliction,<br>but be of good comfort: I haue ouer-<br>come the vvorld.</div>
+<div><div class="tpg-l it" style="font-size:7.4cqw;line-height:1">Imprinted at Lon-</div><div class="tpg-l" style="font-size:5cqw">don at the three Cranes in<br><i>the Vintree, by Thomas</i><br>Dawson, 1580.</div></div>{% endif %}
+</div></div>{% endcapture %}{% capture kx_body %}{{ content }}<p class="kx-pn">{% if page.zh %}书名页与正文版式照 1580 年伦敦初印本（道森印）；文字仍用上述 1845 年版，拼写已经今化。{% else %}The title-page and the setting of the text follow the first edition (London, Thomas Dawson, 1580); the wording and spelling are those of the edition of 1845 described above.{% endif %}</p>{% endcapture %}
+  {% include eebo-ot-book.html key="knox" tp=eb_tp body=kx_body %}
 </div>
 
 <style>
@@ -56,3 +62,5 @@ layout: default
   .knoxps-book .kx-cell { min-width: 0; width: 140px; }
 }
 </style>
+
+{% include eebo-ot-print.html key="knox" p="kx" %}

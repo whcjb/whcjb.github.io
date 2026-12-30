@@ -1,0 +1,10 @@
+{%- comment -%} 旧约七种 16–17 世纪书的首页主体：书名页（取 title 页同一段，诺克斯用 body 里排好的 tp）＋由正文方格改成的点线目录（脚本在 eebo-ot-print.html）。参数 key、dir、body、tp、tpurl {%- endcomment -%}
+{%- capture eb_bb -%}{% raw %}{{ site.baseurl }}{% endraw %}{%- endcapture -%}
+{%- capture eb_ci -%}{% raw %}{% include titlepage-css.html %}{% endraw %}{%- endcapture -%}
+{%- if include.tpurl -%}{%- assign eb_t = site.pages | where: "url", include.tpurl | first -%}{% include titlepage-css.html %}{%- endif -%}
+<div class="eb-pbox">
+{% if include.tpurl %}<div class="eb-ottp"{% if include.key == 'caryl' %} data-md="1"{% endif %}>{% if include.key == 'caryl' %}{{ eb_t.content | markdownify }}{% else %}{{ eb_t.content | replace: eb_ci, '' | replace: eb_bb, site.baseurl }}{% endif %}</div>{% else %}{{ include.tp }}{% endif %}
+</div>
+<div class="eb-pbox"><div class="eb-otsrc" data-pages="{{ include.pages }}">
+{{ include.body }}
+</div></div>

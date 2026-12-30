@@ -7,14 +7,10 @@ layout: default
   ⚠️ 不复用别家 layout；配色梅紫 #5f2357 / #85327a。目前只有英文版。
 {%- endcomment -%}
 
-<div class="container hilder-book" style="padding-top:80px; max-width:900px;">
-  <div class="hd-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="hd-tagline">{{ page.tagline }}</div>
-    <div class="hd-edition">{{ page.edition }}</div>
-  </div>
+<div class="container hilder-book eb-print eb-ot eb-hildersham{% if page.zh %} eb-zh{% endif %}" style="padding-top:80px; max-width:900px;">
 
-  {{ content }}
+  {% capture eb_pg %}{% for x in site.data.ch_pages['/hildersham/psalm51/'] %}{{ x[0] }}={{ x[1] }};{% endfor %}{% endcapture %}
+  {% include eebo-ot-book.html key="hildersham" tpurl="/hildersham/psalm51/title/" body=content pages=eb_pg %}
 </div>
 
 <style>
@@ -44,3 +40,5 @@ layout: default
 .hilder-book .hd-note p { margin: 0 0 10px; }
 @media (max-width: 600px) { .hilder-book .hd-grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); } }
 </style>
+
+{% include eebo-ot-print.html key="hildersham" p="hd" %}

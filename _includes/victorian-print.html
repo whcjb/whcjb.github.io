@@ -17,7 +17,7 @@
   颜色：AGES 底本三种（霍尔丹、司布真、贺智）的经文红、希腊文蓝、标题色照旧保留（同贺智哥林多前后书，用户 2026-12-16 定）；其余全黑。
   没做：逐页分页（书眉只印章首所在页）；中文页汉字用 GH Han，行距放宽、段缩二字，余同英文页。
 {%- endcomment -%}
-{%- assign p = include.p -%}{%- assign vd = site.data.victorian[include.key] -%}
+{%- assign p = include.p -%}{%- assign vd = site.data.victorian[include.key] -%}{%- if include.ot -%}{%- assign vd = site.data.victorian_ot[include.key] -%}{%- endif -%}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&family=UnifrakturCook:wght@700&display=swap">
 {% if page.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
@@ -131,7 +131,7 @@
 .vt-print .hd-tgrid, .vt-print .hd-wide2, .vt-print .fb-toc, .vt-print .fb-chgrid, .vt-print .fb-group, .vt-print .fb-siblings, .vt-print .fb-hero { display: none; }
 @media (max-width: 480px) { .vt-print .vt-rh .m { letter-spacing: 0; font-size: .78em; } .vt-print .vt-toc.vt-tab a { grid-template-columns: 3em 3.4em 1fr auto; } }
 </style>
-<script>
+{% unless include.ot %}<script>
 (function () {
   var root = document.querySelector('.vt-print'); if (!root) return;
   var KEY = '{{ include.key }}', P = '{{ p }}-', ZH = {% if page.zh %}true{% else %}false{% endif %}, BID = '{{ page.book_id }}';
@@ -267,4 +267,4 @@
   ps('p').forEach(function (x) { if (/^[\s<>]*$/.test(x.textContent) && !x.querySelector('img')) x.classList.add('vt-hide'); });
   C.insertBefore(H, C.firstChild);
 })();
-</script>
+</script>{% endunless %}

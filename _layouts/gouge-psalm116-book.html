@@ -6,13 +6,8 @@ layout: default
   ⚠️ 不复用别家 layout；配色 #3d1d5a / #592b82。目前只有英文版。
 {%- endcomment -%}
 
-<div class="container gg-book" style="padding-top:80px; max-width:900px;">
-  <div class="gg-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="gg-tagline">{{ page.tagline }}</div>
-    <div class="gg-edition">{{ page.edition }}</div>
-  </div>
-  {{ content }}
+<div class="container gg-book vt-print vt-ot vt-gg{% if page.zh %} vt-zh{% endif %}" style="padding-top:80px; max-width:900px;">
+  {% include victorian-ot-book.html key="gg" body=content tpurl="/gouge/psalm116/title/" %}
 </div>
 
 <style>
@@ -41,3 +36,5 @@ layout: default
 .gg-book .gg-note p { margin: 0 0 10px; }
 @media (max-width: 600px) { .gg-book .gg-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
 </style>
+
+{% include victorian-ot.html key="gg" p="gg" %}

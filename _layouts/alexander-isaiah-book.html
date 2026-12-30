@@ -21,7 +21,7 @@ layout: default
   中文章节页不放英文入口（用户 2026-11-11 定）；英文版只从书卷首页右上角的「English edition →」进。
 {%- endcomment -%}
 
-<div class="container alexander-wrap" style="padding-top: 70px;">
+<div class="container alexander-wrap vt-print vt-ot vt-axis{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -31,6 +31,7 @@ layout: default
         {% else %}<a href="{{ site.baseurl }}/alexander/{{ page.book_id }}/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
+      {% capture ax_body %}
       <h1 class="ax-title">{{ page.book_name }}</h1>
       <div class="ax-sub">Joseph Addison Alexander · 1809–1860 · Princeton Theological Seminary</div>
 
@@ -156,6 +157,7 @@ layout: default
         该组第一章的开头。</p>
       </div>
       {% endunless %}
+      {% endcapture %}{% include victorian-ot-book.html key="axis" body=ax_body %}
 
     </div>
   </div>
@@ -227,3 +229,5 @@ layout: default
   margin-right: 6px; background: var(--ax-ink); vertical-align: middle; }
 .ax-legend i.ax-dot-en { background: #ded0cc; }
 </style>
+
+{% include victorian-ot.html key="axis" p="ax" %}

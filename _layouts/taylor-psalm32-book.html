@@ -6,13 +6,8 @@ layout: default
   ⚠️ 不复用别家 layout；配色 #4050b3 / #6f77e0。目前只有英文版。
 {%- endcomment -%}
 
-<div class="container tq-book" style="padding-top:80px; max-width:900px;">
-  <div class="tq-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="tq-tagline">{{ page.tagline }}</div>
-    <div class="tq-edition">{{ page.edition }}</div>
-  </div>
-  {{ content }}
+<div class="container tq-book eb-print eb-ot eb-taylor32{% if page.zh %} eb-zh{% endif %}" style="padding-top:80px; max-width:900px;">
+  {% include eebo-ot-book.html key="taylor32" tpurl="/taylor/psalm32/title/" body=content %}
 </div>
 
 <style>
@@ -41,3 +36,5 @@ layout: default
 .tq-book .tq-note p { margin: 0 0 10px; }
 @media (max-width: 600px) { .tq-book .tq-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
 </style>
+
+{% include eebo-ot-print.html key="taylor32" p="tq" %}

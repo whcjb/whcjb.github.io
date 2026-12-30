@@ -1,0 +1,15 @@
+{%- comment -%} 19 世纪旧约各书首页主体：书名页（tpurl 取本书 title 页，否则取 _data/victorian_ot.json 逐行量得的位置）＋点线目录（由正文方格改排，脚本在 victorian-ot.html）。参数 key、body、tpurl {%- endcomment -%}
+{%- assign vd = site.data.victorian_ot[include.key] -%}
+<div class="vt-page"><div class="vt-sheet">
+{% if include.tpurl %}{%- assign vt_t = site.pages | where: "url", include.tpurl | first -%}{%- capture vt_ci -%}{% raw %}{% include titlepage-css.html %}{% endraw %}{%- endcapture -%}{%- capture vt_bb -%}{% raw %}{{ site.baseurl }}{% endraw %}{%- endcapture -%}
+{% include titlepage-css.html %}<div class="vt-tpg">{{ vt_t.content | replace: vt_ci, '' | replace: vt_bb, site.baseurl }}</div>
+{% else %}<div class="vt-tp">
+{%- for l in vd.title -%}{%- if page.zh -%}{%- assign t = l[4] -%}{%- else -%}{%- assign t = l[3] -%}{%- endif -%}{%- if t != '' -%}
+{%- assign fs = l[1] | times: 1.42 -%}{%- if page.zh -%}{%- assign fs = l[1] | times: 1.15 | plus: 0.12 -%}{%- endif -%}
+<div class="{{ l[5] }}" style="top:{{ l[0] }}em"><span data-w="{{ l[2] }}" style="font-size:{{ fs }}em">{{ t }}</span></div>
+{%- endif -%}{%- endfor -%}
+</div>{% endif %}
+<div class="vt-otsrc">
+{{ include.body }}
+</div>
+</div></div>

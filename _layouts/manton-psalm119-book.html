@@ -6,7 +6,7 @@ layout: default
   目录：卷首两篇〈致读者〉+ 190 篇讲章（每格带讲章所讲的经文）；未补的篇灰显。
 {%- endcomment -%}
 
-<div class="container mantonps-wrap mantonps-book" data-cmp-body style="padding-top: 70px;">
+<div class="container mantonps-wrap mantonps-book vt-print vt-ot vt-manton119{% if page.zh %} vt-zh{% endif %}" data-cmp-body style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-9 col-lg-offset-1 col-md-10 col-md-offset-1">
 
@@ -14,13 +14,8 @@ layout: default
         {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
         {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
-      <div class="mp-hero">
-        <h1>{{ page.book_name }}</h1>
-        <p class="mp-hero-author">{{ page.author }}</p>
-        <p class="mp-hero-meta">{{ page.edition }}</p>
-      </div>
 
-      {{ content }}
+      {% include victorian-ot-book.html key="manton119" body=content %}
 
     </div>
   </div>
@@ -100,3 +95,5 @@ layout: default
   .mantonps-book .mp-toc.mp-wide { grid-template-columns: 1fr; }
 }
 </style>
+
+{% include victorian-ot.html key="manton119" p="mp" %}

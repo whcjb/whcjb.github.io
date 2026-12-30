@@ -15,9 +15,9 @@ layout: default
   - 脚注走 kramdown 的 [^n]，样式在下面 .footnotes。
 {%- endcomment -%}
 
-<div class="container vos-wrap{% if page.zh %} vs-zh{% endif %}" style="padding-top: 70px;">
+<div class="container vos-wrap{% if page.zh %} vs-zh{% endif %} vt-print vt-ot vt-vos{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="vt-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="vs-chrome">
         <a href="{{ site.baseurl }}/commentaries/psalms/">&larr; 历代解经 · 诗篇</a>
@@ -129,3 +129,5 @@ layout: default
   .vos-wrap .vs-content p { text-indent: 1.2em; }
 }
 </style>
+
+{% include victorian-ot.html key="vos" p="vs" %}

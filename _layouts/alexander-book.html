@@ -10,7 +10,7 @@ layout: default
   不是后人为方便加的分页。平铺 150 个格子既难找又抹掉了这层结构。
 {%- endcomment -%}
 
-<div class="container alexander-wrap{% if page.zh %} ax-zh{% endif %}" style="padding-top: 70px;">
+<div class="container alexander-wrap{% if page.zh %} ax-zh{% endif %} vt-print vt-ot vt-axps{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -24,6 +24,7 @@ layout: default
         {% else %}<a class="ax-lang" href="{{ site.baseurl }}/alexander/{{ page.book_id }}/zh/">中文版 &rarr;</a>{% endif %}
       </div>
 
+      {% capture ax_body %}
       <h1 class="ax-title">{{ page.book_name }}</h1>
       <div class="ax-sub">Joseph Addison Alexander · 1809–1860 · Princeton Theological Seminary</div>
 
@@ -97,6 +98,7 @@ layout: default
         灰格是<strong>尚未译到</strong>的篇。{% else %}中译由本站逐篇推进，见
         <a href="{{ site.baseurl }}/alexander/{{ page.book_id }}/zh/">中文版</a>。{% endif %}</p>
       </div>
+      {% endcapture %}{% include victorian-ot-book.html key="axps" body=ax_body %}
 
 
     </div>
@@ -160,3 +162,5 @@ layout: default
 .ax-extra-cn { color: var(--ax-ink-dark); font-size: 15px; }
 .ax-extra-en { color: #a8938e; font-family: Georgia, serif; font-style: italic; font-size: 13px; }
 </style>
+
+{% include victorian-ot.html key="axps" p="ax" %}

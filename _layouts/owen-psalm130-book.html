@@ -8,18 +8,13 @@ layout: default
   方块下注页名或章数，悬停列出该页所含各章。
 {%- endcomment -%}
 
-<div class="container owenps-book" data-cmp-body style="padding-top:80px; max-width:840px;">
+<div class="container owenps-book vt-print vt-ot vt-owen130{% if page.zh %} vt-zh{% endif %}" data-cmp-body style="padding-top:80px; max-width:840px;">
   <div class="op-booklang">
     {% if page.zh %}{% if page.en_url %}<a href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% endif %}
     {% else %}{% if page.zh_url %}<a href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
   </div>
-  <div class="op-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="op-tagline">{{ page.tagline }}</div>
-    <div class="op-edition">{{ page.edition }}</div>
-  </div>
 
-  {{ content }}
+  {% include victorian-ot-book.html key="owen130" body=content %}
 </div>
 
 <style>
@@ -66,3 +61,5 @@ layout: default
   .owenps-book .op-tile-front { height: 46px; font-size: 14px; padding: 0 14px; }
 }
 </style>
+
+{% include victorian-ot.html key="owen130" p="op" %}

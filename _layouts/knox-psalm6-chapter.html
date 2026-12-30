@@ -8,9 +8,10 @@ layout: default
   中文页（`zh: true`，publish_knox_psalm6_zh.py 生成）接经文引用弹层；中文页不放「English →」，英文页留「中文版 →」。
 {%- endcomment -%}
 
-<div class="container knoxps-wrap{% if page.zh %} kx-zh{% endif %}" data-cmp-body style="padding-top: 70px;">
+{%- assign eb_slug = page.url | split: '/' | last -%}
+<div class="container knoxps-wrap{% if page.zh %} kx-zh{% endif %}{% if page.zh %} eb-zh{% endif %} eb-print eb-ot eb-knox" data-slug="{{ eb_slug }}" data-sub="{{ page.subtitle | escape }}" data-cmp-body style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="eb-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="kx-chrome">
         <a href="{{ site.baseurl }}/knox/{{ page.book_id }}/{% if page.zh %}zh/{% endif %}">&larr; {{ page.book_name }}</a>
@@ -84,3 +85,5 @@ layout: default
   .knoxps-wrap .kx-content p.kx-sign { margin-left: 20%; }
 }
 </style>
+
+{% include eebo-ot-print.html key="knox" p="kx" %}

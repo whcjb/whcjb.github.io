@@ -22,7 +22,7 @@ layout: default
     锚点一律取**英文节号**，与站内其他注释和中文和合本对得上。
 {%- endcomment -%}
 
-<div class="container alexander-wrap{% if page.zh %} ax-zh{% endif %}" style="padding-top: 70px;">
+<div class="container alexander-wrap{% if page.zh %} ax-zh{% endif %} vt-print vt-ot vt-ax{% if page.book_id == 'isaiah' %}is{% else %}ps{% endif %}{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -62,7 +62,9 @@ layout: default
       {%- endcomment -%}
       {% assign cc_self = "alexander-en" %}{% if page.zh %}{% assign cc_self = "alexander" %}{% endif %}
       {% include compare-commentary-head.html self=cc_self content_class="ax-content" self_label="亚历山大" %}
+        <div class="ax-content">
         {{ content }}
+        </div>
       {% include compare-commentary-foot.html %}
 
       {% if page.date %}
@@ -188,3 +190,5 @@ function toggleAlexanderVerseNav() {
   nav.style.display = '';
 })();
 </script>
+
+{% if page.book_id == "isaiah" %}{% include victorian-ot.html key="axis" p="ax" %}{% else %}{% include victorian-ot.html key="axps" p="ax" %}{% endif %}

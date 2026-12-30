@@ -8,9 +8,10 @@ layout: default
   - 录入本读不出的字 → `.cw-gap`（标红）。目前只有英文版，不接经文弹层（模块只认中文书卷名）。
 {%- endcomment -%}
 
-<div class="container cw-wrap" style="padding-top: 70px;">
+{%- assign eb_slug = page.url | split: '/' | last -%}
+<div class="container cw-wrap{% if page.zh %} eb-zh{% endif %} eb-print eb-ot eb-cowper eb-frame" data-slug="{{ eb_slug }}" data-sub="{{ page.subtitle | escape }}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="eb-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
       <div class="cw-chrome"><a href="{{ site.baseurl }}/cowper/psalm119/">&larr; {{ page.book_name }}</a></div>
       <h1 class="cw-title">{{ page.title }}</h1>
       {% if page.subtitle %}<p class="cw-subtitle">{{ page.subtitle }}</p>{% endif %}
@@ -81,3 +82,5 @@ layout: default
   .cw-wrap .cw-content { font-size: 16px; }
 }
 </style>
+
+{% include eebo-ot-print.html key="cowper" p="cw" %}

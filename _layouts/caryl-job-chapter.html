@@ -18,9 +18,10 @@ layout: default
   - OCR 各部：段首 `.cy-ocrnote` 来源说明；存疑词 `.cy-ocr` 灰色虚下划线。
 {%- endcomment -%}
 
-<div class="container caryl-wrap{% if page.zh %} cy-zh{% endif %}" style="padding-top: 70px;">
+{%- assign eb_slug = page.url | split: '/' | last -%}
+<div class="container caryl-wrap{% if page.zh %} cy-zh{% endif %}{% if page.zh %} eb-zh{% endif %} eb-print eb-ot eb-caryl" data-slug="{{ eb_slug }}" data-sub="{{ page.subtitle | escape }}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
+    <div class="eb-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1" id="cmpCol">
 
       <div class="cy-chrome">
         <a href="{{ site.baseurl }}/caryl/{{ page.book_id }}/{% unless page.zh %}en/{% endunless %}">&larr; {{ page.book_name }}</a>
@@ -255,3 +256,6 @@ layout: default
   .caryl-wrap .cy-content { font-size: 16px; line-height: 1.8; }
 }
 </style>
+
+{% include eebo-ot-print.html key="caryl" p="cy" %}
+{% include ch-toc.html face="fell" %}

@@ -1,0 +1,151 @@
+{%- comment -%}
+  19 世纪旧约各书照印本排（2026-12-30）：字体、行宽、书眉、章题、脚注的 CSS 与新约八种共用（victorian-print.html，ot=1 时只出 CSS），本文件补差异与改排脚本；md 不动。
+  参数 key（_data/victorian_ot.json 的键，scripts/site/victorian_ot_data.py 生成）、p（类名前缀）。首页主体见 victorian-ot-book.html。
+    axps 亚历山大诗篇（中英）　axis 亚历山大以赛亚（中英）　manton119 曼顿诗 119　vos 霍志恒（中英）　p84/p85/p87 皮尔森　gg 古治诗 116　owen130、bonar 只有首页（章节页先前已照印本排好）
+  看过的影像（别再读）：thepsalmstransla00alexuoft 4–26、15；propheciesisaiah01alexuoft 4–26、78、84、160、162；…02alexuoft 4–26、40；
+    completeworksoft06mant 4–26；Nichol 1868 本地 n0185–187、190；欧文 leaf337–342；博纳尔 n5–14、16、18；霍志恒 0001、0003。
+  体例：
+    亚历山大诗篇：约 71 字一行；书眉居中斜体「PSALM I.」；首篇前「THE PSALMS.」短线；首词小型大写、首段平排，节段「2.」缩进。
+      版式照 1864 年爱丁堡本；站内文字与页码出自同年纽约 Scribner 本，两本页码不同，书眉与目录用后者。
+    以赛亚：书眉居中「ISAIAH, CHAP. VI.」；首章前「COMMENTARY.」；节段「V. 7.」缩进，节间空一行。
+    曼顿：书眉「14　SERMONS UPON PSALM CXIX.　[SER. I.」/「VER. 1.]　…　7」；「SERMON I.」居中，经文斜体居中，首词小型大写。
+    Nichol 双栏、中间细线，书眉下横线；网页按约一页字数分块排双栏，手机单栏。
+    霍志恒：1920 年《普林斯顿神学评论》刊头、题目居中，约 55 字一行。
+  没有做：逐页分页；书眉只印章首所在页。原书没有目录的（亚历山大、博纳尔、Nichol 本），首页目录是本站导航。
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{% include victorian-print.html key=include.key p=include.p ot=1 %}
+{%- assign vd = site.data.victorian_ot[include.key] -%}
+<style>
+.vt-print .vt-col { container-type: inline-size; }
+.vt-ot .vt-rh .m i { letter-spacing: .06em; }
+.vt-ot .{{p}}-content:not(.cmp-calvin) p.vt-c { text-align: center !important; text-indent: 0; margin: 0 0 1em; -webkit-hyphens: manual; hyphens: manual; }
+.vt-ot .{{p}}-content:not(.cmp-calvin) p.{{p}}-right { text-align: right; }
+.vt-ot .{{p}}-content:not(.cmp-calvin) p.{{p}}-sub { text-align: center; text-indent: 0; margin: 1em 0 .7em; font-style: normal; }
+.vt-ot .{{p}}-vnum, .vt-ot .{{p}}-vnum .{{p}}-veng { color: inherit; font-weight: normal; margin: 0; }
+.vt-axis .{{p}}-content:not(.cmp-calvin) p.vt-vp { margin-top: 1em; }
+.vt-ot.vt-zh .{{p}}-content:not(.cmp-calvin) em { font-style: italic; letter-spacing: 0; color: inherit; font-weight: normal; }
+.vt-ot .{{p}}-source { font-size: .8em; line-height: 1.35; border: 0; border-top: 1px solid var(--vk); background: none; color: #55504a; padding: .7em 0 0; margin: 2em 0 0; }
+.vt-ot .vt-mast .vt-l { white-space: normal; }
+/* 双栏 */
+.vt-two .vt-rh { border-bottom: 1px solid var(--vk); padding-bottom: .2em; } .vt-two .vt-rh .m { font-size: .95em; }
+.vt-two .{{p}}-content:not(.cmp-calvin) { --vw: 47; font-size: clamp(14.5px, calc(100cqw / 47), 18px); }
+.vt-two .vt-2c { columns: 2; column-gap: 2em; column-rule: 1px solid var(--vk); margin: 0 0 1.3em; }
+.vt-two .vt-2c + .vt-2c { border-top: 1px solid #b9b4ab; padding-top: 1.1em; }
+.vt-two .{{p}}-text { border: 0; background: none; padding: 0; margin: 0 0 .35em; }
+.vt-two .{{p}}-content:not(.cmp-calvin) .{{p}}-text p { font-style: normal; text-align: justify; }
+.vt-two .{{p}}-content:not(.cmp-calvin) h3, .vt-two .{{p}}-content:not(.cmp-calvin) h4 { font: inherit; font-style: italic; color: inherit; text-align: center; margin: .8em 0 .45em; padding: 0; border: 0; letter-spacing: 0; break-after: avoid; }
+.vt-two .{{p}}-content:not(.cmp-calvin) p.{{p}}-quote { text-align: center !important; text-indent: 0; font-style: normal; margin: 0 0 1em; }
+.vt-two .{{p}}-notes { columns: 2; column-gap: 2em; }
+.vt-two hr.vt-sr { margin-top: .5em; }
+@media (max-width: 700px) { .vt-two .vt-2c, .vt-two .{{p}}-notes { columns: 1; } .vt-two .vt-2c + .vt-2c { border: 0; padding: 0; } .vt-two .vt-2c { margin: 0; } .vt-two .{{p}}-content:not(.cmp-calvin) { font-size: 17px; } }
+/* 锚点原是块级，会让节段丢掉首行缩进 */
+.vt-ot .{{p}}-anchor { display: inline; position: static; float: none; scroll-margin-top: 80px; }
+/* 首页 */
+.vt-ot .vt-otsrc > .vt-toc { padding-top: .2em; }
+.vt-ot .vt-toc .g small, .vt-ot .vt-toc a small { font-size: .82em; }
+.vt-ot .vt-toc a .t { min-width: 0; align-self: flex-start; } .vt-ot .vt-toc a .t:has(+ .s), .vt-ot .vt-toc.vt-many .t { flex: none; white-space: nowrap; } .vt-ot .vt-toc a .s { min-width: 0; font-size: .9em; font-style: italic; }
+.vt-ot .vt-toc.vt-many { columns: 3; column-gap: 2.2em; } .vt-ot:not(.vt-zh) .vt-toc.vt-many { columns: 2; } .vt-ot .vt-toc.vt-many .g { column-span: all; text-align: center; margin: 1.1em 0 .6em; }
+.vt-ot .vt-toc.vt-many a { break-inside: avoid; } .vt-ot .vt-toc.vt-many .g ~ a.k { padding-left: 0; }
+.vt-ot .vt-tpg { padding: 1.6em 0 0; } .vt-ot .vt-tpg .tpg { background: none; font-family: var(--vf); }
+.vt-ot .vt-note { font-size: 14.5px; line-height: 1.6; color: #55504a; border: 0; border-top: 1px solid #b9b4ab; background: none; padding: 1em 0 0; margin: 1.6em 0 2em; max-width: none; text-align: justify; font-family: var(--vf); }
+.vt-ot .vt-note p { margin: 0 0 .7em; text-align: justify; text-indent: 0; font-size: 1em; line-height: inherit; color: inherit; }
+.vt-ot .vt-note table { display: block; overflow-x: auto; }
+@media (max-width: 600px) { .vt-ot .vt-toc.vt-many { columns: 2; column-gap: 1.4em; font-size: .86em; } .vt-ot .vt-toc.vt-many .t { flex: 0 1 auto; white-space: normal; } }
+</style>
+<script>
+(function () {
+  var root = document.querySelector('.vt-ot'); if (!root) return;
+  var KEY = '{{ include.key }}', P = '{{ p }}-', ZH = {% if page.zh %}true{% else %}false{% endif %}, D = {{ vd | jsonify }};
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function txt(e) { return e.textContent.replace(/\s+/g, ' ').trim(); }
+  function R(n) { var r = ''; [[100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; }
+  function CN(n) { var d = '零一二三四五六七八九', s = ''; if (n > 99) { s = d[n / 100 | 0] + '百'; n %= 100; if (!n) return s; if (n < 10) return s + '零' + d[n]; } var t = n / 10 | 0; if (t) s += (t > 1 || s ? d[t] : '') + '十'; return s + (n % 10 ? d[n % 10] : ''); }
+  function orn() { var s = el('div'); s.innerHTML = '<svg class="vt-orn" viewBox="0 0 92 11" aria-hidden="true"><path d="M0 5.5H40M52 5.5H92" stroke="currentColor" stroke-width="1"/><path d="M46 1.6L50.4 5.5L46 9.4L41.6 5.5Z" fill="currentColor"/></svg>'; return s.firstChild; }
+  var SR = function () { return el('hr', 'vt-sr'); }, big = function (t, f) { var b = el('div', 'vt-l', t); b.style.fontSize = f + 'em'; return b; };
+  var slug = function (u) { return u.split('/').filter(function (x) { return x && x !== 'zh'; }).pop(); };
+
+  // ── 首页 ──
+  var src = root.querySelector('.vt-otsrc');
+  if (src) {
+    var tp = root.querySelector('.vt-tp');
+    if (tp) { var fit = function () { var em = parseFloat(getComputedStyle(tp).fontSize), box = tp.clientWidth;
+        tp.querySelectorAll('span[data-w]').forEach(function (s) { s.style.letterSpacing = '0'; s.style.marginRight = '0'; s.style.transform = '';
+          var t = Math.min(s.dataset.w * em, box), w = s.getBoundingClientRect().width, n = s.textContent.length - 1;
+          if (ZH) { if (w > box) s.style.transform = 'scale(' + box / w + ')'; return; }
+          if (w > t) s.style.transform = 'scaleX(' + (t / w).toFixed(4) + ')'; else if (n > 0) { var l = (t - w) / n; s.style.letterSpacing = l + 'px'; s.style.marginRight = -l + 'px'; } }); };
+      fit(); if (document.fonts) { document.fonts.ready.then(fit); document.fonts.addEventListener('loadingdone', fit); } addEventListener('resize', fit); }
+    var H = src.querySelector('.' + P + 'title'); if (H) H.remove(); src.querySelectorAll('.' + P + 'sub').forEach(function (x) { if (KEY !== 'owen130') x.remove(); });
+    var row = function (a, t, s) { var n = (D.pages || {})[slug(a.getAttribute('href'))], x = el('a', 'k', '<span class="t">' + t + '</span>' + (s ? '<span class="s">' + s + '</span>' : '') + '<span class="d"' + (n ? '' : ' style="border:0"') + '></span><span>' + (n || '') + '</span>'); x.href = a.getAttribute('href'); if (a.title) x.title = a.title; return x; };
+    var lab = function (a) { var s = slug(a.getAttribute('href')), n = /^\d+$/.test(s) ? +s : 0, cap = a.querySelector('small');
+      if (KEY === 'axps' || KEY === 'bonar') { if (n) return [ZH ? '第' + CN(n) + '篇' : 'PSALM ' + R(n) + '.', KEY === 'bonar' ? a.title : '']; var f = { preface: ['PREFACE.', '序'], 'verse-index': ['VERSE INDEX.', '经文索引'], degrees: ['THE SONGS OF DEGREES.', '上行之诗'] }[s]; return [f ? f[ZH ? 1 : 0] : txt(a), '']; }
+      if (KEY === 'axis') { var en = ZH && a.getAttribute('href').indexOf('/zh/') < 0 && s !== 'verse-index' ? '（英文）' : ''; if (n) return [ZH ? '第' + CN(n) + '章' : 'CHAPTER ' + R(n) + '.', en]; return [{ preface: ['PREFACE.', '前部　序'], introduction: ['INTRODUCTION.', '前部　导论'], 'later-preface': ['PREFACE TO THE LATER PROPHECIES.', '后部　序'], 'later-introduction': ['INTRODUCTION TO THE LATER PROPHECIES.', '后部　导论'], 'verse-index': ['VERSE INDEX.', '经文索引'] }[s][ZH ? 1 : 0], en]; }
+      if (KEY === 'manton119') { var no = a.querySelector('.mp-no'); if (no) no.remove(); return n ? ['<span class="vt-sc">Sermon</span> ' + R(n) + '.', '“' + txt(a).replace(/[.,;:]$/, '') + '”'] : [txt(a).toUpperCase() + '.', '']; }
+      if (KEY === 'owen130') { var c = a.querySelector('.op-cap'), tl = a.querySelector('.op-tile'); if (!c) { var q = a.cloneNode(true); q.querySelector('span').remove(); return [txt(q).toUpperCase() + (ZH ? '' : '.'), '']; } var h = tl.querySelector('span'), k = txt(h); h.remove(); var no2 = txt(tl); return [ZH ? (k === 'Psalm' ? '诗篇 ' + no2 : /^Verses?$/.test(k) ? '第 ' + no2 + ' 节' : k.replace(/^Verse (\d+)$/, '第 $1 节') + '（' + no2 + '）') : k + (/[一二三四五]/.test(no2) ? '. ' + R('一二三四五'.indexOf(no2) + 1) : ' ' + no2) + '.', (a.title || txt(c)).split(' · ').slice(0, 3).join(ZH ? '；' : '; ')]; }
+      return [a.firstChild.data.trim() + (ZH ? '' : '.'), '']; };
+    if (KEY === 'bonar') { src.querySelectorAll('.bn-grid').forEach(function (g) { var t = el('div', 'vt-toc'); g.querySelectorAll('a').forEach(function (a) { var l = lab(a); t.appendChild(row(a, l[0], l[1])); }); g.replaceWith(t); }); }
+    else {
+      var toc = el('div', 'vt-toc' + (/^ax/.test(KEY) ? ' vt-many' : '')), vol = 0, note = [].slice.call(src.querySelectorAll('.' + P + 'blurb, [class$="-note"]')).filter(function (x) { return !/tpg/.test(x.className); }), used = [];
+      src.querySelectorAll('h2, a, .' + P + 'sec-hd, .' + P + 'sub').forEach(function (x) { if (note.some(function (n) { return n.contains(x); }) || x.closest('.tpg')) return;
+        if (x.tagName === 'A') { if (slug(x.getAttribute('href')) === 'title') return; var l = lab(x), n = slug(x.getAttribute('href')), v = (D.vols || {})[n];
+          if (v && v !== vol) { vol = v; toc.appendChild(el('div', 'g', 'VOLUME ' + R(v) + '.')); }
+          toc.appendChild(row(x, l[0], l[1])); }
+        else if (KEY !== 'manton119' && !/sec-hd/.test(x.className)) { var g = txt(x); if (KEY === 'axps') { var i = '卷一卷二卷三卷四卷五'.indexOf(g.slice(0, 2)) / 2 + 1; g = ZH ? '卷' + CN(i) : 'BOOK ' + R(i) + '.'; } if (KEY === 'axis') g = ZH ? g.replace(/\s*Isaiah.*?(\d{4})/, '　$1') : /Volume II/.test(g) ? 'THE LATER PROPHECIES. 1847.' : 'THE EARLIER PROPHECIES. 1846.'; toc.appendChild(el('div', 'g', g)); } });
+      while (src.firstChild) src.removeChild(src.firstChild);
+      src.appendChild(el('div', 'vt-toch', ZH ? '目　录' : 'CONTENTS.')); src.appendChild(orn()); if (/^ax/.test(KEY)) { var fr = el('div', 'vt-toc'); while (toc.firstChild && toc.firstChild.className !== 'g') fr.appendChild(toc.firstChild); fr.querySelectorAll('a').forEach(function (x) { x.className = ''; }); src.appendChild(fr); } src.appendChild(toc); note.forEach(function (n) { n.classList.add('vt-note'); src.appendChild(n); }); }
+    if (KEY === 'bonar') src.querySelectorAll('.bn-note').forEach(function (n) { n.classList.add('vt-note'); });
+    return;
+  }
+
+  // ── 章节页 ──
+  var C = root.querySelector('.' + P + 'content:not(.cmp-calvin)'); if (!C) return;
+  var S = slug(location.pathname), N = /^\d+$/.test(S) ? +S : 0, F = document.createDocumentFragment(), pno = (D.pages || {})[S];
+  function ps() { return [].slice.call(C.querySelectorAll(':scope > p')); }
+  function first() { return ps().filter(function (x) { return !/vt-c|center|right|quote|source/.test(x.className) && txt(x).length > 60; })[0]; }
+  function lead(par, cap) { if (!par) return; par.classList.add('vt-flat'); if (ZH && !cap) return; var w = document.createTreeWalker(par, NodeFilter.SHOW_TEXT), t; while ((t = w.nextNode())) { if (t.parentNode.closest('.' + P + 'pb, .' + P + 'vnum, sup') || !t.data.trim()) continue;
+      var m = t.data.match(ZH ? /^(\s*[“‘「『]?)([\u4e00-\u9fff])()/ : /^(\s*[“‘]?)([A-Z])([A-Za-z’']*)/); if (!m) return; var s = document.createDocumentFragment(); if (cap) s.appendChild(el('span', 'vt-cap', m[2])); else s.appendChild(document.createTextNode(m[1] + m[2])); if (m[3]) s.appendChild(cap ? document.createTextNode(m[3].toUpperCase()) : el('span', 'vt-sc', m[3].toLowerCase()));
+      t.data = t.data.slice(m[0].length); t.parentNode.insertBefore(s, t); if (cap) { par.insertBefore(par.querySelector('.vt-cap'), par.firstChild); var pb = par.querySelector('.vt-cap + .' + P + 'pb'); if (pb) pb.style.cssText = 'position:absolute;visibility:hidden'; } return; } }
+  function rh(l, m, r) { F.appendChild(el('div', 'vt-rh', '<span>' + (l || '&nbsp;') + '</span><span class="m">' + m + '</span><span>' + (r || '&nbsp;') + '</span>')); }
+  function head(t) { F.appendChild(el('h2', 'vt-ch', t)); }
+
+  if (KEY === 'axps' || KEY === 'axis') {
+    var ps0 = KEY === 'axps', odd = pno % 2, FR = { preface: ['PREFACE.', '序'], introduction: ['INTRODUCTION.', '导　论'], 'later-preface': ['PREFACE.', '序'], 'later-introduction': ['INTRODUCTION.', '导　论'] }[S];
+    if (!N && !FR) return;
+    if (N) { var m = ps0 ? (ZH ? '诗篇 第' + CN(N) + '篇' : '<i>PSALM ' + R(N) + '.</i>') : (ZH ? '以赛亚书 第' + CN(N) + '章' : 'ISAIAH, CHAP. ' + R(N) + '.'); rh(odd ? '' : pno, m, odd ? pno : '');
+      if (N === 1) { var b = big(ps0 ? (ZH ? '诗　篇' : 'THE PSALMS.') : (ZH ? '注　释' : 'COMMENTARY.'), 1.4); b.classList.add('vt-bk'); F.appendChild(b); F.appendChild(SR()); } else if (!ps0) F.appendChild(SR());
+      head(ps0 ? (ZH ? '第' + CN(N) + '篇' : 'PSALM ' + R(N) + '.') : (ZH ? '第' + CN(N) + '章' : 'CHAPTER ' + R(N) + '.')); }
+    else { var f = big(FR[ZH ? 1 : 0], 1.35); f.classList.add('vt-bk'); F.appendChild(f); F.appendChild(SR()); C.querySelectorAll(':scope > h1').forEach(function (x) { x.classList.add('vt-hide'); }); }
+    C.querySelectorAll('.ax-vnum').forEach(function (v) { var q = v.closest('p'); if (!q) return; q.classList.add('vt-vp'); if (!ps0 && !ZH && v.firstChild && v.firstChild.nodeType === 3 && /^\d/.test(v.firstChild.data)) v.insertBefore(document.createTextNode('V. '), v.firstChild); });
+    lead(first()); if (!ps0) first() && first().classList.remove('vt-flat');
+  }
+  else if (KEY === 'manton119') {
+    var ct = C.querySelector('.mp-center, :scope > p'), ve = ct && (txt(ct).match(/Ver\.? *([\d, –-]+)/i) || [])[1], T1 = root.querySelector('.mp-title sup');
+    if (ct && !/center/.test(ct.className) && ve && txt(ct).length < 420) ct.classList.add('mp-center');
+    if (N) { rh(pno % 2 ? (ve ? '<span class="vt-sc">Ver.</span> ' + ve.trim() + '.]' : '') : pno, 'SERMONS UPON PSALM CXIX.', pno % 2 ? pno : '[<span class="vt-sc">Ser.</span> ' + R(N) + '.');
+      if (N === 1) { var b1 = big('SEVERAL SERMONS UPON THE', .85); b1.classList.add('vt-bk'); F.appendChild(b1); F.appendChild(big('CXIX. PSALM.', 1.45)); F.appendChild(SR()); }
+      head('SERMON ' + R(N) + '.'); if (T1) F.lastChild.appendChild(T1); var su = root.querySelector('.mp-subtitle'); if (su && !C.querySelector('.mp-center')) F.appendChild(el('p', 'vt-c', '<em>' + su.innerHTML + '</em>')); }
+    else { var g1 = big('TO THE READER.', 1.35); g1.classList.add('vt-bk'); F.appendChild(g1); F.appendChild(SR()); }
+    C.querySelectorAll('.mp-center').forEach(function (x) { x.classList.add('vt-c'); x.innerHTML = x.innerHTML.replace(/Ver\./g, '<span class="vt-sc">Ver.</span>'); });
+    lead(ps().filter(function (x) { return !/center/.test(x.className) && !/^Use|^\d/.test(txt(x)); })[0] === ps().filter(function (x) { return !/center/.test(x.className); })[0] ? first() : null);
+  }
+  else if (KEY === 'vos') {
+    var ms = el('div', 'vt-mast'); if (!ZH) { ms.appendChild(big('The Princeton', 2)); ms.appendChild(big('Theological Review', 2)); ms.appendChild(big('JANUARY, 1920', .85)); } else { ms.appendChild(big('普林斯顿神学评论', 1.7)); ms.appendChild(big('一九二〇年一月', .9)); }
+    ms.appendChild(SR()); F.appendChild(ms); head(txt(root.querySelector('.vs-title')).toUpperCase()); var so = C.querySelector('.vs-source'); if (so) C.appendChild(so); var au = root.querySelector('.vs-subtitle'); if (au && so) so.insertBefore(el('div', '', au.innerHTML), so.firstChild);
+  }
+  else {
+    if (S === 'title') { C.style.maxWidth = 'none'; return; }
+    var qs = C.querySelectorAll('.' + P + 'quote'), v0 = (S.match(/^v([\d-]+)/) || [])[1], fb = C.querySelector('.' + P + 'pb[data-p]'), pn = pno || (fb ? +fb.dataset.p : ''), vt = v0 ? 'VER. ' + v0.replace('-', ', ') + '.' : '';
+    rh(pn % 2 ? (vt ? vt + ']' : '') : pn, D.rh, pn % 2 ? pn : (vt ? '[' + vt : ''));
+    if (qs.length > 1 && (S === 'v1' || S === 'introduction')) { [[txt(qs[0]).replace(/[;,.]?$/, ';'), 1.6], ['OR,', .8], [txt(qs[1]), 1.25]].forEach(function (x, i) { var b = big(x[0], x[1]); if (!i) b.classList.add('vt-bk'); F.appendChild(b); }); F.appendChild(orn()); qs.forEach(function (x) { x.querySelectorAll('.' + P + 'pb').forEach(function (y) { C.insertBefore(y, x); }); x.remove(); }); }
+    else if (v0) F.appendChild(SR());
+    // 约一页字数一块，块内双栏；长段不拆
+    var kids = [].slice.call(C.childNodes), blk = el('div', 'vt-2c'), n = 0, lim = 5200, out = [blk];
+    kids.forEach(function (k) { if (k.nodeType === 1 && /notes$/.test(k.className)) { out.push(k); return; }
+      var L = k.textContent.length; if (n > lim && n + L > lim * 1.25 && k.nodeType === 1 && k.tagName === 'P' && !/^H\d$/.test((blk.lastElementChild || {}).tagName || '')) { blk = el('div', 'vt-2c'); out.push(blk); n = 0; } blk.appendChild(k); n += L; });
+    if (out.filter(function (x) { return x.className === 'vt-2c'; }).length > 1 && n < 1400) { var B = out.filter(function (x) { return x.className === 'vt-2c'; }), z = B.pop(), y = B.pop(); while (z.firstChild) y.appendChild(z.firstChild); out.splice(out.indexOf(z), 1); }
+    out.forEach(function (x) { C.appendChild(x); });
+    var f1 = C.querySelector('.vt-2c > p:not(.' + P + 'quote)'); if (f1 && !v0 || S === 'v1') lead(f1, 1);
+  }
+  C.insertBefore(F, C.firstChild);
+})();
+</script>

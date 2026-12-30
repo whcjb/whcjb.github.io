@@ -9,7 +9,7 @@ layout: default
   上行之诗总论排在第 120 篇前、占两格；末尾是文本说明与编者改动表。
 {%- endcomment -%}
 
-<div class="container bonar-book" style="padding-top: 70px;">
+<div class="container bonar-book vt-print vt-ot vt-bonar{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -19,13 +19,8 @@ layout: default
         {% else %}{% if page.zh_url %}<a class="bn-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}{% endif %}
       </div>
 
-      <h1 class="bn-title">{{ page.book_name }}</h1>
-      <div class="bn-sub">
-        {{ page.author }}<br>
-        <i>{{ page.edition }}</i>
-      </div>
 
-      {{ content }}
+      {% include victorian-ot-book.html key="bonar" body=content %}
 
     </div>
   </div>
@@ -199,3 +194,5 @@ body:has(.bonar-book) { background: #fbf9f7; }
   show(pick, false);
 })();
 </script>
+
+{% include victorian-ot.html key="bonar" p="bn" %}

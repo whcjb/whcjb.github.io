@@ -30,7 +30,7 @@
   var zh = {% if page.url contains '/zh/' %}true{% else %}false{% endif %}, pg = {{ site.data.ch_pages[ct_key] | jsonify | default: 'null' }} || {};
   var ch = +(location.pathname.replace(/\/zh\/?$/, '').match(/(\d+)\/?$/) || [0, 0])[1];
   var han = function (n) { var d = '零一二三四五六七八九'; return n < 10 ? d[n] : (n < 20 ? '' : d[n / 10 | 0]) + '十' + (n % 10 ? d[n % 10] : ''); };
-  var rom = function (n) { var r = ''; [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; };
+  var rom = function (n) { var r = ''; [[40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { r += x[1]; n -= x[0]; } }); return r; };
   var el = function (t, c, s) { var e = document.createElement(t); if (c) e.className = c; if (s != null) e.textContent = s; return e; };
   var ver = function (s) { return zh ? '第 ' + s + ' 节' : 'Ver. ' + s + '.'; };
   LS.forEach(function (L, li) {
@@ -47,6 +47,7 @@
     else if ((m = t.match(/^(\d+(?:[–-]\d+)?)(-\d)?$/))) { var part = c.querySelector('.ad-pn'); if (part) { var k = part.textContent.replace(/\D/g, ''); t = ver(t.slice(0, -part.textContent.length)) + (zh ? '（' + han(+k) + '）' : ' (' + k + ')'); } else t = ver(t); }
     else if ((m = t.match(/^(?:犹大书|Jude) ([\d–-]+)(?: 节)?(.*)$/))) t = ver(m[1]) + m[2];
     else { if (/^Lecture/.test(t)) t += '.'; if (/^Lecture|讲$/.test(t)) ref = sub; }
+    if (sub === '英文') note = sub;
     var slug = a.getAttribute('href').replace(/\/zh\/?$/, '').replace(/\/$/, '').split('/').pop();
     var n = el('a'); n.href = a.getAttribute('href'); if (a.title) n.title = a.title;
     n.appendChild(el('span', '', t)); if (ref) n.appendChild(el('span', 'ct-r', ref)); if (note) n.appendChild(el('span', 'ct-s', note));

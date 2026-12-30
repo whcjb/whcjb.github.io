@@ -184,7 +184,7 @@
   .eb-print.eb-zh .{{p}}-margin { font-size: .72em; }
 }
 </style>
-<script>
+{% unless include.ot %}<script>
 document.addEventListener('DOMContentLoaded', function () {
   var P = '{{ p }}-', KEY = '{{ k }}', IMG = '{{ site.baseurl }}/img/' + KEY + '/', ZH = {% if page.zh %}true{% else %}false{% endif %};
   var root = document.querySelector('.eb-print'); if (!root) return;
@@ -345,4 +345,4 @@ if (D.cols) { var hd = C.querySelector('.' + P + 'dedhead'), z = hd ? hd.nextSib
   } else C.insertBefore(el('div', 'eb-rh', '<span>&nbsp;</span><span></span><span></span>'), C.firstChild);
   watch();
 });
-</script>
+</script>{% endunless %}

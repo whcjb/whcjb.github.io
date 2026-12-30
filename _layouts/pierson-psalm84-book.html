@@ -6,13 +6,8 @@ layout: default
   ⚠️ 不复用别家 layout；配色 #1f3a7a / #354aa0。目前只有英文版。
 {%- endcomment -%}
 
-<div class="container p84-book" style="padding-top:80px; max-width:900px;">
-  <div class="p84-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="p84-tagline">{{ page.tagline }}</div>
-    <div class="p84-edition">{{ page.edition }}</div>
-  </div>
-  {{ content }}
+<div class="container p84-book vt-print vt-ot vt-p84{% if page.zh %} vt-zh{% endif %}" style="padding-top:80px; max-width:900px;">
+  {% include victorian-ot-book.html key="p84" body=content tpurl="/pierson/psalm84/title/" %}
 </div>
 
 <style>
@@ -41,3 +36,5 @@ layout: default
 .p84-book .p84-note p { margin: 0 0 10px; }
 @media (max-width: 600px) { .p84-book .p84-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
 </style>
+
+{% include victorian-ot.html key="p84" p="p84" %}

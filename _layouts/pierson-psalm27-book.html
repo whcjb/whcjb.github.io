@@ -6,13 +6,8 @@ layout: default
   ⚠️ 不复用别家 layout；配色 #1f3a7a / #354aa0。目前只有英文版。
 {%- endcomment -%}
 
-<div class="container p27-book" style="padding-top:80px; max-width:900px;">
-  <div class="p27-hero">
-    <h1>{{ page.hero | default: page.book_name }}</h1>
-    <div class="p27-tagline">{{ page.tagline }}</div>
-    <div class="p27-edition">{{ page.edition }}</div>
-  </div>
-  {{ content }}
+<div class="container p27-book eb-print eb-ot eb-pierson27{% if page.zh %} eb-zh{% endif %}" style="padding-top:80px; max-width:900px;">
+  {% include eebo-ot-book.html key="pierson27" tpurl="/pierson/psalm27/title/" body=content %}
 </div>
 
 <style>
@@ -41,3 +36,5 @@ layout: default
 .p27-book .p27-note p { margin: 0 0 10px; }
 @media (max-width: 600px) { .p27-book .p27-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
 </style>
+
+{% include eebo-ot-print.html key="pierson27" p="p27" %}

@@ -9,9 +9,10 @@ layout: default
   - 录入本读不出的字 → `.hd-gap`（标红）。目前只有英文版，不接经文弹层（模块只认中文书卷名）。
 {%- endcomment -%}
 
-<div class="container hilder-wrap" style="padding-top: 70px;">
+{%- assign eb_slug = page.url | split: '/' | last -%}
+<div class="container hilder-wrap{% if page.zh %} eb-zh{% endif %} eb-print eb-ot eb-hildersham eb-frame" data-slug="{{ eb_slug }}" data-sub="{{ page.subtitle | escape }}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="eb-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
       <div class="hd-chrome">
         <a href="{{ site.baseurl }}/hildersham/{{ page.book_id }}/">&larr; {{ page.book_name }}</a>
@@ -88,3 +89,5 @@ layout: default
   .hilder-wrap .hd-content { font-size: 16px; }
 }
 </style>
+
+{% include eebo-ot-print.html key="hildersham" p="hd" %}

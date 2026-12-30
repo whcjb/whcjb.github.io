@@ -8,9 +8,9 @@ layout: default
   - 录入本读不出的字 → `.p85-gap`（标红）。目前只有英文版，不接经文弹层（模块只认中文书卷名）。
 {%- endcomment -%}
 
-<div class="container p85-wrap" style="padding-top: 70px;">
+<div class="container p85-wrap vt-print vt-ot vt-two vt-p85{% if page.zh %} vt-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+    <div class="vt-col col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
       <div class="p85-chrome"><a href="{{ site.baseurl }}/pierson/psalm85/">&larr; {{ page.book_name }}</a></div>
       <h1 class="p85-title">{{ page.title }}</h1>
       {% if page.subtitle %}<p class="p85-subtitle">{{ page.subtitle }}</p>{% endif %}
@@ -84,3 +84,5 @@ layout: default
   .p85-wrap .p85-content { font-size: 16px; }
 }
 </style>
+
+{% include victorian-ot.html key="p85" p="p85" %}
