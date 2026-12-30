@@ -11,7 +11,8 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
 
 {% include calvin_intros/_styles.html %}
 
-<div class="container" style="padding-top: 70px;">
+{% assign ctsk = "harmony-1" %}{% assign cts = site.data.cts[ctsk] %}
+<div class="container cts cts-zh" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -19,9 +20,8 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
         <a href="{{ site.baseurl }}/calvin/">&larr; 返回书卷列表</a>
       </div>
 
-      <h2 style="border-bottom: 2px solid #0085a1; padding-bottom:8px; margin-bottom:18px;">
-        共观福音（卷一）
-      </h2>
+      {% include calvin-cts-book.html zh=true %}
+      <div class="cts-page"><div class="cts-sheet cts-more">
 
       {% include calvin_intros/harmony-1.html %}
 
@@ -29,18 +29,7 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
         📖 经文索引 <span>按马太/马可/路加逐节检索</span>
       </a>
 
-      <div class="ch-pills">
-        <a href="{{ site.baseurl }}/calvin/harmony-1/1/" class="ch-pill" data-title="路加福音 1 —— 施洗约翰诞生的预告">第 1 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/2/" class="ch-pill" data-title="马太福音 1 —— 家谱与耶稣的降生">第 2 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/3/" class="ch-pill" data-title="路加福音 2; 马太福音 2 —— 圣诞叙事">第 3 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/4/" class="ch-pill" data-title="马太福音 3 —— 施洗约翰">第 4 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/5/" class="ch-pill" data-title="马太福音 4 —— 试探与事工开端">第 5 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/6/" class="ch-pill" data-title="马太福音 5 —— 登山宝训（上）">第 6 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/7/" class="ch-pill" data-title="马太福音 6 —— 登山宝训（下）">第 7 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/8/" class="ch-pill" data-title="马太福音 7 —— 登山宝训（下续）">第 8 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/9/" class="ch-pill" data-title="马太福音 8-9 —— 神迹与医治">第 9 章</a>
-        <a href="{{ site.baseurl }}/calvin/harmony-1/10/" class="ch-pill" data-title="马太福音 10 —— 差遣十二门徒">第 10 章</a>
-      </div>
+      </div></div>
 
     </div>
   </div>
@@ -118,3 +107,5 @@ keywords: "加尔文共观福音注释, 加尔文对观福音注释, 加尔文�
   opacity: 1;
 }
 </style>
+
+{% include calvin-cts.html %}

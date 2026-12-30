@@ -1,6 +1,9 @@
 ---
 layout: default
 ---
+{%- comment -%} 新约各卷照 Revell 六卷本排，见 _includes/mhenry-print.html；旧约各卷 mhnt 为空、不受影响 {%- endcomment -%}
+{%- assign mhk = page.book_id | remove: "-en" -%}{%- assign mhnt = site.data.mhnt[mhk] -%}
+{% if mhnt %}{% include mhenry-print-book.html zh=true %}{% else %}
 
 <!-- Page Header -->
 <header class="intro-header" style="background-image: url('{{ site.baseurl }}/img/{% if page.header-img %}{{ page.header-img }}{% else %}psalm-bg-mountain.jpg{% endif %}')">
@@ -120,3 +123,4 @@ layout: default
 {% comment %} 钻石风格：叙事/福音书/较大书信统一银蓝；14 卷补译书信改用各自 inline 水晶风，不含于此表 {% endcomment %}
 {% assign diamond_books = "matthew,mark,luke,john,acts,romans,1corinthians,2corinthians,philemon,hebrews,1peter,2peter,revelation" | split: "," %}
 {% if diamond_books contains page.book_id %}{% include mhenry-diamond.html %}{% endif %}
+{% endif %}

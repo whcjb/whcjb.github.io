@@ -1,0 +1,94 @@
+{%- comment -%}
+  马太亨利新约各卷照 Fleming H. Revell 六卷本排（.mhp，2026-12-30）；中英章节页、序言、书卷首页共用，旧约不套（不在 _data/mhnt.json 里）。md 不动。
+  影像 IA expositionofoldn51henr（卷五，馆方标 1706 有误，实为 Revell 重排本）叶 0 2 4–6 8 11–18 22–24，expositionofoldn61henr（卷六）叶 7 8，看过，别再读。
+  体例：书眉居中「CHAP. II.」，两侧斜体小题；每卷开头书题「AN EXPOSITION, WITH PRACTICAL OBSERVATIONS, OF …」，下一短线，导言小字；
+    章题「CHAP. I.」；提要极小字；经文比注释大约四分之一，章首首字高两行、不印节号 1；注释紧接经文、满排，段首缩 1em，I. 1. (1.) 各级同一缩进、不加粗；引文斜体。
+  与原书不同：原书正文双栏、中有竖线，网页逐栏滚读不便，改单栏（栏宽照原书一栏放宽）；没有逐页书眉；段落小题原书只在书眉，这里作斜体小行。
+{%- endcomment -%}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap">
+{% if include.zh %}<link rel="stylesheet" href="{{ site.baseurl }}/css/greenhill-han.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@chinese-fonts/lxgw-neo-zhi-song@2.0.0/dist/LXGWNeoZhiSong/result.css" media="print" onload="this.media='all'">{% endif %}
+<style>
+.mhp { --mf: "Old Standard TT", "GFS Didot", "Times New Roman", serif; --mk: #1c1b19; padding-top: 70px; }
+.mhp.mhp-zh { --mf: "Old Standard TT", "GH Han", "LXGW Neo ZhiSong", "Songti SC", STSong, "Noto Serif CJK SC", serif; }
+.mhp.mhp.mhp #mhenry-col, .mhp.mhp.mhp #mhenry-en-col { background: none; border: 0; border-radius: 0; box-shadow: none; color: var(--mk); }
+.mhp .bg-color-ctrl, .mhp .font-size-ctrl, .mhp .mh-expand-tab, .mhp .preface-emblem, .mhp .preface-divider, .mhp .preface-title-block, .mhp .preface-closing, .mhp .mh-hide { display: none !important; }
+.mhp .mh-nav-bar a, .mhp .mh-en-nav-bar a { color: #55514a !important; } .mhp .mh-en-nav-bar { border: 0; }
+.mhp .mhp-body, .mhp .mhp-sheet { font-family: var(--mf); font-size: 18px; line-height: 1.24; color: var(--mk); max-width: 27em; margin: 0 auto; letter-spacing: 0; font-synthesis-style: none; text-align: justify; }
+.mhp.mhp.mhp .mhp-body p { font: inherit; color: inherit; margin: 0; padding: 0; text-indent: 1.2em; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+.mhp.mhp.mhp .mhp-body b, .mhp.mhp.mhp .mhp-body strong { font-weight: normal; color: inherit; } .mhp.mhp.mhp .mhp-body em, .mhp.mhp.mhp .mhp-body i { color: inherit; font-style: italic; }
+.mhp .mhp-rh { display: grid; grid-template-columns: 1fr auto 1fr; gap: .6em; font-size: .86em; line-height: 1.2; margin: 0 0 1.5em; } .mhp .mhp-rh i { font-style: italic; }   .mhp .mhp-rh { text-align: left; } .mhp .mhp-rh > :last-child { text-align: right; }
+.mhp .mhp-l { text-align: center; line-height: 1.1; text-indent: 0; letter-spacing: .04em; }
+.mhp hr.mhp-r { border: 0; border-top: 1px solid var(--mk); width: 4.2em; margin: 1.6em auto; }
+.mhp.mhp.mhp .mhp-body h1, .mhp.mhp.mhp .mhp-body h2 { font: inherit; font-size: 1.14em; letter-spacing: .05em; color: inherit; text-align: center; margin: .8em 0 .7em; padding: 0; border: 0; background: none; } .mhp .mhp-body h1::after, .mhp .mhp-body h2::after, .mhp .mhp-body h2::before { content: none !important; }
+.mhp.mhp.mhp .mhp-body .mh-overview, .mhp.mhp.mhp .mhp-body p.mhp-arg { font: inherit; font-size: .72em; line-height: 1.18; background: none; border: 0; border-radius: 0; padding: 0; margin: 0 0 1.1em; color: inherit; text-indent: 1.2em; } .mhp .mh-overview::before { content: none !important; }
+.mhp.mhp.mhp .mhp-body .mh-date-heading, .mhp.mhp.mhp .mhp-body p.mhp-sec { font: inherit; font-style: italic; font-size: .9em; background: none; color: inherit; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin: 1.3em 0 .5em; text-align: center; text-indent: 0; letter-spacing: 0; }
+.mhp.mhp.mhp .mhp-body .mh-unit { border: 0; border-radius: 0; box-shadow: none; margin: 0; background: none; }
+.mhp.mhp.mhp .mhp-body .mh-verse, .mhp.mhp.mhp .mhp-body p.mhp-v { font: inherit; font-size: 1.27em; line-height: 1.17; position: static; background: none; color: inherit; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin: 0 0 .65em; max-height: none !important; overflow: visible; cursor: auto; user-select: text; text-indent: 1em; }
+.mhp.mhp.mhp .mhp-body p.mhp-v + p.mhp-v { margin-top: -.65em; } .mhp.mhp.mhp .mhp-body .mhp-first { text-indent: 0 !important; }
+.mhp .mhp-cap { float: left; font-size: 2.35em; line-height: .84; padding: .02em .06em 0 0; text-indent: 0; }
+.mhp.mhp.mhp .mhp-body .mh-unit-body { display: block !important; padding: 0; margin: 0; background: none; border: 0; line-height: inherit; font: inherit; color: inherit; text-indent: 1.2em; }
+.mhp.mhp.mhp .mhp-body .mh-l1, .mhp.mhp.mhp .mhp-body .mh-l2, .mhp.mhp.mhp .mhp-body .mh-l3 { font: inherit; margin: 0; padding: 0; border: 0; background: none; border-radius: 0; line-height: inherit; color: inherit; text-indent: 1.2em; }
+.mhp.mhp.mhp .mhp-body .mh-label { display: inline; font-weight: normal; color: inherit; background: none; padding: 0; margin: 0 .25em 0 0; font-size: 1em; border: 0; box-shadow: none; text-shadow: none; }
+.mhp .mhp-body sup, .mhp .mhp-body a.fn-ref { font-size: .66em; line-height: 0; color: inherit; font-weight: normal; }
+.mhp.mhp.mhp .mhp-body .mhenry-footnotes { font: inherit; font-size: .78em; line-height: 1.25; color: inherit; border: 0; margin: 2em 0 0; padding: .8em 0 0; background: none; } .mhp .mhp-body .mhenry-footnotes::before { content: ""; display: block; width: 4em; border-top: 1px solid #6b675f; margin-bottom: .6em; }
+.mhp.mhp.mhp .mhp-body .preface-wrap, .mhp.mhp.mhp .mhp-body .preface-body { background: none; border: 0; padding: 0; margin: 0; box-shadow: none; font: inherit; color: inherit; max-width: none; }
+.mhp.mhp.mhp .mhp-body .preface-body p::first-letter { font: inherit; color: inherit; float: none; margin: 0; padding: 0; }
+.mhp .mh-footer > div:first-child, .mhp .mh-en-diamond { display: none; } .mhp .mh-footer hr, .mhp .mh-en-footer hr { border-color: #d8d4cb !important; }
+.mhp .mh-footer a, .mhp .mh-en-pager a, .mhp .mh-en-pager a.mh-en-btn-solid { background: none !important; border: 0 !important; color: #55514a !important; } .mhp .mh-footer p, .mhp .mh-en-date { color: #a29d93 !important; }
+@media (min-width: 768px) { .mhp .mhp-l { margin-left: -3em !important; margin-right: -3em !important; } } @media (max-width: 767px) { .mhp .mhp-l br { display: none; } }
+/* 首页 */
+.mhp .mhp-toc { margin-top: 1em; } .mhp .mhp-toc a { display: flex; align-items: baseline; color: inherit; text-decoration: none; margin: 0 0 .32em; } .mhp .mhp-toc a:hover span:first-child { text-decoration: underline; } .mhp .mhp-toc .d { flex: 1; margin: 0 .35em; border-bottom: 2px dotted #6d6860; transform: translateY(-.25em); }
+.mhp .mhp-back { display: flex; justify-content: space-between; font-size: 13px; margin: 14px 0 20px; } .mhp .mhp-back a { color: #55514a; }
+/* 中文 */
+.mhp.mhp-zh .mhp-body, .mhp.mhp-zh .mhp-sheet { line-height: 1.66; } .mhp.mhp-zh .mhp-toc a { line-height: 1.5; }
+.mhp.mhp.mhp.mhp-zh .mhp-body p, .mhp.mhp.mhp.mhp-zh .mhp-body .mh-unit-body, .mhp.mhp.mhp.mhp-zh .mhp-body .mh-l1, .mhp.mhp.mhp.mhp-zh .mhp-body .mh-l2, .mhp.mhp.mhp.mhp-zh .mhp-body .mh-l3 { text-indent: 2em; }
+.mhp.mhp.mhp.mhp-zh .mhp-body .mh-overview { font-size: .8em; line-height: 1.5; text-indent: 2em; } .mhp.mhp.mhp.mhp-zh .mhp-body .mh-verse { font-size: 1.2em; line-height: 1.52; text-indent: 2em; }
+.mhp.mhp-zh .mhp-cap { font-size: 2.5em; line-height: 1.08; padding-top: 0; } .mhp.mhp-zh .mhp-l { line-height: 1.35; }
+@media (max-width: 767px) { .mhp .mhp-body, .mhp .mhp-sheet { font-size: 17px; padding: 0 16px; } .mhp #mhenry-en-col .mhp-body { padding: 0; } .mhp .mhp-l { font-size: calc(var(--s) * min(1em, 3.5vw)) !important; } }
+</style>
+{%- capture mhpk -%}{{ mhk }}/{{ page.chapter }}{%- endcapture -%}{%- capture mhpo -%}{{ mhk }}/{{ page.chapter | default: 'preface' }}#{%- endcapture -%}
+<script>
+(function () {
+  var C = document.querySelector('.mhp .mhp-body'); if (!C) return;
+  var ZH = {% if include.zh %}true{% else %}false{% endif %}, RH = {{ mhnt.rh | jsonify }}, N = {{ page.chapter | default: 0 }}, PRE = {% if page.is_preface or page.layout == 'mhenry-preface' %}true{% else %}false{% endif %};
+  function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+  function rom(n) { var s = ''; [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(function (x) { while (n >= x[0]) { s += x[1]; n -= x[0]; } }); return s; }
+  function T(x) { return x.textContent.replace(/\s+/g, ' ').trim(); }
+  // 英文 md 是按行硬换的纯文本、没有空行分段：照行长与段首表（_data/mhnt_par.json）重新分段
+  function lines() { var L = [], OL = {{ site.data.mhnt_par[mhpo] | jsonify | default: '[]' }} || [], N = 0; [].slice.call(C.children).forEach(function (p) { if (p.className.indexOf('mhp-') >= 0) return; if (/^(OL|UL)$/.test(p.tagName)) { [].forEach.call(p.querySelectorAll('li'), function (li) { if (li.parentNode.tagName !== 'OL') return; var f = li.firstElementChild; if (!f || f.tagName !== 'P' || li.firstChild.data && li.firstChild.data.trim()) f = li; f.insertBefore(document.createTextNode(OL[N++] + '. '), f.firstChild); });
+      p.innerHTML.replace(/(\d+\. )\s*<ol>\s*<li>/g, '$1').replace(/<\/?(?:ol|ul|li|p)>/g, '\n').split('\n').forEach(function (x) { L.push(x); }); } else if (!/^H[1-6]$/.test(p.tagName)) p.innerHTML.split('\n').forEach(function (x) { L.push(x); }); p.remove(); });
+    return L.map(function (x) { return x.replace(/<br ?\/?>/g, '').replace(/\s+/g, ' ').trim(); }).filter(Boolean); }
+  function build(B) { B.forEach(function (b) { C.appendChild(el(b.c === 'h' ? 'h2' : 'p', { h: '', a: 'mhp-arg', s: 'mhp-sec', v: 'mhp-v', p: '' }[b.c], b.t.join(' '))); }); }
+  function reflow(L, pre, K) {
+    function key(x) { return x.replace(/<[^>]+>/g, "").replace(/[^A-Za-z]/g, "").toLowerCase().slice(0, 26); }
+    K = K || [];
+    var B = [], st = pre ? 'c' : '', cur = null, end = /[.?!:;)\]"'’”—-]$/, num = /^(?:[IVXL]+|\d{1,2}|\(\d{1,2}\.?\)|\[\d{1,2}\.?\])\.? /, vn = /^\d{1,3}(?: \S|—)/;
+    function put(c, t) { cur = { c: c, t: [t] }; B.push(cur); }
+    for (var i = 0; i < L.length; i++) {
+      var t = L[i], pv = L[i - 1] || '', nx = L[i + 1] || '', m;
+      if (/^CHAP\. ?[IVXL]+\.$/.test(t)) { put('h', t); st = 'a'; cur = null; continue; }
+      if (!st) st = 'c';
+      if (/\(a\. ?d\. ?[^)]*\)\.?$/i.test(t) && t.length < 120) { if (cur && cur.c !== 's' && cur.t.length && !end.test(pv)) { cur.t.push(t); continue; } put('s', t); st = 'v'; cur = null; continue; }
+      if (cur && /^\d{1,3}\. /.test(t) && /(?:^|[ (])(?:vv?|ver|chap|ch|[ivxlc]+)\.$/.test(pv)) { cur.t.push(t); continue; }
+      if (st === 'a') { if (cur) cur.t.push(t); else put('a', t); continue; }
+      if (st === 'v') {
+        if (!cur) { if (vn.test(t)) { put('v', t); continue; } st = 'c'; }
+        else { var fin = K.indexOf(key(t)) >= 0 || /[.?!:)"”’']$/.test(pv) && !vn.test(t) && (pv.length < 72 || t.length > 87); if (!fin) { cur.t.push(t); continue; } st = 'c'; cur = null; }
+      }
+      if (cur && !(num.test(t) && pv.length < 84 && /,$/.test(pv)) && !(end.test(pv) && (pv.length < 84 || num.test(t) || K.indexOf(key(t)) >= 0))) cur.t.push(t); else put('p', t);
+    }
+    return B;
+  }
+  if (PRE) { if (ZH) return; var L = lines(), k = 0; for (var i = 0; i < Math.min(L.length, 16); i++) { var z = L[i].replace(/&[a-z]+;/g, ''); if (/[a-z]/.test(z) && z.length > 70 && !/An Exposition, with/.test(z)) break; if (!/[a-z]/.test(z)) k = i + 1; } while (L.length && !/[a-z]/.test(L[L.length - 1].replace(/&[a-z]+;/g, ''))) L.pop(); build(reflow(L.slice(k), true)); return; }
+  var first, sec;
+  if (!ZH) {
+    build(reflow(lines(), false, {{ site.data.mhnt_par[mhpk] | jsonify | default: '[]' }} || []));
+    first = C.querySelector('.mhp-v'); sec = C.querySelector('.mhp-sec');
+  } else { first = C.querySelector('.mh-verse'); sec = C.querySelector('.mh-date-heading'); }
+  if (first) { var w = document.createTreeWalker(first, 4), t; while ((t = w.nextNode())) { var m = t.data.match(/^\s*(?:1(?!\d)\s*)?([“「『"]?)([A-Za-z\u4e00-\u9fff])/); if (m) { t.data = t.data.slice(m[0].length); t.parentNode.insertBefore(el('span', 'mhp-cap', m[1] + m[2]), t); first.classList.add('mhp-first'); if (!ZH) { var q = t.data.match(/^[a-z]*/)[0]; t.data = q.toUpperCase() + t.data.slice(q.length); } break; } if (t.data.trim() && !/^\s*1\s*$/.test(t.data)) break; if (/^\s*1\s*$/.test(t.data)) t.data = ''; } }
+  var s = sec ? T(sec).replace(/\s*\(a\. ?d\..*$/i, '') : '';
+  C.insertBefore(el('div', 'mhp-rh', '<i></i><span>' + (ZH ? '第' + '零 一 二 三 四 五 六 七 八 九 十 十一 十二 十三 十四 十五 十六 十七 十八 十九 二十 二十一 二十二 二十三 二十四 二十五 二十六 二十七 二十八'.split(' ')[N] + '章' : 'CHAP. ' + rom(N) + '.') + '</span><i></i>'), C.firstChild);
+  C.firstChild.firstChild.textContent = s; C.firstChild.lastChild.textContent = ZH ? '{{ page.book_name }}' : RH;
+})();
+</script>

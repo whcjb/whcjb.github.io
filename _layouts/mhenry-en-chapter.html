@@ -1,10 +1,12 @@
 ---
 layout: default
 ---
+{%- comment -%} 新约各卷照 Revell 六卷本排，见 _includes/mhenry-print.html；旧约各卷 mhnt 为空、不受影响 {%- endcomment -%}
+{%- assign mhk = page.book_id | remove: "-en" -%}{%- assign mhnt = site.data.mhnt[mhk] -%}
 
 <link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" rel="stylesheet" media="print" onload="this.media='all'">
 
-<!-- Page Header -->
+{% unless mhnt %}<!-- Page Header -->
 <header class="intro-header" style="background-image: url('{{ site.baseurl }}/img/{% if page.header-img %}{{ page.header-img }}{% else %}nt-bg-101.jpg{% endif %}')">
     <div class="container">
         <div class="row">
@@ -16,9 +18,9 @@ layout: default
             </div>
         </div>
     </div>
-</header>
+</header>{% endunless %}
 
-<div id="mhenry-outer" class="container">
+<div id="mhenry-outer" class="container{% if mhnt %} mhp{% endif %}">
     <div class="row">
         <div id="mhenry-en-col" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 post-container">
 
@@ -26,7 +28,8 @@ layout: default
                 <a href="{{ site.baseurl }}/mhenry/{{ page.book_id }}/">&larr; {{ page.book_name_en }} contents</a>
             </div>
 
-            <div class="mh-en-body">
+            <div class="mh-en-body{% if mhnt %} mhp-body{% endif %}">
+{% if mhnt and page.is_preface %}{% include mhenry-print-title.html %}{% endif %}
                 {{ content }}
             </div>
 
@@ -138,3 +141,4 @@ layout: default
     if (saved) document.documentElement.style.setProperty('--reading-font-size', saved + 'px');
 })();
 </script>
+{% if mhnt %}{% include mhenry-print.html %}{% endif %}

@@ -1,8 +1,10 @@
 ---
 layout: default
 ---
+{%- comment -%} 新约各卷照 CTS 初版排，见 _includes/calvin-cts.html；旧约各卷 cts 为空、不受影响 {%- endcomment -%}
+{%- assign ctsk = page.book_id | remove: "-en" -%}{%- assign cts = site.data.cts[ctsk] -%}
 
-<div class="container" style="padding-top: 70px;">
+<div class="container{% if cts %} cts{% unless page.book_id contains "-en" %} cts-zh{% endunless %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div id="cmpCol" class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
 
@@ -36,7 +38,9 @@ layout: default
 
       {% assign cc_self = "calvin" %}{% if page.book_id contains "-en" %}{% assign cc_self = "calvin-en" %}{% endif %}
       {% include compare-commentary-head.html self=cc_self content_class="calvin-en-content" self_label="加尔文" %}
-          {{ content }}
+          {% if cts %}<div class="calvin-en-content cts-body" data-book="{{ page.book_id }}">
+{{ content }}
+</div>{% else %}{{ content }}{% endif %}
       {% include compare-commentary-foot.html %}
 
       {% if page.date %}
@@ -886,3 +890,4 @@ function closeVerseNav() {
 </script>
 
 {% include scripture-popup.html container_selector=".calvin-en-content" %}
+{% if cts %}{% include calvin-cts.html %}{% endif %}
