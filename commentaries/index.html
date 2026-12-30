@@ -44,6 +44,16 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
     font-size: 30px; letter-spacing: .3em; color: var(--cx-primary);
     margin: 0 0 10px; font-weight: 600; text-indent: .3em;
   }
+  /* 毛笔字「歷代解經」（Yuji Boku，scripts/site/brush_title.py 出图）：以遮罩上色，跟随标题颜色；不支持遮罩时仍显示原文字 */
+  @supports ((-webkit-mask-size: contain) or (mask-size: contain)) {
+    .cx-wrap .cx-hero h1 { font-size: 0; letter-spacing: 0; text-indent: 0; }
+    .cx-hero h1::before {
+      content: ""; display: block; width: 158px; height: 32px; margin: 0 auto 1px; background: currentColor;
+      -webkit-mask: url("{{ site.baseurl }}/img/commentaries-brush.svg") center / contain no-repeat;
+      mask: url("{{ site.baseurl }}/img/commentaries-brush.svg") center / contain no-repeat;
+    }
+    @media (max-width: 767px) { .cx-hero h1::before { width: 123px; height: 25px; } }
+  }
   .cx-hero-en {
     font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
     font-size: 13px; color: var(--cx-ink-light); letter-spacing: .06em;

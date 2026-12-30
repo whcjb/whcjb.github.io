@@ -1110,3 +1110,27 @@ img::-moz-selection {
     letter-spacing: 0;
   }
 }
+
+/* 导航栏站名用毛笔字（img/title-brush.svg，scripts/site/brush_title.py 出图）。以遮罩上色，深浅底、悬停照旧跟随文字颜色；不支持遮罩的浏览器仍显示原文字 */
+@supports ((-webkit-mask-size: contain) or (mask-size: contain)) {
+  .navbar-custom .navbar-brand {
+    font-size: 0;
+  }
+  .navbar-custom .navbar-brand::before {
+    content: "";
+    display: block;
+    width: 190px;
+    height: 26px;
+    margin-top: -3px;
+    background: currentColor;
+    -webkit-mask: url(../img/title-brush.svg) center / contain no-repeat;
+    mask: url(../img/title-brush.svg) center / contain no-repeat;
+  }
+  @media (max-width: 767px) {
+    .navbar-custom .navbar-brand::before {
+      width: 164px;
+      height: 23px;
+      margin-top: 0;
+    }
+  }
+}
