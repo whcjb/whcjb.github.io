@@ -59,12 +59,13 @@
 {%- endcomment -%}
 {%- comment -%}
   经卷对照轴 = compare_sources.yml（目录扫描的公开书）+ compare_local.yml（登记表里只在本地读的书，gitignore，线上不存在）。
+  线上没有 compare_local，改用 compare_locked.yml（凭访问码阅读的书，指加密壳页，源带 locked）；按钮默认藏着，foot 里的脚本见浏览器存有访问码才显示。
   带 lec 的源按讲次分页（约翰斯通）：别家按 chmap 对章，自己的英文版对同一讲。
   本地源不带 url_tpl，带 chmap（章号 → 页面地址），章页命名随意（ch05-07、isa-01-10…）。
 {%- endcomment -%}
 {%- assign cc_key = cc_ch | append: '' -%}
 {%- assign cc_all = site.data.compare_sources.sources[cc_book] | default: empty -%}
-{%- assign cc_loc = site.data.compare_local.sources[cc_book] -%}
+{%- if site.data.compare_local -%}{%- assign cc_loc = site.data.compare_local.sources[cc_book] -%}{%- else -%}{%- assign cc_loc = site.data.compare_locked.sources[cc_book] -%}{%- endif -%}
 {%- if cc_loc -%}{%- assign cc_all = cc_all | concat: cc_loc -%}{%- endif -%}
 {%- assign cc_self_en = nil -%}
 {%- for s in cc_all -%}
@@ -147,7 +148,7 @@
                scripts/build_commentaries_index.py 的 AUTHORS 后重跑即可 -->
           {%- for s in cc_list %}
           <button type="button" class="cmp-opt" data-source="{{ s.key }}"
-                  data-url="{{ site.baseurl }}{% if s.chmap %}{{ s.chmap[cc_key] }}{% else %}{{ s.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"
+                  data-url="{{ site.baseurl }}{% if s.chmap %}{{ s.chmap[cc_key] }}{% else %}{{ s.url_tpl | replace: '__CH__', cc_ch }}{% endif %}"{% if s.locked %} data-locked hidden{% endif %}
                   {%- if cc_lang == 'en' and s.label_en %}
                   data-label="{{ s.label_en }}" data-tg="{{ s.label_en | split: ' ' | last }}"
                   data-msg="{{ s.label_en }} has no commentary on this chapter.">

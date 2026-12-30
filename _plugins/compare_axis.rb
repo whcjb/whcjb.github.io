@@ -30,7 +30,8 @@ module CompareAxis
   end
 
   def apply(site)
-    tables = %w(compare_local compare_sources).map { |n| site.data[n] }.select { |t| t.is_a?(Hash) }
+    # 线上没有 compare_local，用 compare_locked（加密壳页）
+    tables = [site.data["compare_local"] ? "compare_local" : "compare_locked", "compare_sources"].map { |n| site.data[n] }.select { |t| t.is_a?(Hash) }
     urls = site.pages.map(&:url).to_set
     reg = site.regenerator
     # 有旧构建记录却没有指纹 = 本插件头一次载入：正文页全部重出一次

@@ -13,7 +13,7 @@
       书卷 layout 不用接；layout 自己已接（页里已有 cmpHotspot）的不重复挂。见 scripts/build_commentaries_index.py build_compare_local。
     {%- endcomment -%}
     {%- assign cc_pg = nil -%}
-    {%- if site.data.compare_local and site.data.compare_local.pages -%}{%- assign cc_pg = site.data.compare_local.pages[page.url] -%}{%- endif -%}
+    {%- if site.data.compare_local and site.data.compare_local.pages -%}{%- assign cc_pg = site.data.compare_local.pages[page.url] -%}{%- elsif site.data.compare_locked.pages -%}{%- assign cc_pg = site.data.compare_locked.pages[page.url] -%}{%- endif -%}
     {%- unless cc_pg -%}{%- assign cc_pg = site.data.compare_sources.pages[page.url] -%}{%- endunless -%}
     {%- if cc_pg -%}{%- if content contains 'class="cmp-stage"' -%}{%- assign cc_pg = nil -%}{%- endif -%}{%- endif -%}
     {%- unless cc_pg -%}{%- if page.cmp_auto -%}{%- unless content contains 'class="cmp-stage"' -%}

@@ -50,6 +50,7 @@
 .cmp-opt{width:100%;text-align:left;background:none;border:none;color:#333;cursor:pointer;
   font-size:14.5px;padding:11px 13px;border-radius:9px;display:flex;align-items:center;gap:11px;
   font-family:inherit;transition:background .14s,color .14s}
+.cmp-opt[hidden]{display:none}
 .cmp-opt:hover{background:#eef0f6;color:#000080}
 .cmp-opt .cmp-ic{flex:0 0 auto;display:block}
 
@@ -127,6 +128,18 @@
   });
   var loadedUrl=null;
 
+  // 凭访问码阅读的书（data-locked）：输过访问码（murray_lock.py 壳页存的密钥）才列出；一项都没有就收起热区
+  function showLocked(){
+    var key=null; try{key=localStorage.getItem('murray-lock-key');}catch(_){}
+    drawer.querySelectorAll('.cmp-opt[data-locked]').forEach(function(b){b.hidden=!key;});
+    var any=!!drawer.querySelector('.cmp-opt:not([hidden])');
+    hotspot.style.display=any?'':'none';
+    return any;
+  }
+  showLocked();
+  window.addEventListener('pageshow',showLocked);   // 解锁后按「返回」回到本页
+  window.addEventListener('storage',showLocked);    // 在别的标签页解锁
+
   // 卡片定位到热区「下边线」：左边/宽度对齐热区，顶边贴热区底边，从这条线滑出
   function placeDrawer(){
     var c=col.getBoundingClientRect(), h=hotspot.getBoundingClientRect();
@@ -134,7 +147,7 @@
     drawer.style.top=(h.bottom-c.top)+'px';
     drawer.style.width=Math.max(h.width,220)+'px';
   }
-  function openDrawer(){placeDrawer();drawer.classList.add('open');hotspot.setAttribute('aria-expanded','true');}
+  function openDrawer(){if(!showLocked())return;placeDrawer();drawer.classList.add('open');hotspot.setAttribute('aria-expanded','true');}
   function closeDrawer(){drawer.classList.remove('open');hotspot.setAttribute('aria-expanded','false');}
 
   hotspot.addEventListener('click',function(e){e.stopPropagation();
