@@ -5,6 +5,14 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 ---
 
 <style>
+/* ── 大标题毛笔字（scripts/site/brush_title.py 出图；原文字仍在，只是不显色）── */
+.intro-header .site-heading h1 {
+    max-width: 720px; margin: 0 auto 14px; height: 0; padding-top: min(13.71%, 99px);
+    overflow: hidden; white-space: nowrap; color: transparent; text-shadow: none;
+    background: url("{{ site.baseurl }}/img/title-brush.svg") center / 100% 100% no-repeat;
+    filter: drop-shadow(0 1px 2px rgba(50,15,0,.75)) drop-shadow(0 1px 8px rgba(50,15,0,.6));
+}
+
 /* ── Search bar ───────────────────────────────────── */
 .home-search {
     margin: -8px 0 32px;
