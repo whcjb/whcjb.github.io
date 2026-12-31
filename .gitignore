@@ -678,3 +678,10 @@ lloydjones_raw/
 !/lloydjones-lock/
 !/lloydjones-lock/**
 _layouts/lloydjones-chapter.html
+
+# 克雷吉《申命记》（NICOT, Eerdmans 1976）：版权期内，明文只在本地；2026-12-31 英文版加密上站，壳页 craigie-lock/deuteronomy/
+craigie_raw/
+/craigie/
+_layouts/craigie-chapter.html
+!/craigie-lock/
+!/craigie-lock/**
