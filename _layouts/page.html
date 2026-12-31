@@ -98,6 +98,18 @@ layout: default
                 </section>
                 {% endif %}
 
+                <!-- 立轴字画：诗篇 92:12-13（scripts/site/verse_scroll.py 出图） -->
+                <style>
+                .verse-scroll { margin: 30px 0 10px; text-align: center; }
+                .verse-scroll img { width: 272px; max-width: 100%; height: auto; filter: drop-shadow(0 5px 8px rgba(60,35,10,.28)); }
+                /* 侧栏：左边与「关于我们」对齐，不动原版面 */
+                @media (min-width: 992px) { .verse-scroll { margin: 14px 0; text-align: left; } .verse-scroll img { width: 230px; max-width: calc(100% + 14px); } }
+                </style>
+                <section class="verse-scroll">
+                    <img src="{{ site.baseurl }}/img/verse-scroll.svg" width="480" height="1290" loading="lazy"
+                         alt="義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們栽於耶和華的殿中，發旺在我們神的院裡。——詩篇 92:12-13">
+                </section>
+
                 <!-- Short About -->
                 <section class="visible-md visible-lg">
                     <hr><h5><a href="{{'/about/' | prepend: site.baseurl }}">关于我们</a></h5>

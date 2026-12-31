@@ -3,7 +3,9 @@
 2026-12-28 = 以西结书 13 章（用户定），此后按圣经次序每天一章，启示录后接创世记（1189 天一轮），按读者本机日期算。
 下面的表一行一卷：目录名|卷名|各章取第几节。读不到就整块不显示。
 选节标准（用户 2026-12-30：要列重点经文）：取该章的核心教义、福音或应许；新约引用过、信徒常背的优先；能单独读；不取假祭司、外邦官长之类的话。
-版式：一本合上的圣经——书口按 66 卷章数排开（创世记在右），丝带书签从今天那一章的位置垂下，经文在丝带旁竖排、一句一行。
+版式：一本合上的圣经——书口按 66 卷章数排开（创世记在右），丝带书签从今天那一章的位置垂下，经文在丝带旁竖排。
+经文用毛笔楷书（用户 2026-12-31；字体见 verse_brush.py 的 FACE）：繁体、字字相连、写满一行接下一行、不加标点，整块横向；一字一图 assets/brush/<码位>.svg，简繁表 map.json，
+都由 scripts/site/verse_brush.py 生成，改了下面的节号表要重跑。字图取不到时退回宋体、一句一行。
 「本章注释」是一架书，每家一本，书脊用各家主题色（_c），点书脊进该章；列出全站已有该章注释的各家，取 assets/chapter-commentaries.json（build_home_data.py 生成，新书上站后重跑）。
 {%- endcomment -%}
 <section class="hv" id="hv" aria-label="每日经文" hidden>
@@ -117,7 +119,7 @@ revelation|启示录|8 10 20 11 12 10 17 4 20 7 15 11 10 13 4 15 14 4 6 12 4 20
     return (n > 19 ? D[n / 10 | 0] : '') + (n > 9 ? '十' : '') + (n % 10 ? D[n % 10] : '');
   }
 
-  var text = '';
+  var text = '', han = null;               // han：毛笔字用的繁体字串；取不到字图时为 null
   function lay() {                        // 丝带落在今天那一章；经文排在较宽的一侧
     if (!text) return;
     var W = h.querySelector('.hv-leaves').clientWidth, off = h.querySelector('.hv-leaves').offsetLeft, small = W < 560;
@@ -138,11 +140,31 @@ revelation|启示录|8 10 20 11 12 10 17 4 20 7 15 11 10 13 4 15 14 4 6 12 4 20
       H = Math.max(12, Math.ceil(text.length / Math.max(1, max - 1)) + 1); cols = Math.min(max, Math.ceil(text.length / (H - 1)) + 1);
     }
     q.textContent = '';
-    parts.forEach(function (p) { var i = document.createElement('span'); i.textContent = p; q.appendChild(i); });
-    q.style.cssText = 'font-size:' + fs + 'px;letter-spacing:.08em;line-height:' + col + 'px;width:' + cols * col + 'px;height:' + Math.ceil(H * step + 2) + 'px;'
+    if (han) {
+      // 毛笔字（用户 2026-12-31）：上下铺满框高，左右在丝带旁的空处居中；字紧接着写，每行写到底，末行剩几个字都行
+      var L = han.length, R = 0, C, f = 0, top = small ? 34 : 42;
+      for (var box = 222; !R && box < 900; box += 26) for (n = Math.ceil(box / 1.06 / top); n <= 30; n++) {
+        f = Math.floor(box / n / 1.06); C = Math.ceil(L / n);
+        if (f < 20) break;
+        if (C * f * 1.14 <= room) { R = n; step = box / n; col = Math.floor(Math.min(f * 1.24, room / C)); break; }
+      }
+      q.setAttribute('aria-label', text); q.setAttribute('role', 'img');
+      han.split('').forEach(function (c, i) {
+        var g = new Image(); g.alt = ''; g.src = src(c);
+        g.style.cssText = 'position:absolute;margin:0;max-width:none;width:' + f + 'px;height:' + f + 'px;top:' + i % R * step + 'px;right:' + ((i / R | 0) * col + (col - f) / 2) + 'px';
+        q.appendChild(g);
+      });
+      cols = C; H = R;
+    } else parts.forEach(function (p) { var i = document.createElement('span'); i.textContent = p; q.appendChild(i); });
+    q.style.cssText = 'position:relative;font-size:' + fs + 'px;letter-spacing:.08em;line-height:' + col + 'px;width:' + cols * col + 'px;height:' + Math.ceil(H * step + 2) + 'px;'
       + (right ? 'margin-left:' + (rib + rw / 2 + gap) + 'px' : 'margin-left:' + (rib - rw / 2 - gap - cols * col) + 'px');
+    if (han) {
+      q.style.marginTop = '-10px';          // 上下各留 20px
+      q.style.marginLeft = (right ? rib + rw / 2 + (W + off - rib - rw / 2 - cols * col) / 2 : off + (rib - rw / 2 - off - cols * col) / 2) + 'px';
+    }
     h.querySelector('.hv-rib').style.left = rib - rw / 2 + 'px';
   }
+  function src(c) { return base + '/assets/brush/' + c.charCodeAt(0).toString(16) + '.svg'; }
   var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(lay, 120); });
 
   var x = new XMLHttpRequest();
@@ -156,7 +178,23 @@ revelation|启示录|8 10 20 11 12 10 17 4 20 7 15 11 10 13 4 15 14 4 6 12 4 20
     var e = h.querySelector('.hv-leaves'); e.textContent = '';
     B.forEach(function (o) { var i = document.createElement('i'); i.style.flexGrow = o.v.length; if (o === k) i.className = 'on'; e.appendChild(i); });
     text = t.replace(/“/g, '「').replace(/”/g, '」').replace(/‘/g, '『').replace(/’/g, '』');
-    h.hidden = false; lay();
+    var m = new XMLHttpRequest(), show = function () { if (h.hidden) { h.hidden = false; lay(); } };
+    m.open('GET', base + '/assets/brush/map.json'); m.timeout = 6000;
+    m.onerror = m.ontimeout = show;
+    m.onload = function () {
+      var j, z = t.replace(/[^\u3400-\u9fff]/g, '').split(''), left = z.length, dead = false;
+      try { j = JSON.parse(m.responseText); } catch (e) { return show(); }
+      var x = j.x[k.s + ' ' + ch + ':' + vs] || {};
+      z = z.map(function (c, i) { if (x[i]) return x[i]; for (var a = 0; a < j.t.length; a += 2) if (j.t[a] === c) return j.t[a + 1]; return c; });
+      var fail = function () { if (!dead) { dead = true; show(); } };
+      setTimeout(function () { if (left) fail(); }, 8000);
+      z.forEach(function (c) {              // 字图到齐了再显示，免得字一个个往外蹦
+        var g = new Image(); g.onerror = fail;
+        g.onload = function () { if (!--left && !dead) { han = z.join(''); show(); } };
+        g.src = src(c);
+      });
+    };
+    m.send();
   };
   x.send();
 
