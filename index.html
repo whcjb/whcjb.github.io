@@ -43,9 +43,6 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
     gap: 14px;
     margin-bottom: 36px;
 }
-@media (max-width: 480px) {
-    .home-resources { grid-template-columns: 1fr; }
-}
 .res-card {
     display: block; text-decoration: none !important;
     border-radius: 10px; padding: 20px 18px 18px;
@@ -75,6 +72,18 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
     position: absolute; right: 14px; bottom: 14px;
     font-size: 18px; opacity: .5;
 }
+
+/* 手机：一行两张，压低高度；图标挪到右上角，副题只留一行 */
+@media (max-width: 767px) {
+    .home-resources { gap: 10px; }
+    .res-card { min-width: 0; padding: 11px 12px 10px; border-radius: 8px; }
+    .res-card::after { display: none; }
+    .res-card-icon { position: absolute; top: 10px; right: 10px; margin: 0; font-size: 14px; line-height: 20px; opacity: .6; }
+    .res-card-name { font-size: 14px; line-height: 20px; margin-bottom: 2px; white-space: nowrap; }
+    .res-card-sub { font-size: 11px; line-height: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+
+@media (max-width: 374px) { .res-card-icon { display: none; } .res-card-name { font-size: 13px; } }
 
 /* 立轴字画：电脑在侧栏（_layouts/page.html）；手机、平板没有侧栏，放在每日经文右边 */
 .home-side { display: none; }
