@@ -685,3 +685,9 @@ craigie_raw/
 _layouts/craigie-chapter.html
 !/craigie-lock/
 !/craigie-lock/**
+
+# 伍德斯特拉《约书亚记》（NICOT, Eerdmans 1981）：版权期内，明文只在本地；2026-12-31 英文版加密上站，壳页 woudstra-lock/joshua/
+woudstra_raw/
+/woudstra/
+!/woudstra-lock/
+!/woudstra-lock/**
