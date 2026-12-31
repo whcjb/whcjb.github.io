@@ -187,7 +187,7 @@ _layouts/duguid-chapter.html
 _layouts/duguid-er-chapter.html
 _layouts/duguid-nu-chapter.html
 
-# 柯里德《创世记》两卷（EP Study Commentary, Evangelical Press 2003/2015）：版权期内，明文只在本地；2026-12-31 中译全书完成后用户定加密上站（中英一起），壳页 currid-lock/genesis/；《出埃及记》仍只在本地
+# 柯里德《创世记》两卷（EP Study Commentary, Evangelical Press 2003/2015）：版权期内，明文只在本地；2026-12-31 中译全书完成后用户定加密上站（中英一起），壳页 currid-lock/genesis/；《出埃及记》两卷（2000/2001）2027-01-01 同样加密上站，壳页 currid-lock/exodus/
 currid_raw/
 currid/
 _layouts/currid-chapter.html
@@ -692,8 +692,10 @@ woudstra_raw/
 !/woudstra-lock/
 !/woudstra-lock/**
 
-# 柯里德《创世记》：2026-12-31 加密上站，壳页 currid-lock/genesis/（只放创世记，出埃及记不上站）
+# 柯里德《创世记》：2026-12-31 加密上站，壳页 currid-lock/genesis/；《出埃及记》2027-01-01 加密上站，壳页 currid-lock/exodus/
 !/currid-lock/
 /currid-lock/*
 !/currid-lock/genesis/
 !/currid-lock/genesis/**
+!/currid-lock/exodus/
+!/currid-lock/exodus/**
