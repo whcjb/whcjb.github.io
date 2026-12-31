@@ -76,6 +76,22 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
     font-size: 18px; opacity: .5;
 }
 
+/* 立轴字画：电脑在侧栏（_layouts/page.html）；手机、平板没有侧栏，放在每日经文右边 */
+.home-side { display: none; }
+@media (max-width: 991px) {
+    .verse-scroll { display: none; }
+    .home-duo { display: grid; grid-template-columns: minmax(0, 1fr) 29%; gap: 12px; }
+    .home-side { display: block; }
+    .home-side img { display: block; width: 100%; max-width: 200px; height: auto; margin: 2px auto 0; filter: drop-shadow(0 4px 6px rgba(60,35,10,.28)); }
+    .home-duo .hv-k { flex-wrap: wrap; gap: 0 12px; }
+    .sidebar-container { display: none; }          /* 「关于我们」「FRIENDS」移到字画下面 */
+    .home-about { margin-top: 18px; font-size: 12px; line-height: 1.6; color: #999; }
+    .home-about h5 { margin: 0 0 6px; padding-top: 12px; border-top: 1px solid #eee; font-size: 12.5px; color: #808080; }
+    .home-about p { margin: 0 0 8px; }
+    .home-about a { color: inherit; text-decoration: none; }
+    .home-about .mail { font-size: min(11px, 2.55vw); letter-spacing: -.02em; white-space: nowrap; }
+}
+
 /* ── Section heading ──────────────────────────────── */
 .home-section-title {
     font-size: 13px; font-weight: bold; letter-spacing: .12em;
@@ -214,7 +230,17 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 
 {% unless paginator.page > 1 %}
 {% include home-finder.html %}
+<div class="home-duo">
 {% include home-verse.html %}
+<div class="home-side"><img src="{{ site.baseurl }}/img/verse-scroll.svg" width="480" height="1290" loading="lazy" alt="義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們栽於耶和華的殿中，發旺在我們神的院裡。——詩篇 92:12-13">
+<div class="home-about">
+    <h5><a href="{{ site.baseurl }}/about/">关于我们</a></h5>
+    <p>{{ site.sidebar-about-description }}</p>
+    <p class="mail">✉️<br>{{ site.email | remove: '<' | remove: '>' }}</p>
+    <h5>FRIENDS</h5>
+    {% for friend in site.friends %}<p><a href="{{ friend.href }}">{{ friend.title }}</a></p>{% endfor %}
+</div></div>
+</div>
 {% endunless %}
 
 <!-- Resource Cards -->
