@@ -13,8 +13,8 @@ psalms:
 # 亨德里克森马太福音注释：版权期内（Baker 1973），2026-12-17 用户定加访问码上站（共用一个码）；入口指中文首页
 matthew:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/matthew/zh/", title_cn: "马太福音注释", title_en: "Exposition of the Gospel According to Matthew (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
-  # 钟马田《登山宝训》：版权期内（IVP / Eerdmans 1959–60），2026-12-30 用户定英文版加密上站（共用一个码）
-  - {name: "钟马田", en: "D. Martyn Lloyd-Jones", path: "/lloydjones-lock/sermon-mount/", title_cn: "登山宝训（英文）", title_en: "Studies in the Sermon on the Mount", c0: "#3d3a36", c1: "#625c54"}
+  # 钟马田《登山宝训》：版权期内（IVP / Eerdmans 1959–60），2026-12-30 用户定英文版加密上站（共用一个码）；12-31 中译全书完成并入，入口改指中文首页
+  - {name: "钟马田", en: "D. Martyn Lloyd-Jones", path: "/lloydjones-lock/sermon-mount/zh/", title_cn: "登山宝训", title_en: "Studies in the Sermon on the Mount", c0: "#3d3a36", c1: "#625c54"}
 # 杨但以理书注释：版权期内（Eerdmans 1949），2026-12-19 用户定照以赛亚书加访问码上站（共用一个码）；12-22 中译完成后入口改指中文首页
 daniel:
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/daniel/zh/", title_cn: "但以理书注释", title_en: "The Prophecy of Daniel", c0: "#4a3d28", c1: "#6b5a3e"}

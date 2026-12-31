@@ -1,5 +1,5 @@
 # 由 scripts/site/build_home_data.py 生成，勿手改。
-- {who: "钟马田", title: "登山宝训", book: "马太福音", path: "/lloydjones-lock/sermon-mount/", state: "英文", date: "2026-12-30 14:26", locked: true}
+- {who: "钟马田", title: "登山宝训", book: "马太福音", path: "/lloydjones-lock/sermon-mount/zh/", state: "中译全本", date: "2026-12-30 18:48", locked: true}
 - {who: "赖肯", title: "出埃及记", book: "出埃及记", path: "/ryken-lock/exodus/", state: "英文", date: "2026-12-30 14:05", locked: true}
 - {who: "亨德里克森", title: "得胜有余：启示录解释", book: "启示录", path: "/hendriksen-lock/more-than-conquerors/", state: "英文", date: "2026-12-30 13:49", locked: true}
 - {who: "基斯特马克", title: "启示录注释", book: "启示录", path: "/kistemaker-lock/revelation/", state: "英文", date: "2026-12-30 12:27", locked: true}
