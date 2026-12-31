@@ -45,6 +45,7 @@
   .ny-fly { width: 66px; }
 }
 @media (prefers-reduced-motion: reduce) { .ny-bob { animation: none; } }
+@media (max-width: 991px) { .ny-bob { animation: none; } }   /* 手机、平板：2027 与气球串不晃（用户 2026-12-31：一直抖动）；开幕、彩带、升空气球照旧，放完即停 */
 @media print { .ny-stage, .ny-fly, #ny-paper { display: none !important; } }
 </style>
 <script>

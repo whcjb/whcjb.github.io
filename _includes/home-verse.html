@@ -165,7 +165,12 @@ revelation|启示录|8 10 20 11 12 10 17 4 20 7 15 11 10 13 4 15 14 4 6 12 4 20
     h.querySelector('.hv-rib').style.left = rib - rw / 2 + 'px';
   }
   function src(c) { return base + '/assets/brush/' + c.charCodeAt(0).toString(16) + '.svg'; }
-  var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(lay, 120); });
+  // 只在宽度变了才重排：手机上下滑动时地址栏收放也会触发 resize（只变高度），每次重建字图会闪跳
+  var tm, ww = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === ww) return;
+    ww = window.innerWidth; clearTimeout(tm); tm = setTimeout(lay, 120);
+  });
 
   var x = new XMLHttpRequest();
   x.open('GET', base + '/assets/cuv/v1/' + (b + 1) + '.json');

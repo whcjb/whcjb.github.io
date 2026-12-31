@@ -90,8 +90,8 @@ description: "義人要發旺如棕樹，生長如黎巴嫩的香柏樹。他們
 @media (max-width: 991px) {
     .verse-scroll { display: none; }
     .home-duo { display: grid; grid-template-columns: minmax(0, 1fr) 29%; gap: 12px; }
-    .home-side { display: block; }
-    .home-side img { display: block; width: 100%; max-width: 200px; height: auto; margin: 2px auto 0; filter: drop-shadow(0 4px 6px rgba(60,35,10,.28)); }
+    .home-side { display: block; grid-column: 2; }   /* 固定在右栏：每日经文载入前是隐藏的，不写会先占左栏再跳过来 */
+    .home-side img { display: block; width: 100%; max-width: 200px; height: auto; margin: 2px auto 0; filter: drop-shadow(0 4px 6px rgba(60,35,10,.28)); transform: translateZ(0); }   /* 单独成层：别处重绘时不跟着重画 */
     .home-duo .hv-k { flex-wrap: wrap; gap: 0 12px; }
     .sidebar-container { display: none; }          /* 「关于我们」「FRIENDS」移到字画下面 */
     .home-about { margin-top: 18px; font-size: 12px; line-height: 1.6; color: #999; }
