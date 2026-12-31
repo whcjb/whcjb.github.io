@@ -9,7 +9,7 @@ description: "约翰·加尔文(John Calvin)圣经注释中文全文在线阅读
     <div class="container">
         <div class="row">
             <div class="col-lg-10 col-lg-offset-1 text-center">
-                <h1 class="calvin-hero-title">加&nbsp;&nbsp;尔&nbsp;&nbsp;文&nbsp;&nbsp;圣&nbsp;&nbsp;经&nbsp;&nbsp;注&nbsp;&nbsp;释</h1>
+                <h1 class="calvin-hero-title">加尔文圣经注释</h1>
                 <div class="calvin-hero-rule"></div>
                 <p class="calvin-hero-subtitle">Commentaries of John Calvin&nbsp;&nbsp;·&nbsp;&nbsp;1509–1564</p>
             </div>
@@ -214,14 +214,21 @@ body { background-color: var(--calvin-bg); }
     margin-bottom: 0;
     border-bottom: 4px double var(--calvin-gold);
 }
+/* 标题毛笔字「加爾文聖經注釋」（衡山毛筆，scripts/site/brush_title.py 出图）：以遮罩上色；不支持遮罩时仍显示原文字 */
 .calvin-hero-title {
-    font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', 'STSong', '宋体', serif;
-    font-weight: 500;
+    font-family: 'Kaiti SC', 'STKaiti', 'KaiTi', serif;
+    font-weight: 400;
     font-size: 44px;
-    letter-spacing: 0.15em;
     margin: 0;
     color: #f5efd9;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+@supports ((-webkit-mask-size: contain) or (mask-size: contain)) {
+    .calvin-hero-title {
+        width: 100%; max-width: 700px; height: 0; padding-top: min(100px, 14.29%); margin: 0 auto;
+        overflow: hidden; white-space: nowrap; background: #f5efd9;
+        -webkit-mask: url("{{ site.baseurl }}/img/calvin-brush.svg") center / contain no-repeat;
+        mask: url("{{ site.baseurl }}/img/calvin-brush.svg") center / contain no-repeat;
+    }
 }
 .calvin-hero-rule {
     width: 60px;
@@ -434,7 +441,7 @@ body { background-color: var(--calvin-bg); }
 /* ── 响应式 ───────────────────────────────────────── */
 @media (max-width: 768px) {
     .calvin-hero { padding: 70px 0 55px; }
-    .calvin-hero-title { font-size: 30px; letter-spacing: 0.1em; }
+    .calvin-hero-title { font-size: 30px; }
     .calvin-hero-subtitle { font-size: 13px; }
     .calvin-main { padding-top: 35px; }
     .calvin-section-title { font-size: 21px; flex-wrap: wrap; gap: 8px; }

@@ -1,8 +1,10 @@
 ---
 layout: default
 ---
+{%- comment -%} 各卷照 CTS 初版排，见 _includes/calvin-cts.html；数据里没有的书仍用原样 {%- endcomment -%}
+{%- assign ctsk = page.book_id | remove: "-en" -%}{%- assign cts = site.data.cts[ctsk] -%}
 
-<div class="container" style="padding-top: 70px;">
+<div class="container{% if cts %} cts{% unless page.book_id contains "-en" %} cts-zh{% endunless %}{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-10 col-lg-offset-1 col-md-12">
 
@@ -13,9 +15,11 @@ layout: default
         {% if en_idx %}<a href="{{ site.baseurl }}/calvin/{{ en_id }}/" class="lang-switch">English &rarr;</a>{% endif %}
       </div>
 
+      {% if cts %}{% include calvin-cts-book.html zh=true %}<div class="cts-page"><div class="cts-sheet cts-more">{% else %}
       <h2 style="border-bottom: 2px solid #0085a1; padding-bottom:8px; margin-bottom:24px;">
         {{ page.book_name }}
       </h2>
+      {% endif %}
 
       {% assign nt_intro_ids = "1corinthians,1john,1peter,1thessalonians,1timothy,2corinthians,2peter,2thessalonians,2timothy,acts,colossians,ephesians,galatians,hebrews,james,john,jude,philemon,philippians,romans,titus" | split: "," %}
       {%- comment -%}
@@ -60,17 +64,18 @@ layout: default
       {% endif %}
       {% endunless %}
 
-      {% if page.has_preface %}
-      <div style="margin-bottom: 16px;">
-        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/preface/" class="preface-link">序言 &rarr;</a>
-      </div>
-      {% endif %}
-
       {% comment %} 摩西五经合参(harmony-law-1..4)：经文索引入口, 与对观福音合参一致。 {% endcomment %}
       {% if page.book_id contains "harmony-law" %}
       <a href="{{ site.baseurl }}/calvin/harmony-law-index/" class="harmony-index-link">
         📖 经文索引 <span>按出埃及记/利未记/民数记/申命记逐节检索</span>
       </a>
+      {% endif %}
+
+      {% if cts %}</div></div>{% else %}
+      {% if page.has_preface %}
+      <div style="margin-bottom: 16px;">
+        <a href="{{ site.baseurl }}/calvin/{{ page.book_id }}/preface/" class="preface-link">序言 &rarr;</a>
+      </div>
       {% endif %}
 
       {% comment %} 该书是否使用「带标题的章节」(如律法合参)：任一章节页带 chapter 字段即是。
@@ -105,6 +110,7 @@ layout: default
       {% endfor %}
       {% if pills_open %}</div>{% endif %}
 
+      {% endif %}
     </div>
   </div>
 </div>
@@ -194,3 +200,4 @@ layout: default
 </style>
 
 {% include calvin_intros/_styles.html %}
+{% if cts %}{% include calvin-cts.html %}{% endif %}
