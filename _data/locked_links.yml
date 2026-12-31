@@ -26,6 +26,8 @@ genesis:
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/genesis3/zh/", title_cn: "创世记第三章", title_en: "Genesis 3: A Devotional & Expository Study", c0: "#4a3d28", c1: "#6b5a3e"}
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/beginning/zh/", title_cn: "太初：创世记一至三章与圣经的权威", title_en: "In the Beginning: Genesis Chapters 1 to 3 and the Authority of Scripture", c0: "#4a3d28", c1: "#6b5a3e"}
   - {name: "杨", en: "Edward J. Young", author: young, path: "/young-lock/studies/zh/", title_cn: "创世记第一章研究", title_en: "Studies in Genesis One", c0: "#4a3d28", c1: "#6b5a3e"}
+  # 柯里德《创世记》两卷：版权期内（Evangelical Press 2003），2026-12-31 中译全书完成后用户定加密上站（共用一个码），入口指中文首页
+  - {name: "柯里德", en: "John D. Currid", path: "/currid-lock/genesis/zh/", title_cn: "创世记注释（两卷）", title_en: "A Study Commentary on Genesis (EP Study Commentary)", c0: "#3b4a3a", c1: "#5a6e57"}
 # 亨德里克森约翰福音注释两卷：版权期内（Baker 1953/1954），2026-12-22 用户定照马太福音加访问码上站（共用一个码）；线上约翰福音走选择页；12-25 起陆续中译，入口指中文首页（未译篇灰显）
 john:
   - {name: "亨德里克森", en: "William Hendriksen", path: "/hendriksen-lock/john/zh/", title_cn: "约翰福音注释（两卷）", title_en: "Exposition of the Gospel According to John (NTC)", c0: "#4a3b28", c1: "#6e5a3f"}
