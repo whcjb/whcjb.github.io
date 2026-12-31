@@ -41,22 +41,22 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
   /* ── 页首 ────────────────────────────────────────── */
   .cx-hero { text-align: center; padding: 46px 0 6px; }
   .cx-hero h1 {
-    font-size: 30px; letter-spacing: .3em; color: var(--cx-primary);
+    font-size: 45px; letter-spacing: .3em; color: var(--cx-primary);
     margin: 0 0 10px; font-weight: 600; text-indent: .3em;
   }
   /* 毛笔字「歷代解經」（Yuji Boku，scripts/site/brush_title.py 出图）：以遮罩上色，跟随标题颜色；不支持遮罩时仍显示原文字 */
   @supports ((-webkit-mask-size: contain) or (mask-size: contain)) {
     .cx-wrap .cx-hero h1 { font-size: 0; letter-spacing: 0; text-indent: 0; }
     .cx-hero h1::before {
-      content: ""; display: block; width: 158px; height: 32px; margin: 0 auto 1px; background: currentColor;
+      content: ""; display: block; width: 237px; height: 48px; margin: 0 auto 1px; background: currentColor;
       -webkit-mask: url("{{ site.baseurl }}/img/commentaries-brush.svg") center / contain no-repeat;
       mask: url("{{ site.baseurl }}/img/commentaries-brush.svg") center / contain no-repeat;
     }
-    @media (max-width: 767px) { .cx-hero h1::before { width: 123px; height: 25px; } }
+    @media (max-width: 767px) { .cx-hero h1::before { width: 185px; height: 38px; } }
   }
   .cx-hero-en {
     font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
-    font-size: 13px; color: var(--cx-ink-light); letter-spacing: .06em;
+    font-size: 17px; color: var(--cx-ink-light); letter-spacing: .06em;
   }
   .cx-hero-rule {
     display: flex; align-items: center; justify-content: center;
@@ -68,10 +68,6 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
   .cx-hero-rule i {
     width: 4px; height: 4px; background: var(--cx-gold);
     transform: rotate(45deg); display: block;
-  }
-  .cx-intro {
-    max-width: 640px; margin: 26px auto 0; text-align: center;
-    font-size: 13.5px; line-height: 1.9; color: var(--cx-ink-light);
   }
 
   /* ── 本页收录 ─────────────────────────────────────── */
@@ -150,7 +146,9 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
     transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
     font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif;
   }
-  .cx-book-name { font-size: 15px; line-height: 1.3; letter-spacing: .02em; }
+  /* 书卷名：毛笔楷书（Yuji Boku 子集，简体码位直接出繁体字形；scripts/site/book_name_font.py，书名用字变了要重跑） */
+  @font-face { font-family: 'Book Names Brush'; src: url("{{ site.baseurl }}/fonts/book-names-brush.woff") format("woff"); font-display: swap; }
+  .cx-book-name { font-family: 'Book Names Brush', 'Kaiti SC', 'STKaiti', 'KaiTi', serif; font-size: 15px; line-height: 1.3; letter-spacing: .02em; }
   .cx-book-name-en {
     font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
     font-size: 11px; line-height: 1.25; margin-top: 3px; opacity: .7; letter-spacing: .02em;
@@ -213,7 +211,7 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
 
   @media (max-width: 768px) {
     .cx-hero { padding: 34px 0 4px; }
-    .cx-hero h1 { font-size: 23px; letter-spacing: .22em; text-indent: .22em; }
+    .cx-hero h1 { font-size: 35px; letter-spacing: .22em; text-indent: .22em; }
     .cx-hero-rule::before, .cx-hero-rule::after { width: 44px; }
     .cx-book-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
     .cx-book-btn { min-height: 74px; padding: 10px 11px; }
@@ -230,11 +228,6 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
         <h1>历代解经</h1>
         <div class="cx-hero-en">Commentaries Through the Ages</div>
         <div class="cx-hero-rule"><i></i></div>
-        <p class="cx-intro">
-          加尔文与马太亨利之外的历代改革宗注释，按书卷汇整。
-          那两位各有专属版面（<a href="{{ site.baseurl }}/calvin/">加尔文圣经注释</a>、<a href="{{ site.baseurl }}/mhenry/">马太亨利圣经注释</a>），
-          此处不再重列。虚线书卷表示尚无别家注释。
-        </p>
       </div>
 
       {%- assign author_map = site.data.commentaries.authors -%}
