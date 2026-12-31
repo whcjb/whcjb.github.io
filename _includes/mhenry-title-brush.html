@@ -1,0 +1,10 @@
+{% comment %} 马太亨利各页标题的经卷名：草书（衡山草書子集，scripts/site/mhenry_title_font.py 出字体；简体码位直接出繁体字形，字号不变）。
+用于 mhenry-book / mhenry-chapter / mhenry-preface：<h1><span class="mh-title-brush">书名</span> …</h1> {% endcomment %}
+<link rel="preload" href="{{ site.baseurl }}/fonts/mhenry-title-sousho.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face { font-family: 'MH Title Sousho'; src: url("{{ site.baseurl }}/fonts/mhenry-title-sousho.woff") format("woff"); font-display: swap; }
+.intro-header .site-heading h1 .mh-title-brush {
+    font-family: 'MH Title Sousho', 'Kaiti SC', 'STKaiti', 'KaiTi', serif; font-weight: 400; line-height: 1; white-space: nowrap;
+    -webkit-text-stroke: .012em currentColor; text-shadow: 0 1px 2px rgba(50,15,0,.75), 0 1px 8px rgba(50,15,0,.6);
+}
+</style>

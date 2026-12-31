@@ -34,40 +34,6 @@ description: "约翰·加尔文(John Calvin)圣经注释中文全文在线阅读
             {% comment %} 合并中文数据，用于英文版按钮反查中文小副标 {% endcomment %}
             {% assign all_cn_books = site.data.calvin_books.old_testament | concat: site.data.calvin_books.new_testament %}
 
-            {% comment %} 进度统计（中文版）{% endcomment %}
-            {% assign ot_total = 0 %}
-            {% for b in site.data.calvin_books.old_testament %}{% unless b.is_index %}{% assign ot_total = ot_total | plus: 1 %}{% endunless %}{% endfor %}
-            {% assign nt_total = 0 %}
-            {% for b in site.data.calvin_books.new_testament %}{% unless b.is_index %}{% assign nt_total = nt_total | plus: 1 %}{% endunless %}{% endfor %}
-            {% assign ot_done = 0 %}
-            {% for b in site.data.calvin_books.old_testament %}{% if books_with_content contains b.id %}{% assign ot_done = ot_done | plus: 1 %}{% endif %}{% endfor %}
-            {% assign nt_done = 0 %}
-            {% for b in site.data.calvin_books.new_testament %}{% unless b.is_index %}{% if books_with_content contains b.id %}{% assign nt_done = nt_done | plus: 1 %}{% endif %}{% endunless %}{% endfor %}
-            {% assign total_done = ot_done | plus: nt_done %}
-
-            <!-- 简介 -->
-            <p class="calvin-intro">
-                约翰·加尔文是改革宗神学最重要的奠基者之一。其圣经注释以严谨的文法分析与忠于原文的释经方法著称，至今仍是改革宗教会宝贵的属灵遗产。本站翻译及整理工作仍在进行中。
-            </p>
-
-            <!-- 进度行 -->
-            <div class="calvin-progress">
-                <div class="calvin-progress-stat">
-                    <span class="calvin-progress-num">{{ total_done }}</span>
-                    <span class="calvin-progress-label">已译卷数</span>
-                </div>
-                <div class="calvin-progress-divider"></div>
-                <div class="calvin-progress-stat">
-                    <span class="calvin-progress-num">{{ ot_done }}<span class="calvin-progress-of">&nbsp;/&nbsp;{{ ot_total }}</span></span>
-                    <span class="calvin-progress-label">旧约</span>
-                </div>
-                <div class="calvin-progress-divider"></div>
-                <div class="calvin-progress-stat">
-                    <span class="calvin-progress-num">{{ nt_done }}<span class="calvin-progress-of">&nbsp;/&nbsp;{{ nt_total }}</span></span>
-                    <span class="calvin-progress-label">新约</span>
-                </div>
-            </div>
-
             <!-- 旧约 -->
             <section class="calvin-section" id="old-testament">
                 <h3 class="calvin-section-title">
@@ -278,62 +244,6 @@ body { background-color: var(--calvin-bg); }
     padding-bottom: 60px;
 }
 
-/* ── 简介段 ───────────────────────────────────────── */
-.calvin-intro {
-    font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif;
-    font-size: 15.5px;
-    line-height: 1.95;
-    color: var(--calvin-ink);
-    text-align: justify;
-    margin: 0 auto 40px;
-    max-width: 720px;
-    text-indent: 2em;
-}
-
-/* ── 进度行 ───────────────────────────────────────── */
-.calvin-progress {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 28px;
-    padding: 22px 16px;
-    margin: 0 auto 60px;
-    max-width: 720px;
-    background: #fff;
-    border: 1px solid var(--calvin-rule);
-    border-radius: 2px;
-    box-shadow: 0 1px 3px rgba(58,52,44,0.04);
-}
-.calvin-progress-stat {
-    text-align: center;
-    flex: 1;
-}
-.calvin-progress-num {
-    display: block;
-    font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 28px;
-    color: var(--calvin-primary);
-    font-weight: 600;
-    line-height: 1.1;
-}
-.calvin-progress-of {
-    font-size: 16px;
-    color: var(--calvin-ink-light);
-    font-weight: 400;
-}
-.calvin-progress-label {
-    display: block;
-    font-size: 12px;
-    color: var(--calvin-ink-light);
-    letter-spacing: 0.2em;
-    margin-top: 6px;
-}
-.calvin-progress-divider {
-    width: 1px;
-    height: 36px;
-    background: var(--calvin-rule);
-}
-
 /* ── Section ─────────────────────────────────────── */
 .calvin-section { margin-bottom: 50px; scroll-margin-top: 80px; }
 .calvin-section-title {
@@ -527,11 +437,6 @@ body { background-color: var(--calvin-bg); }
     .calvin-hero-title { font-size: 30px; letter-spacing: 0.1em; }
     .calvin-hero-subtitle { font-size: 13px; }
     .calvin-main { padding-top: 35px; }
-    .calvin-intro { font-size: 14.5px; line-height: 1.85; }
-    .calvin-progress { gap: 12px; padding: 16px 8px; }
-    .calvin-progress-num { font-size: 22px; }
-    .calvin-progress-of { font-size: 13px; }
-    .calvin-progress-label { font-size: 11px; letter-spacing: 0.15em; }
     .calvin-section-title { font-size: 21px; flex-wrap: wrap; gap: 8px; }
     .calvin-section-en { font-size: 14px; }
     .calvin-book-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
