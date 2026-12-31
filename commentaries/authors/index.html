@@ -1,0 +1,151 @@
+---
+layout: default
+title: 注释家名录
+description: 历代解经所收各位注释家：生平与著作。
+permalink: /commentaries/authors/
+---
+
+{%- comment -%}
+  「历代解经」注释家名录，每人一格，点进生平页（commentaries/authors/<id>.md）。原在 commentaries/index.html 页尾
+  「本页收录」，2026-12-31 用户要求移出单放一页。名单由 _data/commentaries.yml 驱动，本页不用改。
+  页首样式与 commentaries/index.html 相同，改一处要两处都改。
+{%- endcomment -%}
+
+<style>
+  /* 色板与加尔文主页同源，值照抄，改这里不影响那一页 */
+  .cx-wrap {
+    --cx-bg: #faf7f0;
+    --cx-ink: #3a342c;
+    --cx-ink-light: #8a8275;
+    --cx-primary: #2d4a3a;
+    --cx-gold: #c9a96e;
+    --cx-rule: #d4c5a8;
+    --cx-pending-border: #d8cdb8;
+    --cx-pending-text: #a89e8c;
+    font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif;
+    color: var(--cx-ink);
+  }
+  body:has(.cx-wrap) { background-color: #faf7f0; }
+
+  /* ── 页首 ────────────────────────────────────────── */
+  .cx-hero { text-align: center; padding: 46px 0 6px; }
+  .cx-hero h1 {
+    font-size: 45px; letter-spacing: .3em; color: var(--cx-primary);
+    margin: 0 0 10px; font-weight: 600; text-indent: .3em;
+  }
+  /* 毛笔字「注釋家名録」（Yuji Boku，scripts/site/brush_title.py 出图）：以遮罩上色，跟随标题颜色；不支持遮罩时仍显示原文字 */
+  @supports ((-webkit-mask-size: contain) or (mask-size: contain)) {
+    .cx-wrap .cx-hero h1 { font-size: 0; letter-spacing: 0; text-indent: 0; }
+    .cx-hero h1::before {
+      content: ""; display: block; width: 288px; height: 48px; margin: 0 auto 1px; background: currentColor;
+      -webkit-mask: url("{{ site.baseurl }}/img/commentators-brush.svg") center / contain no-repeat;
+      mask: url("{{ site.baseurl }}/img/commentators-brush.svg") center / contain no-repeat;
+    }
+    @media (max-width: 767px) { .cx-hero h1::before { width: 228px; height: 38px; } }
+  }
+  .cx-hero-en {
+    font-family: 'Georgia', 'Times New Roman', serif; font-style: italic;
+    font-size: 17px; color: var(--cx-ink-light); letter-spacing: .06em;
+  }
+  .cx-hero-rule {
+    display: flex; align-items: center; justify-content: center;
+    gap: 9px; margin: 18px 0 0;
+  }
+  .cx-hero-rule::before, .cx-hero-rule::after {
+    content: ''; height: 1px; width: 60px; background: var(--cx-rule);
+  }
+  .cx-hero-rule i {
+    width: 4px; height: 4px; background: var(--cx-gold);
+    transform: rotate(45deg); display: block;
+  }
+
+  /* ── 名录 ─────────────────────────────────────── */
+  .cx-roster {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    /* 格线画在卡片上（右/下边框），末排空位不露底色 */
+    border-top: 1px solid #e7e0cc; border-left: 1px solid #e7e0cc;
+    margin: 20px 0 0;
+  }
+  /* 左侧色标，与首页书卷格子的填充色呼应 */
+  .cx-who {
+    background: #fdfbf6; padding: 10px 11px;
+    text-decoration: none !important; display: block;
+    border-left: 3px solid transparent;
+    transition: background .16s ease;
+    border-right: 1px solid #e7e0cc; border-bottom: 1px solid #e7e0cc;
+  }
+  .cx-who:hover { background: #f4efe2; }
+  .cx-who-pic { float: left; width: 36px; height: 44px; margin: 1px 9px 2px 0; border-radius: 50% / 46%;
+    object-fit: cover; object-position: 50% 18%; border: 1px solid #e2d9c3; background: #ece5d3; }
+  .cx-who-nopic { display: flex; align-items: center; justify-content: center; font-size: 16px;
+    color: #a89c80; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
+  .cx-who::after { content: ""; display: block; clear: both; }
+  .cx-who-go { float: right; font-size: 10.5px; font-weight: normal; color: #b0a68d; letter-spacing: .06em; }
+  .cx-who:hover .cx-who-go { color: var(--cx-primary); }
+  .cx-who-name { font-size: 13.5px; color: var(--cx-primary); font-weight: 600; letter-spacing: .04em; }
+  .cx-who-meta {
+    font-family: 'Georgia', 'Times New Roman', serif; font-size: 10.5px;
+    color: var(--cx-ink-light); margin-top: 1px;
+  }
+  .cx-who-work { clear: left; font-size: 12px; color: #6d6455; margin-top: 6px; line-height: 1.45; }
+  .cx-who-work em {
+    display: block; font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 10.5px; color: #b0a68d; margin-top: 1px;
+  }
+  @media (max-width: 991px) { .cx-roster { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .cx-back { font-size: 13px; }
+  .cx-back a { color: var(--cx-ink-light); text-decoration: none; }
+  .cx-back a:hover { color: var(--cx-primary); }
+  .cx-roster { margin: 40px 0 60px; }
+
+  @media (max-width: 768px) {
+    .cx-hero { padding: 24px 0 4px; }
+    .cx-hero h1 { font-size: 35px; letter-spacing: .22em; text-indent: .22em; }
+    .cx-hero-rule::before, .cx-hero-rule::after { width: 44px; }
+    .cx-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px; }
+  }
+</style>
+
+<div class="container cx-wrap" style="padding-top: 70px;">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1 col-md-12">
+
+      <div class="cx-back"><a href="{{ site.baseurl }}/commentaries/">&larr; 历代解经</a></div>
+
+      <div class="cx-hero">
+        <h1>注释家名录</h1>
+        <div class="cx-hero-en">The Commentators</div>
+        <div class="cx-hero-rule"><i></i></div>
+      </div>
+
+      {%- assign author_map = site.data.commentaries.authors -%}
+      <div class="cx-roster">
+        {%- for a in author_map -%}
+        {%- unless a.id == "calvin" or a.id == "mhenry" or a.no_bio -%}
+        {%- comment -%} 左侧色标取该注释家书卷链接的主题色（_data 里的 c1），不再在 CSS 里逐家手写——
+          以前只写了六家，后加的司布真、达拉谟、约翰斯通、珀金斯都没有色标（用户截图）。{%- endcomment -%}
+        {%- assign who_c = "transparent" -%}
+        {%- for b in site.data.commentaries.books -%}{%- for l in b.links -%}
+          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
+        {%- endfor -%}{%- endfor -%}
+        {%- for bk in site.data.locked_links -%}{%- for l in bk[1] -%}
+          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
+        {%- endfor -%}{%- endfor -%}
+        <a class="cx-who cx-who-{{ a.id }}" href="{{ site.baseurl }}/commentaries/authors/{{ a.id }}/"
+           style="border-left-color: {{ who_c }};" title="{{ a.name }}生平">
+          {%- if site.data.commentator_portraits[a.id] %}<img class="cx-who-pic" src="{{ site.baseurl }}/img/commentators/{{ a.id }}.jpg" alt="" loading="lazy">
+          {%- else %}<span class="cx-who-pic cx-who-nopic">{{ a.short | slice: 0 }}</span>{%- endif %}
+          <div class="cx-who-name">{{ a.name }}<span class="cx-who-go">生平 &rsaquo;</span></div>
+          <div class="cx-who-meta">{{ a.en }}{% if a.years != "" %} · {{ a.years }}{% endif %}</div>
+          <div class="cx-who-work">
+            《{{ a.work_cn }}》
+            {%- if a.work_en != "" %}<em>{{ a.work_en }}</em>{% endif -%}
+          </div>
+        </a>
+        {%- endunless -%}
+        {%- endfor -%}
+      </div>
+
+    </div>
+  </div>
+</div>

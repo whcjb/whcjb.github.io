@@ -11,8 +11,7 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
 
   收录范围：**加尔文与马太亨利之外**的注释家。那两位各有自己的书卷主页，
   在这里再列一遍等于把上百个重复入口铺满整版，真正新增的信息反而被淹掉。
-  收录名单由 _data/commentaries.yml 驱动，本页不硬编码；只有 .cx-who-<id>
-  的左侧色标需要在下面的 CSS 里各加一行。
+  收录名单由 _data/commentaries.yml 驱动，本页不硬编码；注释家名录在 commentaries/authors/index.html。
   其余书卷画成虚线框，表示「尚无别家注释」，不可点。
 
   数据来自 _data/commentaries.yml，由 scripts/build_commentaries_index.py
@@ -70,57 +69,12 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
     transform: rotate(45deg); display: block;
   }
 
-  /* ── 本页收录 ─────────────────────────────────────── */
-  .cx-roster {
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
-    /* 格线画在卡片上（右/下边框），末排空位不露底色 */
-    border-top: 1px solid #e7e0cc; border-left: 1px solid #e7e0cc;
-    margin: 20px 0 0;
-  }
-  /* 「本页收录」两格加左侧色标，与下面书卷格子的填充色呼应 */
-  .cx-who {
-    background: #fdfbf6; padding: 10px 11px;
-    text-decoration: none !important; display: block;
-    border-left: 3px solid transparent;
-    transition: background .16s ease;
-    border-right: 1px solid #e7e0cc; border-bottom: 1px solid #e7e0cc;
-  }
-  .cx-who-owen    { border-left-color: #1f5a4b; }
-  .cx-who-bridges { border-left-color: #96613F; }
-  .cx-who-hodge   { border-left-color: #2b5080; }   /* 贺智两卷分色，收录栏取前书的靛蓝 */
-  .cx-who-manton  { border-left-color: #5b2f4a; }
-  .cx-who-davenant{ border-left-color: #556b2f; }
-  .cx-who-alexander { border-left-color: #7d2f2f; }
-  .cx-who:hover { background: #f4efe2; }
-  .cx-who-pic { float: left; width: 36px; height: 44px; margin: 1px 9px 2px 0; border-radius: 50% / 46%;
-    object-fit: cover; object-position: 50% 18%; border: 1px solid #e2d9c3; background: #ece5d3; }
-  .cx-who-nopic { display: flex; align-items: center; justify-content: center; font-size: 16px;
-    color: #a89c80; font-family: 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif; }
-  .cx-who::after { content: ""; display: block; clear: both; }
-  .cx-who-go { float: right; font-size: 10.5px; font-weight: normal; color: #b0a68d; letter-spacing: .06em; }
-  .cx-who:hover .cx-who-go { color: var(--cx-primary); }
-  .cx-who-name { font-size: 13.5px; color: var(--cx-primary); font-weight: 600; letter-spacing: .04em; }
-  .cx-who-meta {
-    font-family: 'Georgia', 'Times New Roman', serif; font-size: 10.5px;
-    color: var(--cx-ink-light); margin-top: 1px;
-  }
-  .cx-who-work { clear: left; font-size: 12px; color: #6d6455; margin-top: 6px; line-height: 1.45; }
-  .cx-who-work em {
-    display: block; font-family: 'Georgia', 'Times New Roman', serif;
-    font-size: 10.5px; color: #b0a68d; margin-top: 1px;
-  }
-  @media (max-width: 991px) { .cx-roster { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-
   /* ── 分卷标题 ─────────────────────────────────────── */
   .cx-section { margin-top: 46px; }
   .cx-section-title {
     display: flex; align-items: baseline; gap: 12px;
     border-bottom: 1px solid var(--cx-rule); padding-bottom: 9px; margin: 0 0 18px;
   }
-  /* 页尾「本页收录」：与最后一排书卷格子拉开距离。必须写在
-     .cx-section-title 之后——那条 `margin: 0 0 18px` 是简写，
-     放前面会被它把 margin-top 重置回 0（本次踩过）。 */
-  .cx-roster-title { margin-top: 76px; }
   .cx-section-zh {
     font-size: 17px; font-weight: 600; color: var(--cx-primary); letter-spacing: .16em;
   }
@@ -209,6 +163,13 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
   }
   .cx-book-btn--none .cx-book-meta { opacity: .7; }
 
+  /* ── 页尾入口：注释家名录（/commentaries/authors/，用户 2026-12-31 从本页移出） ── */
+  .cx-authors-entry { margin: 56px 0 10px; }
+  .cx-authors-entry a {
+    color: var(--cx-primary); font-size: 17px; font-weight: 600; letter-spacing: .16em; text-decoration: none;
+  }
+  .cx-authors-entry a:hover, .cx-authors-entry a:focus { color: var(--cx-gold); }
+
   @media (max-width: 768px) {
     .cx-hero { padding: 34px 0 4px; }
     .cx-hero h1 { font-size: 35px; letter-spacing: .22em; text-indent: .22em; }
@@ -216,7 +177,6 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
     .cx-book-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
     .cx-book-btn { min-height: 74px; padding: 10px 11px; }
     .cx-book-name { font-size: 14px; }
-    .cx-roster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 </style>
 
@@ -411,35 +371,8 @@ description: 加尔文与马太亨利之外的历代改革宗注释——欧文�
       {%- endif -%}
       {%- endfor -%}
 
-      <h3 class="cx-section-title cx-roster-title">
-        <span class="cx-section-zh">本页收录</span>
-        <span class="cx-section-en">Commentators on This Page</span>
-      </h3>
-      <div class="cx-roster">
-        {%- for a in author_map -%}
-        {%- unless a.id == "calvin" or a.id == "mhenry" or a.no_bio -%}
-        {%- comment -%} 左侧色标取该注释家书卷链接的主题色（_data 里的 c1），不再在 CSS 里逐家手写——
-          以前只写了六家，后加的司布真、达拉谟、约翰斯通、珀金斯都没有色标（用户截图）。{%- endcomment -%}
-        {%- assign who_c = "transparent" -%}
-        {%- for b in site.data.commentaries.books -%}{%- for l in b.links -%}
-          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
-        {%- endfor -%}{%- endfor -%}
-        {%- for bk in site.data.locked_links -%}{%- for l in bk[1] -%}
-          {%- if l.author == a.id and l.c1 -%}{%- assign who_c = l.c1 -%}{%- endif -%}
-        {%- endfor -%}{%- endfor -%}
-        <a class="cx-who cx-who-{{ a.id }}" href="{{ site.baseurl }}/commentaries/authors/{{ a.id }}/"
-           style="border-left-color: {{ who_c }};" title="{{ a.name }}生平">
-          {%- if site.data.commentator_portraits[a.id] %}<img class="cx-who-pic" src="{{ site.baseurl }}/img/commentators/{{ a.id }}.jpg" alt="" loading="lazy">
-          {%- else %}<span class="cx-who-pic cx-who-nopic">{{ a.short | slice: 0 }}</span>{%- endif %}
-          <div class="cx-who-name">{{ a.name }}<span class="cx-who-go">生平 &rsaquo;</span></div>
-          <div class="cx-who-meta">{{ a.en }}{% if a.years != "" %} · {{ a.years }}{% endif %}</div>
-          <div class="cx-who-work">
-            《{{ a.work_cn }}》
-            {%- if a.work_en != "" %}<em>{{ a.work_en }}</em>{% endif -%}
-          </div>
-        </a>
-        {%- endunless -%}
-        {%- endfor -%}
+      <div class="cx-authors-entry">
+        <a href="{{ site.baseurl }}/commentaries/authors/">注释家名录</a>
       </div>
 
     </div>
