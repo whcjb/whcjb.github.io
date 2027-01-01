@@ -103,11 +103,11 @@ exodus:
   - {name: "赖肯", en: "Philip Graham Ryken", path: "/ryken-lock/exodus/zh/", title_cn: "出埃及记：得救是为了神的荣耀", title_en: "Exodus: Saved for God’s Glory (Preaching the Word)", c0: "#6b2a2a", c1: "#8c4540"}
   # 柯里德《出埃及记》两卷：版权期内（Evangelical Press 2000/2001），2027-01-01 中译全书完成后用户定加密上站（共用一个码），入口指中文首页
   - {name: "柯里德", en: "John D. Currid", path: "/currid-lock/exodus/zh/", title_cn: "出埃及记注释（两卷）", title_en: "A Study Commentary on Exodus (EP Study Commentary)", c0: "#3b4a3a", c1: "#5a6e57"}
-# 杜吉德《民数记》（Crossway 2006）、《以斯帖记·路得记》（P&R 2005），克雷吉《申命记》（Eerdmans 1976）：版权期内，2026-12-31 用户定英文版加密上站（共用一个码）；《民数记》2027-01-01 中译全书并入，入口改指中文版
+# 杜吉德《民数记》（Crossway 2006）、《以斯帖记·路得记》（P&R 2005），克雷吉《申命记》（Eerdmans 1976）：版权期内，2026-12-31 用户定英文版加密上站（共用一个码）；《民数记》2027-01-01、《申命记》2027-01-02 中译全书并入，入口改指中文版
 numbers:
   - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/numbers/zh/", title_cn: "民数记：神在旷野中的同在", title_en: "Numbers: God’s Presence in the Wilderness (Preaching the Word)", c0: "#3e3a5c", c1: "#5b5680"}
 deuteronomy:
-  - {name: "克雷吉", en: "Peter C. Craigie", path: "/craigie-lock/deuteronomy/", title_cn: "申命记（英文）", title_en: "The Book of Deuteronomy (NICOT)", c0: "#1f2f4a", c1: "#3d5170"}
+  - {name: "克雷吉", en: "Peter C. Craigie", path: "/craigie-lock/deuteronomy/zh/", title_cn: "申命记注释", title_en: "The Book of Deuteronomy (NICOT)", c0: "#1f2f4a", c1: "#3d5170"}
 esther:
   - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/esther-ruth/", title_cn: "以斯帖记、路得记（英文）", title_en: "Esther and Ruth (Reformed Expository Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
 ruth:

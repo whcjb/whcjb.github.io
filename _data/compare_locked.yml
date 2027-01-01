@@ -48,6 +48,9 @@ sources:
     - {key: calvin-en, author: calvin, lang: en, label: "加尔文注释（英文版）", label_en: "John Calvin", url_tpl: "/calvin/daniel-en/__CH__/", accent: "#800000", ch_from: 1, ch_to: 12}
     - {key: young-en, author: young, lang: en, label: "杨注释（英文版）", label_en: "Edward J. Young", locked: true, accent: "#6b4a2b", chmap: {"1": "/young-lock/daniel/ch01/", "2": "/young-lock/daniel/ch02/", "3": "/young-lock/daniel/ch03/", "4": "/young-lock/daniel/ch04/", "5": "/young-lock/daniel/ch05/", "6": "/young-lock/daniel/ch06/", "7": "/young-lock/daniel/ch07/", "8": "/young-lock/daniel/ch08/", "9": "/young-lock/daniel/ch09/", "10": "/young-lock/daniel/ch10/", "11": "/young-lock/daniel/ch11/", "12": "/young-lock/daniel/ch12/"}}
     - {key: young, author: young, lang: zh, label: "杨注释", locked: true, accent: "#6b4a2b", chmap: {"1": "/young-lock/daniel/zh/ch01/", "2": "/young-lock/daniel/zh/ch02/", "3": "/young-lock/daniel/zh/ch03/", "4": "/young-lock/daniel/zh/ch04/", "5": "/young-lock/daniel/zh/ch05/", "6": "/young-lock/daniel/zh/ch06/", "7": "/young-lock/daniel/zh/ch07/", "8": "/young-lock/daniel/zh/ch08/", "9": "/young-lock/daniel/zh/ch09/", "10": "/young-lock/daniel/zh/ch10/", "11": "/young-lock/daniel/zh/ch11/", "12": "/young-lock/daniel/zh/ch12/"}}
+  deuteronomy:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/deuteronomy/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 34}
+    - {key: craigie, author: craigie, lang: zh, label: "克雷吉注释", locked: true, accent: "#1f2f4a", chmap: {"1": "/craigie-lock/deuteronomy/zh/1-1-5/", "2": "/craigie-lock/deuteronomy/zh/2-1-8/", "3": "/craigie-lock/deuteronomy/zh/3-1-11/", "4": "/craigie-lock/deuteronomy/zh/4-1-8/", "5": "/craigie-lock/deuteronomy/zh/5-1-5/", "6": "/craigie-lock/deuteronomy/zh/6-1-9/", "7": "/craigie-lock/deuteronomy/zh/7-1-26/", "8": "/craigie-lock/deuteronomy/zh/8-1-20/", "9": "/craigie-lock/deuteronomy/zh/9-1-29/", "10": "/craigie-lock/deuteronomy/zh/10-1-10/", "11": "/craigie-lock/deuteronomy/zh/10-11-11-25/", "12": "/craigie-lock/deuteronomy/zh/12-1-31/", "13": "/craigie-lock/deuteronomy/zh/13-1-19/", "14": "/craigie-lock/deuteronomy/zh/14-1-29/", "15": "/craigie-lock/deuteronomy/zh/15-1-23/", "16": "/craigie-lock/deuteronomy/zh/16-1-22/", "17": "/craigie-lock/deuteronomy/zh/17-1-20/", "18": "/craigie-lock/deuteronomy/zh/18-1-22/", "19": "/craigie-lock/deuteronomy/zh/19-1-21/", "20": "/craigie-lock/deuteronomy/zh/20-1-20/", "21": "/craigie-lock/deuteronomy/zh/21-1-23/", "22": "/craigie-lock/deuteronomy/zh/22-1-23-1/", "23": "/craigie-lock/deuteronomy/zh/22-1-23-1/", "24": "/craigie-lock/deuteronomy/zh/24-1-22/", "25": "/craigie-lock/deuteronomy/zh/25-1-19/", "26": "/craigie-lock/deuteronomy/zh/26-1-15/", "27": "/craigie-lock/deuteronomy/zh/27-1-10/", "28": "/craigie-lock/deuteronomy/zh/28-1-14/", "29": "/craigie-lock/deuteronomy/zh/29-1-28/", "30": "/craigie-lock/deuteronomy/zh/30-1-20/", "31": "/craigie-lock/deuteronomy/zh/31-1-29/", "32": "/craigie-lock/deuteronomy/zh/31-30-32-44/", "33": "/craigie-lock/deuteronomy/zh/33-1-29/", "34": "/craigie-lock/deuteronomy/zh/34-1-9/"}}
   ephesians:
     - {key: hendriksen-en, author: hendriksen, lang: en, label: "亨德里克森注释（英文版）", label_en: "William Hendriksen", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/ephesians/ch01/", "2": "/hendriksen-lock/ephesians/ch02/", "3": "/hendriksen-lock/ephesians/ch03/", "4": "/hendriksen-lock/ephesians/ch04/", "5": "/hendriksen-lock/ephesians/ch05/", "6": "/hendriksen-lock/ephesians/ch06/"}}
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/ephesians/zh/ch01/", "2": "/hendriksen-lock/ephesians/zh/ch02/", "3": "/hendriksen-lock/ephesians/zh/ch03/", "4": "/hendriksen-lock/ephesians/zh/ch04/", "5": "/hendriksen-lock/ephesians/zh/ch05/", "6": "/hendriksen-lock/ephesians/zh/ch06/"}}
@@ -125,6 +128,40 @@ sources:
     - {key: hendriksen-en, author: hendriksen, lang: en, label: "亨德里克森注释（英文版）", label_en: "William Hendriksen", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/pastorals/titus-01/", "2": "/hendriksen-lock/pastorals/titus-02/", "3": "/hendriksen-lock/pastorals/titus-03/"}}
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/pastorals/zh/titus-01/", "2": "/hendriksen-lock/pastorals/zh/titus-02/", "3": "/hendriksen-lock/pastorals/zh/titus-03/"}}
 pages:
+  "/mhenry/deuteronomy/1/": {b: deuteronomy, c: 1, s: mhenry}
+  "/mhenry/deuteronomy/10/": {b: deuteronomy, c: 10, s: mhenry}
+  "/mhenry/deuteronomy/11/": {b: deuteronomy, c: 11, s: mhenry}
+  "/mhenry/deuteronomy/12/": {b: deuteronomy, c: 12, s: mhenry}
+  "/mhenry/deuteronomy/13/": {b: deuteronomy, c: 13, s: mhenry}
+  "/mhenry/deuteronomy/14/": {b: deuteronomy, c: 14, s: mhenry}
+  "/mhenry/deuteronomy/15/": {b: deuteronomy, c: 15, s: mhenry}
+  "/mhenry/deuteronomy/16/": {b: deuteronomy, c: 16, s: mhenry}
+  "/mhenry/deuteronomy/17/": {b: deuteronomy, c: 17, s: mhenry}
+  "/mhenry/deuteronomy/18/": {b: deuteronomy, c: 18, s: mhenry}
+  "/mhenry/deuteronomy/19/": {b: deuteronomy, c: 19, s: mhenry}
+  "/mhenry/deuteronomy/2/": {b: deuteronomy, c: 2, s: mhenry}
+  "/mhenry/deuteronomy/20/": {b: deuteronomy, c: 20, s: mhenry}
+  "/mhenry/deuteronomy/21/": {b: deuteronomy, c: 21, s: mhenry}
+  "/mhenry/deuteronomy/22/": {b: deuteronomy, c: 22, s: mhenry}
+  "/mhenry/deuteronomy/23/": {b: deuteronomy, c: 23, s: mhenry}
+  "/mhenry/deuteronomy/24/": {b: deuteronomy, c: 24, s: mhenry}
+  "/mhenry/deuteronomy/25/": {b: deuteronomy, c: 25, s: mhenry}
+  "/mhenry/deuteronomy/26/": {b: deuteronomy, c: 26, s: mhenry}
+  "/mhenry/deuteronomy/27/": {b: deuteronomy, c: 27, s: mhenry}
+  "/mhenry/deuteronomy/28/": {b: deuteronomy, c: 28, s: mhenry}
+  "/mhenry/deuteronomy/29/": {b: deuteronomy, c: 29, s: mhenry}
+  "/mhenry/deuteronomy/3/": {b: deuteronomy, c: 3, s: mhenry}
+  "/mhenry/deuteronomy/30/": {b: deuteronomy, c: 30, s: mhenry}
+  "/mhenry/deuteronomy/31/": {b: deuteronomy, c: 31, s: mhenry}
+  "/mhenry/deuteronomy/32/": {b: deuteronomy, c: 32, s: mhenry}
+  "/mhenry/deuteronomy/33/": {b: deuteronomy, c: 33, s: mhenry}
+  "/mhenry/deuteronomy/34/": {b: deuteronomy, c: 34, s: mhenry}
+  "/mhenry/deuteronomy/4/": {b: deuteronomy, c: 4, s: mhenry}
+  "/mhenry/deuteronomy/5/": {b: deuteronomy, c: 5, s: mhenry}
+  "/mhenry/deuteronomy/6/": {b: deuteronomy, c: 6, s: mhenry}
+  "/mhenry/deuteronomy/7/": {b: deuteronomy, c: 7, s: mhenry}
+  "/mhenry/deuteronomy/8/": {b: deuteronomy, c: 8, s: mhenry}
+  "/mhenry/deuteronomy/9/": {b: deuteronomy, c: 9, s: mhenry}
   "/mhenry/exodus/1/": {b: exodus, c: 1, s: mhenry}
   "/mhenry/exodus/10/": {b: exodus, c: 10, s: mhenry}
   "/mhenry/exodus/11/": {b: exodus, c: 11, s: mhenry}
