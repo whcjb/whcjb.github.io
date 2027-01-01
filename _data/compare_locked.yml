@@ -103,6 +103,9 @@ sources:
     - {key: lloydjones, author: lloydjones, lang: zh, label: "钟马田《登山宝训》", locked: true, accent: "#3d3a36", chmap: {"5": "/lloydjones-lock/sermon-mount/zh/v1-ch03/"}}
     - {key: lloydjones-en, author: lloydjones, lang: en, label: "钟马田《登山宝训》（英文版）", label_en: "D. Martyn Lloyd-Jones", locked: true, accent: "#3d3a36", chmap: {"6": "/lloydjones-lock/sermon-mount/v2-ch01/", "7": "/lloydjones-lock/sermon-mount/v2-ch15/"}}
     - {key: lloydjones, author: lloydjones, lang: zh, label: "钟马田《登山宝训》", locked: true, accent: "#3d3a36", chmap: {"6": "/lloydjones-lock/sermon-mount/zh/v2-ch01/", "7": "/lloydjones-lock/sermon-mount/zh/v2-ch15/"}}
+  numbers:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/numbers/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 36}
+    - {key: duguid, author: duguid, lang: zh, label: "杜吉德注释", locked: true, accent: "#5a6e3a", chmap: {"1": "/duguid-lock/numbers/zh/1-1/", "2": "/duguid-lock/numbers/zh/1-47-2-34/", "3": "/duguid-lock/numbers/zh/3/", "4": "/duguid-lock/numbers/zh/4/", "5": "/duguid-lock/numbers/zh/5/", "6": "/duguid-lock/numbers/zh/6-1-21/", "7": "/duguid-lock/numbers/zh/7/", "8": "/duguid-lock/numbers/zh/8-1-4/", "9": "/duguid-lock/numbers/zh/9-1-14/", "10": "/duguid-lock/numbers/zh/9-15-10-10/", "11": "/duguid-lock/numbers/zh/11/", "12": "/duguid-lock/numbers/zh/12/", "13": "/duguid-lock/numbers/zh/13-14/", "14": "/duguid-lock/numbers/zh/13-14/", "15": "/duguid-lock/numbers/zh/15-1-21/", "16": "/duguid-lock/numbers/zh/16-1-40/", "17": "/duguid-lock/numbers/zh/16-41-17-13/", "18": "/duguid-lock/numbers/zh/17-12-18-7/", "19": "/duguid-lock/numbers/zh/19/", "20": "/duguid-lock/numbers/zh/20/", "21": "/duguid-lock/numbers/zh/21/", "22": "/duguid-lock/numbers/zh/22/", "23": "/duguid-lock/numbers/zh/23-24/", "24": "/duguid-lock/numbers/zh/23-24/", "25": "/duguid-lock/numbers/zh/25/", "26": "/duguid-lock/numbers/zh/26-27/", "27": "/duguid-lock/numbers/zh/26-27/", "28": "/duguid-lock/numbers/zh/28-29/", "29": "/duguid-lock/numbers/zh/28-29/", "30": "/duguid-lock/numbers/zh/30/", "31": "/duguid-lock/numbers/zh/31/", "32": "/duguid-lock/numbers/zh/32/", "33": "/duguid-lock/numbers/zh/33-34/", "34": "/duguid-lock/numbers/zh/33-34/", "35": "/duguid-lock/numbers/zh/35/", "36": "/duguid-lock/numbers/zh/36/"}}
   philemon:
     - {key: hendriksen-en, author: hendriksen, lang: en, label: "亨德里克森注释（英文版）", label_en: "William Hendriksen", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/colossians/philemon/"}}
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/colossians/zh/philemon/"}}
@@ -191,3 +194,39 @@ pages:
   "/mhenry/mark/14/": {b: mark, c: 14, s: mhenry}
   "/mhenry/mark/15/": {b: mark, c: 15, s: mhenry}
   "/mhenry/mark/16/": {b: mark, c: 16, s: mhenry}
+  "/mhenry/numbers/1/": {b: numbers, c: 1, s: mhenry}
+  "/mhenry/numbers/10/": {b: numbers, c: 10, s: mhenry}
+  "/mhenry/numbers/11/": {b: numbers, c: 11, s: mhenry}
+  "/mhenry/numbers/12/": {b: numbers, c: 12, s: mhenry}
+  "/mhenry/numbers/13/": {b: numbers, c: 13, s: mhenry}
+  "/mhenry/numbers/14/": {b: numbers, c: 14, s: mhenry}
+  "/mhenry/numbers/15/": {b: numbers, c: 15, s: mhenry}
+  "/mhenry/numbers/16/": {b: numbers, c: 16, s: mhenry}
+  "/mhenry/numbers/17/": {b: numbers, c: 17, s: mhenry}
+  "/mhenry/numbers/18/": {b: numbers, c: 18, s: mhenry}
+  "/mhenry/numbers/19/": {b: numbers, c: 19, s: mhenry}
+  "/mhenry/numbers/2/": {b: numbers, c: 2, s: mhenry}
+  "/mhenry/numbers/20/": {b: numbers, c: 20, s: mhenry}
+  "/mhenry/numbers/21/": {b: numbers, c: 21, s: mhenry}
+  "/mhenry/numbers/22/": {b: numbers, c: 22, s: mhenry}
+  "/mhenry/numbers/23/": {b: numbers, c: 23, s: mhenry}
+  "/mhenry/numbers/24/": {b: numbers, c: 24, s: mhenry}
+  "/mhenry/numbers/25/": {b: numbers, c: 25, s: mhenry}
+  "/mhenry/numbers/26/": {b: numbers, c: 26, s: mhenry}
+  "/mhenry/numbers/27/": {b: numbers, c: 27, s: mhenry}
+  "/mhenry/numbers/28/": {b: numbers, c: 28, s: mhenry}
+  "/mhenry/numbers/29/": {b: numbers, c: 29, s: mhenry}
+  "/mhenry/numbers/3/": {b: numbers, c: 3, s: mhenry}
+  "/mhenry/numbers/30/": {b: numbers, c: 30, s: mhenry}
+  "/mhenry/numbers/31/": {b: numbers, c: 31, s: mhenry}
+  "/mhenry/numbers/32/": {b: numbers, c: 32, s: mhenry}
+  "/mhenry/numbers/33/": {b: numbers, c: 33, s: mhenry}
+  "/mhenry/numbers/34/": {b: numbers, c: 34, s: mhenry}
+  "/mhenry/numbers/35/": {b: numbers, c: 35, s: mhenry}
+  "/mhenry/numbers/36/": {b: numbers, c: 36, s: mhenry}
+  "/mhenry/numbers/4/": {b: numbers, c: 4, s: mhenry}
+  "/mhenry/numbers/5/": {b: numbers, c: 5, s: mhenry}
+  "/mhenry/numbers/6/": {b: numbers, c: 6, s: mhenry}
+  "/mhenry/numbers/7/": {b: numbers, c: 7, s: mhenry}
+  "/mhenry/numbers/8/": {b: numbers, c: 8, s: mhenry}
+  "/mhenry/numbers/9/": {b: numbers, c: 9, s: mhenry}
