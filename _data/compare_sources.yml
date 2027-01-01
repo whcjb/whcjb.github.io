@@ -190,6 +190,9 @@ sources:
   lamentations:
     - {key: calvin, author: calvin, lang: zh, label: "加尔文注释", url_tpl: "/calvin/lamentations/__CH__/", accent: "#800000", ch_from: 1, ch_to: 5}
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/lamentations/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 5}
+  leviticus:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/leviticus/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 27}
+    - {key: bonar, author: bonar, lang: zh, label: "博纳尔讲论", url_tpl: "/bonar/leviticus/zh/__CH__/", accent: "#d2776f", ch_from: 1, ch_to: 27}
   malachi:
     - {key: calvin, author: calvin, lang: zh, label: "加尔文注释", url_tpl: "/calvin/malachi/__CH__/", accent: "#800000", ch_from: 1, ch_to: 4}
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/malachi/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 4}
@@ -292,6 +295,33 @@ sources:
     - {key: calvin, author: calvin, lang: zh, label: "加尔文注释", url_tpl: "/calvin/zephaniah/__CH__/", accent: "#800000", ch_from: 1, ch_to: 3}
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/zephaniah/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 3}
 pages:
+  "/bonar/leviticus/zh/1/": {b: leviticus, c: 1, s: bonar}
+  "/bonar/leviticus/zh/10/": {b: leviticus, c: 10, s: bonar}
+  "/bonar/leviticus/zh/11/": {b: leviticus, c: 11, s: bonar}
+  "/bonar/leviticus/zh/12/": {b: leviticus, c: 12, s: bonar}
+  "/bonar/leviticus/zh/13/": {b: leviticus, c: 13, s: bonar}
+  "/bonar/leviticus/zh/14/": {b: leviticus, c: 14, s: bonar}
+  "/bonar/leviticus/zh/15/": {b: leviticus, c: 15, s: bonar}
+  "/bonar/leviticus/zh/16/": {b: leviticus, c: 16, s: bonar}
+  "/bonar/leviticus/zh/17/": {b: leviticus, c: 17, s: bonar}
+  "/bonar/leviticus/zh/18/": {b: leviticus, c: 18, s: bonar}
+  "/bonar/leviticus/zh/19/": {b: leviticus, c: 19, s: bonar}
+  "/bonar/leviticus/zh/2/": {b: leviticus, c: 2, s: bonar}
+  "/bonar/leviticus/zh/20/": {b: leviticus, c: 20, s: bonar}
+  "/bonar/leviticus/zh/21/": {b: leviticus, c: 21, s: bonar}
+  "/bonar/leviticus/zh/22/": {b: leviticus, c: 22, s: bonar}
+  "/bonar/leviticus/zh/23/": {b: leviticus, c: 23, s: bonar}
+  "/bonar/leviticus/zh/24/": {b: leviticus, c: 24, s: bonar}
+  "/bonar/leviticus/zh/25/": {b: leviticus, c: 25, s: bonar}
+  "/bonar/leviticus/zh/26/": {b: leviticus, c: 26, s: bonar}
+  "/bonar/leviticus/zh/27/": {b: leviticus, c: 27, s: bonar}
+  "/bonar/leviticus/zh/3/": {b: leviticus, c: 3, s: bonar}
+  "/bonar/leviticus/zh/4/": {b: leviticus, c: 4, s: bonar}
+  "/bonar/leviticus/zh/5/": {b: leviticus, c: 5, s: bonar}
+  "/bonar/leviticus/zh/6/": {b: leviticus, c: 6, s: bonar}
+  "/bonar/leviticus/zh/7/": {b: leviticus, c: 7, s: bonar}
+  "/bonar/leviticus/zh/8/": {b: leviticus, c: 8, s: bonar}
+  "/bonar/leviticus/zh/9/": {b: leviticus, c: 9, s: bonar}
   "/bridges/ecclesiastes/zh/1/": {b: ecclesiastes, c: 1, s: bridges}
   "/bridges/ecclesiastes/zh/10/": {b: ecclesiastes, c: 10, s: bridges}
   "/bridges/ecclesiastes/zh/11/": {b: ecclesiastes, c: 11, s: bridges}
@@ -893,6 +923,33 @@ pages:
   "/mhenry/lamentations/3/": {b: lamentations, c: 3, s: mhenry}
   "/mhenry/lamentations/4/": {b: lamentations, c: 4, s: mhenry}
   "/mhenry/lamentations/5/": {b: lamentations, c: 5, s: mhenry}
+  "/mhenry/leviticus/1/": {b: leviticus, c: 1, s: mhenry}
+  "/mhenry/leviticus/10/": {b: leviticus, c: 10, s: mhenry}
+  "/mhenry/leviticus/11/": {b: leviticus, c: 11, s: mhenry}
+  "/mhenry/leviticus/12/": {b: leviticus, c: 12, s: mhenry}
+  "/mhenry/leviticus/13/": {b: leviticus, c: 13, s: mhenry}
+  "/mhenry/leviticus/14/": {b: leviticus, c: 14, s: mhenry}
+  "/mhenry/leviticus/15/": {b: leviticus, c: 15, s: mhenry}
+  "/mhenry/leviticus/16/": {b: leviticus, c: 16, s: mhenry}
+  "/mhenry/leviticus/17/": {b: leviticus, c: 17, s: mhenry}
+  "/mhenry/leviticus/18/": {b: leviticus, c: 18, s: mhenry}
+  "/mhenry/leviticus/19/": {b: leviticus, c: 19, s: mhenry}
+  "/mhenry/leviticus/2/": {b: leviticus, c: 2, s: mhenry}
+  "/mhenry/leviticus/20/": {b: leviticus, c: 20, s: mhenry}
+  "/mhenry/leviticus/21/": {b: leviticus, c: 21, s: mhenry}
+  "/mhenry/leviticus/22/": {b: leviticus, c: 22, s: mhenry}
+  "/mhenry/leviticus/23/": {b: leviticus, c: 23, s: mhenry}
+  "/mhenry/leviticus/24/": {b: leviticus, c: 24, s: mhenry}
+  "/mhenry/leviticus/25/": {b: leviticus, c: 25, s: mhenry}
+  "/mhenry/leviticus/26/": {b: leviticus, c: 26, s: mhenry}
+  "/mhenry/leviticus/27/": {b: leviticus, c: 27, s: mhenry}
+  "/mhenry/leviticus/3/": {b: leviticus, c: 3, s: mhenry}
+  "/mhenry/leviticus/4/": {b: leviticus, c: 4, s: mhenry}
+  "/mhenry/leviticus/5/": {b: leviticus, c: 5, s: mhenry}
+  "/mhenry/leviticus/6/": {b: leviticus, c: 6, s: mhenry}
+  "/mhenry/leviticus/7/": {b: leviticus, c: 7, s: mhenry}
+  "/mhenry/leviticus/8/": {b: leviticus, c: 8, s: mhenry}
+  "/mhenry/leviticus/9/": {b: leviticus, c: 9, s: mhenry}
   "/mhenry/malachi/1/": {b: malachi, c: 1, s: mhenry}
   "/mhenry/malachi/2/": {b: malachi, c: 2, s: mhenry}
   "/mhenry/malachi/3/": {b: malachi, c: 3, s: mhenry}

@@ -391,7 +391,7 @@ books:
     testament: ot
     chapters: 27
     links:
-      - {author: bonar, path: "/bonar/leviticus/", url_tpl: "/bonar/leviticus/__CH__/", title_cn: "利未记注释（英文）", title_en: "A Commentary on the Book of Leviticus", c0: "#a95c56", c1: "#d2776f"}
+      - {author: bonar, path: "/bonar/leviticus/zh/", url_tpl: "/bonar/leviticus/zh/__CH__/", title_cn: "利未记注释", title_en: "A Commentary on the Book of Leviticus", c0: "#a95c56", c1: "#d2776f"}
   - id: numbers
     name: "民数记"
     en: "Numbers"

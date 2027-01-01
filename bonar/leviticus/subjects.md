@@ -8,6 +8,7 @@ prev_url: "/bonar/leviticus/27/"
 prev_label: "Chap. XXVII"
 next_url: "/bonar/leviticus/texts/"
 next_label: "Texts of Scripture"
+zh_url: "/bonar/leviticus/zh/subjects/"
 print: true
 print_cls: "bl-print bl-ix"
 ---

@@ -6,6 +6,7 @@ title: "Texts of Scripture"
 date: 2026-12-29 16:34
 prev_url: "/bonar/leviticus/subjects/"
 prev_label: "Index of Subjects"
+zh_url: "/bonar/leviticus/zh/texts/"
 print: true
 print_cls: "bl-print bl-ix"
 ---

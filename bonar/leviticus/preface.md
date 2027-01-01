@@ -6,6 +6,7 @@ title: "Preface"
 date: 2026-12-29 16:34
 next_url: "/bonar/leviticus/introduction/"
 next_label: "The Nature of the Book"
+zh_url: "/bonar/leviticus/zh/preface/"
 print: true
 print_cls: "bl-print bn-pref"
 ---

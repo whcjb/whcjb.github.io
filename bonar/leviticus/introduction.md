@@ -8,6 +8,7 @@ prev_url: "/bonar/leviticus/preface/"
 prev_label: "Preface"
 next_url: "/bonar/leviticus/1/"
 next_label: "Chap. I"
+zh_url: "/bonar/leviticus/zh/introduction/"
 print: true
 print_cls: "bl-print"
 ---

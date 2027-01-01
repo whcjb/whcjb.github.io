@@ -1,11 +1,11 @@
 # 由 scripts/site/build_home_data.py 生成，勿手改。
+- {who: "博纳尔", title: "利未记注释", book: "利未记", path: "/bonar/leviticus/zh/", state: "中译全本", date: "2027-01-01 09:48", locked: false}
 - {who: "柯里德", title: "出埃及记注释（两卷）", book: "出埃及记", path: "/currid-lock/exodus/zh/", state: "中译全本", date: "2027-01-01 01:11", locked: true}
 - {who: "柯里德", title: "创世记注释（两卷）", book: "创世记", path: "/currid-lock/genesis/zh/", state: "中译全本", date: "2026-12-31 20:11", locked: true}
 - {who: "伍德斯特拉", title: "约书亚记", book: "约书亚记", path: "/woudstra-lock/joshua/", state: "英文", date: "2026-12-31 14:51", locked: true}
 - {who: "克雷吉", title: "申命记", book: "申命记", path: "/craigie-lock/deuteronomy/", state: "英文", date: "2026-12-31 11:16", locked: true}
 - {who: "钟马田", title: "登山宝训", book: "马太福音", path: "/lloydjones-lock/sermon-mount/zh/", state: "中译全本", date: "2026-12-30 18:48", locked: true}
 - {who: "赖肯", title: "出埃及记", book: "出埃及记", path: "/ryken-lock/exodus/", state: "英文", date: "2026-12-30 14:05", locked: true}
-- {who: "博纳尔", title: "利未记注释", book: "利未记", path: "/bonar/leviticus/", state: "英文", date: "2026-12-29 16:34", locked: false}
 - {who: "史密斯", title: "大卫的有福之人（诗篇 1 篇）", book: "诗篇", path: "/smith/psalm1/zh/", state: "中译全本", date: "2026-12-14 05:31", locked: false}
 - {who: "史密斯", title: "摩西的祷告（诗篇 90 篇）", book: "诗篇", path: "/smith/psalm90/zh/", state: "中译全本", date: "2026-12-14 04:00", locked: false}
 - {who: "史密斯", title: "大卫的悔改（诗篇 51 篇）", book: "诗篇", path: "/smith/psalm51/zh/", state: "中译全本", date: "2026-12-13 23:34", locked: false}

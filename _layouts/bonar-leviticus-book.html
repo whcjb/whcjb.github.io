@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-{%- comment -%} 博纳尔《利未记注释》书卷首页（英文）：书名页（Baker 1978 影印本扉页描成 SVG）+ 版权页文字 + 照印本 CONTENTS 的点线目录，由 publish_bonar_lev_en.py 的 write_index 生成内容。 {%- endcomment -%}
-<div class="container bl-book" style="padding-top: 70px;">
+{%- comment -%} 博纳尔《利未记注释》书卷首页（中英共用；中文页 zh: true，内容由 publish_bonar_lev_zh.py 生成。以下说英文）：书名页（Baker 1978 影印本扉页描成 SVG）+ 版权页文字 + 照印本 CONTENTS 的点线目录，由 publish_bonar_lev_en.py 的 write_index 生成内容。 {%- endcomment -%}
+<div class="container bl-book{% if page.zh %} bl-zh{% endif %}" style="padding-top: 70px;">
   <div class="row">
     <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-      <div class="bl-bar"><a href="{{ site.baseurl }}/commentaries/">&larr; Commentaries</a></div>
+      <div class="bl-bar"><a href="{{ site.baseurl }}/commentaries/">&larr; {% if page.zh %}历代解经{% else %}Commentaries{% endif %}</a>{% if page.en_url %}<a class="bl-lang" href="{{ site.baseurl }}{{ page.en_url }}">English edition &rarr;</a>{% elsif page.zh_url %}<a class="bl-lang" href="{{ site.baseurl }}{{ page.zh_url }}">中文版 &rarr;</a>{% endif %}</div>
       {{ content }}
     </div>
   </div>
@@ -16,6 +16,17 @@ body:has(.bl-book) { background: #fbf9f7; }
 .bl-book { font-family: "Old Standard TT", Georgia, "Times New Roman", serif; color: #1e1c1a; }
 .bl-book .bl-bar { margin: 18px 0 22px; font: 13.5px Georgia, serif; }
 .bl-book .bl-bar a { color: #a95c56; text-decoration: none; }
+.bl-book .bl-lang { float: right; }
+/* 中文首页：书名页用汉字照英文书名页的次序排 */
+.bl-book.bl-zh { font-family: "Old Standard TT", "Songti SC", STSong, "Noto Serif SC", serif; }
+.bl-zh .bl-page { text-align: center; padding: 64px 30px 54px; }
+.bl-zh .bl-page p { margin: 0; line-height: 1.6; }
+.bl-zh .bl-page .t1 { font-size: 34px; letter-spacing: .12em; font-weight: bold; }
+.bl-zh .bl-page .t2 { font-size: 14px; margin-top: 12px; font-style: italic; }
+.bl-zh .bl-page .t3 { font-size: 20px; margin-top: 120px; letter-spacing: .08em; }
+.bl-zh .bl-page .t4 { font-size: 13.5px; margin-top: 4px; }
+.bl-zh .bl-page .t5 { font-size: 14px; margin-top: 120px; }
+.bl-zh .bl-toc, .bl-zh .bl-ct { letter-spacing: .02em; }
 .bl-book .bl-page { max-width: 430px; margin: 0 auto 26px; padding: 44px 46px 40px; background: #f1ede2; box-shadow: 0 1px 4px rgba(0,0,0,.14); color: #17130f; }
 .bl-book .bl-page svg { display: block; width: 100%; height: auto; }
 .bl-book .bl-reissue { text-align: center; font-size: 12px; line-height: 1.5; margin: 0 0 40px; }
