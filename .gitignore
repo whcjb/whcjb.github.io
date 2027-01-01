@@ -666,7 +666,7 @@ _layouts/clowney-chapter.html
 # 亨德里克森《得胜有余》（Baker 1939/2015）：同日加密上站，壳页 hendriksen-lock/more-than-conquerors/；明文与本 layout 只在本地
 /_layouts/hendriksen-mtc.html
 
-# 赖肯《出埃及记》（Preaching the Word, Crossway 2005）：版权期内，明文只在本地；2026-12-30 英文版加密上站，壳页 ryken-lock/exodus/，选择页 commentaries/exodus/ 随之提交
+# 赖肯《出埃及记》（Preaching the Word, Crossway 2005）：版权期内，明文只在本地；2026-12-30 英文版加密上站，壳页 ryken-lock/exodus/，2027-01-01 中译全书完成后中文版同样加密上站，选择页 commentaries/exodus/ 随之提交
 ryken_raw/
 /ryken/
 !/ryken-lock/
