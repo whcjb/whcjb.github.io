@@ -111,7 +111,12 @@ deuteronomy:
 esther:
   - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/esther-ruth/", title_cn: "以斯帖记、路得记（英文）", title_en: "Esther and Ruth (Reformed Expository Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
 ruth:
-  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/esther-ruth/", title_cn: "以斯帖记、路得记（英文）", title_en: "Esther and Ruth (Reformed Expository Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
+  - {name: "杜吉德", en: "Iain M. Duguid", path: "/duguid-lock/esther-ruth/zh/", title_cn: "路得记注释", title_en: "Esther and Ruth (Reformed Expository Commentary)", c0: "#3e3a5c", c1: "#5b5680"}
 # 伍德斯特拉《约书亚记》（Eerdmans 1981）：版权期内，2026-12-31 用户定英文版加密上站（共用一个码）
 joshua:
   - {name: "伍德斯特拉", en: "Marten H. Woudstra", path: "/woudstra-lock/joshua/zh/", title_cn: "约书亚记注释", title_en: "The Book of Joshua (NICOT)", c0: "#1f3f3a", c1: "#3d625b"}
+# 戴维斯《士师记》《撒母耳记上》（Christian Focus 2000）：版权期内，2027-01-02 用户定中英加密上站（共用一个码）
+judges:
+  - {name: "戴维斯", en: "Dale Ralph Davis", path: "/davis-lock/judges/zh/", title_cn: "士师记：这么大的拯救", title_en: "Judges: Such a Great Salvation (Focus on the Bible)", c0: "#5a2f1e", c1: "#7d4a33"}
+1samuel:
+  - {name: "戴维斯", en: "Dale Ralph Davis", path: "/davis-lock/1samuel/zh/", title_cn: "撒母耳记上：看内心", title_en: "1 Samuel: Looking on the Heart (Focus on the Bible)", c0: "#5a2f1e", c1: "#7d4a33"}

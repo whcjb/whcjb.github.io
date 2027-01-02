@@ -14,6 +14,9 @@ sources:
     - {key: kistemaker, author: kistemaker, lang: zh, label: "基斯特马克注释", locked: true, accent: "#3d4a2e", chmap: {"1": "/kistemaker-lock/peter-jude/zh/1peter-ch01/", "2": "/kistemaker-lock/peter-jude/zh/1peter-ch02/", "3": "/kistemaker-lock/peter-jude/zh/1peter-ch03/", "4": "/kistemaker-lock/peter-jude/zh/1peter-ch04/", "5": "/kistemaker-lock/peter-jude/zh/1peter-ch05/"}}
     - {key: clowney-en, author: clowney, lang: en, label: "克罗尼注释（英文版）", label_en: "Edmund P. Clowney", locked: true, accent: "#5a3b5c", chmap: {"1": "/clowney-lock/1peter/1-1-2/", "2": "/clowney-lock/1peter/1-13-2-3/", "3": "/clowney-lock/1peter/2-21-3-7/", "4": "/clowney-lock/1peter/4-1-11/", "5": "/clowney-lock/1peter/5-1-11/"}}
     - {key: clowney, author: clowney, lang: zh, label: "克罗尼注释", locked: true, accent: "#5a3b5c", chmap: {"1": "/clowney-lock/1peter/zh/1-1-2/", "2": "/clowney-lock/1peter/zh/1-13-2-3/", "3": "/clowney-lock/1peter/zh/2-21-3-7/", "4": "/clowney-lock/1peter/zh/4-1-11/", "5": "/clowney-lock/1peter/zh/5-1-11/"}}
+  1samuel:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/1samuel/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 31}
+    - {key: davis, author: davis, lang: zh, label: "戴维斯注释", locked: true, accent: "#5a2f1e", chmap: {"1": "/davis-lock/1samuel/zh/ch01/", "2": "/davis-lock/1samuel/zh/ch01/", "3": "/davis-lock/1samuel/zh/ch03/", "4": "/davis-lock/1samuel/zh/ch03/", "5": "/davis-lock/1samuel/zh/ch05/", "6": "/davis-lock/1samuel/zh/ch05/", "7": "/davis-lock/1samuel/zh/ch05/", "8": "/davis-lock/1samuel/zh/ch07/", "9": "/davis-lock/1samuel/zh/ch08/", "10": "/davis-lock/1samuel/zh/ch08/", "11": "/davis-lock/1samuel/zh/ch10/", "12": "/davis-lock/1samuel/zh/ch11/", "13": "/davis-lock/1samuel/zh/ch12/", "14": "/davis-lock/1samuel/zh/ch13/", "15": "/davis-lock/1samuel/zh/ch14/", "16": "/davis-lock/1samuel/zh/ch15/", "17": "/davis-lock/1samuel/zh/ch16/", "18": "/davis-lock/1samuel/zh/ch17/", "19": "/davis-lock/1samuel/zh/ch17/", "20": "/davis-lock/1samuel/zh/ch18/", "21": "/davis-lock/1samuel/zh/ch19/", "22": "/davis-lock/1samuel/zh/ch19/", "23": "/davis-lock/1samuel/zh/ch21/", "24": "/davis-lock/1samuel/zh/ch22/", "25": "/davis-lock/1samuel/zh/ch23/", "26": "/davis-lock/1samuel/zh/ch24/", "27": "/davis-lock/1samuel/zh/ch25/", "28": "/davis-lock/1samuel/zh/ch25/", "29": "/davis-lock/1samuel/zh/ch27/", "30": "/davis-lock/1samuel/zh/ch28/", "31": "/davis-lock/1samuel/zh/ch29/"}}
   1thessalonians:
     - {key: hendriksen-en, author: hendriksen, lang: en, label: "亨德里克森注释（英文版）", label_en: "William Hendriksen", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/thessalonians/1thess-01/", "2": "/hendriksen-lock/thessalonians/1thess-02/", "3": "/hendriksen-lock/thessalonians/1thess-03/", "4": "/hendriksen-lock/thessalonians/1thess-04/", "5": "/hendriksen-lock/thessalonians/1thess-05/"}}
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/thessalonians/zh/1thess-01/", "2": "/hendriksen-lock/thessalonians/zh/1thess-02/", "3": "/hendriksen-lock/thessalonians/zh/1thess-03/", "4": "/hendriksen-lock/thessalonians/zh/1thess-04/", "5": "/hendriksen-lock/thessalonians/zh/1thess-05/"}}
@@ -91,6 +94,9 @@ sources:
   jude:
     - {key: kistemaker-en, author: kistemaker, lang: en, label: "基斯特马克注释（英文版）", label_en: "Simon J. Kistemaker", locked: true, accent: "#3d4a2e", chmap: {"1": "/kistemaker-lock/peter-jude/jude/"}}
     - {key: kistemaker, author: kistemaker, lang: zh, label: "基斯特马克注释", locked: true, accent: "#3d4a2e", chmap: {"1": "/kistemaker-lock/peter-jude/zh/jude/"}}
+  judges:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/judges/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 21}
+    - {key: davis, author: davis, lang: zh, label: "戴维斯注释", locked: true, accent: "#5a2f1e", chmap: {"1": "/davis-lock/judges/zh/ch01/", "2": "/davis-lock/judges/zh/ch01/", "3": "/davis-lock/judges/zh/ch02/", "4": "/davis-lock/judges/zh/ch06/", "5": "/davis-lock/judges/zh/ch07/", "6": "/davis-lock/judges/zh/ch08/", "7": "/davis-lock/judges/zh/ch09/", "8": "/davis-lock/judges/zh/ch09/", "9": "/davis-lock/judges/zh/ch11/", "10": "/davis-lock/judges/zh/ch12/", "11": "/davis-lock/judges/zh/ch14/", "12": "/davis-lock/judges/zh/ch14/", "13": "/davis-lock/judges/zh/ch16/", "14": "/davis-lock/judges/zh/ch17/", "15": "/davis-lock/judges/zh/ch18/", "16": "/davis-lock/judges/zh/ch19/", "17": "/davis-lock/judges/zh/ch20/", "18": "/davis-lock/judges/zh/ch20/", "19": "/davis-lock/judges/zh/ch21/", "20": "/davis-lock/judges/zh/ch21/", "21": "/davis-lock/judges/zh/ch21/"}}
   luke:
     - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/luke/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 24}
     - {key: foote-en, author: foote, lang: en, label: "福特讲义（英文版）", label_en: "James Foote", url_tpl: "/foote/luke/__CH__/", accent: "#d14457", ch_from: 1, ch_to: 24}
@@ -125,10 +131,44 @@ sources:
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/romans/zh/ch01a/", "2": "/hendriksen-lock/romans/zh/ch02/", "3": "/hendriksen-lock/romans/zh/ch03/", "4": "/hendriksen-lock/romans/zh/ch04/", "5": "/hendriksen-lock/romans/zh/ch05/", "6": "/hendriksen-lock/romans/zh/ch06/", "7": "/hendriksen-lock/romans/zh/ch07/", "8": "/hendriksen-lock/romans/zh/ch08/", "9": "/hendriksen-lock/romans/zh/ch09/", "10": "/hendriksen-lock/romans/zh/ch10/", "11": "/hendriksen-lock/romans/zh/ch11/", "12": "/hendriksen-lock/romans/zh/ch12/", "13": "/hendriksen-lock/romans/zh/ch13/", "14": "/hendriksen-lock/romans/zh/ch14/", "15": "/hendriksen-lock/romans/zh/ch15/", "16": "/hendriksen-lock/romans/zh/ch15/"}}
     - {key: murray-en, author: murray, lang: en, label: "慕理注释（英文版）", label_en: "John Murray", locked: true, accent: "#2f4f6f", chmap: {"1": "/murray-lock/romans/romans-01/", "2": "/murray-lock/romans/romans-02/", "3": "/murray-lock/romans/romans-03/", "4": "/murray-lock/romans/romans-04/", "5": "/murray-lock/romans/romans-05/", "6": "/murray-lock/romans/romans-06/", "7": "/murray-lock/romans/romans-07/", "8": "/murray-lock/romans/romans-08/", "9": "/murray-lock/romans/romans-09/", "10": "/murray-lock/romans/romans-10/", "11": "/murray-lock/romans/romans-11/", "12": "/murray-lock/romans/romans-12/", "13": "/murray-lock/romans/romans-13/", "14": "/murray-lock/romans/romans-14/", "15": "/murray-lock/romans/romans-15/", "16": "/murray-lock/romans/romans-16/"}}
     - {key: murray, author: murray, lang: zh, label: "慕理注释", locked: true, accent: "#2f4f6f", chmap: {"1": "/murray-lock/romans/zh/romans-01/", "2": "/murray-lock/romans/zh/romans-02/", "3": "/murray-lock/romans/zh/romans-03/", "4": "/murray-lock/romans/zh/romans-04/", "5": "/murray-lock/romans/zh/romans-05/", "6": "/murray-lock/romans/zh/romans-06/", "7": "/murray-lock/romans/zh/romans-07/", "8": "/murray-lock/romans/zh/romans-08/", "9": "/murray-lock/romans/zh/romans-09/", "10": "/murray-lock/romans/zh/romans-10/", "11": "/murray-lock/romans/zh/romans-11/", "12": "/murray-lock/romans/zh/romans-12/", "13": "/murray-lock/romans/zh/romans-13/", "14": "/murray-lock/romans/zh/romans-14/", "15": "/murray-lock/romans/zh/romans-15/", "16": "/murray-lock/romans/zh/romans-16/"}}
+  ruth:
+    - {key: mhenry, author: mhenry, lang: zh, label: "马太亨利注释", url_tpl: "/mhenry/ruth/__CH__/", accent: "#C9922A", ch_from: 1, ch_to: 4}
+    - {key: duguid, author: duguid, lang: zh, label: "杜吉德注释", locked: true, accent: "#5a6e3a", chmap: {"1": "/duguid-lock/esther-ruth/zh/ruth-1-1-5/", "2": "/duguid-lock/esther-ruth/zh/ruth-2/", "3": "/duguid-lock/esther-ruth/zh/ruth-3/", "4": "/duguid-lock/esther-ruth/zh/ruth-4/"}}
   titus:
     - {key: hendriksen-en, author: hendriksen, lang: en, label: "亨德里克森注释（英文版）", label_en: "William Hendriksen", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/pastorals/titus-01/", "2": "/hendriksen-lock/pastorals/titus-02/", "3": "/hendriksen-lock/pastorals/titus-03/"}}
     - {key: hendriksen, author: hendriksen, lang: zh, label: "亨德里克森注释", locked: true, accent: "#4a3b28", chmap: {"1": "/hendriksen-lock/pastorals/zh/titus-01/", "2": "/hendriksen-lock/pastorals/zh/titus-02/", "3": "/hendriksen-lock/pastorals/zh/titus-03/"}}
 pages:
+  "/mhenry/1samuel/1/": {b: 1samuel, c: 1, s: mhenry}
+  "/mhenry/1samuel/10/": {b: 1samuel, c: 10, s: mhenry}
+  "/mhenry/1samuel/11/": {b: 1samuel, c: 11, s: mhenry}
+  "/mhenry/1samuel/12/": {b: 1samuel, c: 12, s: mhenry}
+  "/mhenry/1samuel/13/": {b: 1samuel, c: 13, s: mhenry}
+  "/mhenry/1samuel/14/": {b: 1samuel, c: 14, s: mhenry}
+  "/mhenry/1samuel/15/": {b: 1samuel, c: 15, s: mhenry}
+  "/mhenry/1samuel/16/": {b: 1samuel, c: 16, s: mhenry}
+  "/mhenry/1samuel/17/": {b: 1samuel, c: 17, s: mhenry}
+  "/mhenry/1samuel/18/": {b: 1samuel, c: 18, s: mhenry}
+  "/mhenry/1samuel/19/": {b: 1samuel, c: 19, s: mhenry}
+  "/mhenry/1samuel/2/": {b: 1samuel, c: 2, s: mhenry}
+  "/mhenry/1samuel/20/": {b: 1samuel, c: 20, s: mhenry}
+  "/mhenry/1samuel/21/": {b: 1samuel, c: 21, s: mhenry}
+  "/mhenry/1samuel/22/": {b: 1samuel, c: 22, s: mhenry}
+  "/mhenry/1samuel/23/": {b: 1samuel, c: 23, s: mhenry}
+  "/mhenry/1samuel/24/": {b: 1samuel, c: 24, s: mhenry}
+  "/mhenry/1samuel/25/": {b: 1samuel, c: 25, s: mhenry}
+  "/mhenry/1samuel/26/": {b: 1samuel, c: 26, s: mhenry}
+  "/mhenry/1samuel/27/": {b: 1samuel, c: 27, s: mhenry}
+  "/mhenry/1samuel/28/": {b: 1samuel, c: 28, s: mhenry}
+  "/mhenry/1samuel/29/": {b: 1samuel, c: 29, s: mhenry}
+  "/mhenry/1samuel/3/": {b: 1samuel, c: 3, s: mhenry}
+  "/mhenry/1samuel/30/": {b: 1samuel, c: 30, s: mhenry}
+  "/mhenry/1samuel/31/": {b: 1samuel, c: 31, s: mhenry}
+  "/mhenry/1samuel/4/": {b: 1samuel, c: 4, s: mhenry}
+  "/mhenry/1samuel/5/": {b: 1samuel, c: 5, s: mhenry}
+  "/mhenry/1samuel/6/": {b: 1samuel, c: 6, s: mhenry}
+  "/mhenry/1samuel/7/": {b: 1samuel, c: 7, s: mhenry}
+  "/mhenry/1samuel/8/": {b: 1samuel, c: 8, s: mhenry}
+  "/mhenry/1samuel/9/": {b: 1samuel, c: 9, s: mhenry}
   "/mhenry/deuteronomy/1/": {b: deuteronomy, c: 1, s: mhenry}
   "/mhenry/deuteronomy/10/": {b: deuteronomy, c: 10, s: mhenry}
   "/mhenry/deuteronomy/11/": {b: deuteronomy, c: 11, s: mhenry}
@@ -203,6 +243,27 @@ pages:
   "/mhenry/exodus/7/": {b: exodus, c: 7, s: mhenry}
   "/mhenry/exodus/8/": {b: exodus, c: 8, s: mhenry}
   "/mhenry/exodus/9/": {b: exodus, c: 9, s: mhenry}
+  "/mhenry/judges/1/": {b: judges, c: 1, s: mhenry}
+  "/mhenry/judges/10/": {b: judges, c: 10, s: mhenry}
+  "/mhenry/judges/11/": {b: judges, c: 11, s: mhenry}
+  "/mhenry/judges/12/": {b: judges, c: 12, s: mhenry}
+  "/mhenry/judges/13/": {b: judges, c: 13, s: mhenry}
+  "/mhenry/judges/14/": {b: judges, c: 14, s: mhenry}
+  "/mhenry/judges/15/": {b: judges, c: 15, s: mhenry}
+  "/mhenry/judges/16/": {b: judges, c: 16, s: mhenry}
+  "/mhenry/judges/17/": {b: judges, c: 17, s: mhenry}
+  "/mhenry/judges/18/": {b: judges, c: 18, s: mhenry}
+  "/mhenry/judges/19/": {b: judges, c: 19, s: mhenry}
+  "/mhenry/judges/2/": {b: judges, c: 2, s: mhenry}
+  "/mhenry/judges/20/": {b: judges, c: 20, s: mhenry}
+  "/mhenry/judges/21/": {b: judges, c: 21, s: mhenry}
+  "/mhenry/judges/3/": {b: judges, c: 3, s: mhenry}
+  "/mhenry/judges/4/": {b: judges, c: 4, s: mhenry}
+  "/mhenry/judges/5/": {b: judges, c: 5, s: mhenry}
+  "/mhenry/judges/6/": {b: judges, c: 6, s: mhenry}
+  "/mhenry/judges/7/": {b: judges, c: 7, s: mhenry}
+  "/mhenry/judges/8/": {b: judges, c: 8, s: mhenry}
+  "/mhenry/judges/9/": {b: judges, c: 9, s: mhenry}
   "/mhenry/luke/1/": {b: luke, c: 1, s: mhenry}
   "/mhenry/luke/10/": {b: luke, c: 10, s: mhenry}
   "/mhenry/luke/11/": {b: luke, c: 11, s: mhenry}
@@ -268,3 +329,7 @@ pages:
   "/mhenry/numbers/7/": {b: numbers, c: 7, s: mhenry}
   "/mhenry/numbers/8/": {b: numbers, c: 8, s: mhenry}
   "/mhenry/numbers/9/": {b: numbers, c: 9, s: mhenry}
+  "/mhenry/ruth/1/": {b: ruth, c: 1, s: mhenry}
+  "/mhenry/ruth/2/": {b: ruth, c: 2, s: mhenry}
+  "/mhenry/ruth/3/": {b: ruth, c: 3, s: mhenry}
+  "/mhenry/ruth/4/": {b: ruth, c: 4, s: mhenry}

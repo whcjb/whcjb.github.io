@@ -699,3 +699,9 @@ woudstra_raw/
 !/currid-lock/genesis/**
 !/currid-lock/exodus/
 !/currid-lock/exodus/**
+
+# 戴维斯《士师记》《撒母耳记上》（Christian Focus 2000）：版权期内，明文只在本地；2027-01-02 加密上站，壳页 davis-lock/
+/davis_raw/
+/davis/
+!/davis-lock/
+!/davis-lock/**
